@@ -15,7 +15,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install pillow
       - name: Candidates
-        run: python tools/fetch.py cand
+        run: python -u tools/fetch.py cand
+        env:
+          PIXABAY_KEY: ${{ secrets.PIXABAY_KEY }}
       - name: Picks
         run: if [ -f tools/picks.json ]; then python tools/fetch.py pick; fi
       - name: Commit

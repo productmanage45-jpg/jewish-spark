@@ -42,6 +42,13 @@ def commons(q, n=12):
                     "author": strip((md.get("Artist") or {}).get("value"))[:120], "via": "Wikimedia Commons"})
     return out
 
+def pixabay(q):
+    k = os.environ.get("PIXABAY_KEY")
+    if not k: return []
+    u = f"https://pixabay.com/api/?key={k}&q={urllib.parse.quote(q)}&image_type=photo&safesearch=true&per_page=12&orientation=horizontal"
+    return [{"src": h["webformatURL"], "page": h["pageURL"], "title": h.get("tags", ""), "license": "Pixabay License",
+             "author": h.get("user", ""), "via": "Pixabay"} for h in get(u).get("hits", [])]
+
 def openverse(q):
     u = f"https://api.openverse.org/v1/images/?q={urllib.parse.quote(q)}&license_type=commercial&page_size=10&mature=false"
     out = []
@@ -65,7 +72,9 @@ def stage_cand(only=None):
         if only and not key.startswith(only): continue
         if key in meta and meta[key].get("q") == q and meta[key]["c"]: continue
         cands = []
-        try: cands = commons(q)
+        try: cands = pixabay(q)
+        except Exception as e: print("pixabay fail", key, e)
+        try: cands += commons(q) if len(cands) < 3 else []
         except Exception as e: print("commons fail", key, e)
         if len(cands) < 3:
             try: cands += openverse(q)
@@ -77,7 +86,7 @@ def stage_cand(only=None):
                 square(get(c["src"], True), 360).save(os.path.join(CAND, f"{key}_{len(kept)}.jpg"), quality=82); kept.append(c)
             except Exception as e: print("img fail", key, e)
             time.sleep(0.3)
-        meta[key] = {"q": q, "c": kept}; print(key, len(kept)); time.sleep(0.5)
+        meta[key] = {"q": q, "c": kept}; print(key, len(kept), flush=True); time.sleep(0.5)
         json.dump(meta, open(mp, "w"), indent=1, ensure_ascii=False)
     sheets(meta)
 
@@ -105,6 +114,8 @@ def stage_pick():
             c = [x for x in c if x["title"].replace("File:", "") == v[5:]] or c
             if not c: print("no file", key, v); continue
             c = c[0]
+        elif isinstance(v, str) and ":" in v:
+            k2, n = v.split(":"); c = meta[k2]["c"][int(n)]
         else:
             c = meta[key]["c"][int(v)]
         try:
