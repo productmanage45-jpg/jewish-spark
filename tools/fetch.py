@@ -19,7 +19,7 @@ def get(url, binary=False, tries=3):
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40) as r:
                 d = r.read(); return d if binary else json.loads(d)
         except Exception as e:
-            time.sleep(2 + 3 * t); err = e
+            err = e; time.sleep(5 + 10 * t if "429" in str(e) else 1 + t)
     raise err
 
 def strip(h): return re.sub("<[^>]+>", "", h or "").strip()
@@ -27,7 +27,7 @@ def strip(h): return re.sub("<[^>]+>", "", h or "").strip()
 def commons(q, n=12):
     u = ("https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrnamespace=6"
          f"&gsrlimit={n}&gsrsearch={urllib.parse.quote(q + ' filetype:bitmap')}"
-         "&prop=imageinfo&iiprop=url|size|extmetadata|mime&iiurlwidth=640")
+         "&prop=imageinfo&iiprop=url|size|extmetadata|mime&iiurlwidth=500")
     pages = (get(u).get("query") or {}).get("pages") or {}
     out = []
     for p in sorted(pages.values(), key=lambda p: p.get("index", 99)):
