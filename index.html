@@ -169,6 +169,37 @@ textarea{width:100%;min-height:90px;font:16px "DM Sans";padding:10px;border-radi
 .kc .mark{position:absolute;right:-10px;top:-10px;width:32px;height:32px;font-size:15px}
 .kc.lose{opacity:.55}
 .kc:disabled{cursor:default;color:var(--ink)}
+
+/* links web */
+.ladder{display:flex;gap:4px;margin:0 0 10px}
+.ladder span{flex:1;text-align:center;font:700 12px "DM Sans";padding:6px 2px;border-radius:10px;background:#fff;border:2px solid var(--line);color:var(--soft)}
+.ladder span.on{background:var(--m);border-color:var(--m);color:#fff;transform:scale(1.06)}
+.ladder span.gone{opacity:.4;text-decoration:line-through}
+.lkbar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font:700 13px "DM Sans";margin-bottom:10px}
+.lkbar i{display:inline-block;width:16px;height:16px;border-radius:50%;background:var(--c3);margin-left:4px;vertical-align:-3px}
+.lkbar i.lost{background:#cfd2e3}
+.hintb{background:#fff7e0;border:2px solid var(--c1);border-radius:12px;padding:7px 12px;box-shadow:0 3px 0 var(--c1)}
+.hintb:disabled{opacity:.4;cursor:default}
+.outmsg{background:#fde5e6;border:2px solid var(--bad);color:#8a1c22;border-radius:12px;padding:10px 12px;font:700 14px "DM Sans";margin-bottom:10px}
+.web{position:relative;display:grid;gap:10px;padding:6px 0}
+.wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.wires line{stroke:#c9cde2;stroke-width:7;stroke-linecap:round}
+.wires line.on{stroke:color-mix(in srgb,var(--c2) 55%,#fff)}
+.wr{position:relative;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;align-items:center;justify-items:center}
+.bub{width:min(100%,104px);aspect-ratio:1;border-radius:50%;background:#fff;border:2px solid var(--c0);display:grid;place-items:center;text-align:center;padding:9px;font:700 11.5px/1.2 "DM Sans";box-shadow:0 3px 0 color-mix(in srgb,var(--c0) 45%,#fff);animation:pop .35s ease both;z-index:1}
+.bub.ghost,.spot.ghost{visibility:hidden}
+.spot{width:min(100%,108px);min-height:118px;border-radius:14px;border:2px dashed #b9bdd6;background:#f7f8fc;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:6px;font:700 20px "DM Sans";color:var(--soft);z-index:1;--ps:34px}
+.spot.open{border-color:var(--c6);color:var(--c6);cursor:pointer;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--c6) 18%,transparent)}}
+.spot.full{border:2px solid var(--k);background:#fff;box-shadow:0 4px 0 var(--k);animation:pop .3s ease both;font-size:12.5px;color:var(--ink)}
+.spot.full .picw{width:46px;height:46px}
+.spot.flash{border-color:var(--bad);background:#fde5e6;animation:shake .45s ease}
+.lkdeck{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;margin-top:8px}
+.lkdeck .deck{margin:12px auto 0}
+.toss{width:88px;height:120px;border:2px dashed var(--bad);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:28px;cursor:pointer;background:#fff5f5}
+.toss span{font:700 11px "DM Sans";color:var(--bad);text-align:center}
+.lkmedal{display:inline-block;font:800 15px "DM Sans";background:var(--m);color:#fff;border-radius:20px;padding:6px 14px}
+@media(max-width:560px){.bub{font-size:10.5px;padding:7px}.spot{min-height:108px;font-size:18px}.spot.full{font-size:11.5px}.lkdeck{grid-template-columns:1fr 80px}.toss{width:80px}}
 /* where & when */
 #map{height:360px;border-radius:20px;border:2px solid var(--line);box-shadow:0 5px 0 var(--k)}
 .yearbox{background:#fff;border:2px solid var(--line);box-shadow:0 5px 0 var(--k);border-radius:20px;padding:48px 16px 16px;position:relative}
@@ -593,7 +624,104 @@ const EDITIONS = [
 }
 ];
 
-const PICS={"P":{"oil":{"tot":["🕯️","🔥","🕎","🪨","👑","🫗","🤲","🏺"],"links":["🫒","🖌️","🥞","🌳","📯","🫙","⚖️","👑","🤒"],"chrono":["🌳","🔨","🧺","💧","🪵","⚙️"],"ko":["📐","🫗","🕎","🔥","🐑","🐂","🎋","🌿","🕎","🫓"]},"stones":{"tot":["🔟","💎","💠","🪣","🎯","😠","🪑","⛰️"],"links":["🤝","⛏️","🧱","🙏","🔄","🏔️","📢","🤍","🐛"],"chrono":["🌊","🏞️","👣","🪨","💦","🧱"],"ko":["🔥","🚪","🔤","💎","📏","🔟","🏰","🧍","🟩","🏞️"]},"dreams":{"tot":["🤴","🏃","🐪","👑","🐐","🌙","🧺","🌾"],"links":["🐄","⛓️","🍂","🗿","🙏","🏰","⛺","👂","⚔️"],"chrono":["🌾","🍇","🎁","🪓","🐻","🐎"],"ko":["⏳","🐑","🔥","🎶","🔮","⚖️","🧒","📅","🐏","🌾"]},"coins":{"tot":["👶","⛰️","🌾","🕳️","🐂","🦹","🔪","👑"],"links":["🐑","🪙","⚖️","🏺","💰","📆","📖","🏛️","👫"],"chrono":["🪙","🥉","🏰","🛡️","🔨","📖"],"ko":["👴","🧒","💰","⛺","✂️","🎁","🪙","🫘","👑","🐪"]},"names":{"tot":["😄","👂","📜","🧺","✋","🏛️","🔥","🙌"],"links":["⛵","🐑","💫","🙏","🌀","✨","🏨","🏙️","🛁"],"chrono":["⭐","🤼","🏺","🧭","👑","⛓️"],"ko":["🧺","🏕️","🧔","⭐","🧭","⚔️","📗","📘","🪧","🏺"]},"bread":{"tot":["🍞","🥖","🫓","🥣","👼","🧺","🧈","🏜️"],"links":["🌾","🚢","🌳","🥣","🍞","🌱","🍯","☁️","😋"],"chrono":["🌾","🌱","🐂","🔨","⚙️","🍞"],"ko":["🫓","🍞","🙏","🫓","🫓","🍞","🏠","👨‍🍳","🥚","🫒"]},"fire":{"tot":["⛺","🏛️","😤","🪨","🐏","🦊","🌾","🏚️"],"links":["🌫️","🌳","🌙","⛰️","👃","🕎","🌋","🧱","🕯️"],"chrono":["📣","💃","💧","🙏","⚡","🗣️"],"ko":["🗿","🌳","🦊","🌫️","🔥","⚡","🪵","🕎","🕯️","🍷"]}},"F":{"🕯️":"1F56F","🔥":"1F525","🕎":"1F54E","🪨":"1FAA8","👑":"1F451","🫗":"1FAD7","🤲":"1F932","🏺":"1F3FA","🫒":"1FAD2","🖌️":"1F58C","🥞":"1F95E","🌳":"1F333","📯":"1F4EF","🫙":"1FAD9","⚖️":"2696","🤒":"1F912","🔨":"1F528","🧺":"1F9FA","💧":"1F4A7","🪵":"1FAB5","⚙️":"2699","📐":"1F4D0","🐑":"1F411","🐂":"1F402","🎋":"1F38B","🌿":"1F33F","🫓":"1FAD3","🔟":"1F51F","💎":"1F48E","💠":"1F4A0","🪣":"1FAA3","🎯":"1F3AF","😠":"1F620","🪑":"1FA91","⛰️":"26F0","🤝":"1F91D","⛏️":"26CF","🧱":"1F9F1","🙏":"1F64F","🔄":"1F504","🏔️":"1F3D4","📢":"1F4E2","🤍":"1F90D","🐛":"1F41B","🌊":"1F30A","🏞️":"1F3DE","👣":"1F463","💦":"1F4A6","🚪":"1F6AA","🔤":"1F524","📏":"1F4CF","🏰":"1F3F0","🧍":"1F9CD","🟩":"1F7E9","🤴":"1F934","🏃":"1F3C3","🐪":"1F42A","🐐":"1F410","🌙":"1F319","🌾":"1F33E","🐄":"1F404","⛓️":"26D3","🍂":"1F342","🗿":"1F5FF","⛺":"26FA","👂":"1F442","⚔️":"2694","🍇":"1F347","🎁":"1F381","🪓":"1FA93","🐻":"1F43B","🐎":"1F40E","⏳":"23F3","🎶":"1F3B6","🔮":"1F52E","🧒":"1F9D2","📅":"1F4C5","🐏":"1F40F","👶":"1F476","🕳️":"1F573","🦹":"1F9B9","🔪":"1F52A","🪙":"1FA99","💰":"1F4B0","📆":"1F4C6","📖":"1F4D6","🏛️":"1F3DB","👫":"1F46B","🥉":"1F949","🛡️":"1F6E1","👴":"1F474","✂️":"2702","🫘":"1FAD8","😄":"1F604","📜":"1F4DC","✋":"270B","🙌":"1F64C","⛵":"26F5","💫":"1F4AB","🌀":"1F300","✨":"2728","🏨":"1F3E8","🏙️":"1F3D9","🛁":"1F6C1","⭐":"2B50","🤼":"1F93C","🧭":"1F9ED","🏕️":"1F3D5","🧔":"1F9D4","📗":"1F4D7","📘":"1F4D8","🪧":"1FAA7","🍞":"1F35E","🥖":"1F956","🥣":"1F963","👼":"1F47C","🧈":"1F9C8","🏜️":"1F3DC","🚢":"1F6A2","🌱":"1F331","🍯":"1F36F","☁️":"2601","😋":"1F60B","🏠":"1F3E0","👨‍🍳":"1F468-200D-1F373","🥚":"1F95A","😤":"1F624","🦊":"1F98A","🏚️":"1F3DA","🌫️":"1F32B","👃":"1F443","🌋":"1F30B","📣":"1F4E3","💃":"1F483","⚡":"26A1","🗣️":"1F5E3","🍷":"1F377","🍶":"1F376","✍️":"270D","🔗":"1F517","🥊":"1F94A","🗺️":"1F5FA","📍":"1F4CD","🏅":"1F3C5","❓":"2753"}};
+const PICS={"P":{"oil":{"tot":["🕯️","🔥","🕎","🪨","👑","🫗","🤲","🏺"],"links":["🫒","🖌️","🥞","🌳","📯","🫙","⚖️","👑","🤒"],"chrono":["🌳","🔨","🧺","💧","🪵","⚙️"],"ko":["📐","🫗","🕎","🔥","🐑","🐂","🎋","🌿","🕎","🫓"]},"stones":{"tot":["🔟","💎","💠","🪣","🎯","😠","🪑","⛰️"],"links":["🤝","⛏️","🧱","🙏","🔄","🏔️","📢","🤍","🐛"],"chrono":["🌊","🏞️","👣","🪨","💦","🧱"],"ko":["🔥","🚪","🔤","💎","📏","🔟","🏰","🧍","🟩","🏞️"]},"dreams":{"tot":["🤴","🏃","🐪","👑","🐐","🌙","🧺","🌾"],"links":["🐄","⛓️","🍂","🗿","🙏","🏰","⛺","👂","⚔️"],"chrono":["🌾","🍇","🎁","🪓","🐻","🐎"],"ko":["⏳","🐑","🔥","🎶","🔮","⚖️","🧒","📅","🐏","🌾"]},"coins":{"tot":["👶","⛰️","🌾","🕳️","🐂","🦹","🔪","👑"],"links":["🐑","🪙","⚖️","🏺","💰","📆","📖","🏛️","👫"],"chrono":["🪙","🥉","🏰","🛡️","🔨","📖"],"ko":["👴","🧒","💰","⛺","✂️","🎁","🪙","🫘","👑","🐪"]},"names":{"tot":["😄","👂","📜","🧺","✋","🏛️","🔥","🙌"],"links":["⛵","🐑","💫","🙏","🌀","✨","🏨","🏙️","🛁"],"chrono":["⭐","🤼","🏺","🧭","👑","⛓️"],"ko":["🧺","🏕️","🧔","⭐","🧭","⚔️","📗","📘","🪧","🏺"]},"bread":{"tot":["🍞","🥖","🫓","🥣","👼","🧺","🧈","🏜️"],"links":["🌾","🚢","🌳","🥣","🍞","🌱","🍯","☁️","😋"],"chrono":["🌾","🌱","🐂","🔨","⚙️","🍞"],"ko":["🫓","🍞","🙏","🫓","🫓","🍞","🏠","👨‍🍳","🥚","🫒"]},"fire":{"tot":["⛺","🏛️","😤","🪨","🐏","🦊","🌾","🏚️"],"links":["🌫️","🌳","🌙","⛰️","👃","🕎","🌋","🧱","🕯️"],"chrono":["📣","💃","💧","🙏","⚡","🗣️"],"ko":["🗿","🌳","🦊","🌫️","🔥","⚡","🪵","🕎","🕯️","🍷"]}},"F":{"🕯️":"1F56F","🔥":"1F525","🕎":"1F54E","🪨":"1FAA8","👑":"1F451","🫗":"1FAD7","🤲":"1F932","🏺":"1F3FA","🫒":"1FAD2","🖌️":"1F58C","🥞":"1F95E","🌳":"1F333","📯":"1F4EF","🫙":"1FAD9","⚖️":"2696","🤒":"1F912","🔨":"1F528","🧺":"1F9FA","💧":"1F4A7","🪵":"1FAB5","⚙️":"2699","📐":"1F4D0","🐑":"1F411","🐂":"1F402","🎋":"1F38B","🌿":"1F33F","🫓":"1FAD3","🔟":"1F51F","💎":"1F48E","💠":"1F4A0","🪣":"1FAA3","🎯":"1F3AF","😠":"1F620","🪑":"1FA91","⛰️":"26F0","🤝":"1F91D","⛏️":"26CF","🧱":"1F9F1","🙏":"1F64F","🔄":"1F504","🏔️":"1F3D4","📢":"1F4E2","🤍":"1F90D","🐛":"1F41B","🌊":"1F30A","🏞️":"1F3DE","👣":"1F463","💦":"1F4A6","🚪":"1F6AA","🔤":"1F524","📏":"1F4CF","🏰":"1F3F0","🧍":"1F9CD","🟩":"1F7E9","🤴":"1F934","🏃":"1F3C3","🐪":"1F42A","🐐":"1F410","🌙":"1F319","🌾":"1F33E","🐄":"1F404","⛓️":"26D3","🍂":"1F342","🗿":"1F5FF","⛺":"26FA","👂":"1F442","⚔️":"2694","🍇":"1F347","🎁":"1F381","🪓":"1FA93","🐻":"1F43B","🐎":"1F40E","⏳":"23F3","🎶":"1F3B6","🔮":"1F52E","🧒":"1F9D2","📅":"1F4C5","🐏":"1F40F","👶":"1F476","🕳️":"1F573","🦹":"1F9B9","🔪":"1F52A","🪙":"1FA99","💰":"1F4B0","📆":"1F4C6","📖":"1F4D6","🏛️":"1F3DB","👫":"1F46B","🥉":"1F949","🛡️":"1F6E1","👴":"1F474","✂️":"2702","🫘":"1FAD8","😄":"1F604","📜":"1F4DC","✋":"270B","🙌":"1F64C","⛵":"26F5","💫":"1F4AB","🌀":"1F300","✨":"2728","🏨":"1F3E8","🏙️":"1F3D9","🛁":"1F6C1","⭐":"2B50","🤼":"1F93C","🧭":"1F9ED","🏕️":"1F3D5","🧔":"1F9D4","📗":"1F4D7","📘":"1F4D8","🪧":"1FAA7","🍞":"1F35E","🥖":"1F956","🥣":"1F963","👼":"1F47C","🧈":"1F9C8","🏜️":"1F3DC","🚢":"1F6A2","🌱":"1F331","🍯":"1F36F","☁️":"2601","😋":"1F60B","🏠":"1F3E0","👨‍🍳":"1F468-200D-1F373","🥚":"1F95A","😤":"1F624","🦊":"1F98A","🏚️":"1F3DA","🌫️":"1F32B","👃":"1F443","🌋":"1F30B","📣":"1F4E3","💃":"1F483","⚡":"26A1","🗣️":"1F5E3","🍷":"1F377","🍶":"1F376","✍️":"270D","🔗":"1F517","🥊":"1F94A","🗺️":"1F5FA","📍":"1F4CD","🏅":"1F3C5","❓":"2753","🎺":"1F3BA","💬":"1F4AC","🎉":"1F389","🏹":"1F3F9","💡":"1F4A1","💚":"1F49A","🪕":"1FA95","🗑️":"1F5D1","🥯":"1F96F","🪔":"1FA94","🪜":"1FA9C","⬜":"2B1C","🦁":"1F981","💍":"1F48D"}};
+/* Spark-style Links web. Cards in order L0,R0,L1,R1,L2,R2. One decoy per round.
+   Bubbles: T0 (on L0), T1 (on R0), M0/M1/M2 (between L and R of each row),
+   VL0 (L0-L1), VL1 (L1-L2), VR0 (R0-R1), VR1 (R1-R2). */
+const LINKS2={
+oil:{title:"Anointed with oil",
+ b:{T0:"Youngest of eight brothers",T1:"From shevet Binyamin",M0:"Anointed by Shmuel",VL0:"Anointed from a horn (keren) of oil",VR0:"Anointed from a flask (pach) of oil",M1:"Anointed while another king still reigned",VL1:"Anointed king in Yerushalayim",VR1:"The oil was poured on his head",M2:"Anointed at Hashem's House"},
+ cards:[
+  {n:"Dovid",p:"🪕",f:"Shmuel took the horn of oil and anointed him among his brothers. He was the youngest of Yishai's eight sons.",s:"Shmuel I 16:10-13; 17:12-14"},
+  {n:"Shaul",p:"👑",f:"Shmuel took the flask of oil and poured it on Shaul's head. Chazal: Dovid and Shlomo, whose kingdoms lasted, were anointed from a horn; Shaul and Yehu from a flask.",s:"Shmuel I 9:21, 10:1; Megillah 14a"},
+  {n:"Shlomo",p:"🏛️",f:"Tzadok took the horn of oil from the Ohel and anointed Shlomo at the Gichon in Yerushalayim, while Dovid was still alive.",s:"Melachim I 1:38-39"},
+  {n:"Yehu",p:"🐎",f:"Elisha's student took him into an inner room and poured the oil on his head, while Yehoram still sat on the throne.",s:"Melachim II 9:1-6"},
+  {n:"Yoash",p:"👶",f:"Yehoyada the kohen crowned and anointed seven-year-old Yoash inside the Beis HaMikdash.",s:"Melachim II 11:12, 21"},
+  {n:"Aharon",p:"🕯️",f:"At the door of the Ohel Moed, Moshe poured the anointing oil on Aharon's head.",s:"Vayikra 8:3-12"}],
+ decoys:[
+  {n:"Yonasan",p:"🏹",f:"Shaul's son, from shevet Binyamin, but he was never anointed.",s:"Shmuel I 14"},
+  {n:"Adoniyahu",p:"🎉",f:"He declared himself king and threw a feast, but he was never anointed.",s:"Melachim I 1:5-25"},
+  {n:"Yehoyada",p:"📜",f:"He anointed Yoash, but Tanach never says he was anointed himself.",s:"Melachim II 11"}]},
+stones:{title:"Stones with a story",
+ b:{T0:"Its broken pieces were kept in the Aron",T1:"Worn over the heart",M0:"Engraved with writing",VL0:"The Torah was written on it",VR0:"Hashem answered through it",M1:"A mountain where a mizbeach was built",VL1:"Set up after crossing the Yarden",VR1:"Covered with water",M2:"Set up by Yehoshua"},
+ cards:[
+  {n:"The Luchos",p:"🔟",f:"The broken first luchos were placed in the Aron together with the second ones.",s:"Bava Basra 14b"},
+  {n:"The Choshen",p:"💎",f:"Twelve stones engraved with the shevatim's names, worn on Aharon's heart. The Urim v'Tumim inside gave Hashem's answers.",s:"Shemos 28:15-30"},
+  {n:"Har Eival",p:"⛰️",f:"Yehoshua built a mizbeach of whole stones on Har Eival and wrote the Torah on the stones.",s:"Devarim 27:2-8; Yehoshua 8:30-32"},
+  {n:"Har HaCarmel",p:"🔥",f:"Eliyahu rebuilt the mizbeach with 12 stones, had it drenched with water, and davened 'Aneini'. Fire came down.",s:"Melachim I 18:30-38"},
+  {n:"The stones at Gilgal",p:"🪨",f:"Twelve stones carried out of the Yarden and set up by Yehoshua at Gilgal.",s:"Yehoshua 4:19-20"},
+  {n:"The stones in the Yarden",p:"🌊",f:"Yehoshua also set up twelve stones in the middle of the river, where the kohanim had stood. The water flowed back over them.",s:"Yehoshua 4:9, 18"}],
+ decoys:[
+  {n:"The shoham stones",p:"💚",f:"Engraved with the shevatim's names, but worn on the shoulders of the eifod, not over the heart.",s:"Shemos 28:9-12"},
+  {n:"Har Nevo",p:"🏔️",f:"Moshe saw the land from there, but no mizbeach was built on it.",s:"Devarim 34:1"},
+  {n:"Gal-Ed",p:"🤝",f:"A heap of stones that Yaakov and Lavan set up as a witness, long before the Yarden crossing.",s:"Bereishis 31:45-48"}]},
+dreams:{title:"Dreamers and interpreters",
+ b:{T0:"Saw his brothers bow down",T1:"Dreamed by the Nile",M0:"Had two dreams",VL0:"Interpreted a foreign king's dream",VR0:"His wise men couldn't explain his dream",M1:"Lived in Bavel",VL1:"Saw malachim in a night vision",VR1:"Dreamed about a tree or a vine",M2:"His dream brought good news"},
+ cards:[
+  {n:"Yosef",p:"🌾",f:"Two dreams: sheaves bowing to his sheaf, and the sun, moon and eleven stars bowing to him.",s:"Bereishis 37:5-10"},
+  {n:"Paroh",p:"🐄",f:"Two dreams by the Nile, cows and ears of grain. None of his chartumim could explain them.",s:"Bereishis 41:1-8"},
+  {n:"Daniel",p:"🦁",f:"He told Nevuchadnetzar his dream and its meaning. Later, in his own night visions, he spoke with malachim.",s:"Daniel 2; 7:16; 8:16"},
+  {n:"Nevuchadnetzar",p:"🗿",f:"His wise men couldn't tell him his dream of the statue. Later he dreamed of a great tree cut down.",s:"Daniel 2:10-11; 4:7-11"},
+  {n:"Yaakov",p:"🪜",f:"Malachim went up and down the ladder, and Hashem promised him the land and His protection.",s:"Bereishis 28:12-15"},
+  {n:"Paroh's butler",p:"🍇",f:"A vine with three branches. Yosef told him he'd be back at his post in three days.",s:"Bereishis 40:9-13"}],
+ decoys:[
+  {n:"Avimelech",p:"🤴",f:"Hashem warned him in one dream, about Sarah. No brothers, no second dream.",s:"Bereishis 20:3"},
+  {n:"Belshatzar",p:"✍️",f:"A king in Bavel who saw writing on the wall while awake. It wasn't a dream.",s:"Daniel 5"},
+  {n:"Paroh's baker",p:"🧺",f:"Three baskets of bread, and very bad news: he was hanged three days later.",s:"Bereishis 40:16-22"}]},
+coins:{title:"Paid in silver",
+ b:{T0:"Bought a burial cave",T1:"Bought a threshing floor",M0:"Paid full price for land offered as a gift",VL0:"Weighed out the silver before witnesses",VR0:"A king who bought land",M1:"Bought land in the days of the kings",VL1:"Thrown into a pit",VR1:"Silver counted in kikar (talents)",M2:"Was given the king's signet ring"},
+ cards:[
+  {n:"Avraham",p:"🏜️",f:"Efron offered the cave free. Avraham weighed out 400 shekel of silver in front of the Bnei Ches.",s:"Bereishis 23:11-16"},
+  {n:"Dovid",p:"🌾",f:"Aravna offered his threshing floor free. Dovid insisted on paying. It became the site of the Beis HaMikdash.",s:"Shmuel II 24:21-24; Divrei HaYamim I 21:25"},
+  {n:"Yirmiyahu",p:"🏺",f:"During the siege he bought his cousin's field for 17 shekel, weighed before witnesses, and sealed the deed in a clay jar.",s:"Yirmiyahu 32:9-14"},
+  {n:"Omri",p:"🏰",f:"He bought the hill of Shomron from Shemer for two kikar of silver and built his capital there.",s:"Melachim I 16:24"},
+  {n:"Yosef",p:"🕳️",f:"His brothers threw him into a pit and sold him. Later Paroh took off his own ring and put it on Yosef's hand.",s:"Bereishis 37:24-28; 41:42"},
+  {n:"Haman",p:"💍",f:"He offered Achashverosh 10,000 kikar of silver, and the king handed him his signet ring.",s:"Esther 3:9-10"}],
+ decoys:[
+  {n:"Efron",p:"💬",f:"He sold the cave. He was the seller, not the buyer.",s:"Bereishis 23"},
+  {n:"Achav",p:"🍇",f:"He offered to buy Navos's vineyard, but Navos refused, and Achav never paid.",s:"Melachim I 21:1-16"},
+  {n:"Mordechai",p:"🐎",f:"He did get the king's ring, but he was never thrown in a pit and never dealt in talents.",s:"Esther 8:2"}]},
+names:{title:"What's in a name",
+ b:{T0:"Renamed by Hashem",T1:"Renamed by Moshe",M0:"A letter was added to the name",VL0:"Received the letter hei",VR0:"Led Bnei Yisrael in war",M1:"Known by two names",VL1:"Linked to laughter",VR1:"Given a name tied to an idol",M2:"Nearly killed, then saved by a malach"},
+ cards:[
+  {n:"Avraham",p:"⭐",f:"Hashem added a hei: 'No longer will your name be Avram.'",s:"Bereishis 17:5"},
+  {n:"Yehoshua",p:"🧭",f:"Moshe added a yud and called Hoshea bin Nun 'Yehoshua'. He led the war against Amalek and the conquest of the land.",s:"Bamidbar 13:16; Shemos 17:9"},
+  {n:"Sarah",p:"⛺",f:"Sarai became Sarah with a hei. Chazal: the yud that left her name went to Yehoshua.",s:"Bereishis 17:15; Yerushalmi Sanhedrin 2:6"},
+  {n:"Gidon",p:"🎺",f:"After he tore down the Baal mizbeach, his father called him Yerubaal: 'Let the Baal fight him.' He led the war against Midyan.",s:"Shoftim 6:32; 7"},
+  {n:"Yitzchak",p:"😄",f:"Named for laughter ('tzchok'). At the Akeidah, a malach called out and stopped Avraham's hand.",s:"Bereishis 21:6; 22:11-12"},
+  {n:"Daniel",p:"🦁",f:"Nevuchadnetzar named him Beltshatzar, after his god. In the lions' den, a malach shut the lions' mouths.",s:"Daniel 4:5; 6:23"}],
+ decoys:[
+  {n:"Aharon",p:"🪔",f:"His name was never changed.",s:"Shemos 4:14"},
+  {n:"Yaakov",p:"🤼",f:"Known by two names, Yaakov and Yisrael, but no hei was added and he didn't lead Bnei Yisrael in war.",s:"Bereishis 32:29"},
+  {n:"Moshe",p:"🧺",f:"Named by Paroh's daughter for being drawn from the water. No laughter and no idol in his name.",s:"Shemos 2:10"}]},
+bread:{title:"Breads of the Torah",
+ b:{T0:"Twelve loaves on a golden table",T1:"Brought on Shavuos",M0:"Eaten only by kohanim",VL0:"Stayed fresh when it should have spoiled",VR0:"Starts or ends Sefiras HaOmer",M1:"Measured by the omer",VL1:"A double portion for Shabbos",VR1:"Made of barley",M2:"Tied to a miracle of extra food"},
+ cards:[
+  {n:"Lechem HaPanim",p:"🫓",f:"Twelve loaves on the Shulchan, eaten by the kohanim. Chazal: a week later they were still warm.",s:"Vayikra 24:5-9; Chagigah 26b"},
+  {n:"Shtei HaLechem",p:"🥖",f:"Two chametz loaves brought on Shavuos, eaten by the kohanim. They end the 49-day count.",s:"Vayikra 23:15-20"},
+  {n:"The man",p:"☁️",f:"An omer per person. Left over, it rotted, but the Shabbos portion stayed fresh.",s:"Shemos 16:16-24"},
+  {n:"The Omer",p:"🌾",f:"An omer of barley brought on the second day of Pesach. The counting starts that day.",s:"Vayikra 23:10-15"},
+  {n:"Lechem Mishneh",p:"🍞",f:"Two loaves at every Shabbos meal, recalling the double portion of man that fell on Friday.",s:"Shemos 16:22; Shabbos 117b"},
+  {n:"Elisha's twenty loaves",p:"🧺",f:"Twenty barley loaves fed a hundred men, with food left over.",s:"Melachim II 4:42-44"}],
+ decoys:[
+  {n:"Matzah",p:"⬜",f:"Not twelve loaves and not kohanim-only. Everyone eats matzah at the Seder.",s:"Shemos 12:18"},
+  {n:"Challah",p:"🥯",f:"Chazal tie the amount of dough to an omer, but challah never stayed fresh by miracle and doesn't start the count.",s:"Eruvin 83b"},
+  {n:"Minchas Sotah",p:"🥣",f:"Made of barley, but no miracle of extra food.",s:"Bamidbar 5:15"}]},
+fire:{title:"Fire in Tanach",
+ b:{T0:"Hashem spoke to Moshe from it",T1:"Built at Nevuchadnetzar's order",M0:"Fire that didn't burn up what was inside",VL0:"At Har Chorev, the mountain of Hashem",VR0:"Someone was thrown in and came out alive",M1:"Paired with the words 'asher hotzeisicha'",VL1:"Fire seen by all Bnei Yisrael in the midbar",VR1:"Told by Chazal, not written in Tanach",M2:"Gave light at night"},
+ cards:[
+  {n:"The burning bush",p:"🌳",f:"The bush burned but wasn't consumed. Hashem called to Moshe from it at Chorev.",s:"Shemos 3:1-4"},
+  {n:"Nevuchadnetzar's furnace",p:"🧱",f:"Chananya, Mishael and Azarya came out without even the smell of fire on them.",s:"Daniel 3:19-27"},
+  {n:"Har Sinai",p:"⛰️",f:"The mountain burned with fire, and Hashem said: 'Anochi Hashem Elokecha asher hotzeisicha.'",s:"Devarim 4:11; Shemos 20:2"},
+  {n:"Avraham in Ur Kasdim",p:"🏺",f:"Chazal: Nimrod threw Avraham into a furnace and he came out. 'Ani Hashem asher hotzeisicha me'Ur Kasdim.'",s:"Bereishis Rabbah 38:13; Bereishis 15:7"},
+  {n:"The pillar of fire",p:"🌙",f:"It lit the way at night, in front of the whole nation.",s:"Shemos 13:21-22"},
+  {n:"The Chanukah lights",p:"🕎",f:"One flask of oil burned for eight nights. The story is in the Gemara, not in Tanach.",s:"Shabbos 21b"}],
+ decoys:[
+  {n:"Eliyahu on Carmel",p:"⚡",f:"That fire burned up everything: the korban, the stones and the water.",s:"Melachim I 18:38"},
+  {n:"Korach's 250 men",p:"🌫️",f:"Fire came out and consumed them. Nobody came out alive.",s:"Bamidbar 16:35"},
+  {n:"The Menorah",p:"🕯️",f:"It gave light at night, but it is written in the Torah, and only the kohanim saw it.",s:"Shemos 27:20-21"}]}
+};
+
 </script>
 <script>
 const REPO_ISSUES="https://github.com/productmanage45-jpg/jewish-spark/issues/new";
@@ -707,35 +835,91 @@ window.totSubmit=()=>{
    ${t.wrap?factCard("The hidden connection",t.wrap,"",400,"💡"):""}</div>${done(sc)}`;
 };
 
-/* ---- Links ---- */
+/* ---- Links (Spark-style web) ---- */
+const LK_ROWS=3, LK_GUESSES=3, LK_HINTS=2;
+const LK_MEDALS=[["Perfect",100,"#8f6cf0"],["Gold",90,"#f2c230"],["Silver",75,"#aab3c2"],["Bronze",55,"#d38a52"],["Out",20,"#e5484d"]];
+const LK_SPOTS=["L0","R0","L1","R1","L2","R2"];
+const LK_TOUCH={L0:["T0","M0","VL0"],R0:["T1","M0","VR0"],L1:["VL0","M1","VL1"],R1:["VR0","M1","VR1"],L2:["VL1","M2"],R2:["VR1","M2"]};
 function links(){
-  const L=ST.e.links;
-  ST.lk={deck:shuffle(L.cards.map((_,k)=>k)),placed:{},miss:0,first:0,tried:{}};
+  const D=LINKS2[ST.e.id];
+  ST.lk={round:0,placed:{},miss:0,hints:0,out:false,deck:[],discard:[],log:[],flash:null};
+  lkDeal(); drawLinks();
+}
+function lkDeal(){
+  const D=LINKS2[ST.e.id],S=ST.lk,r=S.round;
+  S.deck=shuffle([{k:"c",i:r*2},{k:"c",i:r*2+1},{k:"d",i:r}]);
+}
+const lkCard=o=>o.k==="c"?LINKS2[ST.e.id].cards[o.i]:LINKS2[ST.e.id].decoys[o.i];
+function lkStep(){const S=ST.lk;return S.out?4:Math.min(4,S.miss+S.hints)}
+function lkLadder(){
+  const st=lkStep();
+  return `<div class="ladder">${LK_MEDALS.map((m,k)=>`<span class="${k===st?"on":""} ${k<st?"gone":""}" style="--m:${m[2]}">${m[0]}</span>`).join("")}</div>`;
+}
+function drawLinks(){
+  const D=LINKS2[ST.e.id],S=ST.lk,cur=S.deck[0],revealRows=Math.min(S.round+1,LK_ROWS),done=S.round>=LK_ROWS;
+  const show=new Set(); LK_SPOTS.forEach((sp,j)=>{if(+sp[1]<revealRows)LK_TOUCH[sp].forEach(b=>show.add(b))});
+  const open=sp=>!done&&+sp[1]===S.round&&S.placed[sp]==null;
+  const bub=b=>show.has(b)?`<div class="bub" id="b_${b}">${esc(D.b[b])}</div>`:`<div class="bub ghost"></div>`;
+  const spot=sp=>{const j=LK_SPOTS.indexOf(sp),c=S.placed[sp]!=null?D.cards[S.placed[sp]]:null;
+    if(+sp[1]>=revealRows) return `<div class="spot ghost"></div>`;
+    return c?`<div class="spot full" id="s_${sp}" style="--k:${PAL[(j+2)%7]}">${picw(c.p,PAL[(j+2)%7])}<b>${esc(c.n)}</b></div>`
+            :`<div class="spot zone ${open(sp)?"open":""} ${S.flash===sp?"flash":""}" id="s_${sp}" ${open(sp)?`data-drop="${sp}" onclick="lkPlace('${sp}')"`:""}>${open(sp)?"＋":""}</div>`};
+  let g=`<div class="web" id="web"><svg class="wires" id="wires"></svg>`;
+  g+=`<div class="wr">${bub("T0")}<div></div>${bub("T1")}</div>`;
+  for(let r=0;r<revealRows;r++){
+    g+=`<div class="wr">${spot("L"+r)}${bub("M"+r)}${spot("R"+r)}</div>`;
+    if(r<LK_ROWS-1) g+=`<div class="wr">${bub("VL"+r)}<div></div>${bub("VR"+r)}</div>`;
+  }
+  g+=`</div>`;
+  const outMsg=S.out?`<div class="outmsg">You're out of guesses. Your medal is set, but finish the web to learn the answers.</div>`:"";
+  app.innerHTML=gameHead(done?"":`Round ${S.round+1} of ${LK_ROWS}`,`Every card goes on the spot whose clues all fit it. One card in each round fits nowhere: throw it out.`)+
+   lkLadder()+`<div class="lkbar"><span>Wrong guesses left: ${[0,1,2].map(k=>`<i class="${k<S.miss?"lost":""}"></i>`).join("")}</span>
+    <button class="hintb" ${done||S.hints>=LK_HINTS||!cur?"disabled":""} onclick="lkHint()">💡 Hint (${LK_HINTS-S.hints} left)</button></div>`+outMsg+g+
+   (cur?`<div class="lkdeck"><div>${deckHTML(S.deck.map((o,j)=>({t:lkCard(o).n,p:lkCard(o).p,k:PAL[(S.round*3+j)%7]})))}</div>
+     <div class="toss zone" data-drop="toss" onclick="lkToss()">🗑️<span>Fits nowhere</span></div></div>
+     <p class="hint">Drag the card onto a spot, or tap a spot. Think it fits nowhere? Throw it out.</p>`:"")+`<div id="lres"></div>`;
+  requestAnimationFrame(lkWires);
+  const tc=$("#topc"); if(tc) dragify(tc,z=>z.dataset.drop==="toss"?lkToss():z.dataset.drop!=="deck"&&lkPlace(z.dataset.drop));
+  if(done) linksDone();
+}
+function lkWires(){
+  const web=$("#web"),svg=$("#wires"); if(!web||!svg) return;
+  const R=web.getBoundingClientRect(); svg.setAttribute("viewBox",`0 0 ${R.width} ${R.height}`);
+  const c=id=>{const e=document.getElementById(id);if(!e)return null;const r=e.getBoundingClientRect();return [r.left-R.left+r.width/2,r.top-R.top+r.height/2]};
+  let h="";
+  Object.entries(LK_TOUCH).forEach(([sp,bs])=>bs.forEach(b=>{const a=c("s_"+sp),z=c("b_"+b);if(a&&z){const on=ST.lk.placed[sp]!=null;h+=`<line x1="${a[0]}" y1="${a[1]}" x2="${z[0]}" y2="${z[1]}" class="${on?"on":""}"/>`}}));
+  svg.innerHTML=h;
+}
+function lkResolve(o,how){ /* card or decoy left the deck correctly */
+  const S=ST.lk; S.deck=S.deck.filter(x=>x!==o); S.log.push({o,how});
+  const D=LINKS2[ST.e.id];
+  const roundDone=S.placed["L"+S.round]!=null&&S.placed["R"+S.round]!=null&&!S.deck.length;
+  if(roundDone){S.round++; if(S.round<LK_ROWS) lkDeal();}
+}
+function lkWrong(sp){const S=ST.lk;S.miss++;if(S.miss>=LK_GUESSES)S.out=true;S.flash=sp;drawLinks();S.flash=null;
+  setTimeout(()=>{if(ST.lk===S)drawLinks()},650)}
+window.lkPlace=sp=>{
+  const S=ST.lk,o=S.deck[0]; if(!o)return;
+  const want=o.k==="c"?LK_SPOTS[o.i]:null;
+  if(want===sp){S.placed[sp]=o.i;lkResolve(o,"placed");drawLinks();}
+  else{toast(o.k==="d"?"That card doesn't fit any spot.":"Not that spot.");lkWrong(sp);}
+};
+window.lkToss=()=>{
+  const S=ST.lk,o=S.deck[0]; if(!o)return;
+  if(o.k==="d"){S.discard.push(o.i);lkResolve(o,"tossed");toast("Right, that one fits nowhere.");drawLinks();}
+  else{toast("That card does belong somewhere.");lkWrong("toss");}
+};
+window.lkHint=()=>{
+  const S=ST.lk,o=S.deck[0]; if(!o||S.hints>=LK_HINTS)return; S.hints++;
+  if(o.k==="d"){S.discard.push(o.i);toast(`Hint: "${lkCard(o).n}" fits nowhere. Thrown out.`);lkResolve(o,"hint");}
+  else{const sp=LK_SPOTS[o.i];S.placed[sp]=o.i;toast(`Hint: "${lkCard(o).n}" placed on its spot.`);lkResolve(o,"hint");}
   drawLinks();
-}
-function drawLinks(flashKey){
-  const L=ST.e.links,S=ST.lk,P=PP().links,complete=Object.keys(S.placed).length===9;
-  const col=k=>PAL[(k+2)%7];
-  let g=`<div></div>`+L.cols.map(c=>`<div class="lh col">${esc(c)}</div>`).join("");
-  L.rows.forEach((r,ri)=>{g+=`<div class="lh">${esc(r)}</div>`;for(let ci=0;ci<3;ci++){const key=ri+"_"+ci,k=S.placed[key];
-    g+=k!=null?`<div class="lc filled" style="--k:${col(k)}">${picw(P[k],col(k))}<span>${esc(L.cards[k].t)}</span></div>`:`<div class="lc zone ${flashKey===key?"flash":""}" data-drop="${key}" onclick="lkDrop('${key}')">＋</div>`}});
-  const locked=S.miss>=3;
-  app.innerHTML=gameHead("","Each card belongs where its row and its column meet.")+`<div class="lg">${g}</div>
-   <div class="lives">Mistakes left: ${[0,1,2].map(k=>`<i class="${k<S.miss?"lost":""}"></i>`).join("")} ${locked?"<span>Practice mode: your score is locked, but finish the grid.</span>":""}</div>
-   ${complete?"":deckHTML(S.deck.map(k=>({t:L.cards[k].t,p:P[k],k:col(k)})))+`<p class="hint">Drag the card onto its square, or tap the square.</p>`}
-   <div id="lres"></div>`;
-  const tc=$("#topc"); if(tc) dragify(tc,z=>z.dataset.drop!=="deck"&&lkDrop(z.dataset.drop));
-  if(complete) linksDone();
-}
-window.lkDrop=key=>{
-  const L=ST.e.links,S=ST.lk; if(!S.deck.length)return; const k=S.deck[0],c=L.cards[k],[r,ci]=key.split("_").map(Number);
-  const first=!S.tried[k]; S.tried[k]=1;
-  if(c.r===r&&c.c===ci){ if(first&&S.miss<3)S.first++; S.placed[key]=k; S.deck.shift(); drawLinks(); }
-  else { S.miss++; drawLinks(key); }
 };
 function linksDone(){
-  const L=ST.e.links,S=ST.lk,P=PP().links,sc=Math.round(S.first/9*100);
-  $("#lres").innerHTML=`<div class="facts"><div><span class="score">${S.first}/9 on the first try</span></div>${L.cards.map((c,k)=>factCard(`${esc(L.rows[c.r])} × ${esc(L.cols[c.c])}: ${esc(c.t)}`,c.f,c.s,k*40,P[k])).join("")}</div>${done(sc)}`;
+  const D=LINKS2[ST.e.id],S=ST.lk,st=lkStep(),m=LK_MEDALS[st];
+  const facts=D.cards.map((c,k)=>factCard(`${esc(c.n)}: ${LK_TOUCH[LK_SPOTS[k]].map(b=>esc(D.b[b])).join(" · ")}`,c.f,c.s,k*40,c.p)).join("")+
+    D.decoys.map((c,k)=>factCard(`Fits nowhere: ${esc(c.n)}`,c.f,c.s,(k+6)*40,c.p)).join("");
+  $("#lres").innerHTML=`<div class="facts"><div class="lkmedal" style="--m:${m[2]}">${m[0]==="Out"?"Out":m[0]} · ${S.miss} wrong · ${S.hints} hint${S.hints===1?"":"s"}</div>${facts}</div>${done(m[1])}`;
 }
 
 /* ---- Chrono ---- */
