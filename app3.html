@@ -244,6 +244,8 @@ textarea{width:100%;min-height:90px;font:16px "DM Sans";padding:10px;border-radi
 
 <style>
 /* results */
+.spot.full:not(.locked){touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
+
 .spot.isbad{border-color:var(--bad,#e5484d)!important;box-shadow:0 4px 0 #e5484d}
 
 .bintag{font:800 13px "DM Sans";border-radius:10px;padding:5px 8px;margin:-2px 0 8px;text-align:center}
@@ -322,6 +324,7 @@ function dragify(el,onDrop,onTap,onMove){
       const z=zoneAt(ev.clientX,ev.clientY); if(z!==hot){hot&&hot.classList.remove("hot");hot=z;hot&&hot.classList.add("hot")} onMove&&onMove(z,ev)};
     const up=ev=>{el.removeEventListener("pointermove",mv);el.removeEventListener("pointerup",up);el.removeEventListener("pointercancel",up);
       el.classList.remove("dragging"); hot&&hot.classList.remove("hot"); LAST_DRAG=Date.now();
+      if(ev.type==="pointercancel"){el.style.transform="";return}
       if(!moved){onTap&&onTap();return}
       const z=zoneAt(ev.clientX,ev.clientY);
       if(z){onDrop(z,ev)} else {el.style.transition="transform .25s";el.style.transform="";setTimeout(()=>el.style.transition="",260)}};
