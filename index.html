@@ -244,6 +244,16 @@ textarea{width:100%;min-height:90px;font:16px "DM Sans";padding:10px;border-radi
 
 <style>
 /* results */
+.medalcard{display:flex;align-items:center;gap:14px;background:#fff;border:2px solid var(--m);border-radius:20px;box-shadow:0 5px 0 var(--m);padding:12px 16px;animation:pop .5s ease both}
+.medalcard b{display:block;font:800 24px "Bricolage Grotesque",sans-serif;color:var(--ink)}
+.medalcard span{display:block;font:600 14px "DM Sans";color:var(--soft)}
+.medalcard em{display:block;font:600 11px "DM Sans";font-style:normal;color:var(--soft);opacity:.8;margin-top:3px}
+.mart{flex:none;display:block}
+.medalcard .mart{animation:pop .6s .1s ease both}
+.gitem .stt{display:flex;align-items:center;gap:6px}.gitem .stt small{font:700 11px "DM Sans";color:var(--soft);max-width:70px;line-height:1.1}
+.minimedals{display:flex;gap:3px;margin-top:6px}.mm-empty{width:26px;height:26px;border-radius:50%;border:2px dashed #cfd2e3;display:block}
+.daymedal{position:relative;width:150px;margin:0 auto;animation:pop .6s ease both}.dpct{font:800 22px "Bricolage Grotesque",sans-serif;margin-top:-4px}
+
 .res{text-align:center;position:relative;overflow:hidden;padding:24px 16px;background:var(--ink);color:#fff;border-radius:24px}
 .medal{width:150px;height:170px;margin:0 auto;animation:pop .6s ease both}
 .res h1{font-size:42px;margin:6px 0 2px}
@@ -1488,7 +1498,7 @@ const EDITIONS=[
  }
 ];
 
-const PICS={"P":{"oil":{"tot":["🪨","🕯️","👑","🪕","🏛️","🐎","👶","🕎"],"links":["🪕","👑","🏛️","🐎","👶","🕯️","🕎","🪨"],"chrono":["🕯️","🪨","👑","🏛️","🐎","🕎"],"ko":["🪕","👑","👶","🏛️","🕯️","🪕","🪕","🐎","🕎","🕯️"]},"stones":{"tot":["🪨","🔟","💎","⛰️","🔥","🪨","🌊","🧱"],"links":["🔟","💎","⛰️","🔥","🪨","🌊","🪨","🧱"],"chrono":["🔟","🪨","💎","🪨","🔥","🧱"],"ko":["🌊","🔟","🔟","💎","⛰️","🔥","🔥","🪨","🧱","🔟"]},"dreams":{"tot":["🤴","🪜","🌾","🍇","🐄","👑","🗿","🦁"],"links":["🌾","🐄","🦁","🗿","🪜","🍇","👑","🤴"],"chrono":["🌾","🤴","🪜","🍇","👑","🗿"],"ko":["🪜","🌾","🌾","🍇","🐄","🍇","🗿","👑","🦁","🌾"]},"coins":{"tot":["🏜️","🕳️","🪙","🌾","🏰","🏺","💍","🛡️"],"links":["🏜️","🌾","🏺","🏰","🕳️","💍","🪙","🛡️"],"chrono":["🕳️","🏜️","🌾","🏺","💍","🛡️"],"ko":["🏜️","🏺","💍","🏰","🌾","🕳️","🪙","🕳️","🌾","🏰"]},"names":{"tot":["⭐","⛺","😄","🤼","🏺","🧭","🎺","🦁"],"links":["⭐","🧭","⛺","🎺","😄","🦁","🤼","🏺"],"chrono":["🧭","⭐","🤼","🏺","🎺","🦁"],"ko":["⭐","🤼","😄","⭐","😄","⛺","🧭","🎺","🏺","🧭"]},"bread":{"tot":["🍷","☁️","🍞","🫓","🌾","🥖","🧺","⬜"],"links":["🫓","🥖","☁️","🌾","🍞","🧺","⬜","🍷"],"chrono":["☁️","🍷","🫓","🌾","🧺","⬜"],"ko":["🫓","🍞","🧺","🫓","🥖","🌾","🫓","☁️","🫓","🥖"]},"fire":{"tot":["🏺","🐏","🌳","🌙","⛰️","⚡","🧱","🕎"],"links":["🌳","🧱","⛰️","🏺","🌙","🕎","⚡","🐏"],"chrono":["⛰️","🐏","🌳","⚡","🧱","🕎"],"ko":["🌙","🕎","⛰️","🌳","🧱","🏺","🐏","🌳","⚡","🕎"]}},"F":{"🕯️":"1F56F","🔥":"1F525","🕎":"1F54E","🪨":"1FAA8","👑":"1F451","🫗":"1FAD7","🤲":"1F932","🏺":"1F3FA","🫒":"1FAD2","🖌️":"1F58C","🥞":"1F95E","🌳":"1F333","📯":"1F4EF","🫙":"1FAD9","⚖️":"2696","🤒":"1F912","🔨":"1F528","🧺":"1F9FA","💧":"1F4A7","🪵":"1FAB5","⚙️":"2699","📐":"1F4D0","🐑":"1F411","🐂":"1F402","🎋":"1F38B","🌿":"1F33F","🫓":"1FAD3","🔟":"1F51F","💎":"1F48E","💠":"1F4A0","🪣":"1FAA3","🎯":"1F3AF","😠":"1F620","🪑":"1FA91","⛰️":"26F0","🤝":"1F91D","⛏️":"26CF","🧱":"1F9F1","🙏":"1F64F","🔄":"1F504","🏔️":"1F3D4","📢":"1F4E2","🤍":"1F90D","🐛":"1F41B","🌊":"1F30A","🏞️":"1F3DE","👣":"1F463","💦":"1F4A6","🚪":"1F6AA","🔤":"1F524","📏":"1F4CF","🏰":"1F3F0","🧍":"1F9CD","🟩":"1F7E9","🤴":"1F934","🏃":"1F3C3","🐪":"1F42A","🐐":"1F410","🌙":"1F319","🌾":"1F33E","🐄":"1F404","⛓️":"26D3","🍂":"1F342","🗿":"1F5FF","⛺":"26FA","👂":"1F442","⚔️":"2694","🍇":"1F347","🎁":"1F381","🪓":"1FA93","🐻":"1F43B","🐎":"1F40E","⏳":"23F3","🎶":"1F3B6","🔮":"1F52E","🧒":"1F9D2","📅":"1F4C5","🐏":"1F40F","👶":"1F476","🕳️":"1F573","🦹":"1F9B9","🔪":"1F52A","🪙":"1FA99","💰":"1F4B0","📆":"1F4C6","📖":"1F4D6","🏛️":"1F3DB","👫":"1F46B","🥉":"1F949","🛡️":"1F6E1","👴":"1F474","✂️":"2702","🫘":"1FAD8","😄":"1F604","📜":"1F4DC","✋":"270B","🙌":"1F64C","⛵":"26F5","💫":"1F4AB","🌀":"1F300","✨":"2728","🏨":"1F3E8","🏙️":"1F3D9","🛁":"1F6C1","⭐":"2B50","🤼":"1F93C","🧭":"1F9ED","🏕️":"1F3D5","🧔":"1F9D4","📗":"1F4D7","📘":"1F4D8","🪧":"1FAA7","🍞":"1F35E","🥖":"1F956","🥣":"1F963","👼":"1F47C","🧈":"1F9C8","🏜️":"1F3DC","🚢":"1F6A2","🌱":"1F331","🍯":"1F36F","☁️":"2601","😋":"1F60B","🏠":"1F3E0","👨‍🍳":"1F468-200D-1F373","🥚":"1F95A","😤":"1F624","🦊":"1F98A","🏚️":"1F3DA","🌫️":"1F32B","👃":"1F443","🌋":"1F30B","📣":"1F4E3","💃":"1F483","⚡":"26A1","🗣️":"1F5E3","🍷":"1F377","🍶":"1F376","✍️":"270D","🔗":"1F517","🥊":"1F94A","🗺️":"1F5FA","📍":"1F4CD","🏅":"1F3C5","❓":"2753","🦁":"1F981","⬜":"2B1C","💡":"1F4A1","🗑️":"1F5D1","🪕":"1FA95","🎺":"1F3BA","🪔":"1FA94","🕊️":"1F54A","🪜":"1FA9C","💍":"1F48D"}};
+const PICS={"P":{"oil":{"tot":["🪨","🕯️","👑","🪕","🏛️","🐎","👶","🕎"],"links":["🪕","👑","🏛️","🐎","👶","🕯️","🕎","🪨"],"chrono":["🕯️","🪨","👑","🏛️","🐎","🕎"],"ko":["🪕","👑","👶","🏛️","🕯️","🪕","🪕","🐎","🕎","🕯️"]},"stones":{"tot":["🪨","🔟","💎","⛰️","🔥","🪨","🌊","🧱"],"links":["🔟","💎","⛰️","🔥","🪨","🌊","🪨","🧱"],"chrono":["🔟","🪨","💎","🪨","🔥","🧱"],"ko":["🌊","🔟","🔟","💎","⛰️","🔥","🔥","🪨","🧱","🔟"]},"dreams":{"tot":["🤴","🪜","🌾","🍇","🐄","👑","🗿","🦁"],"links":["🌾","🐄","🦁","🗿","🪜","🍇","👑","🤴"],"chrono":["🌾","🤴","🪜","🍇","👑","🗿"],"ko":["🪜","🌾","🌾","🍇","🐄","🍇","🗿","👑","🦁","🌾"]},"coins":{"tot":["🏜️","🕳️","🪙","🌾","🏰","🏺","💍","🛡️"],"links":["🏜️","🌾","🏺","🏰","🕳️","💍","🪙","🛡️"],"chrono":["🕳️","🏜️","🌾","🏺","💍","🛡️"],"ko":["🏜️","🏺","💍","🏰","🌾","🕳️","🪙","🕳️","🌾","🏰"]},"names":{"tot":["⭐","⛺","😄","🤼","🏺","🧭","🎺","🦁"],"links":["⭐","🧭","⛺","🎺","😄","🦁","🤼","🏺"],"chrono":["🧭","⭐","🤼","🏺","🎺","🦁"],"ko":["⭐","🤼","😄","⭐","😄","⛺","🧭","🎺","🏺","🧭"]},"bread":{"tot":["🍷","☁️","🍞","🫓","🌾","🥖","🧺","⬜"],"links":["🫓","🥖","☁️","🌾","🍞","🧺","⬜","🍷"],"chrono":["☁️","🍷","🫓","🌾","🧺","⬜"],"ko":["🫓","🍞","🧺","🫓","🥖","🌾","🫓","☁️","🫓","🥖"]},"fire":{"tot":["🏺","🐏","🌳","🌙","⛰️","⚡","🧱","🕎"],"links":["🌳","🧱","⛰️","🏺","🌙","🕎","⚡","🐏"],"chrono":["⛰️","🐏","🌳","⚡","🧱","🕎"],"ko":["🌙","🕎","⛰️","🌳","🧱","🏺","🐏","🌳","⚡","🕎"]}},"F":{"🕯️":"1F56F","🔥":"1F525","🕎":"1F54E","🪨":"1FAA8","👑":"1F451","🫗":"1FAD7","🤲":"1F932","🏺":"1F3FA","🫒":"1FAD2","🖌️":"1F58C","🥞":"1F95E","🌳":"1F333","📯":"1F4EF","🫙":"1FAD9","⚖️":"2696","🤒":"1F912","🔨":"1F528","🧺":"1F9FA","💧":"1F4A7","🪵":"1FAB5","⚙️":"2699","📐":"1F4D0","🐑":"1F411","🐂":"1F402","🎋":"1F38B","🌿":"1F33F","🫓":"1FAD3","🔟":"1F51F","💎":"1F48E","💠":"1F4A0","🪣":"1FAA3","🎯":"1F3AF","😠":"1F620","🪑":"1FA91","⛰️":"26F0","🤝":"1F91D","⛏️":"26CF","🧱":"1F9F1","🙏":"1F64F","🔄":"1F504","🏔️":"1F3D4","📢":"1F4E2","🤍":"1F90D","🐛":"1F41B","🌊":"1F30A","🏞️":"1F3DE","👣":"1F463","💦":"1F4A6","🚪":"1F6AA","🔤":"1F524","📏":"1F4CF","🏰":"1F3F0","🧍":"1F9CD","🟩":"1F7E9","🤴":"1F934","🏃":"1F3C3","🐪":"1F42A","🐐":"1F410","🌙":"1F319","🌾":"1F33E","🐄":"1F404","⛓️":"26D3","🍂":"1F342","🗿":"1F5FF","⛺":"26FA","👂":"1F442","⚔️":"2694","🍇":"1F347","🎁":"1F381","🪓":"1FA93","🐻":"1F43B","🐎":"1F40E","⏳":"23F3","🎶":"1F3B6","🔮":"1F52E","🧒":"1F9D2","📅":"1F4C5","🐏":"1F40F","👶":"1F476","🕳️":"1F573","🦹":"1F9B9","🔪":"1F52A","🪙":"1FA99","💰":"1F4B0","📆":"1F4C6","📖":"1F4D6","🏛️":"1F3DB","👫":"1F46B","🥉":"1F949","🛡️":"1F6E1","👴":"1F474","✂️":"2702","🫘":"1FAD8","😄":"1F604","📜":"1F4DC","✋":"270B","🙌":"1F64C","⛵":"26F5","💫":"1F4AB","🌀":"1F300","✨":"2728","🏨":"1F3E8","🏙️":"1F3D9","🛁":"1F6C1","⭐":"2B50","🤼":"1F93C","🧭":"1F9ED","🏕️":"1F3D5","🧔":"1F9D4","📗":"1F4D7","📘":"1F4D8","🪧":"1FAA7","🍞":"1F35E","🥖":"1F956","🥣":"1F963","👼":"1F47C","🧈":"1F9C8","🏜️":"1F3DC","🚢":"1F6A2","🌱":"1F331","🍯":"1F36F","☁️":"2601","😋":"1F60B","🏠":"1F3E0","👨‍🍳":"1F468-200D-1F373","🥚":"1F95A","😤":"1F624","🦊":"1F98A","🏚️":"1F3DA","🌫️":"1F32B","👃":"1F443","🌋":"1F30B","📣":"1F4E3","💃":"1F483","⚡":"26A1","🗣️":"1F5E3","🍷":"1F377","🍶":"1F376","✍️":"270D","🔗":"1F517","🥊":"1F94A","🗺️":"1F5FA","📍":"1F4CD","🏅":"1F3C5","❓":"2753","🗑️":"1F5D1","💡":"1F4A1","🎺":"1F3BA","🪔":"1FA94","🕊️":"1F54A","🪜":"1FA9C","💍":"1F48D","🪕":"1FA95","⬜":"2B1C","🦁":"1F981"}};
 const LINKS2={
  "oil": {
   "title": "Anointed with oil",
@@ -1978,7 +1988,7 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 /* picture: OpenMoji SVG, falls back to the system emoji if it can't load */
 const pic=e=>{const f=PICS.F[e];return f?`<img class="pic" src="${OM}${f}.svg" alt="" draggable="false" onerror="this.outerHTML='<span class=&quot;emo&quot;>${e}</span>'">`:`<span class="emo">${e}</span>`};
-const IMG="https://cdn.jsdelivr.net/gh/productmanage45-jpg/jewish-spark@f3e22c725d50e64d8a3d0fb55320546e4055f61b/img/";
+const IMG="https://cdn.jsdelivr.net/gh/productmanage45-jpg/jewish-spark@0e93bc23aa8e52a90c898bd66972b8c541c0b511/img/";
 const picw=(e,k,key)=>key&&PHOTOS[key]?`<span class="phw"${k?` style="--k:${k}"`:""}><span class="emo">${e}</span><img class="photo" src="${IMG}${PHOTOS[key]}.jpg" alt="" draggable="false" onerror="this.remove()"></span>`:`<span class="picw"${k?` style="--k:${k}"`:""}>${pic(e)}</span>`;
 const PP=()=>PICS.P[ST.e.id];
 const factCard=(t,f,s,d=0,e,key)=>`<div class="fact" style="animation-delay:${d}ms">${e?picw(e,0,key):""}<div>${t?`<b>${t}</b>`:""}<p>${esc(f)}</p>${s?`<span class="src">${esc(s)}</span>`:""}</div></div>`;
@@ -2019,13 +2029,14 @@ window.home=function(){
   const orb=[["🕎","var(--c1)",8,10,44],["📜","var(--c0)",44,0,36],["🍇","var(--c3)",70,38,40],["🐑","var(--c2)",30,52,34],["🔥","var(--c4)",0,62,30]]
     .map((o,k)=>`<span class="picw" style="--k:${o[1]};--ps:${o[4]}px;left:${o[2]}%;top:${o[3]}%;animation-delay:${k*90}ms,${k*.6}s">${pic(o[0])}</span>`).join("");
   app.innerHTML=`<section class="hero"><div><h1>Who knows? <em>You</em> might.</h1><p>Seven days, five picture games a day. Each day takes one everyday thing, like oil, stones or bread, and opens it up through Torah. Oil day is open for testing now. The other days are coming soon.</p></div><div class="orbit">${orb}</div></section>
-  <div class="days">${EDITIONS.map((e,i)=>{const r=store.get("res_"+e.id);const open=OPEN_DAYS.includes(e.id);return `<button class="day ${open?"":"locked"}" style="--k:${DAYC[i]};animation-delay:${i*50}ms" ${open?`onclick="openDay(${i})"`:"disabled"}>${picw(DAYP[i],DAYC[i],e.id+"_day_0")}<span class="tx"><small>${e.day}</small><h3>${e.title}</h3><span class="b">${esc(e.blurb)}</span><span class="st">${!open?"🔒 Coming soon":r?`${medalOf(r.total)[0]} · ${r.total}%`:"Play ›"}</span></span></button>`}).join("")}</div>
+  <div class="days">${EDITIONS.map((e,i)=>{const r=store.get("res_"+e.id);const open=OPEN_DAYS.includes(e.id);return `<button class="day ${open?"":"locked"}" style="--k:${DAYC[i]};animation-delay:${i*50}ms" ${open?`onclick="openDay(${i})"`:"disabled"}>${picw(DAYP[i],DAYC[i],e.id+"_day_0")}<span class="tx"><small>${e.day}</small><h3>${e.title}</h3><span class="b">${esc(e.blurb)}</span>${(()=>{const g=store.get("g_"+e.id);return open&&g&&g.some(x=>x!=null)?`<span class="minimedals">${g.map(x=>x==null?`<i class="mm-empty"></i>`:medalArt(stepsOf(x),26)).join("")}</span>`:""})()}<span class="st">${!open?"🔒 Coming soon":r?`${medalOf(r.total)[0]} · ${r.total}%`:"Play ›"}</span></span></button>`}).join("")}</div>
   <div class="card fb"><h3 style="margin:0 0 6px">Feedback on the whole app</h3>
    <textarea id="gfb" placeholder="What did you like? What was confusing? Any facts that looked wrong?"></textarea>
    <div class="row" style="margin-top:10px"><button class="btn" onclick="sendFb('General','',$('#gfb').value)">Send feedback</button><button class="btn ghost" onclick="copyFb('General','',$('#gfb').value)">Copy feedback</button></div>
    <p class="small">"Send" opens a GitHub form, which needs a free GitHub account. No account? Tap "Copy" and paste it to whoever invited you.</p></div>
-  <p class="small" style="text-align:center;margin-top:18px"><a href="#" onclick="credits();return false" style="color:var(--soft)">Photo credits</a></p>`;
+  <p class="small" style="text-align:center;margin-top:18px"><a href="#" onclick="credits();return false" style="color:var(--soft)">Photo credits</a> · <a href="#" onclick="clearScores();return false" style="color:var(--soft)">Clear my saved scores</a></p>`;
 };
+window.clearScores=function(){EDITIONS.forEach(e=>{try{localStorage.removeItem("jspark_g_"+e.id);localStorage.removeItem("jspark_res_"+e.id)}catch(x){}});ST=null;toast("Your saved scores are cleared.");home()};
 window.credits=function(){scrollTo(0,0);
   app.innerHTML=`<div class="card fb"><h2 style="margin:0 0 6px">Photo credits</h2><p class="small">Photos from Wikimedia Commons and Openverse, used under their free licenses.</p>
   <ol class="small" style="padding-left:18px">${Object.values(CREDITS).map(c=>`<li><a href="${esc(c[3])}" target="_blank" rel="noopener">${esc(String(c[0]).replace(/^File:/,"").replace(/\.[a-z]+$/i,""))}</a>${c[1]?` · ${esc(c[1])}`:""} · ${esc(c[2])}</li>`).join("")}</ol>
@@ -2034,11 +2045,11 @@ window.credits=function(){scrollTo(0,0);
 /* ---- day screen ---- */
 window.openDay=function(i){
   if(!OPEN_DAYS.includes(EDITIONS[i].id)) return home();
-  if(!ST||ST.i!==i) ST={e:EDITIONS[i],i,scores:[null,null,null,null,null],g:0};
+  if(!ST||ST.i!==i) ST={e:EDITIONS[i],i,scores:store.get("g_"+EDITIONS[i].id)||[null,null,null,null,null],g:0};
   scrollTo(0,0);
   const e=ST.e, done=ST.scores.filter(s=>s!=null).length;
   app.innerHTML=`<section class="dayhead" style="--k:${DAYC[i]}">${picw(DAYP[i],0,e.id+"_day_0")}<small>${e.day} · Week 1</small><h1>${e.title}</h1><div class="b">${esc(e.blurb)}</div></section>
-  <div class="glist">${GAMES.map((g,k)=>`<button class="gitem" style="animation-delay:${k*60}ms" onclick="play(${k})">${picw(g[3],g[2])}<span><b>${g[0]}</b><em>${g[1]}</em></span><span class="stt">${ST.scores[k]!=null?`<span class="mark y">✓</span> ${ST.scores[k]}%`:"Play ›"}</span></button>`).join("")}</div>
+  <div class="glist">${GAMES.map((g,k)=>`<button class="gitem" style="animation-delay:${k*60}ms" onclick="play(${k})">${picw(g[3],g[2])}<span><b>${g[0]}</b><em>${g[1]}</em></span><span class="stt">${ST.scores[k]!=null?`${medalArt(stepsOf(ST.scores[k]),40)}<small>${MEDALS[stepsOf(ST.scores[k])][0]} · play again</small>`:"Play ›"}</span></button>`).join("")}</div>
   ${done===5?`<div class="next"><button class="btn" onclick="finish()">See my medal</button></div>`:""}`;
 };
 window.play=function(k){ST.g=k;scrollTo(0,0);[tot,links,chrono,ko,ww][k]()};
@@ -2048,7 +2059,7 @@ function gameHead(sub,q,p){
   <section class="banner" style="--k:${c}">${picw(p||gp,c)}<div><small>${sub||"Game "+(ST.g+1)+" of 5"}</small><h2>${n}</h2>${q?`<div class="q">${esc(q)}</div>`:""}</div></section>`;
 }
 function done(score){
-  ST.scores[ST.g]=score;
+  ST.scores[ST.g]=score; store.set("g_"+ST.e.id,ST.scores);
   const nxt=ST.scores.findIndex(s=>s==null);
   return `<div class="next"><button class="btn" onclick="${nxt<0?"finish()":`play(${nxt})`}">${nxt<0?"See my medal →":"Next: "+GAMES[nxt][0]+" →"}</button></div>`;
 }
@@ -2056,8 +2067,25 @@ function done(score){
 /* ---- medals: the same ladder in every game ---- */
 const MEDALS=[["Perfect",100,"#8f6cf0"],["Gold",90,"#f2c230"],["Silver",75,"#aab3c2"],["Bronze",55,"#d38a52"],["Out",20,"#e5484d"]];
 const medal=steps=>MEDALS[Math.min(4,Math.max(0,steps))];
+const stepsOf=score=>score==null?null:score>=100?0:score>=90?1:score>=75?2:score>=55?3:4;
+/* medal pictures: trophy for Perfect, gold/silver/bronze medals, red X for Out */
+function medalArt(k,size=96){
+  const id="g"+Math.random().toString(36).slice(2,7);
+  if(k===4) return `<svg class="mart" width="${size}" height="${size}" viewBox="0 0 100 100" aria-label="Out"><circle cx="50" cy="50" r="40" fill="#e5484d"/><circle cx="50" cy="50" r="40" fill="none" stroke="#b3262b" stroke-width="5"/><path d="M35 35l30 30M65 35L35 65" stroke="#fff" stroke-width="10" stroke-linecap="round"/></svg>`;
+  if(k===0) return `<svg class="mart" width="${size}" height="${size}" viewBox="0 0 100 100" aria-label="Perfect"><defs><linearGradient id="${id}" x1="0" x2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset=".5" stop-color="#f2c230"/><stop offset="1" stop-color="#c9971c"/></linearGradient></defs>
+    <path d="M30 18h40v22c0 13-9 22-20 22S30 53 30 40z" fill="url(#${id})" stroke="#a87c12" stroke-width="2.5"/>
+    <path d="M30 24H17c0 14 6 21 15 22M70 24h13c0 14-6 21-15 22" fill="none" stroke="#c9971c" stroke-width="5" stroke-linecap="round"/>
+    <rect x="45" y="61" width="10" height="12" fill="#c9971c"/><rect x="33" y="72" width="34" height="8" rx="2" fill="#f2c230" stroke="#a87c12" stroke-width="2"/><rect x="28" y="80" width="44" height="9" rx="2" fill="#8f6cf0"/>
+    <path d="M50 27l3.5 7.2 7.9 1.1-5.7 5.6 1.3 7.9L50 45.1l-7 3.7 1.3-7.9-5.7-5.6 7.9-1.1z" fill="#fff"/></svg>`;
+  const c=[,["#ffe27a","#f2c230","#a87c12"],["#f3f5f9","#c3c9d6","#7d8696"],["#f0b588","#d38a52","#8f5427"]][k];
+  return `<svg class="mart" width="${size}" height="${size}" viewBox="0 0 100 100" aria-label="${MEDALS[k][0]}"><defs><radialGradient id="${id}" cx=".35" cy=".35"><stop offset="0" stop-color="${c[0]}"/><stop offset="1" stop-color="${c[1]}"/></radialGradient></defs>
+    <path d="M30 4h16l10 30H40z" fill="#4a8df2"/><path d="M70 4H54L44 34h16z" fill="#ee5d78"/>
+    <circle cx="50" cy="62" r="30" fill="url(#${id})" stroke="${c[2]}" stroke-width="3"/><circle cx="50" cy="62" r="22" fill="none" stroke="${c[2]}" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <path d="M50 49l4 8.2 9 1.3-6.5 6.3 1.5 9-8-4.2-8 4.2 1.5-9-6.5-6.3 9-1.3z" fill="${c[2]}" opacity=".85"/></svg>`;
+}
 const ladder=steps=>{const st=Math.min(4,steps);return `<div class="ladder">${MEDALS.map((m,k)=>`<span class="${k===st?"on":""} ${k<st?"gone":""}" style="--m:${m[2]}">${m[0]}</span>`).join("")}</div>`};
-const medalBadge=(steps,detail)=>{const m=medal(steps);return `<div><span class="lkmedal" style="--m:${m[2]}">${m[0]}${detail?" · "+detail:""}</span></div>`};
+const MEDALWORD=["Perfect!","Gold medal","Silver medal","Bronze medal","Out"];
+const medalBadge=(steps,detail)=>{const k=Math.min(4,steps);return `<div class="medalcard" style="--m:${MEDALS[k][2]}">${medalArt(k,104)}<div><b>${MEDALWORD[k]}</b>${detail?`<span>${detail}</span>`:""}<em>Saved on this device</em></div></div>`};
 
 /* ---- This or That: sort, check, see how many are right, adjust ---- */
 const TOT_TRIES=4;
@@ -2291,19 +2319,20 @@ window.wwLock=()=>{
 /* ---- results ---- */
 window.finish=()=>{
   scrollTo(0,0);
-  const tot=Math.round(ST.scores.reduce((a,b)=>a+(b||0),0)/5),[name,col]=medalOf(tot);
+  const tot=Math.round(ST.scores.reduce((a,b)=>a+(b||0),0)/5),[name,col]=medalOf(tot),dk=tot>=100?0:tot>=90?1:tot>=70?2:tot>=50?3:4;
   store.set("res_"+ST.e.id,{total:tot,scores:ST.scores,at:Date.now()});
-  const medal=`<svg class="medal" viewBox="0 0 150 170"><path d="M45 0h25l20 60H65z" fill="#4a8df2"/><path d="M105 0H80L60 60h25z" fill="#ee5d78"/><path d="M75 48l50 28.9v57.8L75 163.6 25 134.7V76.9z" fill="${col}"/><path d="M75 62l38 22v44l-38 22-38-22V84z" fill="none" stroke="#23214a" stroke-width="2.5" stroke-dasharray="4 5"/><text x="75" y="116" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="30" fill="#23214a">${tot}%</text></svg>`;
+  const medal=`<div class="daymedal">${medalArt(dk,150)}<div class="dpct">${tot}%</div></div>`;
+  const _old=`<svg class="medal" viewBox="0 0 150 170"><path d="M45 0h25l20 60H65z" fill="#4a8df2"/><path d="M105 0H80L60 60h25z" fill="#ee5d78"/><path d="M75 48l50 28.9v57.8L75 163.6 25 134.7V76.9z" fill="${col}"/><path d="M75 62l38 22v44l-38 22-38-22V84z" fill="none" stroke="#23214a" stroke-width="2.5" stroke-dasharray="4 5"/><text x="75" y="116" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="30" fill="#23214a">${tot}%</text></svg>`;
   const conf=tot>=50?Array.from({length:26},(_,k)=>`<i class="conf" style="left:${Math.random()*100}%;background:${PAL[k%7]};animation-delay:${Math.random()*.8}s"></i>`).join(""):"";
-  app.innerHTML=`<section class="res">${conf}${medal}<h1>${name}</h1><div style="opacity:.8">${ST.e.day} · ${ST.e.title}</div>
-   <div class="bars">${GAMES.map((g,k)=>`<div class="bar">${pic(g[3])}<span>${g[0]}</span><span class="tr"><i style="background:${g[2]}" data-w="${ST.scores[k]}"></i></span><span>${ST.scores[k]}%</span></div>`).join("")}</div>
-   <div class="small" style="color:#fff;opacity:.7">Perfect = every game perfect · Gold 90+ · Silver 70+ · Bronze 50+</div></section>
+  app.innerHTML=`<section class="res">${conf}${medal}<h1>${["Perfect day!","Gold","Silver","Bronze","Keep trying"][dk]}</h1><div style="opacity:.8">${ST.e.day} · ${ST.e.title} · saved on this device</div>
+   <div class="bars">${GAMES.map((g,k)=>`<div class="bar">${medalArt(stepsOf(ST.scores[k]),26)}<span>${g[0]}</span><span class="tr"><i style="background:${g[2]}" data-w="${ST.scores[k]}"></i></span><span>${MEDALS[stepsOf(ST.scores[k])][0]}</span></div>`).join("")}</div>
+   <div class="small" style="color:#fff;opacity:.7">🏆 Perfect = every game perfect · Gold 90+ · Silver 70+ · Bronze 50+</div></section>
   <section class="card fb"><h3 style="margin:0">How was ${ST.e.title} day?</h3>
    <div class="stars" id="stars">${[1,2,3,4,5].map(k=>`<span onclick="rate(${k})">☆</span>`).join("")}</div>
    <textarea id="fb" placeholder="Too easy or too hard? Which game was most and least fun? Did any fact look wrong?"></textarea>
    <div class="row" style="margin-top:10px"><button class="btn" onclick="dayFb()">Send feedback</button><button class="btn ghost" onclick="dayFb(1)">Copy feedback</button></div>
    <p class="small">"Send" opens a GitHub form, which needs a free GitHub account. No account? Tap "Copy" and paste it to whoever invited you.</p></section>
-  <div class="row" style="justify-content:space-between;margin-top:16px"><button class="btn ghost" onclick="ST.scores=[null,null,null,null,null];openDay(${ST.i})">Play again</button>${ST.i<6&&OPEN_DAYS.includes(EDITIONS[ST.i+1].id)?`<button class="btn" onclick="ST=null;openDay(${ST.i+1})">Next: ${EDITIONS[ST.i+1].title} →</button>`:`<button class="btn" onclick="home()">All days</button>`}</div>`;
+  <div class="row" style="justify-content:space-between;margin-top:16px"><button class="btn ghost" onclick="ST.scores=[null,null,null,null,null];store.set('g_'+ST.e.id,ST.scores);openDay(${ST.i})">Play again</button>${ST.i<6&&OPEN_DAYS.includes(EDITIONS[ST.i+1].id)?`<button class="btn" onclick="ST=null;openDay(${ST.i+1})">Next: ${EDITIONS[ST.i+1].title} →</button>`:`<button class="btn" onclick="home()">All days</button>`}</div>`;
   ST.rating=0; setTimeout(()=>document.querySelectorAll(".bar i").forEach(i=>i.style.width=i.dataset.w+"%"),80);
 };
 window.rate=k=>{ST.rating=k;$("#stars").innerHTML=[1,2,3,4,5].map(j=>`<span onclick="rate(${j})">${j<=k?"★":"☆"}</span>`).join("")};

@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi Yodea — Week 1 (Beta)</title>
+<meta name="claude:search" content="Mi Yodea: a daily Jewish learning-puzzle game with seven themed days (Oil, Stones, Dreams, Coins, Names, Bread, Fire). Each day has five short picture-card games: sorting into two piles, a 3x3 links grid, a timeline, head-to-head matchups and a map-and-year guess, with sourced fact cards and medals. Beta version for testers with a feedback form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<style>
+/* VOICE  warm, curious, a little playful — "who knows?" from the Haggadah
+   IDEA   chunky picture tiles that press down like game buttons; white cards, coloured lips
+   PICTURE an illustrated picture on every card (OpenMoji)
+   COLOUR night-indigo ink on a cool dotted page, jewel-tone accents
+   TYPE   Bricolage Grotesque headlines, DM Sans for cards and UI */
+:root{--page:#eef0f8;--ink:#23214a;--soft:#6a6890;--line:#d9dcec;--ok:#22a06b;--bad:#e5484d;
+--c0:#8f6cf0;--c1:#f2a922;--c2:#3fb36b;--c3:#ee5d78;--c4:#ff7d4d;--c5:#1fb1a8;--c6:#4a8df2;
+--r:18px}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;color:var(--ink);font:16px/1.45 "DM Sans",system-ui,sans-serif;overflow-x:clip;
+ background:var(--page) radial-gradient(#d3d7ea 1.2px,transparent 1.3px) 0 0/22px 22px}
+h1,h2,h3,.disp{font-family:"Bricolage Grotesque","DM Sans",sans-serif;font-weight:800;letter-spacing:-.02em}
+button{font:700 15px "DM Sans",system-ui,sans-serif;color:var(--ink);cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{display:flex;align-items:center;gap:10px;padding:10px max(4vw,14px);position:sticky;top:0;z-index:900;background:var(--ink);color:#fff}
+.top .logo{width:36px;height:36px}
+.top b{font:800 21px "Bricolage Grotesque",sans-serif;letter-spacing:-.02em}
+.top .he{font:600 15px "DM Sans";opacity:.7;direction:rtl}
+.top .beta{font:700 11px "DM Sans";background:var(--c1);color:var(--ink);padding:3px 8px;border-radius:20px}
+.top .home{margin-left:auto;background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:12px;padding:8px 12px}
+main{max-width:720px;margin:0 auto;padding:20px max(4vw,14px) 60px}
+.btn{background:var(--ink);color:#fff;border:0;border-radius:14px;padding:13px 20px;box-shadow:0 4px 0 #0f0e2a;transition:transform .08s,box-shadow .08s}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #0f0e2a}
+.btn:disabled{opacity:.35;cursor:default}
+.btn.ghost{background:#fff;color:var(--ink);box-shadow:0 4px 0 var(--line);border:2px solid var(--line)}
+.card{background:#fff;border-radius:var(--r);box-shadow:0 5px 0 var(--line);border:2px solid var(--line)}
+.pic{display:block;width:var(--ps,44px);height:var(--ps,44px);flex:none;pointer-events:none;-webkit-user-drag:none}
+.picw{display:grid;place-items:center;flex:none;width:calc(var(--ps,44px) + 18px);height:calc(var(--ps,44px) + 18px);border-radius:50%;background:color-mix(in srgb,var(--k,var(--c6)) 18%,#fff)}
+.phw{position:relative;display:grid;place-items:center;flex:none;width:calc(var(--ps,44px) + 18px);height:calc(var(--ps,44px) + 18px);border-radius:12px;overflow:hidden;background:color-mix(in srgb,var(--k,var(--c6)) 18%,#fff);box-shadow:0 0 0 2px #fff,0 0 0 3.5px color-mix(in srgb,var(--k,var(--c6)) 60%,#fff)}
+.photo{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-drag:none}
+.deck .pc .phw{width:150px;height:110px}
+.kc .phw{width:100%;height:110px}
+.spot.full .phw{width:64px;height:54px}
+.lc.filled .phw{width:48px;height:42px}
+.emo{font-size:calc(var(--ps,44px)*.8);line-height:1}
+@keyframes deal{from{opacity:0;transform:translateY(24px) scale(.94)}to{opacity:1}}
+@keyframes pop{0%{transform:scale(.6)}70%{transform:scale(1.08)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+</style>
+<header class="top">
+ <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2l15.6 9v18L20 38 4.4 29V11z" fill="#f2a922"/><path d="M20 7l11.3 6.5v13L20 33 8.7 26.5v-13z" fill="#23214a"/><text x="20" y="27" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="19" fill="#fff">?</text></svg>
+ <b>Mi Yodea</b><span class="he">מי יודע</span><span class="beta">Beta</span>
+ <button class="home" onclick="home()">All days</button>
+</header>
+<main id="app"></main>
+
+<style>
+/* home */
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;align-items:center;margin:4px 0 22px}
+.hero h1{font-size:clamp(32px,6vw,48px);line-height:1;margin:0 0 10px;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--c0)}
+.hero p{margin:0;color:var(--soft)}
+.orbit{position:relative;height:180px}
+.orbit .picw{position:absolute;box-shadow:0 5px 0 var(--line);border:2px solid #fff;animation:deal .5s ease both,bob 4s ease-in-out infinite}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:14px}
+.day{position:relative;text-align:left;background:#fff;border:2px solid var(--line);border-radius:var(--r);box-shadow:0 6px 0 var(--k);padding:14px 14px 16px;display:flex;gap:12px;align-items:flex-start;transition:transform .12s,box-shadow .12s;animation:deal .45s ease both}
+.day:hover{transform:translateY(-3px);box-shadow:0 9px 0 var(--k)}
+.day:active{transform:translateY(4px);box-shadow:0 2px 0 var(--k)}
+.day .tx{display:flex;flex-direction:column;gap:3px}
+.day small{font:700 11px "DM Sans";letter-spacing:.07em;text-transform:uppercase;color:var(--k)}
+.day h3{margin:0;font-size:26px;line-height:1}
+.day span.b{font-size:13.5px;color:var(--soft)}
+.day .st{margin-top:6px;font:700 12px "DM Sans";background:color-mix(in srgb,var(--k) 15%,#fff);color:var(--ink);border-radius:20px;padding:3px 10px;align-self:flex-start}
+.fb{margin-top:24px;padding:16px}
+textarea{width:100%;min-height:90px;font:16px "DM Sans";padding:10px;border-radius:12px;border:2px solid var(--line);background:#f8f9fd;color:var(--ink)}
+.small{font-size:13px;color:var(--soft)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+@media(max-width:600px){.hero{grid-template-columns:1fr}.orbit{height:130px}}
+</style>
+
+<style>
+/* day + game chrome */
+.dayhead{position:relative;background:var(--ink);color:#fff;border-radius:22px;padding:20px 20px 20px 120px;margin-bottom:16px;min-height:120px;overflow:hidden}
+.dayhead .picw{position:absolute;left:18px;top:50%;transform:translateY(-50%);--ps:58px;background:color-mix(in srgb,var(--k) 35%,var(--ink))}
+.dayhead small{font:700 12px "DM Sans";letter-spacing:.07em;text-transform:uppercase;color:var(--k)}
+.dayhead h1{font-size:clamp(32px,7vw,46px);margin:2px 0 4px;line-height:1}
+.dayhead div.b{opacity:.8;font-size:15px}
+.glist{display:grid;gap:10px}
+.gitem{display:flex;align-items:center;gap:12px;background:#fff;border:2px solid var(--line);border-radius:16px;box-shadow:0 4px 0 var(--line);padding:10px 14px;text-align:left;animation:deal .4s ease both;--ps:30px}
+.gitem b{display:block;font:800 18px "Bricolage Grotesque",sans-serif}
+.gitem em{font-style:normal;font-size:13px;color:var(--soft)}
+.gitem .stt{margin-left:auto;font:700 13px "DM Sans";white-space:nowrap}
+.gtop{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.gtop .back{border:2px solid var(--line);background:#fff;border-radius:50%;width:40px;height:40px;box-shadow:0 3px 0 var(--line)}
+.steps{display:flex;gap:6px;margin-left:auto}
+.steps i{width:26px;height:26px;border-radius:8px;background:#fff;border:2px solid var(--line);display:grid;place-items:center;font:700 11px "DM Sans";font-style:normal;color:var(--soft)}
+.steps i.on{background:var(--k);border-color:var(--k);color:#fff}
+.steps i.cur{border-color:var(--ink);color:var(--ink)}
+.banner{display:flex;gap:14px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:20px;box-shadow:0 5px 0 var(--k);padding:14px 16px;margin-bottom:16px;--ps:36px}
+.banner small{font:700 12px "DM Sans";letter-spacing:.07em;text-transform:uppercase;color:var(--k)}
+.banner h2{margin:0;font-size:clamp(24px,5vw,30px);line-height:1.05}
+.banner .q{margin-top:6px;font:500 16.5px/1.35 "DM Sans"}
+.facts{display:grid;gap:10px;margin-top:16px}
+.fact{display:flex;gap:12px;align-items:flex-start;background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 14px;animation:rise .35s ease both;--ps:26px}
+.fact b{font:700 15px "DM Sans"}
+.fact p{margin:3px 0 0;font-size:15px}
+.fact .src{display:block;font-size:12px;color:var(--soft);margin-top:4px}
+.mark{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;font:700 12px "DM Sans";color:#fff;vertical-align:-5px;border:2px solid #fff}
+.mark.y{background:var(--ok)}.mark.n{background:var(--bad)}
+.next{margin-top:18px;display:flex;justify-content:flex-end}
+.score{font:800 15px "DM Sans";background:var(--ink);color:#fff;border-radius:20px;padding:6px 14px;display:inline-block}
+</style>
+
+<style>
+/* picture cards + deck */
+.pc{background:#fff;border:2px solid var(--k);border-radius:14px;box-shadow:0 4px 0 var(--k);touch-action:none;user-select:none;-webkit-user-select:none;position:relative;color:var(--ink)}
+.deck{position:relative;height:196px;margin:20px auto 0;width:min(280px,82%)}
+.deck .pc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;font:700 16.5px/1.25 "DM Sans";padding:14px;--ps:62px}
+.deck .pc.under{pointer-events:none}
+.deck .pc.topc{cursor:grab;animation:deal .35s ease both;z-index:3}
+.pc.dragging{cursor:grabbing;transition:none;z-index:999!important;box-shadow:0 16px 24px rgba(35,33,74,.25)}
+.left{text-align:center;font:700 13px "DM Sans";color:var(--soft);margin-top:14px}
+.zone{transition:background .15s,transform .15s,border-color .15s}
+.zone.hot{background:#fff7e0!important;border-color:var(--c1)!important;transform:scale(1.02)}
+.hint{text-align:center;font-size:13px;color:var(--soft);margin-top:4px}
+/* this or that */
+.bins{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bin{background:rgba(255,255,255,.6);border:2px dashed #b9bdd6;border-radius:20px;min-height:250px;padding:10px;display:flex;flex-direction:column;gap:9px;cursor:pointer}
+.bin h3{margin:0 0 2px;font:800 17px "Bricolage Grotesque",sans-serif;text-align:center;color:#fff;background:var(--k);border-radius:12px;padding:8px 6px}
+.bin .pc{overflow-wrap:anywhere;display:flex;align-items:center;gap:8px;font:700 13px/1.25 "DM Sans";padding:7px 9px;animation:pop .3s ease both;cursor:grab;--ps:28px}
+.bin .pc .picw{width:36px;height:36px}
+.bin .pc.wrong{border-color:var(--bad);box-shadow:0 4px 0 var(--bad);animation:shake .5s ease}
+.bin .pc.right{border-color:var(--ok);box-shadow:0 4px 0 var(--ok)}
+.bin .pc .mark{position:absolute;right:-8px;top:-8px}
+.bin .empty{margin:auto;font-size:13px;color:var(--soft);text-align:center;padding:10px}
+/* links */
+.lg{display:grid;grid-template-columns:minmax(0,.75fr) repeat(3,minmax(0,1fr));gap:8px}
+.lh{border-radius:12px;background:var(--ink);color:#fff;font:700 13px "DM Sans";display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 5px}
+.lh.col{background:#fff;color:var(--ink);border:2px solid var(--ink)}
+.lc{min-height:118px;border:2px dashed #b9bdd6;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;font:700 12px/1.2 "DM Sans";padding:6px;background:rgba(255,255,255,.65);cursor:pointer;color:var(--soft);--ps:30px}
+.lc.filled{background:#fff;border:2px solid var(--k);box-shadow:0 4px 0 var(--k);animation:pop .3s ease both;cursor:default;color:var(--ink)}
+.lc.filled .picw{width:40px;height:40px}
+.lc.flash{border-color:var(--bad);background:#fde5e6;animation:shake .45s ease}
+.lives{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font:700 13px "DM Sans";margin:14px 0 0}
+.lives i{width:18px;height:18px;border-radius:50%;background:var(--c3)}
+.lives i.lost{background:#cfd2e3}
+/* chrono */
+.tl{position:relative;padding:4px 0 4px 34px}
+.tl::before{content:"";position:absolute;left:13px;top:8px;bottom:8px;width:4px;background:linear-gradient(var(--c0),var(--c6));border-radius:2px}
+.tl .lab{position:absolute;left:0;font:700 11px "DM Sans";letter-spacing:.08em;text-transform:uppercase;writing-mode:vertical-rl;transform:rotate(180deg);color:var(--soft);background:var(--page);padding:4px 0}
+.tl .lab.a{top:0}.tl .lab.b{bottom:0}
+.ev{margin:6px 0;animation:rise .3s ease both}
+.ev .pc{display:flex;align-items:center;gap:10px;font:700 14px/1.3 "DM Sans";padding:8px 12px 8px 8px;--ps:28px}
+.ev .tag{font:700 10px "DM Sans";letter-spacing:.05em;background:var(--ink);color:#fff;border-radius:6px;padding:3px 6px;white-space:nowrap}
+.ev.bad .pc{border-color:var(--bad);box-shadow:0 4px 0 var(--bad);animation:shake .5s ease}
+.ev .mark{margin-left:auto;flex:none}
+.tl.zone{cursor:pointer;min-height:120px;border-radius:14px}
+.tl.zone.hot{background:transparent!important;transform:none}
+.ev{transition:margin .15s}
+.ev.before{margin-top:64px}.ev.after{margin-bottom:64px}
+.evt{display:flex;flex-direction:column;gap:2px}
+.yr{font:800 11px "DM Sans";color:var(--k);letter-spacing:.02em}
+.fact p:empty{display:none}
+/* knockout */
+.kround{text-align:center;font:700 13px "DM Sans";color:var(--soft)}
+.kq{text-align:center;font:800 clamp(24px,5vw,32px)/1.1 "Bricolage Grotesque",sans-serif;margin:4px 0 18px;text-wrap:balance}
+.ko{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:stretch}
+.vs{align-self:center;width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:800 15px "Bricolage Grotesque",sans-serif}
+.kc{background:#fff;border:2px solid var(--k);box-shadow:0 6px 0 var(--k);border-radius:20px;min-height:190px;padding:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;font:700 16px/1.25 "DM Sans";transition:transform .15s,box-shadow .15s;position:relative;--ps:56px}
+.kc:hover:not(:disabled){transform:translateY(-4px);box-shadow:0 10px 0 var(--k)}
+.kc.pick{transform:translateY(4px)!important;box-shadow:0 2px 0 var(--k)!important}
+.kc .mark{position:absolute;right:-10px;top:-10px;width:32px;height:32px;font-size:15px}
+.kc.lose{opacity:.55}
+.kc:disabled{cursor:default;color:var(--ink)}
+
+/* links web */
+.ladder{display:flex;gap:4px;margin:0 0 10px}
+.ladder span{flex:1;text-align:center;font:700 12px "DM Sans";padding:6px 2px;border-radius:10px;background:#fff;border:2px solid var(--line);color:var(--soft)}
+.ladder span.on{background:var(--m);border-color:var(--m);color:#fff;transform:scale(1.06)}
+.ladder span.gone{opacity:.4;text-decoration:line-through}
+.feedback{background:#fff7e0;border:2px solid var(--c1);border-radius:12px;padding:9px 12px;font:700 14px "DM Sans";margin-bottom:10px;text-align:center}
+.hsphoto{position:relative;border-radius:20px;overflow:hidden;margin-bottom:14px;box-shadow:0 5px 0 var(--line);border:2px solid var(--line)}
+.hsphoto img{display:block;width:100%;height:220px;object-fit:cover}
+.hsphoto span{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 9px;background:linear-gradient(transparent,rgba(20,18,50,.85));color:#fff;font:700 13.5px "DM Sans"}
+.rtitle{text-align:center;margin:4px 0 4px;font-size:20px}
+.day.locked{opacity:.55;cursor:default;filter:grayscale(.4)}
+.day.locked:hover{transform:none}
+.lkbar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font:700 13px "DM Sans";margin-bottom:10px}
+.lkbar i{display:inline-block;width:16px;height:16px;border-radius:50%;background:var(--c3);margin-left:4px;vertical-align:-3px}
+.lkbar i.lost{background:#cfd2e3}
+.hintb{background:#fff7e0;border:2px solid var(--c1);border-radius:12px;padding:7px 12px;box-shadow:0 3px 0 var(--c1)}
+.hintb:disabled{opacity:.4;cursor:default}
+.outmsg{background:#fde5e6;border:2px solid var(--bad);color:#8a1c22;border-radius:12px;padding:10px 12px;font:700 14px "DM Sans";margin-bottom:10px}
+.web{position:relative;display:grid;gap:10px;padding:6px 0}
+.wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.wires line{stroke:#c9cde2;stroke-width:7;stroke-linecap:round}
+.wires line.on{stroke:color-mix(in srgb,var(--c2) 55%,#fff)}
+.wr{position:relative;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;align-items:center;justify-items:center}
+.bub{width:min(100%,104px);aspect-ratio:1;border-radius:50%;background:#fff;border:2px solid var(--c0);display:grid;place-items:center;text-align:center;padding:9px;font:700 11.5px/1.2 "DM Sans";box-shadow:0 3px 0 color-mix(in srgb,var(--c0) 45%,#fff);animation:pop .35s ease both;z-index:1}
+.bub.ghost,.spot.ghost{visibility:hidden}
+.spot{width:min(100%,108px);min-height:118px;border-radius:14px;border:2px dashed #b9bdd6;background:#f7f8fc;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:6px;font:700 20px "DM Sans";color:var(--soft);z-index:1;--ps:34px}
+.spot.open{border-color:var(--c6);color:var(--c6);cursor:pointer;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--c6) 18%,transparent)}}
+.spot.full{border:2px solid var(--k);background:#fff;box-shadow:0 4px 0 var(--k);animation:pop .3s ease both;font-size:12.5px;color:var(--ink)}
+.spot.full .picw{width:46px;height:46px}
+.spot.full{cursor:grab}.spot.locked{cursor:default}.spot .mark{position:absolute;top:-8px;right:-8px}.spot{position:relative}
+.spot.flash{border-color:var(--bad);background:#fde5e6;animation:shake .45s ease}
+.lkdeck{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center;margin-top:8px}
+.lkdeck .deck{margin:12px auto 0}
+.toss{width:88px;height:120px;border:2px dashed var(--bad);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:28px;cursor:pointer;background:#fff5f5}
+.toss span{font:700 11px "DM Sans";color:var(--bad);text-align:center}
+.lkmedal{display:inline-block;font:800 15px "DM Sans";background:var(--m);color:#fff;border-radius:20px;padding:6px 14px}
+@media(max-width:560px){.bub{font-size:10.5px;padding:7px}.spot{min-height:108px;font-size:18px}.spot.full{font-size:11.5px}.lkdeck{grid-template-columns:1fr 80px}.toss{width:80px}}
+/* where & when */
+#map{height:360px;border-radius:20px;border:2px solid var(--line);box-shadow:0 5px 0 var(--k)}
+.yearbox{background:#fff;border:2px solid var(--line);box-shadow:0 5px 0 var(--k);border-radius:20px;padding:48px 16px 16px;position:relative}
+.ruler{position:relative;height:56px}
+.ruler .ticks{position:absolute;left:0;right:0;top:18px;height:22px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 10%),repeating-linear-gradient(90deg,#b9bdd6 0 1px,transparent 1px 2%);background-size:100% 22px,100% 12px;background-repeat:no-repeat;background-position:0 0,0 10px;border-bottom:2px solid var(--ink)}
+.ruler input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer;margin:0;height:56px}
+.ruler .knob{position:absolute;top:6px;width:22px;height:44px;background:var(--k);border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25);border-radius:11px;transform:translateX(-50%);pointer-events:none}
+.ruler .ybub{position:absolute;top:-38px;transform:translateX(-50%);background:var(--ink);color:#fff;font:800 16px "DM Sans";padding:5px 11px;border-radius:10px;white-space:nowrap;pointer-events:none}
+.ruler .ans{position:absolute;top:6px;width:8px;height:44px;background:var(--ok);border-radius:4px;transform:translateX(-50%);display:none}
+.ends{display:flex;justify-content:space-between;font:700 12px "DM Sans";color:var(--soft)}
+.nudge{display:flex;gap:6px;justify-content:center;align-items:center;margin-top:10px;flex-wrap:wrap}
+#ytype{width:86px;text-align:center;font:800 16px "DM Sans";padding:6px 4px;border:2px solid var(--k,var(--c0));border-radius:10px;color:var(--ink)}
+.ruler input{height:64px!important;top:-4px!important}
+.plab{background:none;border:0}
+.langsw{display:flex;background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.3);overflow:hidden}
+.langsw button{border:0;background:#fff;padding:6px 9px;font:700 12px "DM Sans";color:var(--ink);cursor:pointer}
+.langsw button.on{background:var(--ink);color:#fff}
+.plabi{display:flex;flex-direction:column;align-items:center;transform:translate(-50%,-50%);white-space:nowrap;font:700 11px "DM Sans";color:#3b3a5c;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;pointer-events:none;line-height:1.1}
+.plab.big .plabi{font-size:12.5px;color:#4a6b8a;font-style:italic}
+.nudge button{background:#fff;border:2px solid var(--line);border-radius:10px;padding:6px 9px;box-shadow:0 3px 0 var(--line)}
+@media(max-width:560px){.lc{min-height:126px;font-size:11px}.lg{grid-template-columns:minmax(0,.62fr) repeat(3,minmax(0,1fr));gap:6px}.lh{font-size:11.5px}.ko{gap:6px}.vs{width:34px;height:34px;font-size:12px}.kc{min-height:170px;font-size:14px;--ps:46px;padding:10px}.bin .pc{font-size:12px}}
+</style>
+
+<style>
+/* results */
+.medalcard{display:flex;align-items:center;gap:14px;background:#fff;border:2px solid var(--m);border-radius:20px;box-shadow:0 5px 0 var(--m);padding:12px 16px;animation:pop .5s ease both}
+.medalcard b{display:block;font:800 24px "Bricolage Grotesque",sans-serif;color:var(--ink)}
+.medalcard span{display:block;font:600 14px "DM Sans";color:var(--soft)}
+.medalcard em{display:block;font:600 11px "DM Sans";font-style:normal;color:var(--soft);opacity:.8;margin-top:3px}
+.mart{flex:none;display:block}
+.medalcard .mart{animation:pop .6s .1s ease both}
+.gitem .stt{display:flex;align-items:center;gap:6px}.gitem .stt small{font:700 11px "DM Sans";color:var(--soft);max-width:70px;line-height:1.1}
+.minimedals{display:flex;gap:3px;margin-top:6px}.mm-empty{width:26px;height:26px;border-radius:50%;border:2px dashed #cfd2e3;display:block}
+.daymedal{position:relative;width:150px;margin:0 auto;animation:pop .6s ease both}.dpct{font:800 22px "Bricolage Grotesque",sans-serif;margin-top:-4px}
+
+.res{text-align:center;position:relative;overflow:hidden;padding:24px 16px;background:var(--ink);color:#fff;border-radius:24px}
+.medal{width:150px;height:170px;margin:0 auto;animation:pop .6s ease both}
+.res h1{font-size:42px;margin:6px 0 2px}
+.bars{display:grid;gap:9px;margin:18px 0 6px;text-align:left}
+.bar{display:grid;grid-template-columns:30px 112px 1fr 44px;gap:8px;align-items:center;font:700 14px "DM Sans";--ps:22px}
+.bar .tr{height:14px;border-radius:8px;background:rgba(255,255,255,.15);overflow:hidden}
+.bar .tr i{display:block;height:100%;width:0;transition:width .9s ease;border-radius:8px}
+.bar span:last-child{text-align:right}
+.conf{position:absolute;top:-20px;width:10px;height:14px;border-radius:3px;animation:fall 2.6s ease-in forwards}
+@keyframes fall{to{transform:translateY(560px) rotate(540deg);opacity:0}}
+.stars{font-size:32px;cursor:pointer;user-select:none;letter-spacing:4px;color:var(--c1)}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font:700 14px "DM Sans";z-index:2000}
+@media(max-width:420px){.bar{grid-template-columns:24px 92px 1fr 40px;font-size:13px}}
+</style>
+
+<script>
+/*DATA*/
+/*PICS*/
+/*LINKS2*/
+/*PHOTOS*/
+</script>
+<script>
+const OPEN_DAYS=["oil"];
+const REPO_ISSUES="https://github.com/productmanage45-jpg/jewish-spark/issues/new";
+const OM="https://cdn.jsdelivr.net/npm/openmoji@17.0.0/color/svg/";
+const GAMES=[["This or That","Sort the picture cards into two piles","var(--c3)","⚖️"],["Links","Every card fits one row and one column","var(--c2)","🔗"],["Chrono","Put the events in order","var(--c6)","⏳"],["Knockout","Pick the winner of each matchup","var(--c4)","🥊"],["Where & When","Drop a pin, slide to the year","var(--c0)","🗺️"]];
+const DAYC=["var(--c1)","var(--c5)","var(--c0)","var(--c4)","var(--c3)","var(--c2)","var(--c6)"];
+const DAYP=["🍶","🪨","🌙","🪙","✍️","🍞","🔥"];
+const PAL=["var(--c0)","var(--c1)","var(--c2)","var(--c3)","var(--c4)","var(--c5)","var(--c6)"];
+const $=s=>document.querySelector(s), app=$("#app");
+const store={get(k){try{return JSON.parse(localStorage.getItem("jspark_"+k))}catch(e){return null}},set(k,v){try{localStorage.setItem("jspark_"+k,JSON.stringify(v))}catch(e){}}};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+/* picture: OpenMoji SVG, falls back to the system emoji if it can't load */
+const pic=e=>{const f=PICS.F[e];return f?`<img class="pic" src="${OM}${f}.svg" alt="" draggable="false" onerror="this.outerHTML='<span class=&quot;emo&quot;>${e}</span>'">`:`<span class="emo">${e}</span>`};
+const IMG="https://cdn.jsdelivr.net/gh/productmanage45-jpg/jewish-spark@/*IMGREF*/img/";
+const picw=(e,k,key)=>key&&PHOTOS[key]?`<span class="phw"${k?` style="--k:${k}"`:""}><span class="emo">${e}</span><img class="photo" src="${IMG}${PHOTOS[key]}.jpg" alt="" draggable="false" onerror="this.remove()"></span>`:`<span class="picw"${k?` style="--k:${k}"`:""}>${pic(e)}</span>`;
+const PP=()=>PICS.P[ST.e.id];
+const factCard=(t,f,s,d=0,e,key)=>`<div class="fact" style="animation-delay:${d}ms">${e?picw(e,0,key):""}<div>${t?`<b>${t}</b>`:""}<p>${esc(f)}</p>${s?`<span class="src">${esc(s)}</span>`:""}</div></div>`;
+const medalOf=p=>p>=100?["Perfect","#8f6cf0"]:p>=90?["Gold","#f2c230"]:p>=70?["Silver","#c3c9d6"]:p>=50?["Bronze","#d38a52"]:["Completed","#8f6cf0"];
+const yearLabel=y=>ST&&ST.e.when.era==="am"?`year ${y}`:y<0?`${-y} BCE`:y<1000?`${y} CE`:`${y}`;
+let ST=null;
+const toast=m=>{const d=document.createElement("div");d.className="toast";d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),2200)};
+
+/* drag el onto any [data-drop]; a tap without moving calls onTap instead */
+function dragify(el,onDrop,onTap,onMove){
+  el.addEventListener("click",e=>e.stopPropagation());
+  el.addEventListener("pointerdown",e=>{
+    e.preventDefault(); el.setPointerCapture(e.pointerId);
+    const sx=e.clientX,sy=e.clientY; let hot=null,moved=false;
+    const zoneAt=(x,y)=>[...document.querySelectorAll("[data-drop]")].find(z=>{if(z.contains(el))return false;const r=z.getBoundingClientRect();return x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom});
+    const mv=ev=>{const dx=ev.clientX-sx,dy=ev.clientY-sy;if(!moved&&Math.hypot(dx,dy)<6)return;moved=true;el.classList.add("dragging");
+      el.style.transform=`translate(${dx}px,${dy}px) rotate(${dx/20}deg) scale(1.04)`;
+      const z=zoneAt(ev.clientX,ev.clientY); if(z!==hot){hot&&hot.classList.remove("hot");hot=z;hot&&hot.classList.add("hot")} onMove&&onMove(z,ev)};
+    const up=ev=>{el.removeEventListener("pointermove",mv);el.removeEventListener("pointerup",up);el.removeEventListener("pointercancel",up);
+      el.classList.remove("dragging"); hot&&hot.classList.remove("hot");
+      if(!moved){onTap&&onTap();return}
+      const z=zoneAt(ev.clientX,ev.clientY);
+      if(z){onDrop(z,ev)} else {el.style.transition="transform .25s";el.style.transform="";setTimeout(()=>el.style.transition="",260)}};
+    el.addEventListener("pointermove",mv);el.addEventListener("pointerup",up);el.addEventListener("pointercancel",up);
+  });
+}
+function deckHTML(items){ /* items: [{t,p,k}] */
+  if(!items.length) return "";
+  const n=items.length; let h=`<div class="deck zone" data-drop="deck">`;
+  for(let j=Math.min(n,3)-1;j>=1;j--) h+=`<div class="pc under" style="--k:${items[j].k};transform:translateY(${j*8}px) scale(${1-j*.04})"></div>`;
+  h+=`<div class="pc topc" id="topc" style="--k:${items[0].k}">${picw(items[0].p,items[0].k,items[0].key)}<span>${esc(items[0].t)}</span></div></div><div class="left">${n} card${n>1?"s":""} left</div>`;
+  return h;
+}
+
+/* ---- home ---- */
+window.home=function(){
+  ST=null; scrollTo(0,0);
+  const orb=[["🕎","var(--c1)",8,10,44],["📜","var(--c0)",44,0,36],["🍇","var(--c3)",70,38,40],["🐑","var(--c2)",30,52,34],["🔥","var(--c4)",0,62,30]]
+    .map((o,k)=>`<span class="picw" style="--k:${o[1]};--ps:${o[4]}px;left:${o[2]}%;top:${o[3]}%;animation-delay:${k*90}ms,${k*.6}s">${pic(o[0])}</span>`).join("");
+  app.innerHTML=`<section class="hero"><div><h1>Who knows? <em>You</em> might.</h1><p>Seven days, five picture games a day. Each day takes one everyday thing, like oil, stones or bread, and opens it up through Torah. Oil day is open for testing now. The other days are coming soon.</p></div><div class="orbit">${orb}</div></section>
+  <div class="days">${EDITIONS.map((e,i)=>{const r=store.get("res_"+e.id);const open=OPEN_DAYS.includes(e.id);return `<button class="day ${open?"":"locked"}" style="--k:${DAYC[i]};animation-delay:${i*50}ms" ${open?`onclick="openDay(${i})"`:"disabled"}>${picw(DAYP[i],DAYC[i],e.id+"_day_0")}<span class="tx"><small>${e.day}</small><h3>${e.title}</h3><span class="b">${esc(e.blurb)}</span>${(()=>{const g=store.get("g_"+e.id);return open&&g&&g.some(x=>x!=null)?`<span class="minimedals">${g.map(x=>x==null?`<i class="mm-empty"></i>`:medalArt(stepsOf(x),26)).join("")}</span>`:""})()}<span class="st">${!open?"🔒 Coming soon":r?`${medalOf(r.total)[0]} · ${r.total}%`:"Play ›"}</span></span></button>`}).join("")}</div>
+  <div class="card fb"><h3 style="margin:0 0 6px">Feedback on the whole app</h3>
+   <textarea id="gfb" placeholder="What did you like? What was confusing? Any facts that looked wrong?"></textarea>
+   <div class="row" style="margin-top:10px"><button class="btn" onclick="sendFb('General','',$('#gfb').value)">Send feedback</button><button class="btn ghost" onclick="copyFb('General','',$('#gfb').value)">Copy feedback</button></div>
+   <p class="small">"Send" opens a GitHub form, which needs a free GitHub account. No account? Tap "Copy" and paste it to whoever invited you.</p></div>
+  <p class="small" style="text-align:center;margin-top:18px"><a href="#" onclick="credits();return false" style="color:var(--soft)">Photo credits</a> · <a href="#" onclick="clearScores();return false" style="color:var(--soft)">Clear my saved scores</a></p>`;
+};
+window.clearScores=function(){EDITIONS.forEach(e=>{try{localStorage.removeItem("jspark_g_"+e.id);localStorage.removeItem("jspark_res_"+e.id)}catch(x){}});ST=null;toast("Your saved scores are cleared.");home()};
+window.credits=function(){scrollTo(0,0);
+  app.innerHTML=`<div class="card fb"><h2 style="margin:0 0 6px">Photo credits</h2><p class="small">Photos from Wikimedia Commons and Openverse, used under their free licenses.</p>
+  <ol class="small" style="padding-left:18px">${Object.values(CREDITS).map(c=>`<li><a href="${esc(c[3])}" target="_blank" rel="noopener">${esc(String(c[0]).replace(/^File:/,"").replace(/\.[a-z]+$/i,""))}</a>${c[1]?` · ${esc(c[1])}`:""} · ${esc(c[2])}</li>`).join("")}</ol>
+  <button class="btn" onclick="home()">Back</button></div>`;};
+
+/* ---- day screen ---- */
+window.openDay=function(i){
+  if(!OPEN_DAYS.includes(EDITIONS[i].id)) return home();
+  if(!ST||ST.i!==i) ST={e:EDITIONS[i],i,scores:store.get("g_"+EDITIONS[i].id)||[null,null,null,null,null],g:0};
+  scrollTo(0,0);
+  const e=ST.e, done=ST.scores.filter(s=>s!=null).length;
+  app.innerHTML=`<section class="dayhead" style="--k:${DAYC[i]}">${picw(DAYP[i],0,e.id+"_day_0")}<small>${e.day} · Week 1</small><h1>${e.title}</h1><div class="b">${esc(e.blurb)}</div></section>
+  <div class="glist">${GAMES.map((g,k)=>`<button class="gitem" style="animation-delay:${k*60}ms" onclick="play(${k})">${picw(g[3],g[2])}<span><b>${g[0]}</b><em>${g[1]}</em></span><span class="stt">${ST.scores[k]!=null?`${medalArt(stepsOf(ST.scores[k]),40)}<small>${MEDALS[stepsOf(ST.scores[k])][0]} · play again</small>`:"Play ›"}</span></button>`).join("")}</div>
+  ${done===5?`<div class="next"><button class="btn" onclick="finish()">See my medal</button></div>`:""}`;
+};
+window.play=function(k){ST.g=k;scrollTo(0,0);[tot,links,chrono,ko,ww][k]()};
+function gameHead(sub,q,p){
+  const [n,,c,gp]=GAMES[ST.g];
+  return `<div class="gtop"><button class="back" aria-label="Back" onclick="openDay(${ST.i})">←</button><span class="small">${ST.e.title}</span><div class="steps">${GAMES.map((g,k)=>`<i class="${ST.scores[k]!=null?"on":""} ${k===ST.g?"cur":""}" style="--k:${g[2]}">${k+1}</i>`).join("")}</div></div>
+  <section class="banner" style="--k:${c}">${picw(p||gp,c)}<div><small>${sub||"Game "+(ST.g+1)+" of 5"}</small><h2>${n}</h2>${q?`<div class="q">${esc(q)}</div>`:""}</div></section>`;
+}
+function done(score){
+  ST.scores[ST.g]=score; store.set("g_"+ST.e.id,ST.scores);
+  const nxt=ST.scores.findIndex(s=>s==null);
+  return `<div class="next"><button class="btn" onclick="${nxt<0?"finish()":`play(${nxt})`}">${nxt<0?"See my medal →":"Next: "+GAMES[nxt][0]+" →"}</button></div>`;
+}
+
+/* ---- medals: the same ladder in every game ---- */
+const MEDALS=[["Perfect",100,"#8f6cf0"],["Gold",90,"#f2c230"],["Silver",75,"#aab3c2"],["Bronze",55,"#d38a52"],["Out",20,"#e5484d"]];
+const medal=steps=>MEDALS[Math.min(4,Math.max(0,steps))];
+const stepsOf=score=>score==null?null:score>=100?0:score>=90?1:score>=75?2:score>=55?3:4;
+/* medal pictures: trophy for Perfect, gold/silver/bronze medals, red X for Out */
+function medalArt(k,size=96){
+  const id="g"+Math.random().toString(36).slice(2,7);
+  if(k===4) return `<svg class="mart" width="${size}" height="${size}" viewBox="0 0 100 100" aria-label="Out"><circle cx="50" cy="50" r="40" fill="#e5484d"/><circle cx="50" cy="50" r="40" fill="none" stroke="#b3262b" stroke-width="5"/><path d="M35 35l30 30M65 35L35 65" stroke="#fff" stroke-width="10" stroke-linecap="round"/></svg>`;
+  if(k===0) return `<svg class="mart" width="${size}" height="${size}" viewBox="0 0 100 100" aria-label="Perfect"><defs><linearGradient id="${id}" x1="0" x2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset=".5" stop-color="#f2c230"/><stop offset="1" stop-color="#c9971c"/></linearGradient></defs>
+    <path d="M30 18h40v22c0 13-9 22-20 22S30 53 30 40z" fill="url(#${id})" stroke="#a87c12" stroke-width="2.5"/>
+    <path d="M30 24H17c0 14 6 21 15 22M70 24h13c0 14-6 21-15 22" fill="none" stroke="#c9971c" stroke-width="5" stroke-linecap="round"/>
+    <rect x="45" y="61" width="10" height="12" fill="#c9971c"/><rect x="33" y="72" width="34" height="8" rx="2" fill="#f2c230" stroke="#a87c12" stroke-width="2"/><rect x="28" y="80" width="44" height="9" rx="2" fill="#8f6cf0"/>
+    <path d="M50 27l3.5 7.2 7.9 1.1-5.7 5.6 1.3 7.9L50 45.1l-7 3.7 1.3-7.9-5.7-5.6 7.9-1.1z" fill="#fff"/></svg>`;
+  const c=[,["#ffe27a","#f2c230","#a87c12"],["#f3f5f9","#c3c9d6","#7d8696"],["#f0b588","#d38a52","#8f5427"]][k];
+  return `<svg class="mart" width="${size}" height="${size}" viewBox="0 0 100 100" aria-label="${MEDALS[k][0]}"><defs><radialGradient id="${id}" cx=".35" cy=".35"><stop offset="0" stop-color="${c[0]}"/><stop offset="1" stop-color="${c[1]}"/></radialGradient></defs>
+    <path d="M30 4h16l10 30H40z" fill="#4a8df2"/><path d="M70 4H54L44 34h16z" fill="#ee5d78"/>
+    <circle cx="50" cy="62" r="30" fill="url(#${id})" stroke="${c[2]}" stroke-width="3"/><circle cx="50" cy="62" r="22" fill="none" stroke="${c[2]}" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <path d="M50 49l4 8.2 9 1.3-6.5 6.3 1.5 9-8-4.2-8 4.2 1.5-9-6.5-6.3 9-1.3z" fill="${c[2]}" opacity=".85"/></svg>`;
+}
+const ladder=steps=>{const st=Math.min(4,steps);return `<div class="ladder">${MEDALS.map((m,k)=>`<span class="${k===st?"on":""} ${k<st?"gone":""}" style="--m:${m[2]}">${m[0]}</span>`).join("")}</div>`};
+const MEDALWORD=["Perfect!","Gold medal","Silver medal","Bronze medal","Out"];
+const medalBadge=(steps,detail)=>{const k=Math.min(4,steps);return `<div class="medalcard" style="--m:${MEDALS[k][2]}">${medalArt(k,104)}<div><b>${MEDALWORD[k]}</b>${detail?`<span>${detail}</span>`:""}<em>Saved on this device</em></div></div>`};
+
+/* ---- This or That: sort, check, see how many are right, adjust ---- */
+const TOT_TRIES=4;
+function tot(){
+  const t=ST.e.tot;
+  ST.tt={deck:shuffle(t.cards.map((_,k)=>k)),a:[],b:[],col:t.cards.map((_,k)=>PAL[k%7]),miss:0,last:null,done:false};
+  drawTot();
+}
+function drawTot(){
+  const t=ST.e.tot,S=ST.tt,P=PP().tot,reveal=S.done;
+  const pile=side=>S[side].length?S[side].map(k=>{const c=t.cards[k],ok=c.ans===side;
+    return `<div class="pc ${reveal?(ok?"right":"wrong"):""}" data-k="${k}" style="--k:${S.col[k]}">${picw(P[k],S.col[k],ST.e.id+"_tot_"+k)}<span>${esc(c.t)}</span>${reveal?`<span class="mark ${ok?"y":"n"}">${ok?"✓":"✗"}</span>`:""}</div>`}).join(""):`<div class="empty">${reveal?"":"Drop cards here"}</div>`;
+  app.innerHTML=gameHead("",t.prompt)+ladder(S.miss)+
+   (S.last!=null&&!reveal?`<div class="feedback">${S.last} of ${t.cards.length} are in the right pile. ${TOT_TRIES-S.miss} check${TOT_TRIES-S.miss===1?"":"s"} left.</div>`:"")+`
+   <div class="bins"><div class="bin zone" data-drop="a" style="--k:var(--c3)" onclick="totDrop('a')"><h3>${esc(t.a)}</h3>${pile("a")}</div><div class="bin zone" data-drop="b" style="--k:var(--c6)" onclick="totDrop('b')"><h3>${esc(t.b)}</h3>${pile("b")}</div></div>
+   ${reveal?"":(S.deck.length?deckHTML(S.deck.map(k=>({t:t.cards[k].t,p:P[k],k:S.col[k],key:ST.e.id+"_tot_"+k})))+`<p class="hint">Drag the card into a pile, or tap a pile. Tap a sorted card to switch piles.</p>`
+     :`<div class="next" style="justify-content:center"><button class="btn" onclick="totSubmit()">Check</button></div><p class="hint">Tap a card to switch piles before you check.</p>`)}
+   <div id="tres"></div>`;
+  if(reveal) return totResult();
+  const tc=$("#topc"); if(tc) dragify(tc,z=>z.dataset.drop!=="deck"&&totDrop(z.dataset.drop));
+  document.querySelectorAll(".bin .pc").forEach(el=>{const k=+el.dataset.k;dragify(el,z=>totMove(k,z.dataset.drop),()=>totMove(k,S.a.includes(k)?"b":"a"))});
+}
+window.totDrop=s=>{const S=ST.tt;if(!S.deck.length||S.done)return;S[s].push(S.deck.shift());drawTot()};
+window.totMove=(k,dest)=>{const S=ST.tt;if(S.done)return;const from=S.a.includes(k)?"a":"b";if(dest===from)return drawTot();
+  S.a=S.a.filter(x=>x!==k);S.b=S.b.filter(x=>x!==k);if(dest==="deck")S.deck.unshift(k);else S[dest].push(k);drawTot()};
+window.totSubmit=()=>{
+  const t=ST.e.tot,S=ST.tt;
+  const right=S.a.filter(k=>t.cards[k].ans==="a").length+S.b.filter(k=>t.cards[k].ans==="b").length;
+  if(right===t.cards.length){S.done=true;toast("All in the right piles!");return drawTot()}
+  S.miss++; S.last=right;
+  if(S.miss>=TOT_TRIES){S.done=true;toast("Out of checks. Here are the answers.")} else toast(`${right} of ${t.cards.length} are right. Move some and check again.`);
+  drawTot();
+};
+function totResult(){
+  const t=ST.e.tot,S=ST.tt,P=PP().tot,m=medal(S.miss);
+  $("#tres").innerHTML=`<div class="facts">${medalBadge(S.miss,`${S.miss} wrong check${S.miss===1?"":"s"}`)}
+   ${t.cards.map((c,k)=>factCard(`${esc(c.t)} → ${esc(c.ans==="a"?t.a:t.b)}`,c.f,c.s,k*40,P[k],ST.e.id+"_tot_"+k)).join("")}</div>${done(m[1])}`;
+}
+
+/* ---- Links: 4 rounds, each a new web that grows (2, 4, 6, 8 cards). Place all, then check. ---- */
+const LK_HINTS=2;
+function lkSpots(rows){const s=[];for(let r=0;r<rows;r++)s.push("L"+r,"R"+r);return s}
+function lkTouch(rows){const t={};for(let r=0;r<rows;r++){const last=r===rows-1;
+  t["L"+r]=[r===0?"T0":"VL"+(r-1),"M"+r].concat(last?[]:["VL"+r]);
+  t["R"+r]=[r===0?"T1":"VR"+(r-1),"M"+r].concat(last?[]:["VR"+r]);}return t}
+function links(){
+  ST.lk={round:0,miss:0,hints:0,roundDone:false,done:false};
+  lkStart(); drawLinks();
+}
+function lkRound(){return LINKSR[ST.e.id][ST.lk.round]}
+function lkStart(){const S=ST.lk,R=lkRound(),n=R.cards.length;S.rows=n/2;S.spots=lkSpots(S.rows);S.touch=lkTouch(S.rows);
+  S.placed={};S.locked={};S.flash=[];S.roundDone=false;S.deck=shuffle([...Array(n).keys()])}
+function lkSteps(){const S=ST.lk;return S.miss+S.hints}
+const lkCol=i=>PAL[(i+2)%7];
+const lkKey=i=>`${ST.e.id}_lk_${ST.lk.round}_${i}`;
+function drawLinks(){
+  const S=ST.lk; if(S.done) return linksDone();
+  const R=lkRound(),cur=S.deck[0],total=LINKSR[ST.e.id].length;
+  const bub=b=>`<div class="bub" id="b_${b}">${esc(R.b[b])}</div>`;
+  const spot=sp=>{const i=S.placed[sp];
+    if(i==null) return `<div class="spot zone ${S.roundDone?"":"open"}" id="s_${sp}" ${S.roundDone?"":`data-drop="${sp}" onclick="lkPlace('${sp}')"`}>${S.roundDone?"":"＋"}</div>`;
+    const c=R.cards[i],lock=S.locked[sp];
+    return `<div class="spot full ${lock?"locked":""} ${S.flash.includes(sp)?"flash":""}" id="s_${sp}" style="--k:${lock?"var(--ok)":lkCol(i)}" ${!lock?`data-drop="${sp}" data-sp="${sp}"`:""}>${picw(c.p,lkCol(i),lkKey(i))}<b>${esc(c.n)}</b>${lock?'<span class="mark y">✓</span>':""}</div>`};
+  let g=`<div class="web" id="web"><svg class="wires" id="wires"></svg><div class="wr">${bub("T0")}<div></div>${bub("T1")}</div>`;
+  for(let r=0;r<S.rows;r++){g+=`<div class="wr">${spot("L"+r)}${bub("M"+r)}${spot("R"+r)}</div>`; if(r<S.rows-1) g+=`<div class="wr">${bub("VL"+r)}<div></div>${bub("VR"+r)}</div>`;}
+  g+=`</div>`;
+  const allIn=!S.roundDone&&!S.deck.length;
+  app.innerHTML=gameHead(`Round ${S.round+1} of ${total} · ${R.cards.length} cards`,`Each card goes on the spot whose clues all fit it. Place every card, then check.`)+
+   ladder(lkSteps())+`<div class="lkbar"><span>${S.miss} wrong check${S.miss===1?"":"s"}</span>
+    <button class="hintb" ${S.roundDone||S.hints>=LK_HINTS?"disabled":""} onclick="lkHint()">💡 Hint (${LK_HINTS-S.hints} left)</button></div>`+
+   (lkSteps()>=4?`<div class="outmsg">You're out, so your medal is set. You can still play every round.</div>`:"")+
+   `<h3 class="rtitle">${esc(R.title)}</h3>`+g+
+   (cur!=null?deckHTML(S.deck.map(i=>({t:R.cards[i].n,p:R.cards[i].p,k:lkCol(i),key:lkKey(i)})))+`<p class="hint">Drag a card onto a spot, or tap a spot. Tap a placed card to take it back.</p>`:"")+
+   (allIn?`<div class="next" style="justify-content:center"><button class="btn" onclick="lkCheck()">Check</button></div>`:"")+
+   (S.roundDone?`<div class="facts">${R.cards.map((c,i)=>factCard(`${esc(c.n)}: ${S.touch[S.spots[i]].map(b=>esc(R.b[b])).join(" · ")}`,c.f,c.s,i*40,c.p,lkKey(i))).join("")}</div>
+     <div class="next"><button class="btn" onclick="lkNext()">${S.round+1<total?`Round ${S.round+2}: ${LINKSR[ST.e.id][S.round+1].cards.length} cards →`:"See my medal →"}</button></div>`:"")+`<div id="lres"></div>`;
+  requestAnimationFrame(lkWires);
+  const tc=$("#topc"); if(tc) dragify(tc,z=>S.spots.includes(z.dataset.drop)&&lkPlace(z.dataset.drop));
+  document.querySelectorAll(".spot.full[data-sp]").forEach(el=>{const sp=el.dataset.sp;dragify(el,z=>{const to=z.dataset.drop;if(to==="deck")lkBack(sp);else if(S.spots.includes(to))lkMove(sp,to)},()=>lkBack(sp))});
+}
+function lkWires(){
+  const web=$("#web"),svg=$("#wires"); if(!web||!svg) return; const S=ST.lk;
+  const R=web.getBoundingClientRect(); svg.setAttribute("viewBox",`0 0 ${R.width} ${R.height}`);
+  const c=id=>{const e=document.getElementById(id);if(!e)return null;const r=e.getBoundingClientRect();return [r.left-R.left+r.width/2,r.top-R.top+r.height/2]};
+  let h=""; Object.entries(S.touch).forEach(([sp,bs])=>bs.forEach(b=>{const a=c("s_"+sp),z=c("b_"+b);if(a&&z)h+=`<line x1="${a[0]}" y1="${a[1]}" x2="${z[0]}" y2="${z[1]}" class="${S.locked[sp]?"on":""}"/>`}));
+  svg.innerHTML=h;
+}
+const lkOpen=sp=>{const S=ST.lk;return !S.roundDone&&!S.locked[sp]};
+window.lkPlace=sp=>{const S=ST.lk;if(!lkOpen(sp)||!S.deck.length)return;const i=S.deck.shift();if(S.placed[sp]!=null)S.deck.unshift(S.placed[sp]);S.placed[sp]=i;S.flash=[];drawLinks()};
+window.lkBack=sp=>{const S=ST.lk;if(!lkOpen(sp)||S.placed[sp]==null)return;S.deck.unshift(S.placed[sp]);delete S.placed[sp];S.flash=[];drawLinks()};
+window.lkMove=(from,to)=>{const S=ST.lk;if(!lkOpen(to)||from===to)return drawLinks();const a=S.placed[from],b=S.placed[to];S.placed[to]=a;if(b!=null)S.placed[from]=b;else delete S.placed[from];S.flash=[];drawLinks()};
+function lkFinishRound(){const S=ST.lk;S.roundDone=true;scrollTo(0,0)}
+window.lkNext=()=>{const S=ST.lk;S.round++;if(S.round>=LINKSR[ST.e.id].length){S.done=true}else lkStart();scrollTo(0,0);drawLinks()};
+window.lkCheck=()=>{
+  const S=ST.lk; if(S.deck.length)return; const wrong=[];
+  S.spots.forEach((sp,j)=>{if(S.locked[sp])return;if(S.placed[sp]===j)S.locked[sp]=true;else wrong.push(sp)});
+  if(!wrong.length){toast("All linked!");lkFinishRound();return drawLinks()}
+  S.miss++; const right=S.spots.length-wrong.length;
+  toast(`${right} of ${S.spots.length} right. The rest come back.`);
+  S.flash=wrong; drawLinks();
+  setTimeout(()=>{if(ST.lk!==S)return;wrong.forEach(sp=>{S.deck.push(S.placed[sp]);delete S.placed[sp]});S.deck=shuffle(S.deck);S.flash=[];drawLinks()},800);
+};
+window.lkHint=()=>{
+  const S=ST.lk; if(S.roundDone||S.hints>=LK_HINTS)return;
+  const j=S.spots.findIndex(sp=>!S.locked[sp]); if(j<0)return; const sp=S.spots[j];
+  S.deck=S.deck.filter(x=>x!==j); S.spots.forEach(o=>{if(o!==sp&&S.placed[o]===j)delete S.placed[o]});
+  if(S.placed[sp]!=null&&S.placed[sp]!==j)S.deck.unshift(S.placed[sp]);
+  S.placed[sp]=j;S.locked[sp]=true;S.hints++;S.flash=[];
+  toast(`Hint: "${lkRound().cards[j].n}" is locked in its spot.`);
+  if(S.spots.every(o=>S.locked[o]))lkFinishRound();
+  drawLinks();
+};
+function linksDone(){
+  const S=ST.lk,m=medal(lkSteps());
+  app.innerHTML=gameHead("Done")+ladder(lkSteps())+`<div class="facts">${medalBadge(lkSteps(),`${S.miss} wrong check${S.miss===1?"":"s"} · ${S.hints} hint${S.hints===1?"":"s"}`)}</div>${done(m[1])}`;
+}
+
+/* ---- Chrono ---- */
+function chrono(){
+  const C=ST.e.chrono,P=PP().chrono;
+  const full=C.events.map((x,j)=>({t:x.t,y:x.y,s:x.s,p:P[j+1],key:ST.e.id+"_ch_"+(j+1)})); full.splice(C.anchorIndex,0,{t:C.anchor.t,y:C.anchor.y,s:C.anchor.s,anchor:1,p:P[0],key:ST.e.id+"_ch_0"});
+  full.forEach((x,i)=>{x.pos=i;x.col=PAL[(i+ST.i)%7]});
+  ST.ch={queue:shuffle(full.filter(x=>!x.anchor)),line:[full.find(x=>x.anchor)],right:0,full};
+  drawChrono();
+}
+function drawChrono(){
+  const S=ST.ch,C=ST.e.chrono,cur=S.queue[0];
+  let h=`<div class="tl ${cur?"zone":""}" id="tl" ${cur?`data-drop="tl" onclick="chTap(event)"`:""}><span class="lab a">Earlier</span><span class="lab b">Later</span>`;
+  S.line.forEach((ev,i)=>{h+=`<div class="ev ${ev.res==="bad"?"bad":""}" data-i="${i}"><div class="pc" style="--k:${ev.col}">${picw(ev.p,ev.col,ev.key)}<span class="evt"><span class="yr">${esc(ev.y)}</span>${esc(ev.t)}</span>${ev.res?`<span class="mark ${ev.res==="good"?"y":"n"}">${ev.res==="good"?"✓":"↕"}</span>`:""}</div></div>`});
+  h+=`</div>`;
+  app.innerHTML=gameHead(cur?`Card ${6-S.queue.length} of 5`:"",C.prompt)+ladder(S.full.length-1-S.queue.length-S.right)+h+
+   (cur?deckHTML(S.queue.map(x=>({t:x.t,p:x.p,k:x.col,key:x.key})))+`<p class="hint">Drag the card onto the timeline where you think it belongs, or tap the timeline at that point.</p>`:"")+`<div id="cres"></div>`;
+  const tc=$("#topc"); if(tc) dragify(tc,(z,ev)=>{chClear();if(z.dataset.drop==="tl")chPlace(chIndex(ev.clientY))},null,(z,ev)=>{chClear();if(z&&z.dataset.drop==="tl"){const i=chIndex(ev.clientY),evs=[...document.querySelectorAll(".ev")];if(evs[i])evs[i].classList.add("before");else if(evs.length)evs[evs.length-1].classList.add("after")}});
+  if(!cur){ const steps=5-S.right,sc=medal(steps)[1];
+    $("#cres").innerHTML=`<div class="facts">${medalBadge(steps,`${S.right}/5 placed correctly`)}${S.full.map((x,k)=>factCard(`${esc(x.y)}: ${esc(x.t)}`,"",x.s,k*40,x.p,x.key)).join("")}${factCard("Did you know?",C.fact,C.s,300,"💡")}</div>${done(sc)}`; }
+}
+function chClear(){document.querySelectorAll(".ev.before,.ev.after").forEach(e=>e.classList.remove("before","after"))}
+function chIndex(y){const evs=[...document.querySelectorAll(".ev")];let i=0;for(const e of evs){const r=e.getBoundingClientRect();if(y>r.top+r.height/2)i++}return i}
+window.chTap=ev=>chPlace(chIndex(ev.clientY));
+window.chPlace=i=>{
+  const S=ST.ch,cur=S.queue.shift(); if(!cur)return;
+  const b=S.line[i-1],a=S.line[i]; const ok=(!b||b.pos<cur.pos)&&(!a||a.pos>cur.pos);
+  cur.res=ok?"good":"bad"; if(ok)S.right++;
+  S.line.push(cur); S.line.sort((x,y)=>x.pos-y.pos); drawChrono();
+};
+
+/* ---- Knockout ---- */
+function ko(){ST.kk={i:0,miss:0,flip:ST.e.ko.map(()=>Math.random()<.5)};drawKo()}
+function drawKo(){
+  const K=ST.e.ko,S=ST.kk,P=PP().ko;
+  if(S.i>=K.length){const m=medal(S.miss);
+    app.innerHTML=gameHead("Done")+ladder(S.miss)+`<div class="facts">${medalBadge(S.miss,`${K.length-S.miss}/${K.length} matchups won`)}</div>${done(m[1])}`;return}
+  const m=K[S.i],pa=P[S.i*2],pb=P[S.i*2+1],o=S.flip[S.i]?[["b",m.b,pb,S.i*2+1],["a",m.a,pa,S.i*2]]:[["a",m.a,pa,S.i*2],["b",m.b,pb,S.i*2+1]];
+  const cols=[PAL[(S.i*2+1)%7],PAL[(S.i*2+4)%7]];
+  app.innerHTML=gameHead(`Round ${S.i+1} of ${K.length}`)+ladder(S.miss)+`<div class="kq">${esc(m.q)}</div>
+   <div class="ko">${o.map(([k,t,p,ix],j)=>`<button class="kc" id="k_${k}" style="--k:${cols[j]}" onclick="koPick('${k}')">${picw(p,cols[j],ST.e.id+"_ko_"+ix)}<span>${esc(t)}</span></button>`).join(`<span class="vs">VS</span>`)}</div><div id="kres"></div>`;
+}
+window.koPick=k=>{
+  const S=ST.kk,m=ST.e.ko[S.i]; if(S.lock)return; S.lock=1;
+  const ok=k===m.ans; if(!ok)S.miss++;
+  document.querySelectorAll(".kc").forEach(b=>b.disabled=true);
+  const w=$("#k_"+m.ans),p=$("#k_"+k); p.classList.add("pick");
+  w.insertAdjacentHTML("beforeend",`<span class="mark y">✓</span>`); if(!ok)p.insertAdjacentHTML("beforeend",`<span class="mark n">✗</span>`); else document.querySelectorAll(".kc").forEach(b=>{if(b!==w)b.classList.add("lose")});
+  const lad=document.querySelector(".ladder"); if(lad) lad.outerHTML=ladder(S.miss);
+  $("#kres").innerHTML=`<div class="facts">${factCard((ok?"Correct! ":"Not this time. ")+esc(m.v),m.f,m.s,0,ok?"🎉":"🤔")}</div><div class="next"><button class="btn" onclick="ST.kk.i++;ST.kk.lock=0;drawKo()">${S.i+1<ST.e.ko.length?"Next round →":"Finish →"}</button></div>`;
+};
+
+/* ---- Where & When: one photo, pin the place and slide the year ---- */
+function distKm(a,b,c,d){const R=6371,t=x=>x*Math.PI/180,dl=t(c-a),dn=t(d-b),h=Math.sin(dl/2)**2+Math.cos(t(a))*Math.cos(t(c))*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
+let MAP=null,MARK=null;
+/* English + Hebrew place names. The answer's own label is left off so it isn't given away. */
+const PLACES=[["Yerushalayim","ירושלים",31.778,35.235,1],["Chevron","חברון",31.532,35.099,1],["Beis Lechem","בית לחם",31.705,35.202,1],["Be'er Sheva","באר שבע",31.252,34.791,1],
+["Shechem","שכם",32.221,35.254,1],["Yericho","יריחו",31.856,35.462,1],["Teveria","טבריה",32.795,35.531,1],["Tzfas","צפת",32.966,35.496,1],["Haifa","חיפה",32.794,34.990,1],
+["Akko","עכו",32.928,35.076,1],["Yafo","יפו",32.054,34.752,1],["Ashkelon","אשקלון",31.669,34.571,1],["Azza","עזה",31.502,34.467,1],["Beis El","בית אל",31.930,35.222,1],
+["Shomron","שומרון",32.276,35.195,1],["Givon","גבעון",31.847,35.185,1],["Dan","דן",33.249,35.652,1],["Har HaCarmel","הר הכרמל",32.730,35.050,1],["Har Tavor","הר תבור",32.687,35.390,1],
+["Eilat","אילת",29.557,34.951,1],["Yam Kinneret","ים כנרת",32.820,35.590,2],["Yam HaMelach","ים המלח",31.500,35.500,2],["Yam HaGadol","הים הגדול",32.300,34.250,2],
+["Har Chermon","הר חרמון",33.416,35.857,2],["Damesek","דמשק",33.513,36.292,2],["Rabbas Amon","רבת עמון",31.950,35.930,2],["Mitzrayim","מצרים",30.044,31.236,3],
+["Bavel","בבל",32.536,44.420,3],["Charan","חרן",36.865,39.031,3],["Nahar Yarden","נהר הירדן",32.30,35.57,2]];
+let MAPLANG=(()=>{try{return localStorage.getItem("jspark_maplang")||"both"}catch(e){return "both"}})();
+function mapLabels(W){
+  const layer=L.layerGroup().addTo(MAP);
+  const ctl=L.control({position:"topright"});
+  ctl.onAdd=()=>{const d=L.DomUtil.create("div","langsw");d.innerHTML=[["en","English"],["he","עברית"],["both","Both"]].map(([k,t])=>`<button data-l="${k}" class="${MAPLANG===k?"on":""}">${t}</button>`).join("");
+    L.DomEvent.disableClickPropagation(d);d.onclick=e=>{const b=e.target.closest("button");if(!b)return;MAPLANG=b.dataset.l;try{localStorage.setItem("jspark_maplang",MAPLANG)}catch(x){}d.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));draw()};return d};
+  ctl.addTo(MAP);
+  const draw=()=>{layer.clearLayers();const z=MAP.getZoom();
+    PLACES.forEach(([en,he,la,ln,lvl])=>{
+      if(distKm(la,ln,W.lat,W.lng)<Math.max(8,W.full*1.5)) return; // don't label the answer
+      if((lvl===1&&z<7)||(lvl===2&&z<5)) return;
+      L.marker([la,ln],{interactive:false,icon:L.divIcon({className:"plab"+(lvl>1?" big":""),html:`<div class="plabi">${MAPLANG!=="he"?`<span>${en}</span>`:""}${MAPLANG!=="en"?`<span dir="rtl">${he}</span>`:""}</div>`,iconSize:null})}).addTo(layer)})};
+  MAP.on("zoomend",draw); draw();
+}
+function ww(){const Y=ST.e.when;ST.w={pin:null,year:Math.round((Y.min+Y.max)/2),locked:false,noMap:0};drawWW()}
+function drawWW(){
+  const W=ST.e.where,Y=ST.e.when,S=ST.w,key=ST.e.id+"_hs_0";
+  const photo=PHOTOS[key]?`<div class="hsphoto"><img src="${IMG}${PHOTOS[key]}.jpg" alt="" onerror="this.parentNode.remove()"><span>${esc(W.clue||"A photo of the place. Pin where it is, then slide to the year it happened.")}</span></div>`:"";
+  app.innerHTML=gameHead("",W.q,"📍")+photo+
+   `<div id="map" style="--k:var(--c0)"></div><p class="hint" id="mapnote" style="margin-top:10px">Tap the map to drop your pin.</p>
+   <div class="yearbox" style="--k:var(--c0);margin-top:14px"><div class="small" style="text-align:center;margin:-36px 0 44px;font-weight:700;color:var(--ink)">${esc(Y.q)}</div><div class="ruler"><div class="ticks"></div><div class="ans" id="ans"></div><div class="knob" id="knob"></div><div class="ybub" id="bub"></div><input type="range" id="yr" min="${Y.min}" max="${Y.max}" value="${S.year}" aria-label="Year"></div>
+   <div class="ends"><span>${yearLabel(Y.min)}</span><span>${yearLabel(Y.max)}</span></div>
+   <div class="nudge"><button onclick="nudge(-100)">−100</button><button onclick="nudge(-10)">−10</button><button onclick="nudge(-1)">−1</button><input id="ytype" type="number" inputmode="numeric" aria-label="Type a year" value="${S.year}"><button onclick="nudge(1)">+1</button><button onclick="nudge(10)">+10</button><button onclick="nudge(100)">+100</button></div><p class="small" style="text-align:center;margin:6px 0 0">Drag the slider, type a year, or tap the buttons.</p></div>
+   <div class="next"><button class="btn" id="wgo" disabled onclick="wwLock()">Lock in</button></div><div id="wres"></div>`;
+  $("#yr").oninput=e=>{S.year=+e.target.value;setKnob()}; setKnob();
+  $("#ytype").onchange=e=>{const Y=ST.e.when,v=parseInt(e.target.value,10);if(isNaN(v)||S.locked)return setKnob();S.year=Math.max(Y.min,Math.min(Y.max,v));setKnob()};
+  setTimeout(()=>{
+    const skip=msg=>{$("#mapnote").textContent=msg;const b=$("#wgo");b.disabled=false;S.noMap=1};
+    if(typeof L==="undefined") return skip("The map couldn't load here, so only the year counts. Open the GitHub version for the map.");
+    const far=W.zero>200; MAP=L.map("map").setView(far?[33.5,37.5]:[31.9,35.1],far?5:7); MARK=null; let te=0;
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Terrain_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:12,maxNativeZoom:13,attribution:"Tiles © Esri"}).on("tileerror",()=>{if(++te===4&&!S.pin)skip("The map didn't load in this viewer, so only the year counts. Open the GitHub version for the map.")}).addTo(MAP);
+    mapLabels(W);
+    MAP.on("click",ev=>{if(S.locked)return;S.noMap=0;S.pin=[ev.latlng.lat,ev.latlng.lng];
+      if(MARK)MARK.setLatLng(ev.latlng);else MARK=L.circleMarker(ev.latlng,{radius:10,color:"#fff",weight:3,fillColor:"#8f6cf0",fillOpacity:1}).addTo(MAP);
+      $("#wgo").disabled=false});
+  },30);
+}
+function pct(y){const Y=ST.e.when;return (y-Y.min)/(Y.max-Y.min)*100}
+function setKnob(){const t=$("#ytype");if(t&&document.activeElement!==t)t.value=ST.w.year;const p=pct(ST.w.year)+"%";$("#knob").style.left=p;$("#bub").style.left=p;$("#bub").textContent=yearLabel(ST.w.year);$("#yr").value=ST.w.year}
+window.nudge=n=>{const Y=ST.e.when;if(ST.w.locked)return;ST.w.year=Math.max(Y.min,Math.min(Y.max,ST.w.year+n));setKnob()};
+window.wwLock=()=>{
+  const W=ST.e.where,Y=ST.e.when,S=ST.w; S.locked=true; $("#yr").disabled=true; $("#ytype").disabled=true; $("#wgo").parentNode.remove();
+  let ws=null,dtxt="";
+  if(!S.noMap&&S.pin){const d=distKm(S.pin[0],S.pin[1],W.lat,W.lng); ws=d<=W.full?100:d>=W.zero?0:Math.round(100*(W.zero-d)/(W.zero-W.full)); dtxt=`${Math.round(d)} km away`;
+    L.circleMarker([W.lat,W.lng],{radius:10,color:"#fff",weight:3,fillColor:"#22a06b",fillOpacity:1}).addTo(MAP).bindTooltip(W.label,{permanent:true});
+    L.polyline([S.pin,[W.lat,W.lng]],{color:"#23214a",dashArray:"5 6"}).addTo(MAP); MAP.fitBounds([S.pin,[W.lat,W.lng]],{padding:[50,50],maxZoom:10});}
+  const off=S.year<Y.lo?Y.lo-S.year:S.year>Y.hi?S.year-Y.hi:0, ys=off===0?100:off>=Y.zero?0:Math.round(100*(Y.zero-off)/Y.zero);
+  const a=$("#ans");a.style.left=pct(Y.ans)+"%";a.style.display="block";
+  const acc=ws==null?ys:Math.round((ws+ys)/2), steps=acc>=90?0:acc>=75?1:acc>=55?2:acc>=35?3:4, m=medal(steps);
+  $("#wres").innerHTML=`<div class="facts">${medalBadge(steps,`${dtxt?dtxt+" · ":""}you said ${yearLabel(S.year)}, answer ${yearLabel(Y.ans)}`)}
+   ${factCard(W.label,W.f,W.s,0,"📍")}${factCard(`Full credit for ${yearLabel(Y.lo)} to ${yearLabel(Y.hi)}`,Y.f,Y.s,60,"📅")}</div>${done(m[1])}`;
+};
+/* ---- results ---- */
+window.finish=()=>{
+  scrollTo(0,0);
+  const tot=Math.round(ST.scores.reduce((a,b)=>a+(b||0),0)/5),[name,col]=medalOf(tot),dk=tot>=100?0:tot>=90?1:tot>=70?2:tot>=50?3:4;
+  store.set("res_"+ST.e.id,{total:tot,scores:ST.scores,at:Date.now()});
+  const medal=`<div class="daymedal">${medalArt(dk,150)}<div class="dpct">${tot}%</div></div>`;
+  const _old=`<svg class="medal" viewBox="0 0 150 170"><path d="M45 0h25l20 60H65z" fill="#4a8df2"/><path d="M105 0H80L60 60h25z" fill="#ee5d78"/><path d="M75 48l50 28.9v57.8L75 163.6 25 134.7V76.9z" fill="${col}"/><path d="M75 62l38 22v44l-38 22-38-22V84z" fill="none" stroke="#23214a" stroke-width="2.5" stroke-dasharray="4 5"/><text x="75" y="116" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="30" fill="#23214a">${tot}%</text></svg>`;
+  const conf=tot>=50?Array.from({length:26},(_,k)=>`<i class="conf" style="left:${Math.random()*100}%;background:${PAL[k%7]};animation-delay:${Math.random()*.8}s"></i>`).join(""):"";
+  app.innerHTML=`<section class="res">${conf}${medal}<h1>${["Perfect day!","Gold","Silver","Bronze","Keep trying"][dk]}</h1><div style="opacity:.8">${ST.e.day} · ${ST.e.title} · saved on this device</div>
+   <div class="bars">${GAMES.map((g,k)=>`<div class="bar">${medalArt(stepsOf(ST.scores[k]),26)}<span>${g[0]}</span><span class="tr"><i style="background:${g[2]}" data-w="${ST.scores[k]}"></i></span><span>${MEDALS[stepsOf(ST.scores[k])][0]}</span></div>`).join("")}</div>
+   <div class="small" style="color:#fff;opacity:.7">🏆 Perfect = every game perfect · Gold 90+ · Silver 70+ · Bronze 50+</div></section>
+  <section class="card fb"><h3 style="margin:0">How was ${ST.e.title} day?</h3>
+   <div class="stars" id="stars">${[1,2,3,4,5].map(k=>`<span onclick="rate(${k})">☆</span>`).join("")}</div>
+   <textarea id="fb" placeholder="Too easy or too hard? Which game was most and least fun? Did any fact look wrong?"></textarea>
+   <div class="row" style="margin-top:10px"><button class="btn" onclick="dayFb()">Send feedback</button><button class="btn ghost" onclick="dayFb(1)">Copy feedback</button></div>
+   <p class="small">"Send" opens a GitHub form, which needs a free GitHub account. No account? Tap "Copy" and paste it to whoever invited you.</p></section>
+  <div class="row" style="justify-content:space-between;margin-top:16px"><button class="btn ghost" onclick="ST.scores=[null,null,null,null,null];store.set('g_'+ST.e.id,ST.scores);openDay(${ST.i})">Play again</button>${ST.i<6&&OPEN_DAYS.includes(EDITIONS[ST.i+1].id)?`<button class="btn" onclick="ST=null;openDay(${ST.i+1})">Next: ${EDITIONS[ST.i+1].title} →</button>`:`<button class="btn" onclick="home()">All days</button>`}</div>`;
+  ST.rating=0; setTimeout(()=>document.querySelectorAll(".bar i").forEach(i=>i.style.width=i.dataset.w+"%"),80);
+};
+window.rate=k=>{ST.rating=k;$("#stars").innerHTML=[1,2,3,4,5].map(j=>`<span onclick="rate(${j})">${j<=k?"★":"☆"}</span>`).join("")};
+const fbText=(day,extra,text)=>`Day: ${day}\n${extra}\nFeedback:\n${text||"(none)"}\n\n— sent from Mi Yodea beta, ${/Mobi/.test(navigator.userAgent)?"phone":"computer"}`;
+window.dayFb=copy=>{const extra=`Score: ${Math.round(ST.scores.reduce((a,b)=>a+(b||0),0)/5)}% (${GAMES.map((g,k)=>g[0]+" "+ST.scores[k]+"%").join(", ")})\nRating: ${ST.rating||"-"}/5`;copy?copyFb(ST.e.title,extra,$("#fb").value):sendFb(ST.e.title,extra,$("#fb").value)};
+window.sendFb=(day,extra,text)=>{const a=document.createElement("a");a.href=REPO_ISSUES+"?labels=feedback&title="+encodeURIComponent("Feedback: "+day)+"&body="+encodeURIComponent(fbText(day,extra,text));a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove()};
+window.copyFb=(day,extra,text)=>{const t=fbText(day,extra,text);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast("Copied! Paste it in a message or email."),()=>{const ta=document.createElement("textarea");ta.value=t;app.appendChild(ta);ta.select();toast("Select the text at the bottom and copy it.")})};
+
+home();
+</script>
+</body>
+</html>
