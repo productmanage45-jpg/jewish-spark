@@ -244,6 +244,7 @@ textarea{width:100%;min-height:90px;font:16px "DM Sans";padding:10px;border-radi
 
 <style>
 /* results */
+
 .web.cmp{gap:5px;padding:2px 0}.web.cmp .wr{gap:5px}
 .web.cmp .bub{aspect-ratio:auto;width:100%;max-width:120px;border-radius:12px;padding:5px 6px;font-size:10.5px;line-height:1.15;min-height:38px}
 .web.cmp .spot{min-height:70px;width:100%;max-width:112px;padding:4px;gap:2px;font-size:16px}
@@ -286,6 +287,15 @@ details.who:not([open]) summary small::after{content:" (show)"}
 .stars{font-size:32px;cursor:pointer;user-select:none;letter-spacing:4px;color:var(--c1)}
 .toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font:700 14px "DM Sans";z-index:2000}
 @media(max-width:420px){.bar{grid-template-columns:24px 92px 1fr 40px;font-size:13px}}
+/* tighter web */
+.web.cmp{gap:3px;max-width:340px;margin:0 auto}.web.cmp .wr{gap:3px;grid-template-columns:minmax(0,104px) minmax(0,112px) minmax(0,104px);justify-content:center}
+.web.cmp .bub{min-height:28px;padding:3px 5px;font-size:10px;border-width:1.5px;box-shadow:0 2px 0 color-mix(in srgb,var(--c0) 45%,#fff)}
+.web.cmp .spot{min-height:54px;padding:3px}.web.cmp .spot.full .picw,.web.cmp .spot.full .phw{width:26px;height:26px}
+.web.cmp .spot.full{font-size:10px;box-shadow:0 3px 0 var(--k)}
+.wires line{stroke-width:5}
+#app:has(.web.cmp) .banner{padding:8px 12px;margin-bottom:8px}#app:has(.web.cmp) .banner .q,#app:has(.web.cmp) .banner .picw{display:none}
+#app:has(.web.cmp) .banner h2{font-size:18px}#app:has(.web.cmp) .rtitle{font-size:17px;margin:0 0 2px}
+#app:has(.web.cmp) .lkbar{margin-bottom:4px}
 </style>
 
 <script>
