@@ -5,14 +5,14 @@
 module.exports = {
 oil: {
  items: [
-  {n:"Yaakov's stone", p:"🪨", img:"stones_lkd_2", ev:"Yaakov pours oil on the stone at Beis El", y:"2185", s:"Bereishis 28:18"},
-  {n:"Aharon", p:"🕯️", img:"oil_lk_5", ev:"Moshe anoints Aharon at the Mishkan", y:"2449", s:"Vayikra 8:12"},
-  {n:"Shaul", p:"👑", img:"oil_lk_1", ev:"Shmuel anoints Shaul from a flask", y:"c. 2882", s:"Shmuel I 10:1"},
-  {n:"Dovid", p:"🪕", img:"oil_lk_0", ev:"Shmuel anoints Dovid from a horn", y:"c. 2883", s:"Shmuel I 16:13"},
-  {n:"Shlomo", p:"🏛️", img:"oil_lk_2", ev:"Tzadok anoints Shlomo at the Gichon", y:"2924", s:"Melachim I 1:39"},
-  {n:"Yehu", p:"🐎", img:"oil_lk_3", ev:"Elisha's student anoints Yehu in Ramos Gilad", y:"c. 3055", s:"Melachim II 9:6"},
-  {n:"Yoash", p:"👶", img:"oil_lk_4", ev:"Yehoyada anoints seven-year-old Yoash", y:"c. 3061", s:"Melachim II 11:12"},
-  {n:"The Chanukah flask", p:"🕎", img:"oil_tot_2", ev:"One flask of oil burns for eight nights", y:"3622 (164 BCE)", s:"Shabbos 21b"}],
+  {n:"Yaakov's stone", w:"The stone Yaakov slept on when he ran from Esav. After his dream of the ladder, he stood it up, poured oil on it, and named the place Beis El.", p:"🪨", img:"stones_lkd_2", ev:"Yaakov pours oil on the stone at Beis El", y:"2185", s:"Bereishis 28:18"},
+  {n:"Aharon", w:"Moshe's older brother and the first Kohen Gadol. Moshe anointed him and his sons when the Mishkan was set up.", p:"🕯️", img:"oil_lk_5", ev:"Moshe anoints Aharon at the Mishkan", y:"2449", s:"Vayikra 8:12"},
+  {n:"Shaul", w:"From shevet Binyamin, the first king of Bnei Yisroel. Shmuel anointed him while he was out looking for his father's lost donkeys.", p:"👑", img:"oil_lk_1", ev:"Shmuel anoints Shaul from a flask", y:"c. 2882", s:"Shmuel I 10:1"},
+  {n:"Dovid", w:"The youngest son of Yishai, a shepherd from Beis Lechem. Shmuel anointed him quietly while Shaul was still king. He later wrote Tehillim.", p:"🪕", img:"oil_lk_0", ev:"Shmuel anoints Dovid from a horn", y:"c. 2883", s:"Shmuel I 16:13"},
+  {n:"Shlomo", w:"Dovid's son with Bas Sheva. He was anointed in a hurry when his brother Adoniyahu tried to take the throne, and he built the first Beis HaMikdash.", p:"🏛️", img:"oil_lk_2", ev:"Tzadok anoints Shlomo at the Gichon", y:"2924", s:"Melachim I 1:39"},
+  {n:"Yehu", w:"An army commander in the kingdom of Yisroel. He was anointed to wipe out the house of Achav, and he destroyed the Baal worship in the land.", p:"🐎", img:"oil_lk_3", ev:"Elisha's student anoints Yehu in Ramos Gilad", y:"c. 3055", s:"Melachim II 9:6"},
+  {n:"Yoash", w:"The only one of Beis Dovid saved when Asalya killed the royal family. He was hidden in the Beis HaMikdash for six years, then crowned at seven.", p:"👶", img:"oil_lk_4", ev:"Yehoyada anoints seven-year-old Yoash", y:"c. 3061", s:"Melachim II 11:12"},
+  {n:"The Chanukah flask", w:"When the Chashmonaim took back the Beis HaMikdash, they found one sealed flask of pure oil, enough for one day. It lasted eight.", p:"🕎", img:"oil_tot_2", ev:"One flask of oil burns for eight nights", y:"3622 (164 BCE)", s:"Shabbos 21b"}],
  links: [3,2,4,5,6,1,7,0],
  chrono: {prompt:"Put these in order, earliest first.", order:[0,1,2,4,5,7], anchorIndex:1,
   fact:"From Yaakov's stone to the Chanukah flask is more than 1,400 years.", s:"Seder Olam"},

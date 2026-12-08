@@ -244,6 +244,12 @@ textarea{width:100%;min-height:90px;font:16px "DM Sans";padding:10px;border-radi
 
 <style>
 /* results */
+.bintag{font:800 13px "DM Sans";border-radius:10px;padding:5px 8px;margin:-2px 0 8px;text-align:center}
+.bintag.bad{background:#fde3e4;color:#c22d33}.bintag.ok{background:#dff5e9;color:#17824f}.bintag.stale{opacity:.55}
+details.who{margin-top:14px}details.who summary{cursor:pointer;font:800 18px "Bricolage Grotesque",sans-serif;padding:8px 2px;list-style:none}
+details.who summary::-webkit-details-marker{display:none}details.who summary small{font:600 12px "DM Sans";color:var(--soft);margin-left:6px}
+details.who:not([open]) summary small::after{content:" (show)"}
+
 .medalcard{display:flex;align-items:center;gap:14px;background:#fff;border:2px solid var(--m);border-radius:20px;box-shadow:0 5px 0 var(--m);padding:12px 16px;animation:pop .5s ease both}
 .medalcard b{display:block;font:800 24px "Bricolage Grotesque",sans-serif;color:var(--ink)}
 .medalcard span{display:block;font:600 14px "DM Sans";color:var(--soft)}
@@ -292,6 +298,8 @@ const pic=e=>{const f=PICS.F[e];return f?`<img class="pic" src="${OM}${f}.svg" a
 const IMG="https://cdn.jsdelivr.net/gh/productmanage45-jpg/jewish-spark@/*IMGREF*/img/";
 const picw=(e,k,key)=>key&&PHOTOS[key]?`<span class="phw"${k?` style="--k:${k}"`:""}><span class="emo">${e}</span><img class="photo" src="${IMG}${PHOTOS[key]}.jpg" alt="" draggable="false" onerror="this.remove()"></span>`:`<span class="picw"${k?` style="--k:${k}"`:""}>${pic(e)}</span>`;
 const PP=()=>PICS.P[ST.e.id];
+const whoCards=list=>`<details class="who" open><summary>Who's who <small>tap to hide</small></summary><div class="facts">${list.map((c,i)=>factCard(esc(c.n),c.w,c.s,i*30,c.p,c.key)).join("")}</div></details>`;
+const dayWho=()=>whoCards((ST.e.who||[]).map((c,k)=>({...c,p:(PP().who||[])[k],key:ST.e.id+"_who_"+k})));
 const factCard=(t,f,s,d=0,e,key)=>`<div class="fact" style="animation-delay:${d}ms">${e?picw(e,0,key):""}<div>${t?`<b>${t}</b>`:""}<p>${esc(f)}</p>${s?`<span class="src">${esc(s)}</span>`:""}</div></div>`;
 const medalOf=p=>p>=100?["Perfect","#8f6cf0"]:p>=90?["Gold","#f2c230"]:p>=70?["Silver","#c3c9d6"]:p>=50?["Bronze","#d38a52"]:["Completed","#8f6cf0"];
 const yearLabel=y=>ST&&ST.e.when.era==="am"?`year ${y}`:y<0?`${-y} BCE`:y<1000?`${y} CE`:`${y}`;
@@ -399,9 +407,10 @@ function drawTot(){
   const t=ST.e.tot,S=ST.tt,P=PP().tot,reveal=S.done;
   const pile=side=>S[side].length?S[side].map(k=>{const c=t.cards[k],ok=c.ans===side;
     return `<div class="pc ${reveal?(ok?"right":"wrong"):""}" data-k="${k}" style="--k:${S.col[k]}">${picw(P[k],S.col[k],ST.e.id+"_tot_"+k)}<span>${esc(c.t)}</span>${reveal?`<span class="mark ${ok?"y":"n"}">${ok?"✓":"✗"}</span>`:""}</div>`}).join(""):`<div class="empty">${reveal?"":"Drop cards here"}</div>`;
+  const binTag=side=>{if(reveal||!S.bins)return "";const w=S.bins[side];return `<div class="bintag ${w?"bad":"ok"} ${S.moved?"stale":""}">${w?`✗ ${w} wrong here`:"✓ all right here"}${S.moved?" (last check)":""}</div>`};
   app.innerHTML=gameHead("",t.prompt)+ladder(S.miss)+
    (S.last!=null&&!reveal?`<div class="feedback">${S.last} of ${t.cards.length} are in the right pile. ${TOT_TRIES-S.miss} check${TOT_TRIES-S.miss===1?"":"s"} left.</div>`:"")+`
-   <div class="bins"><div class="bin zone" data-drop="a" style="--k:var(--c3)" onclick="totDrop('a')"><h3>${esc(t.a)}</h3>${pile("a")}</div><div class="bin zone" data-drop="b" style="--k:var(--c6)" onclick="totDrop('b')"><h3>${esc(t.b)}</h3>${pile("b")}</div></div>
+   <div class="bins"><div class="bin zone" data-drop="a" style="--k:var(--c3)" onclick="totDrop('a')"><h3>${esc(t.a)}</h3>${binTag("a")}${pile("a")}</div><div class="bin zone" data-drop="b" style="--k:var(--c6)" onclick="totDrop('b')"><h3>${esc(t.b)}</h3>${binTag("b")}${pile("b")}</div></div>
    ${reveal?"":(S.deck.length?deckHTML(S.deck.map(k=>({t:t.cards[k].t,p:P[k],k:S.col[k],key:ST.e.id+"_tot_"+k})))+`<p class="hint">Drag the card into a pile, or tap a pile. Tap a sorted card to switch piles.</p>`
      :`<div class="next" style="justify-content:center"><button class="btn" onclick="totSubmit()">Check</button></div><p class="hint">Tap a card to switch piles before you check.</p>`)}
    <div id="tres"></div>`;
@@ -410,20 +419,21 @@ function drawTot(){
   document.querySelectorAll(".bin .pc").forEach(el=>{const k=+el.dataset.k;dragify(el,z=>totMove(k,z.dataset.drop),()=>totMove(k,S.a.includes(k)?"b":"a"))});
 }
 window.totDrop=s=>{const S=ST.tt;if(!S.deck.length||S.done)return;S[s].push(S.deck.shift());drawTot()};
-window.totMove=(k,dest)=>{const S=ST.tt;if(S.done)return;const from=S.a.includes(k)?"a":"b";if(dest===from)return drawTot();
+window.totMove=(k,dest)=>{const S=ST.tt;if(S.done)return;const from=S.a.includes(k)?"a":"b";if(dest===from)return drawTot();S.moved=true;
   S.a=S.a.filter(x=>x!==k);S.b=S.b.filter(x=>x!==k);if(dest==="deck")S.deck.unshift(k);else S[dest].push(k);drawTot()};
 window.totSubmit=()=>{
   const t=ST.e.tot,S=ST.tt;
   const right=S.a.filter(k=>t.cards[k].ans==="a").length+S.b.filter(k=>t.cards[k].ans==="b").length;
   if(right===t.cards.length){S.done=true;toast("All in the right piles!");return drawTot()}
-  S.miss++; S.last=right;
+  S.miss++; S.last=right; S.moved=false;
+  S.bins={a:S.a.filter(k=>t.cards[k].ans!=="a").length,b:S.b.filter(k=>t.cards[k].ans!=="b").length};
   if(S.miss>=TOT_TRIES){S.done=true;toast("Out of checks. Here are the answers.")} else toast(`${right} of ${t.cards.length} are right. Move some and check again.`);
   drawTot();
 };
 function totResult(){
   const t=ST.e.tot,S=ST.tt,P=PP().tot,m=medal(S.miss);
   $("#tres").innerHTML=`<div class="facts">${medalBadge(S.miss,`${S.miss} wrong check${S.miss===1?"":"s"}`)}
-   ${t.cards.map((c,k)=>factCard(`${esc(c.t)} → ${esc(c.ans==="a"?t.a:t.b)}`,c.f,c.s,k*40,P[k],ST.e.id+"_tot_"+k)).join("")}</div>${done(m[1])}`;
+   ${t.cards.map((c,k)=>factCard(`${esc(c.t)} → ${esc(c.ans==="a"?t.a:t.b)}`,c.f,c.s,k*40,P[k],ST.e.id+"_tot_"+k)).join("")}</div>${dayWho()}${done(m[1])}`;
 }
 
 /* ---- Links: 4 rounds, each a new web that grows (2, 4, 6, 8 cards). Place all, then check. ---- */
@@ -501,7 +511,10 @@ window.lkHint=()=>{
 };
 function linksDone(){
   const S=ST.lk,m=medal(lkSteps());
-  app.innerHTML=gameHead("Done")+ladder(lkSteps())+`<div class="facts">${medalBadge(lkSteps(),`${S.miss} wrong check${S.miss===1?"":"s"} · ${S.hints} hint${S.hints===1?"":"s"}`)}</div>${done(m[1])}`;
+  app.innerHTML=gameHead("Done")+ladder(lkSteps())+`<div class="facts">${medalBadge(lkSteps(),`${S.miss} wrong check${S.miss===1?"":"s"} · ${S.hints} hint${S.hints===1?"":"s"}`)}</div>${lkWho()}${done(m[1])}`;
+}
+function lkWho(){const R=LINKSR[ST.e.id];if(!R)return dayWho();const seen=new Set(),l=[];
+  R.forEach((r,ri)=>r.cards.forEach((c,i)=>{if(seen.has(c.n))return;seen.add(c.n);l.push({n:c.n,w:c.w||c.f,s:c.s,p:c.p,key:`${ST.e.id}_lk_${ri}_${i}`})}));return whoCards(l)
 }
 
 /* ---- Chrono ---- */
@@ -521,7 +534,7 @@ function drawChrono(){
    (cur?deckHTML(S.queue.map(x=>({t:x.t,p:x.p,k:x.col,key:x.key})))+`<p class="hint">Drag the card onto the timeline where you think it belongs, or tap the timeline at that point.</p>`:"")+`<div id="cres"></div>`;
   const tc=$("#topc"); if(tc) dragify(tc,(z,ev)=>{chClear();if(z.dataset.drop==="tl")chPlace(chIndex(ev.clientY))},null,(z,ev)=>{chClear();if(z&&z.dataset.drop==="tl"){const i=chIndex(ev.clientY),evs=[...document.querySelectorAll(".ev")];if(evs[i])evs[i].classList.add("before");else if(evs.length)evs[evs.length-1].classList.add("after")}});
   if(!cur){ const steps=5-S.right,sc=medal(steps)[1];
-    $("#cres").innerHTML=`<div class="facts">${medalBadge(steps,`${S.right}/5 placed correctly`)}${S.full.map((x,k)=>factCard(`${esc(x.y)}: ${esc(x.t)}`,"",x.s,k*40,x.p,x.key)).join("")}${factCard("Did you know?",C.fact,C.s,300,"💡")}</div>${done(sc)}`; }
+    $("#cres").innerHTML=`<div class="facts">${medalBadge(steps,`${S.right}/5 placed correctly`)}${S.full.map((x,k)=>factCard(`${esc(x.y)}: ${esc(x.t)}`,"",x.s,k*40,x.p,x.key)).join("")}${factCard("Did you know?",C.fact,C.s,300,"💡")}</div>${dayWho()}${done(sc)}`; }
 }
 function chClear(){document.querySelectorAll(".ev.before,.ev.after").forEach(e=>e.classList.remove("before","after"))}
 function chIndex(y){const evs=[...document.querySelectorAll(".ev")];let i=0;for(const e of evs){const r=e.getBoundingClientRect();if(y>r.top+r.height/2)i++}return i}
@@ -538,7 +551,7 @@ function ko(){ST.kk={i:0,miss:0,flip:ST.e.ko.map(()=>Math.random()<.5)};drawKo()
 function drawKo(){
   const K=ST.e.ko,S=ST.kk,P=PP().ko;
   if(S.i>=K.length){const m=medal(S.miss);
-    app.innerHTML=gameHead("Done")+ladder(S.miss)+`<div class="facts">${medalBadge(S.miss,`${K.length-S.miss}/${K.length} matchups won`)}</div>${done(m[1])}`;return}
+    app.innerHTML=gameHead("Done")+ladder(S.miss)+`<div class="facts">${medalBadge(S.miss,`${K.length-S.miss}/${K.length} matchups won`)}</div>${dayWho()}${done(m[1])}`;return}
   const m=K[S.i],pa=P[S.i*2],pb=P[S.i*2+1],o=S.flip[S.i]?[["b",m.b,pb,S.i*2+1],["a",m.a,pa,S.i*2]]:[["a",m.a,pa,S.i*2],["b",m.b,pb,S.i*2+1]];
   const cols=[PAL[(S.i*2+1)%7],PAL[(S.i*2+4)%7]];
   app.innerHTML=gameHead(`Round ${S.i+1} of ${K.length}`)+ladder(S.miss)+`<div class="kq">${esc(m.q)}</div>
@@ -615,7 +628,7 @@ window.wwLock=()=>{
   const a=$("#ans");a.style.left=pct(Y.ans)+"%";a.style.display="block";
   const acc=ws==null?ys:Math.round((ws+ys)/2), steps=acc>=90?0:acc>=75?1:acc>=55?2:acc>=35?3:4, m=medal(steps);
   $("#wres").innerHTML=`<div class="facts">${medalBadge(steps,`${dtxt?dtxt+" · ":""}you said ${yearLabel(S.year)}, answer ${yearLabel(Y.ans)}`)}
-   ${factCard(W.label,W.f,W.s,0,"📍")}${factCard(`Full credit for ${yearLabel(Y.lo)} to ${yearLabel(Y.hi)}`,Y.f,Y.s,60,"📅")}</div>${done(m[1])}`;
+   ${factCard(W.label,W.f,W.s,0,"📍")}${factCard(`Full credit for ${yearLabel(Y.lo)} to ${yearLabel(Y.hi)}`,Y.f,Y.s,60,"📅")}</div>${dayWho()}${done(m[1])}`;
 };
 /* ---- results ---- */
 window.finish=()=>{

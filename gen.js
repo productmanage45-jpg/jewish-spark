@@ -14,10 +14,11 @@ for(const o of OLD){const d=D[o.id],it=d.items;
   tot:{prompt:d.tot.prompt,a:d.tot.a,b:d.tot.b,cards:d.tot.cards.map(c=>({t:c.t||it[c.i].ev,ans:c.ans,f:c.f,s:c.s}))},
   chrono:{prompt:d.chrono.prompt,anchorIndex:d.chrono.anchorIndex,anchor:ev(anchor),events:evs.map(ev),fact:d.chrono.fact,s:d.chrono.s},
   ko:d.ko.map(k=>({q:k.q,a:it[k.a].n,b:it[k.b].n,ans:k.ans,v:k.v,f:k.f,s:k.s})),
-  where:d.where,when:d.when});
+  where:d.where,when:d.when,who:it.map(x=>({n:x.n,w:x.w||x.ev,s:x.s}))});
  const l=L2[o.id]; LINKS[o.id]={title:l.title,b:l.b,cards:l.cards.map((c,j)=>({...c,n:it[d.links[j]].n,p:it[d.links[j]].p}))};
  P[o.id]={tot:d.tot.cards.map(c=>it[c.i].p),links:d.links.map(i=>it[i].p),chrono:[anchor,...evs].map(i=>it[i].p),ko:d.ko.flatMap(k=>[it[k.a].p,it[k.b].p])};
  d.tot.cards.forEach((c,k)=>MAP[`${o.id}_tot_${k}`]=it[c.i].img);
+ it.forEach((x,k)=>MAP[`${o.id}_who_${k}`]=x.img); P[o.id].who=it.map(x=>x.p);
  d.links.forEach((i,j)=>MAP[`${o.id}_lk_${j}`]=it[i].img);
  [anchor,...evs].forEach((i,j)=>MAP[`${o.id}_ch_${j}`]=it[i].img);
  d.ko.forEach((k,n)=>{MAP[`${o.id}_ko_${n*2}`]=it[k.a].img;MAP[`${o.id}_ko_${n*2+1}`]=it[k.b].img});
