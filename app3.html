@@ -244,6 +244,8 @@ textarea{width:100%;min-height:90px;font:16px "DM Sans";padding:10px;border-radi
 
 <style>
 /* results */
+.spot.isbad{border-color:var(--bad,#e5484d)!important;box-shadow:0 4px 0 #e5484d}
+
 .bintag{font:800 13px "DM Sans";border-radius:10px;padding:5px 8px;margin:-2px 0 8px;text-align:center}
 .bintag.bad{background:#fde3e4;color:#c22d33}.bintag.ok{background:#dff5e9;color:#17824f}.bintag.stale{opacity:.55}
 details.who{margin-top:14px}details.who summary{cursor:pointer;font:800 18px "Bricolage Grotesque",sans-serif;padding:8px 2px;list-style:none}
@@ -307,6 +309,8 @@ let ST=null;
 const toast=m=>{const d=document.createElement("div");d.className="toast";d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),2200)};
 
 /* drag el onto any [data-drop]; a tap without moving calls onTap instead */
+let LAST_DRAG=0;
+document.addEventListener("click",e=>{if(Date.now()-LAST_DRAG<500){e.stopPropagation();e.preventDefault()}},true);
 function dragify(el,onDrop,onTap,onMove){
   el.addEventListener("click",e=>e.stopPropagation());
   el.addEventListener("pointerdown",e=>{
@@ -317,7 +321,7 @@ function dragify(el,onDrop,onTap,onMove){
       el.style.transform=`translate(${dx}px,${dy}px) rotate(${dx/20}deg) scale(1.04)`;
       const z=zoneAt(ev.clientX,ev.clientY); if(z!==hot){hot&&hot.classList.remove("hot");hot=z;hot&&hot.classList.add("hot")} onMove&&onMove(z,ev)};
     const up=ev=>{el.removeEventListener("pointermove",mv);el.removeEventListener("pointerup",up);el.removeEventListener("pointercancel",up);
-      el.classList.remove("dragging"); hot&&hot.classList.remove("hot");
+      el.classList.remove("dragging"); hot&&hot.classList.remove("hot"); LAST_DRAG=Date.now();
       if(!moved){onTap&&onTap();return}
       const z=zoneAt(ev.clientX,ev.clientY);
       if(z){onDrop(z,ev)} else {el.style.transition="transform .25s";el.style.transform="";setTimeout(()=>el.style.transition="",260)}};
@@ -436,10 +440,10 @@ function totResult(){
    ${t.cards.map((c,k)=>factCard(`${esc(c.t)} → ${esc(c.ans==="a"?t.a:t.b)}`,c.f,c.s,k*40,P[k],ST.e.id+"_tot_"+k)).join("")}</div>${dayWho()}${done(m[1])}`;
 }
 
-/* ---- Links: 4 rounds, each a new web that grows (2, 4, 6, 8 cards). Place all, then check. ---- */
+/* ---- Links: 4 rounds, each a new web that grows (2, 3, 4, 5 cards = 14). Place all, then check. ---- */
 const LK_HINTS=2;
-function lkSpots(rows){const s=[];for(let r=0;r<rows;r++)s.push("L"+r,"R"+r);return s}
-function lkTouch(rows){const t={};for(let r=0;r<rows;r++){const last=r===rows-1;
+function lkSpots(n){const s=[];for(let r=0;r<Math.floor(n/2);r++)s.push("L"+r,"R"+r);if(n%2)s.push("C");return s}
+function lkTouch(n){const rows=Math.floor(n/2),odd=n%2,t={};if(odd)t.C=[rows?"VL"+(rows-1):"T0",rows?"VR"+(rows-1):"T1","B"];for(let r=0;r<rows;r++){const last=r===rows-1&&!odd;
   t["L"+r]=[r===0?"T0":"VL"+(r-1),"M"+r].concat(last?[]:["VL"+r]);
   t["R"+r]=[r===0?"T1":"VR"+(r-1),"M"+r].concat(last?[]:["VR"+r]);}return t}
 function links(){
@@ -447,7 +451,7 @@ function links(){
   lkStart(); drawLinks();
 }
 function lkRound(){return LINKSR[ST.e.id][ST.lk.round]}
-function lkStart(){const S=ST.lk,R=lkRound(),n=R.cards.length;S.rows=n/2;S.spots=lkSpots(S.rows);S.touch=lkTouch(S.rows);
+function lkStart(){const S=ST.lk,R=lkRound(),n=R.cards.length;S.rows=Math.floor(n/2);S.odd=n%2;S.spots=lkSpots(n);S.touch=lkTouch(n);S.wrong=[];
   S.placed={};S.locked={};S.flash=[];S.roundDone=false;S.deck=shuffle([...Array(n).keys()])}
 function lkSteps(){const S=ST.lk;return S.miss+S.hints}
 const lkCol=i=>PAL[(i+2)%7];
@@ -459,9 +463,10 @@ function drawLinks(){
   const spot=sp=>{const i=S.placed[sp];
     if(i==null) return `<div class="spot zone ${S.roundDone?"":"open"}" id="s_${sp}" ${S.roundDone?"":`data-drop="${sp}" onclick="lkPlace('${sp}')"`}>${S.roundDone?"":"＋"}</div>`;
     const c=R.cards[i],lock=S.locked[sp];
-    return `<div class="spot full ${lock?"locked":""} ${S.flash.includes(sp)?"flash":""}" id="s_${sp}" style="--k:${lock?"var(--ok)":lkCol(i)}" ${!lock?`data-drop="${sp}" data-sp="${sp}"`:""}>${picw(c.p,lkCol(i),lkKey(i))}<b>${esc(c.n)}</b>${lock?'<span class="mark y">✓</span>':""}</div>`};
+    return `<div class="spot full ${lock?"locked":""} ${S.wrong.includes(sp)?"isbad":""} ${S.flash.includes(sp)?"flash":""}" id="s_${sp}" style="--k:${lock?"var(--ok)":lkCol(i)}" ${!lock?`data-drop="${sp}" data-sp="${sp}"`:""}>${picw(c.p,lkCol(i),lkKey(i))}<b>${esc(c.n)}</b>${lock?'<span class="mark y">✓</span>':S.wrong.includes(sp)?'<span class="mark n">✗</span>':""}</div>`};
   let g=`<div class="web" id="web"><svg class="wires" id="wires"></svg><div class="wr">${bub("T0")}<div></div>${bub("T1")}</div>`;
-  for(let r=0;r<S.rows;r++){g+=`<div class="wr">${spot("L"+r)}${bub("M"+r)}${spot("R"+r)}</div>`; if(r<S.rows-1) g+=`<div class="wr">${bub("VL"+r)}<div></div>${bub("VR"+r)}</div>`;}
+  for(let r=0;r<S.rows;r++){g+=`<div class="wr">${spot("L"+r)}${bub("M"+r)}${spot("R"+r)}</div>`; if(r<S.rows-1||S.odd) g+=`<div class="wr">${bub("VL"+r)}<div></div>${bub("VR"+r)}</div>`;}
+  if(S.odd) g+=`<div class="wr"><div></div>${spot("C")}<div></div></div><div class="wr"><div></div>${bub("B")}<div></div></div>`;
   g+=`</div>`;
   const allIn=!S.roundDone&&!S.deck.length;
   app.innerHTML=gameHead(`Round ${S.round+1} of ${total} · ${R.cards.length} cards`,`Each card goes on the spot whose clues all fit it. Place every card, then check.`)+
@@ -469,8 +474,8 @@ function drawLinks(){
     <button class="hintb" ${S.roundDone||S.hints>=LK_HINTS?"disabled":""} onclick="lkHint()">💡 Hint (${LK_HINTS-S.hints} left)</button></div>`+
    (lkSteps()>=4?`<div class="outmsg">You're out, so your medal is set. You can still play every round.</div>`:"")+
    `<h3 class="rtitle">${esc(R.title)}</h3>`+g+
-   (cur!=null?deckHTML(S.deck.map(i=>({t:R.cards[i].n,p:R.cards[i].p,k:lkCol(i),key:lkKey(i)})))+`<p class="hint">Drag a card onto a spot, or tap a spot. Tap a placed card to take it back.</p>`:"")+
-   (allIn?`<div class="next" style="justify-content:center"><button class="btn" onclick="lkCheck()">Check</button></div>`:"")+
+   (cur!=null?deckHTML(S.deck.map(i=>({t:R.cards[i].n,p:R.cards[i].p,k:lkCol(i),key:lkKey(i)})))+`<p class="hint">Drag a card onto a spot, or tap a spot. Drag a placed card to another spot to swap, or tap it to take it back.</p>`:"")+
+   (allIn?`<div class="next" style="justify-content:center"><button class="btn" onclick="lkCheck()">Check</button></div><p class="hint">Drag placed cards to swap them, or tap one to take it back.</p>`:"")+
    (S.roundDone?`<div class="facts">${R.cards.map((c,i)=>factCard(`${esc(c.n)}: ${S.touch[S.spots[i]].map(b=>esc(R.b[b])).join(" · ")}`,c.f,c.s,i*40,c.p,lkKey(i))).join("")}</div>
      <div class="next"><button class="btn" onclick="lkNext()">${S.round+1<total?`Round ${S.round+2}: ${LINKSR[ST.e.id][S.round+1].cards.length} cards →`:"See my medal →"}</button></div>`:"")+`<div id="lres"></div>`;
   requestAnimationFrame(lkWires);
@@ -485,9 +490,9 @@ function lkWires(){
   svg.innerHTML=h;
 }
 const lkOpen=sp=>{const S=ST.lk;return !S.roundDone&&!S.locked[sp]};
-window.lkPlace=sp=>{const S=ST.lk;if(!lkOpen(sp)||!S.deck.length)return;const i=S.deck.shift();if(S.placed[sp]!=null)S.deck.unshift(S.placed[sp]);S.placed[sp]=i;S.flash=[];drawLinks()};
-window.lkBack=sp=>{const S=ST.lk;if(!lkOpen(sp)||S.placed[sp]==null)return;S.deck.unshift(S.placed[sp]);delete S.placed[sp];S.flash=[];drawLinks()};
-window.lkMove=(from,to)=>{const S=ST.lk;if(!lkOpen(to)||from===to)return drawLinks();const a=S.placed[from],b=S.placed[to];S.placed[to]=a;if(b!=null)S.placed[from]=b;else delete S.placed[from];S.flash=[];drawLinks()};
+window.lkPlace=sp=>{const S=ST.lk;if(!lkOpen(sp)||!S.deck.length)return;S.wrong=S.wrong.filter(x=>x!==sp);const i=S.deck.shift();if(S.placed[sp]!=null)S.deck.unshift(S.placed[sp]);S.placed[sp]=i;S.flash=[];drawLinks()};
+window.lkBack=sp=>{const S=ST.lk;if(!lkOpen(sp)||S.placed[sp]==null)return;S.wrong=S.wrong.filter(x=>x!==sp);S.deck.unshift(S.placed[sp]);delete S.placed[sp];S.flash=[];drawLinks()};
+window.lkMove=(from,to)=>{const S=ST.lk;if(!lkOpen(to)||from===to)return drawLinks();S.wrong=S.wrong.filter(x=>x!==from&&x!==to);const a=S.placed[from],b=S.placed[to];S.placed[to]=a;if(b!=null)S.placed[from]=b;else delete S.placed[from];S.flash=[];drawLinks()};
 function lkFinishRound(){const S=ST.lk;S.roundDone=true;scrollTo(0,0)}
 window.lkNext=()=>{const S=ST.lk;S.round++;if(S.round>=LINKSR[ST.e.id].length){S.done=true}else lkStart();scrollTo(0,0);drawLinks()};
 window.lkCheck=()=>{
@@ -495,9 +500,8 @@ window.lkCheck=()=>{
   S.spots.forEach((sp,j)=>{if(S.locked[sp])return;if(S.placed[sp]===j)S.locked[sp]=true;else wrong.push(sp)});
   if(!wrong.length){toast("All linked!");lkFinishRound();return drawLinks()}
   S.miss++; const right=S.spots.length-wrong.length;
-  toast(`${right} of ${S.spots.length} right. The rest come back.`);
-  S.flash=wrong; drawLinks();
-  setTimeout(()=>{if(ST.lk!==S)return;wrong.forEach(sp=>{S.deck.push(S.placed[sp]);delete S.placed[sp]});S.deck=shuffle(S.deck);S.flash=[];drawLinks()},800);
+  toast(`${right} of ${S.spots.length} right. Move the ✗ cards and check again.`);
+  S.wrong=wrong; S.flash=wrong; drawLinks();
 };
 window.lkHint=()=>{
   const S=ST.lk; if(S.roundDone||S.hints>=LK_HINTS)return;
