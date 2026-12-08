@@ -4,689 +4,830 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jewish Spark — Week 1 (Beta)</title>
-<meta name="claude:search" content="A daily Jewish learning-puzzle game modeled on Spark, with seven themed days (Oil, Stones, Dreams, Coins, Names, Bread, Fire). Each day has five short games: sorting cards, a 3x3 links grid, a timeline, head-to-head matchups and a map-and-year guess, with sourced fact cards and medals. Beta version for testers with a feedback form.">
+<meta name="claude:search" content="A daily Jewish learning-puzzle game modeled on Spark, with seven themed days (Oil, Stones, Dreams, Coins, Names, Bread, Fire). Each day has five short games played with colorful drag-and-drop cards: sorting into two bins, a 3x3 links grid, a timeline, head-to-head matchups and a map-and-year guess, with sourced fact cards and medals. Beta version for testers with a feedback form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <style>
-:root{--bg:#faf6ee;--card:#fff;--ink:#2b2420;--muted:#7a6f66;--line:#e6ddd0;--accent:#c8692b;--accent2:#2f6f8f;--good:#2e8b57;--bad:#c0392b;--gold:#d4a017;--silver:#9aa3ab;--bronze:#b0703c}
-*{box-sizing:border-box}
-body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--ink);line-height:1.45}
-header{background:#2b2420;color:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:1000}
-header h1{font-size:20px;margin:0;font-weight:normal;letter-spacing:.5px}
-header .beta{font:12px system-ui,sans-serif;background:var(--accent);padding:2px 8px;border-radius:10px}
-header button{margin-left:auto}
-main{max-width:760px;margin:0 auto;padding:18px}
-button{font:15px system-ui,sans-serif;border:1px solid var(--line);background:#fff;color:var(--ink);padding:9px 14px;border-radius:10px;cursor:pointer}
-button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
-button.primary:disabled{opacity:.45;cursor:default}
-button.ghost{background:transparent;color:#fff;border-color:#6b5f56}
-.sys{font-family:system-ui,sans-serif}
-.grid7{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
-.ed{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;transition:transform .1s}
-.ed:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.06)}
-.ed .ic{font-size:30px}.ed .d{font:12px system-ui;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
-.ed h3{margin:4px 0;font-size:22px}.ed p{margin:0;font-size:14px;color:var(--muted)}
-.ed .res{margin-top:8px;font:13px system-ui}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:14px}
-.steps{display:flex;gap:6px;margin:6px 0 16px;flex-wrap:wrap}
-.steps span{font:12px system-ui;padding:4px 10px;border-radius:12px;background:#efe7da;color:var(--muted)}
-.steps span.on{background:var(--accent);color:#fff}.steps span.done{background:#d9ead9;color:var(--good)}
-h2{margin:0 0 4px;font-size:24px}.prompt{color:var(--muted);margin:0 0 14px;font-style:italic}
-.tot-row{display:flex;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
-.tot-row .t{flex:1;min-width:180px}
-.tot-row button.sel{background:var(--accent2);color:#fff;border-color:var(--accent2)}
-.fact{font-size:14px;background:#f6f1e7;border-left:3px solid var(--accent);padding:8px 10px;margin-top:6px;border-radius:0 8px 8px 0;width:100%}
-.fact .src{display:block;font:12px system-ui;color:var(--muted);margin-top:3px}
-.ok{color:var(--good);font-weight:bold}.no{color:var(--bad);font-weight:bold}
-.lgrid{display:grid;grid-template-columns:110px repeat(3,1fr);gap:6px;margin-bottom:12px}
-.lgrid .h{font:13px system-ui;font-weight:600;display:flex;align-items:center;justify-content:center;text-align:center;padding:6px;background:#efe7da;border-radius:8px}
-.lgrid .cell{min-height:86px;border:2px dashed var(--line);border-radius:10px;padding:6px;font-size:13px;display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer;background:#fff}
-.lgrid .cell.filled{border-style:solid;border-color:var(--good);background:#eef7ef;cursor:default}
-.lgrid .cell.flash{border-color:var(--bad);background:#fbeaea}
-.pool{display:flex;flex-wrap:wrap;gap:8px}
-.chip{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:14px;cursor:pointer;max-width:100%}
-.chip.sel{border-color:var(--accent2);box-shadow:0 0 0 2px var(--accent2) inset}
-.status{font:14px system-ui;color:var(--muted);margin:8px 0}
-.tl{position:relative;padding-left:22px;border-left:3px solid var(--line);margin:10px 0 14px 8px}
-.tl .ev{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:6px 0;font-size:14px}
-.tl .ev.anchor{background:#efe7da}.tl .ev.good{border-color:var(--good)}.tl .ev.bad{border-color:var(--bad)}
-.tl .slot{display:block;width:100%;font:13px system-ui;border:1px dashed var(--accent2);color:var(--accent2);background:#f2f8fb;padding:5px;margin:4px 0;border-radius:8px}
-.current{background:#fff7ef;border:2px solid var(--accent);border-radius:12px;padding:10px 12px;font-size:16px;margin-bottom:6px}
-.ko{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}
-.ko button{padding:16px 10px;font-size:15px;min-height:72px;white-space:normal}
-.ko button.right{background:#eef7ef;border-color:var(--good)}.ko button.wrong{background:#fbeaea;border-color:var(--bad)}
-#map{height:340px;border-radius:12px;border:1px solid var(--line);margin:8px 0}
-input[type=range]{width:100%}
-.yr{font:28px system-ui;text-align:center;margin:8px 0}
-.medal{font-size:64px;text-align:center}
-.scores{width:100%;border-collapse:collapse;font:15px system-ui}.scores td{padding:6px;border-bottom:1px solid var(--line)}.scores td:last-child{text-align:right}
-textarea{width:100%;min-height:90px;font:15px system-ui;padding:8px;border-radius:10px;border:1px solid var(--line)}
-.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.small{font:13px system-ui;color:var(--muted)}
-.stars{font-size:26px;cursor:pointer;user-select:none}
-@media(max-width:560px){.lgrid{grid-template-columns:72px repeat(3,1fr)}.lgrid .cell{font-size:12px;min-height:96px}.ko{grid-template-columns:1fr}}
+/* VOICE playful, tactile, bright — like a deck of trivia cards on a kitchen table
+   IDEA physical cards: thick ink outlines, hard shadows, a tilted deck you drag from
+   PICTURE the deck + bins of each game, coloured by game
+   COLOUR cream paper, ink, seven saturated card colours
+   TYPE Fraunces for headlines, Inter for cards and UI */
+:root{--paper:#f4efe4;--paper2:#ebe4d5;--ink:#1f1d1a;--soft:#6b6459;--ok:#2f9e58;--bad:#d9433a;
+--c0:#c8a8f6;--c1:#f7d64a;--c2:#8ccf63;--c3:#f5a3bf;--c4:#f59a4f;--c5:#72d0d4;--c6:#79a9f5;
+--sh:3px 3px 0 var(--ink);--b:2px solid var(--ink)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;font-weight:700;letter-spacing:-.01em}
+button{font:600 15px Inter,system-ui,sans-serif;color:var(--ink);cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<header><h1>✨ Jewish Spark</h1><span class="beta">Week 1 · Beta test</span><button class="ghost" onclick="home()">All days</button></header>
+<style>
+.top{display:flex;align-items:center;gap:10px;padding:12px max(4vw,14px);position:sticky;top:0;z-index:900;background:var(--paper);border-bottom:var(--b)}
+.top .logo{width:34px;height:34px}
+.top b{font:700 20px Fraunces,Georgia,serif}
+.top .beta{font:600 11px Inter;background:var(--ink);color:#fff;padding:3px 8px;border-radius:20px}
+.top .home{margin-left:auto;background:#fff;border:var(--b);box-shadow:var(--sh);border-radius:12px;padding:7px 12px}
+main{max-width:720px;margin:0 auto;padding:18px max(4vw,14px) 60px}
+.btn{background:var(--ink);color:#fff;border:var(--b);border-radius:14px;padding:13px 20px;box-shadow:3px 3px 0 #0003;transition:transform .1s}
+.btn:active{transform:translate(2px,2px)}
+.btn:disabled{opacity:.35;cursor:default}
+.btn.ghost{background:#fff;color:var(--ink);box-shadow:var(--sh)}
+.card{background:#fff;border:var(--b);box-shadow:var(--sh);border-radius:14px}
+@keyframes deal{from{opacity:0;transform:translateY(24px) rotate(-6deg)}to{opacity:1}}
+@keyframes pop{0%{transform:scale(.6)}70%{transform:scale(1.08)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.rise{animation:rise .35s ease both}
+</style>
+<header class="top">
+ <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><g stroke="#1f1d1a" stroke-width="2"><rect x="6" y="9" width="16" height="22" rx="3" fill="#f7d64a" transform="rotate(-18 14 20)"/><rect x="18" y="6" width="16" height="22" rx="3" fill="#f5a3bf" transform="rotate(14 26 17)"/><rect x="12" y="13" width="16" height="22" rx="3" fill="#72d0d4"/></g></svg>
+ <b>Jewish Spark</b><span class="beta">Week 1 · Beta</span>
+ <button class="home" onclick="home()">All days</button>
+</header>
 <main id="app"></main>
+
+<style>
+/* home */
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;align-items:center;margin:6px 0 22px}
+.hero h1{font-size:clamp(32px,6vw,46px);line-height:1.05;margin:0 0 8px;text-wrap:balance}
+.hero p{margin:0;color:var(--soft)}
+.fan{position:relative;height:170px}
+.fan i{position:absolute;left:50%;top:50%;width:92px;height:124px;border:var(--b);border-radius:12px;box-shadow:var(--sh);margin:-62px 0 0 -46px;animation:deal .6s ease both}
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.day{position:relative;text-align:left;border:var(--b);box-shadow:var(--sh);border-radius:16px;padding:16px;min-height:150px;display:flex;flex-direction:column;gap:6px;transition:transform .15s;animation:deal .45s ease both}
+.day:hover{transform:translateY(-3px) rotate(-1deg)}
+.day small{font:700 11px Inter;letter-spacing:.06em;text-transform:uppercase;opacity:.75}
+.day h3{margin:0;font-size:28px}
+.day span{font-size:14px;opacity:.85}
+.day .st{margin-top:auto;font:600 13px Inter;background:#fff;border:var(--b);border-radius:20px;padding:3px 10px;align-self:flex-start}
+.fb{margin-top:22px;padding:16px}
+textarea{width:100%;min-height:90px;font:16px Inter;padding:10px;border-radius:12px;border:var(--b);background:#fffdf8}
+.small{font-size:13px;color:var(--soft)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+@media(max-width:600px){.hero{grid-template-columns:1fr}.fan{height:140px}}
+</style>
+
+<style>
+/* day screen + game chrome */
+.dayhead{border:var(--b);box-shadow:var(--sh);border-radius:18px;padding:20px;margin-bottom:16px}
+.dayhead small{font:700 12px Inter;letter-spacing:.06em;text-transform:uppercase}
+.dayhead h1{font-size:clamp(34px,7vw,48px);margin:4px 0 6px;line-height:1}
+.glist{display:grid;gap:10px}
+.gitem{display:flex;align-items:center;gap:14px;background:#fff;border:var(--b);box-shadow:var(--sh);border-radius:14px;padding:12px 14px;text-align:left;animation:deal .4s ease both}
+.gitem .sw{width:42px;height:52px;border:var(--b);border-radius:8px;flex:none;transform:rotate(-6deg)}
+.gitem b{display:block;font:700 17px Fraunces,Georgia,serif}
+.gitem em{font-style:normal;font-size:13px;color:var(--soft)}
+.gitem .stt{margin-left:auto;font:600 13px Inter;white-space:nowrap}
+.gtop{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.gtop .back{border:var(--b);background:#fff;border-radius:50%;width:38px;height:38px;box-shadow:2px 2px 0 var(--ink)}
+.dots{display:flex;gap:5px;margin-left:auto}
+.dots i{width:22px;height:8px;border-radius:5px;border:1.5px solid var(--ink);background:#fff}
+.banner{border:var(--b);box-shadow:var(--sh);border-radius:18px;padding:16px 16px 18px;margin-bottom:16px;position:relative;overflow:hidden}
+.banner small{font:700 12px Inter;letter-spacing:.06em;text-transform:uppercase}
+.banner h2{margin:2px 0 10px;font-size:clamp(26px,5vw,34px)}
+.banner .q{background:var(--paper);border:var(--b);border-radius:12px;padding:10px 12px;font:500 17px/1.35 Fraunces,Georgia,serif}
+.facts{display:grid;gap:10px;margin-top:16px}
+.fact{background:#fff;border:var(--b);border-radius:12px;padding:12px 14px;box-shadow:2px 2px 0 var(--ink);animation:rise .35s ease both}
+.fact b{font:700 15px Inter}
+.fact p{margin:4px 0 0;font-size:15px}
+.fact .src{display:block;font-size:12px;color:var(--soft);margin-top:4px}
+.mark{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--ink);font:700 12px Inter;color:#fff;vertical-align:-5px}
+.mark.y{background:var(--ok)}.mark.n{background:var(--bad)}
+.next{margin-top:18px;display:flex;justify-content:flex-end}
+.score{font:700 15px Inter;background:#fff;border:var(--b);border-radius:20px;padding:5px 12px;display:inline-block;margin-bottom:6px}
+</style>
+
+<style>
+/* deck + playing cards */
+.pc{border:var(--b);border-radius:12px;box-shadow:var(--sh);padding:10px 12px;font:600 15px/1.3 Inter;touch-action:none;user-select:none;position:relative}
+.deck{position:relative;height:148px;margin:18px auto 0;width:min(300px,86%)}
+.deck .pc{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;font-size:17px;padding:16px}
+.deck .pc.under{pointer-events:none}
+.deck .pc.topc{transform:rotate(var(--r,0deg));cursor:grab;animation:deal .35s ease both;z-index:3}
+.pc.dragging{cursor:grabbing;transition:none;z-index:999!important;box-shadow:8px 10px 0 #0004}
+.deck .left{position:absolute;left:-6px;bottom:-26px;font:600 13px Inter;color:var(--soft)}
+.zone{transition:background .15s,transform .15s}
+.zone.hot{background:#fff8d6!important;transform:scale(1.02)}
+.hint{text-align:center;font-size:13px;color:var(--soft);margin-top:36px}
+/* this or that */
+.bins{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bin{background:var(--paper2);border:var(--b);border-radius:16px;min-height:230px;padding:10px;display:flex;flex-direction:column;gap:8px;cursor:pointer}
+.bin h3{margin:0 0 4px;font:700 15px Inter;text-align:center;background:#fff;border:var(--b);border-radius:10px;padding:6px}
+.bin .pc{font-size:13px;padding:8px 10px;animation:pop .3s ease both;cursor:pointer}
+.bin .pc.wrong{animation:shake .5s ease;outline:3px solid var(--bad)}
+.bin .pc.right{outline:3px solid var(--ok)}
+.bin .pc .mark{position:absolute;right:-8px;top:-8px}
+/* links */
+.lg{display:grid;grid-template-columns:minmax(0,.8fr) repeat(3,minmax(0,1fr));gap:8px}
+.lh{border:var(--b);border-radius:10px;background:#fff;font:700 13px Inter;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px 6px;box-shadow:2px 2px 0 var(--ink)}
+.lh.col{transform:rotate(-1.5deg)}
+.lc{min-height:92px;border:2px dashed #9b927f;border-radius:12px;display:flex;align-items:center;justify-content:center;text-align:center;font:600 12.5px/1.25 Inter;padding:6px;background:#fffdf8;cursor:pointer}
+.lc.filled{border:var(--b);box-shadow:2px 2px 0 var(--ink);animation:pop .3s ease both;cursor:default}
+.lc.flash{border-color:var(--bad);background:#fde3e1;animation:shake .45s ease}
+.lives{display:flex;gap:6px;align-items:center;font:600 13px Inter;margin:12px 0 0}
+.lives i{width:16px;height:22px;border:1.5px solid var(--ink);border-radius:4px;background:var(--c1);transform:rotate(-8deg)}
+.lives i.lost{background:#ddd;opacity:.5}
+/* chrono */
+.tl{position:relative;padding:4px 0 4px 34px}
+.tl::before{content:"";position:absolute;left:12px;top:6px;bottom:6px;width:3px;background:var(--ink);border-radius:2px}
+.tl .lab{position:absolute;left:-2px;font:700 11px Inter;letter-spacing:.08em;text-transform:uppercase;writing-mode:vertical-rl;transform:rotate(180deg);color:var(--soft)}
+.tl .lab.a{top:0}.tl .lab.b{bottom:0}
+.ev{margin:6px 0;animation:rise .3s ease both}
+.ev .pc{font-size:14px;display:flex;align-items:center;gap:10px}
+.ev .tag{font:700 11px Inter;background:#fff;border:1.5px solid var(--ink);border-radius:6px;padding:2px 6px;white-space:nowrap}
+.ev.bad .pc{outline:3px solid var(--bad);animation:shake .5s ease}
+.ev .mark{margin-left:auto;flex:none}
+.gap{height:16px;margin:2px 0;border-radius:10px;border:2px dashed transparent;display:flex;align-items:center;justify-content:center;font:600 12px Inter;color:transparent;cursor:pointer}
+.gap.live{height:30px;border-color:#9b927f;color:var(--soft);background:#fffdf8}
+.gap.hot{background:#fff3b8!important;border-color:var(--ink);color:var(--ink)}
+/* knockout */
+.kround{text-align:center;font:600 13px Inter;color:var(--soft)}
+.kq{text-align:center;font:700 clamp(24px,5vw,30px)/1.15 Fraunces,Georgia,serif;margin:4px 0 16px;text-wrap:balance}
+.ko{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:stretch}
+.kc{border:var(--b);box-shadow:var(--sh);border-radius:16px;min-height:170px;padding:16px;display:flex;flex-direction:column;justify-content:center;text-align:center;font:700 17px/1.25 Inter;transition:transform .2s;position:relative}
+.kc:nth-child(1){transform:rotate(-2deg)}.kc:nth-child(2){transform:rotate(2deg)}
+.kc:hover:not(:disabled){transform:translateY(-6px) rotate(0)}
+.kc.pick{transform:translateY(-10px) rotate(0)!important}
+.kc .val{display:none;margin-top:10px;font:600 13px Inter;background:#fff;border:1.5px solid var(--ink);border-radius:8px;padding:4px 6px}
+.kc.shown .val{display:block;animation:pop .3s ease both}
+.kc .mark{position:absolute;right:-10px;top:-10px;width:30px;height:30px;font-size:15px}
+.kc.lose{opacity:.6}
+.vs{display:none}
+/* where & when */
+#map{height:360px;border:var(--b);border-radius:16px;box-shadow:var(--sh)}
+.yearbox{background:#fff;border:var(--b);box-shadow:var(--sh);border-radius:16px;padding:44px 16px 16px;position:relative}
+.ruler{position:relative;height:56px}
+.ruler .ticks{position:absolute;left:0;right:0;top:18px;height:22px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 10%),repeating-linear-gradient(90deg,#9b927f 0 1px,transparent 1px 2%);background-size:100% 22px,100% 12px;background-repeat:no-repeat;background-position:0 0,0 10px;border-bottom:2px solid var(--ink)}
+.ruler input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer;margin:0;height:56px}
+.ruler .knob{position:absolute;top:8px;width:6px;height:40px;background:var(--c4);border:1.5px solid var(--ink);border-radius:3px;transform:translateX(-50%);pointer-events:none}
+.ruler .bub{position:absolute;top:-34px;transform:translateX(-50%);background:var(--ink);color:#fff;font:700 15px Inter;padding:4px 10px;border-radius:8px;white-space:nowrap;pointer-events:none}
+.ruler .ans{position:absolute;top:8px;width:6px;height:40px;background:var(--ok);border:1.5px solid var(--ink);border-radius:3px;transform:translateX(-50%);display:none}
+.ends{display:flex;justify-content:space-between;font:600 12px Inter;color:var(--soft)}
+.nudge{display:flex;gap:8px;justify-content:center;margin-top:10px}
+.nudge button{background:#fff;border:var(--b);border-radius:10px;padding:6px 12px;box-shadow:2px 2px 0 var(--ink)}
+@media(max-width:560px){.lc{min-height:104px;font-size:11.5px}.ko{gap:10px}.kc{min-height:150px;font-size:15px}.lg{grid-template-columns:minmax(0,.7fr) repeat(3,minmax(0,1fr))}}
+</style>
+
+<style>
+/* results */
+.res{text-align:center;position:relative;overflow:hidden;padding:24px 16px}
+.medal{width:150px;height:170px;margin:0 auto;animation:pop .6s ease both}
+.res h1{font-size:40px;margin:6px 0 2px}
+.bars{display:grid;gap:8px;margin:16px 0 4px;text-align:left}
+.bar{display:grid;grid-template-columns:120px 1fr 44px;gap:8px;align-items:center;font:600 14px Inter}
+.bar .tr{height:16px;border:1.5px solid var(--ink);border-radius:9px;background:#fff;overflow:hidden}
+.bar .tr i{display:block;height:100%;width:0;transition:width .9s ease}
+.bar span:last-child{text-align:right}
+.conf{position:absolute;top:-20px;width:10px;height:16px;border:1.5px solid var(--ink);border-radius:2px;animation:fall 2.6s ease-in forwards}
+@keyframes fall{to{transform:translateY(560px) rotate(540deg);opacity:0}}
+.stars{font-size:30px;cursor:pointer;user-select:none;letter-spacing:4px}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:12px;font:600 14px Inter;z-index:2000}
+</style>
+
 <script>
 const EDITIONS = [
 {
-id:"oil", day:"Sunday", title:"Oil", icon:"🫒",
-blurb:"Pressed, poured, burned, measured, even swallowed for a sore throat.",
-tot:{
-prompt:"Was the oil burned as fuel, or was pouring it the main action?",
-a:"Fuel for a flame", b:"Poured out",
-cards:[
-{t:"Sesame, nut and fish oil for Shabbos lights", ans:"a", f:"The Chachamim allow many oils for the Shabbos lamp. Rabbi Tarfon holds that only olive oil may be used.", s:"Mishnah Shabbos 2:2"},
-{t:"Shemen sreifah: terumah oil that became tamei", ans:"a", f:"Tamei terumah oil may not be eaten, so its only use is to be burned. The Mishnah forbids lighting with it on Yom Tov, when it may not be destroyed.", s:"Mishnah Shabbos 2:1–2"},
-{t:"Oil for the Chanukah lights", ans:"a", f:"The Mechaber rules that every oil is kosher for Chanukah. The preference for olive oil is the Rema's gloss, added after the first printing.", s:"Shulchan Aruch OC 673:1 and Rema"},
-{t:"Yaakov at Beis El", ans:"b", f:"Yaakov poured oil on top of the stone he had slept on and called the place Beis El.", s:"Bereishis 28:18"},
-{t:"Shmuel anoints Shaul", ans:"b", f:"Shmuel took a small flask (pach) of oil and poured it on Shaul's head.", s:"Shmuel I 10:1"},
-{t:"Aharon's inauguration", ans:"b", f:"Moshe poured the anointing oil on Aharon's head to make him holy.", s:"Vayikra 8:12"},
-{t:"A metzora's purification", ans:"b", f:"The kohen pours oil into a kohen's left palm. Ideally it is another kohen's palm, though pouring into his own is valid after the fact.", s:"Vayikra 14:15; Mishnah Negaim 14:10"},
-{t:"Elisha and the widow's borrowed jars", ans:"b", f:"The widow kept pouring from one small jug until every borrowed vessel was full.", s:"Melachim II 4:4–6"}
-],
-wrap:"All five 'Poured' cards use the same Hebrew root: יצק."
-},
-links:{
-rows:["Torah","Nach","Chazal"], cols:["Light","Anointing","Food"],
-cards:[
-{t:"\"Beaten, not ground\"", r:0,c:0, f:"Menorah oil had to be kasis: the olives were beaten, not ground in a mill, so the oil came out pure with no sediment.", s:"Shemos 27:20; Menachos 86a"},
-{t:"Smeared on the Aron, the Shulchan and the Menorah themselves", r:0,c:1, f:"Moshe anointed people and also the Mishkan's vessels themselves: the Aron, the Shulchan and the Menorah.", s:"Shemos 30:26–27"},
-{t:"The man tasted like a cake kneaded with it", r:0,c:2, f:"The man tasted like leshad hashemen, a cake rich with oil. Elsewhere the Torah says it tasted like honey wafers.", s:"Bamidbar 11:8"},
-{t:"Two olive trees beside a golden lampstand", r:1,c:0, f:"Zecharia saw a golden menorah fed by two olive trees, one on each side.", s:"Zecharia 4:2–3"},
-{t:"A horn of it for the youngest of Yishai's sons", r:1,c:1, f:"Dovid was the youngest of Yishai's sons. Shmuel anointed him with a horn (keren) of oil, not a flask.", s:"Shmuel I 16:13"},
-{t:"A widow's last handful of flour and a little jar", r:1,c:2, f:"The widow of Tzarfas had only a handful of flour and a little oil. Through Eliyahu's bracha, neither ran out for the whole famine.", s:"Melachim I 17:12–16"},
-{t:"Half a log, and how they worked out it was enough", r:2,c:0, f:"Each Menorah lamp got half a log, enough for the longest winter night. The Gemara asks whether they found that amount by starting high and working down, or starting low and working up.", s:"Menachos 89a"},
-{t:"A crown shape for kings of Beis Dovid, a different shape for kohanim", r:2,c:1, f:"Kings of Beis Dovid were anointed in a ring like a crown. Kohanim were anointed in the shape of a Greek letter, usually explained as chi. Kings were anointed only beside a spring, as a sign their kingship would last.", s:"Horayos 12a"},
-{t:"Swallowed for a sore throat, with the bracha borei pri ha'etz", r:2,c:2, f:"Drinking plain oil does you harm, so it gets no bracha. For a sore throat, though, you can drink a lot of oil mixed into vegetable broth (anigron), and the bracha is borei pri ha'etz.", s:"Berachos 35b–36a"}
-]
-},
-chrono:{
-prompt:"From olive to Menorah oil, following the Tanna Kamma. Put the steps in order.",
-anchor:{t:"Pick the ripest olives at the top of the tree"},
-events:[
-{t:"Crush them in a mortar"},
-{t:"Put them in a basket"},
-{t:"The first oil drips out on its own"},
-{t:"Press them with a beam for the second oil"},
-{t:"Grind them and press again for the third oil"}
-], anchorIndex:0,
-fact:"There are three harvests, and each one gives three grades of oil. Only the first oil of each harvest is fit for the Menorah. The rest goes into menachos.", s:"Mishnah Menachos 8:4–5"
-},
-ko:[
-{q:"More pesukim?", a:"Parshas Terumah (the Menorah's design)", b:"Parshas Tetzaveh (the Menorah's oil)", ans:"b", v:"Tetzaveh 101 · Terumah 96", f:"Tetzaveh opens with the command for pure, beaten olive oil.", s:"Masoretic counts"},
-{q:"Taller?", a:"The Menorah", b:"The Golden Mizbeach", ans:"a", v:"Menorah 18 tefachim · Mizbeach 2 amos", f:"The Golden Mizbeach was 2 amos tall: 12 tefachim with a 6-tefach amah, or 10 with the smaller 5-tefach amah some apply to the vessels. The Menorah is taller either way.", s:"Menachos 28b; Shemos 30:2; Keilim 17:10"},
-{q:"More oil per isaron of flour?", a:"A lamb's mincha", b:"A bull's mincha", ans:"a", v:"Lamb 3 lugin · Bull 2 lugin", f:"The bull's mincha used more oil in total (6 lugin), but the lamb's flour was richer.", s:"Bamidbar 15:4–9"},
-{q:"More by weight in the anointing oil?", a:"Aromatic cane (keneh bosem)", b:"Kidah (cassia)", ans:"b", v:"Kidah 500 · Cane 250 shekel", f:"Only the aromatic cane was measured at 250. The kidah matched the myrrh at 500.", s:"Shemos 30:23–24"},
-{q:"More oil?", a:"The Menorah's whole nightly allotment", b:"The Kohen Gadol's whole daily chavitin", ans:"a", v:"Menorah 3½ lugin · Chavitin 3 lugin", f:"Seven lamps at ½ log each. The chavitin used 1½ lugin in the morning and 1½ in the afternoon.", s:"Menachos 88a–89a"}
-],
-where:{q:"Asher's land is 'where oil flows like a spring.' Drop a pin on Gush Chalav, in the Upper Galil, north-west of Tzfas.", lat:33.0236, lng:35.4469, full:5, zero:60, label:"Gush Chalav (today Jish)",
-f:"A buyer from Laodicea came to purchase 100 myriad worth of oil. He found a man hoeing under his olive trees. The man washed his hands and feet, dipped them in a golden basin of oil, then filled the whole order and offered more on credit. The Gemara reads it as Asher's bracha, 'he dips his foot in oil.'", s:"Menachos 85b; Devarim 33:24"},
-when:{q:"Rabbi Yosef Karo of Tzfas ruled that every oil is kosher for Chanukah. In what year was his Shulchan Aruch first printed, in Venice?", ans:1565, lo:1564, hi:1566, min:1400, max:1800, zero:100,
-f:"The first edition had no Rema. The Rema's glosses, the 'tablecloth' for Ashkenazim, were added in later printings.", s:"Some sources give 1566, so 1564–1566 all get full credit"}
-},
-{
-id:"stones", day:"Monday", title:"Stones", icon:"🪨",
-blurb:"Stones that were written on, moved, piled up and built with.",
-tot:{
-prompt:"Was the stone written on, or was it moved?",
-a:"Inscribed", b:"Moved",
-cards:[
-{t:"The luchos", ans:"a", f:"The writing was 'charus on the luchos'. Chazal read cherus, freedom: only one who toils in Torah is truly free.", s:"Shemos 32:16; Avos 6:2"},
-{t:"The two shoham stones on the eifod", ans:"a", f:"Each stone carried six names of the shevatim, in order of birth.", s:"Shemos 28:9–10"},
-{t:"The twelve stones of the choshen", ans:"a", f:"Each stone bore one shevet's name, in four rows of three.", s:"Shemos 28:17–21"},
-{t:"The stone on the well in Charan", ans:"b", f:"Normally every shepherd was needed to roll it off. Yaakov moved it by himself.", s:"Bereishis 29:2–10"},
-{t:"Dovid's sling stone", ans:"b", f:"It sank into Golias's forehead and he fell on his face.", s:"Shmuel I 17:49"},
-{t:"Shimi ben Gera's stones", ans:"b", f:"As Dovid fled from Avshalom, Shimi threw stones at him and cursed him. Dovid did not let his men stop him.", s:"Shmuel II 16:5–13"},
-{t:"The stone under Moshe at Refidim", ans:"b", f:"Aharon and Chur set a stone under him so he could sit while they held up his hands.", s:"Shemos 17:12"},
-{t:"Great stones on the cave at Makeida", ans:"b", f:"Yehoshua had stones rolled over the cave where five fleeing kings were hiding.", s:"Yehoshua 10:16–18"}
-]
-},
-links:{
-rows:["Torah","Nach","Chazal"], cols:["Landmark","Mizbeach","Writing"],
-cards:[
-{t:"A heap that two men named in two languages", r:0,c:0, f:"Lavan called the heap Yegar Sahadusa in Aramaic, and Yaakov called it Gal-Ed in Hebrew. Both mean 'heap of witness.'", s:"Bereishis 31:46–48"},
-{t:"No iron may touch them", r:0,c:1, f:"The mizbeach must be built of whole stones that no iron has touched. Iron shortens life; the mizbeach lengthens it.", s:"Shemos 20:22; Devarim 27:5–6; Middos 3:4"},
-{t:"Coat them in plaster first", r:0,c:2, f:"On Har Eival the stones were coated with lime (sid), and the Torah was written on them ba'er heitev, very clearly.", s:"Devarim 27:2–8"},
-{t:"\"Until here Hashem helped us\"", r:1,c:0, f:"After a victory over the Pelishtim, Shmuel set up a stone and named it Even Ha'ezer.", s:"Shmuel I 7:12"},
-{t:"One great stone, rolled over in a hurry", r:1,c:1, f:"During a battle the people were eating meat with the blood. Shaul had a great stone rolled over to slaughter on properly. It was the first mizbeach he built.", s:"Shmuel I 14:33–35"},
-{t:"A leader copies the Torah on a mountain as the nation watches", r:1,c:2, f:"Yehoshua wrote mishneh Toras Moshe on the stones on Har Eival in front of all Yisrael.", s:"Yehoshua 8:32"},
-{t:"Where lost property was announced in Yerushalayim", r:2,c:0, f:"Even Hato'en was a stone in Yerushalayim where finders and losers met to announce lost items and claim them by their signs.", s:"Bava Metzia 28b"},
-{t:"Whitewashed twice a year, dug from virgin soil", r:2,c:1, f:"Mizbeach stones came from the Beis Kerem valley, dug below soil that had never been ploughed. They were whitewashed twice a year, before Pesach and before Sukkos.", s:"Middos 3:4"},
-{t:"Marked in ink, then split along the lines by a creature", r:2,c:2, f:"The names on the eifod stones were first written in ink. Then the shamir was shown to them, and the stone split cleanly along the letters with no iron used.", s:"Sotah 48b"}
-]
-},
-chrono:{
-prompt:"Crossing the Yarden. Put the events in order.",
-anchor:{t:"The kohanim carrying the Aron step into the water"},
-events:[
-{t:"The water upstream stands in a single heap"},
-{t:"The whole nation crosses on dry ground"},
-{t:"One man from each shevet lifts a stone from where the kohanim stood"},
-{t:"The kohanim step out and the river returns"},
-{t:"Yehoshua sets up the twelve stones at Gilgal"}
-], anchorIndex:0,
-fact:"There were two sets of twelve stones. Besides the stones set up at Gilgal, Yehoshua set up twelve in the riverbed, where the kohanim's feet had stood.", s:"Yehoshua 3:15–4:20; 4:9"
-},
-ko:[
-{q:"Wider?", a:"The stone Mizbeach's base", b:"The Kodesh Hakodashim", ans:"a", v:"Mizbeach 32 amos · Kodesh Hakodashim 20", f:"The outer Mizbeach's base was wider than the whole Holy of Holies.", s:"Middos 3:1, 4:7"},
-{q:"More?", a:"Names on ONE shoham stone", b:"Stones in ONE row of the choshen", ans:"a", v:"Shoham 6 · Choshen row 3", f:"Two shoham stones held all twelve names. The choshen had four rows of three stones.", s:"Shemos 28:10, 28:17"},
-{q:"Taller?", a:"The Even Hashesiyah above the floor", b:"One Luach's thickness", ans:"b", v:"Luach 3 tefachim · Even Hashesiyah 3 fingerbreadths", f:"After the Aron was hidden, the Kohen Gadol placed the incense pan on this low stone on Yom Kippur.", s:"Mishnah Yoma 5:2; Bava Basra 14a"},
-{q:"Longer?", a:"A foundation stone of Shlomo's palace complex", b:"Golias's height", ans:"a", v:"Stone 10 amos · Golias 6 amos and a zeres", f:"Shlomo's palace buildings rested on costly stones of 10 and 8 amos.", s:"Melachim I 7:1–12; Shmuel I 17:4"},
-{q:"More?", a:"Rows in the choshen", b:"Stones Dovid picked from the stream", ans:"b", v:"Dovid 5 · Choshen rows 4", f:"Dovid chose five smooth stones and needed only one.", s:"Shmuel I 17:40; Shemos 28:17"}
-],
-where:{q:"Drop a pin on Emek Ha'elah, where Dovid fought Golias, in the Shefelah west of Beis Lechem.", lat:31.6960, lng:34.9630, full:5, zero:60, label:"Emek Ha'elah",
-f:"The Pelishtim camped on one hill and Yisrael on the other, with the valley between them.", s:"Shmuel I 17:1–3"},
-when:{q:"In what year did Hordos begin rebuilding the Beis Hamikdash?", ans:-20, lo:-23, hi:-17, min:-400, max:200, zero:150,
-f:"Historians give about 20/19 BCE. The Gemara says Bava ben Buta advised the rebuilding, and that 'whoever has not seen Hordos's building has never seen a beautiful building.'", s:"Bava Basra 3b–4a; full credit 23–17 BCE"}
+ id:"oil", day:"Sunday", title:"Oil", icon:"🫒",
+ blurb:"Pressed, poured, burned, measured, even swallowed for a sore throat.",
+ tot:{
+  prompt:"Was the oil burned as fuel, or was pouring it the main action?",
+  a:"Fuel for a flame", b:"Poured out",
+  cards:[
+   {t:"Sesame, nut and fish oil for Shabbos lights", ans:"a", f:"The Chachamim allow many oils for the Shabbos lamp. Rabbi Tarfon holds that only olive oil may be used.", s:"Mishnah Shabbos 2:2"},
+   {t:"Shemen sreifah: terumah oil that became tamei", ans:"a", f:"Tamei terumah oil may not be eaten, so its only use is to be burned. The Mishnah forbids lighting with it on Yom Tov, when it may not be destroyed.", s:"Mishnah Shabbos 2:1–2"},
+   {t:"Oil for the Chanukah lights", ans:"a", f:"The Mechaber rules that every oil is kosher for Chanukah. The preference for olive oil is the Rema's gloss, added after the first printing.", s:"Shulchan Aruch OC 673:1 and Rema"},
+   {t:"Yaakov at Beis El", ans:"b", f:"Yaakov poured oil on top of the stone he had slept on and called the place Beis El.", s:"Bereishis 28:18"},
+   {t:"Shmuel anoints Shaul", ans:"b", f:"Shmuel took a small flask (pach) of oil and poured it on Shaul's head.", s:"Shmuel I 10:1"},
+   {t:"Aharon's inauguration", ans:"b", f:"Moshe poured the anointing oil on Aharon's head to make him holy.", s:"Vayikra 8:12"},
+   {t:"A metzora's purification", ans:"b", f:"The kohen pours oil into a kohen's left palm. Ideally it is another kohen's palm, though pouring into his own is valid after the fact.", s:"Vayikra 14:15; Mishnah Negaim 14:10"},
+   {t:"Elisha and the widow's borrowed jars", ans:"b", f:"The widow kept pouring from one small jug until every borrowed vessel was full.", s:"Melachim II 4:4–6"}
+  ],
+  wrap:"All five 'Poured' cards use the same Hebrew root: יצק."
+ },
+ links:{
+  rows:["Torah","Nach","Chazal"], cols:["Light","Anointing","Food"],
+  cards:[
+   {t:"\"Beaten, not ground\"", r:0,c:0, f:"Menorah oil had to be kasis: the olives were beaten, not ground in a mill, so the oil came out pure with no sediment.", s:"Shemos 27:20; Menachos 86a"},
+   {t:"Smeared on the Aron, the Shulchan and the Menorah themselves", r:0,c:1, f:"Moshe anointed people and also the Mishkan's vessels themselves: the Aron, the Shulchan and the Menorah.", s:"Shemos 30:26–27"},
+   {t:"The man tasted like a cake kneaded with it", r:0,c:2, f:"The man tasted like leshad hashemen, a cake rich with oil. Elsewhere the Torah says it tasted like honey wafers.", s:"Bamidbar 11:8"},
+   {t:"Two olive trees beside a golden lampstand", r:1,c:0, f:"Zecharia saw a golden menorah fed by two olive trees, one on each side.", s:"Zecharia 4:2–3"},
+   {t:"A horn of it for the youngest of Yishai's sons", r:1,c:1, f:"Dovid was the youngest of Yishai's sons. Shmuel anointed him with a horn (keren) of oil, not a flask.", s:"Shmuel I 16:13"},
+   {t:"A widow's last handful of flour and a little jar", r:1,c:2, f:"The widow of Tzarfas had only a handful of flour and a little oil. Through Eliyahu's bracha, neither ran out for the whole famine.", s:"Melachim I 17:12–16"},
+   {t:"Half a log, and how they worked out it was enough", r:2,c:0, f:"Each Menorah lamp got half a log, enough for the longest winter night. The Gemara asks whether they found that amount by starting high and working down, or starting low and working up.", s:"Menachos 89a"},
+   {t:"A crown shape for kings of Beis Dovid, a different shape for kohanim", r:2,c:1, f:"Kings of Beis Dovid were anointed in a ring like a crown. Kohanim were anointed in the shape of a Greek letter, usually explained as chi. Kings were anointed only beside a spring, as a sign their kingship would last.", s:"Horayos 12a"},
+   {t:"Swallowed for a sore throat, with the bracha borei pri ha'etz", r:2,c:2, f:"Drinking plain oil does you harm, so it gets no bracha. For a sore throat, though, you can drink a lot of oil mixed into vegetable broth (anigron), and the bracha is borei pri ha'etz.", s:"Berachos 35b–36a"}
+  ]
+ },
+ chrono:{
+  prompt:"From olive to Menorah oil, following the Tanna Kamma. Put the steps in order.",
+  anchor:{t:"Pick the ripest olives at the top of the tree"},
+  events:[
+   {t:"Crush them in a mortar"},
+   {t:"Put them in a basket"},
+   {t:"The first oil drips out on its own"},
+   {t:"Press them with a beam for the second oil"},
+   {t:"Grind them and press again for the third oil"}
+  ], anchorIndex:0,
+  fact:"There are three harvests, and each one gives three grades of oil. Only the first oil of each harvest is fit for the Menorah. The rest goes into menachos.", s:"Mishnah Menachos 8:4–5"
+ },
+ ko:[
+  {q:"More pesukim?", a:"Parshas Terumah (the Menorah's design)", b:"Parshas Tetzaveh (the Menorah's oil)", ans:"b", v:"Tetzaveh 101 · Terumah 96", f:"Tetzaveh opens with the command for pure, beaten olive oil.", s:"Masoretic counts"},
+  {q:"Taller?", a:"The Menorah", b:"The Golden Mizbeach", ans:"a", v:"Menorah 18 tefachim · Mizbeach 2 amos", f:"The Golden Mizbeach was 2 amos tall: 12 tefachim with a 6-tefach amah, or 10 with the smaller 5-tefach amah some apply to the vessels. The Menorah is taller either way.", s:"Menachos 28b; Shemos 30:2; Keilim 17:10"},
+  {q:"More oil per isaron of flour?", a:"A lamb's mincha", b:"A bull's mincha", ans:"a", v:"Lamb 3 lugin · Bull 2 lugin", f:"The bull's mincha used more oil in total (6 lugin), but the lamb's flour was richer.", s:"Bamidbar 15:4–9"},
+  {q:"More by weight in the anointing oil?", a:"Aromatic cane (keneh bosem)", b:"Kidah (cassia)", ans:"b", v:"Kidah 500 · Cane 250 shekel", f:"Only the aromatic cane was measured at 250. The kidah matched the myrrh at 500.", s:"Shemos 30:23–24"},
+  {q:"More oil?", a:"The Menorah's whole nightly allotment", b:"The Kohen Gadol's whole daily chavitin", ans:"a", v:"Menorah 3½ lugin · Chavitin 3 lugin", f:"Seven lamps at ½ log each. The chavitin used 1½ lugin in the morning and 1½ in the afternoon.", s:"Menachos 88a–89a"}
+ ],
+ where:{q:"Asher's land is 'where oil flows like a spring.' Drop a pin on Gush Chalav, in the Upper Galil, north-west of Tzfas.", lat:33.0236, lng:35.4469, full:5, zero:60, label:"Gush Chalav (today Jish)",
+  f:"A buyer from Laodicea came to purchase 100 myriad worth of oil. He found a man hoeing under his olive trees. The man washed his hands and feet, dipped them in a golden basin of oil, then filled the whole order and offered more on credit. The Gemara reads it as Asher's bracha, 'he dips his foot in oil.'", s:"Menachos 85b; Devarim 33:24"},
+ when:{q:"Rabbi Yosef Karo of Tzfas ruled that every oil is kosher for Chanukah. In what year was his Shulchan Aruch first printed, in Venice?", ans:1565, lo:1564, hi:1566, min:1400, max:1800, zero:100,
+  f:"The first edition had no Rema. The Rema's glosses, the 'tablecloth' for Ashkenazim, were added in later printings.", s:"Some sources give 1566, so 1564–1566 all get full credit"}
 },
 {
-id:"dreams", day:"Tuesday", title:"Dreams", icon:"🌙",
-blurb:"Who dreamed, who explained, and how long it took to come true.",
-tot:{
-prompt:"Dreams and night visions: did the dreamer see a symbolic picture, or only hear a message?",
-a:"No symbolic picture", b:"Symbolic picture",
-cards:[
-{t:"Avimelech, after taking Sarah", ans:"a", f:"Hashem came to him in a dream at night and warned him plainly.", s:"Bereishis 20:3"},
-{t:"Lavan, chasing Yaakov", ans:"a", f:"'Be careful not to speak to Yaakov, good or bad.'", s:"Bereishis 31:24"},
-{t:"Yaakov at Be'er Sheva, on the way to Mitzrayim", ans:"a", f:"In 'night visions' Hashem told him: do not fear going down to Mitzrayim.", s:"Bereishis 46:2–4"},
-{t:"Hashem appears to Shlomo a second time", ans:"a", f:"It came 'as He appeared at Givon.' This time it held a warning along with the promise.", s:"Melachim I 9:2–9"},
-{t:"Yaakov's speckled goats", ans:"b", f:"A malach explains the picture and also tells Yaakov to go home.", s:"Bereishis 31:10–13"},
-{t:"Yosef's sun, moon and eleven stars", ans:"b", f:"Even Yaakov scolded him, but he 'kept the matter in mind.'", s:"Bereishis 37:9–11"},
-{t:"The baker's three baskets", ans:"b", f:"Birds ate from the top basket. Within three days he was hanged.", s:"Bereishis 40:16–22"},
-{t:"Pharaoh's seven ears of grain", ans:"b", f:"Seven thin ears swallowed seven full ones. It was Pharaoh's second dream that night.", s:"Bereishis 41:5–7"}
-]
-},
-links:{
-rows:["Pharaoh (the cows)","Nevuchadnetzar (the statue)","A Midyani soldier"], cols:["What he saw","Who explained it","What it meant"],
-cards:[
-{t:"Gaunt animals swallow fat ones and look no fuller", r:0,c:0, f:"Seven lean cows ate seven fat ones, and 'it could not be known that they had eaten.'", s:"Bereishis 41:1–4, 21"},
-{t:"A young Hebrew slave, brought from prison", r:0,c:1, f:"Yosef was shaved and changed his clothes before he stood in front of Pharaoh.", s:"Bereishis 41:14"},
-{t:"Seven hungry years after seven of plenty", r:0,c:2, f:"Yosef told Pharaoh the dream was doubled because Hashem was hurrying to do it.", s:"Bereishis 41:32"},
-{t:"A head of gold, feet of iron mixed with clay", r:1,c:0, f:"Head of gold, chest of silver, belly of copper, legs of iron, feet of iron and clay. A stone shattered it all.", s:"Daniel 2:31–35"},
-{t:"A captive who first asked his friends to daven", r:1,c:1, f:"The king demanded the dream itself, not just its meaning. Daniel asked Chananya, Mishael and Azarya to daven, and it was revealed to him at night.", s:"Daniel 2:17–19"},
-{t:"Four kingdoms, then one that lasts forever", r:1,c:2, f:"Each metal is a kingdom. The stone is a kingdom Hashem sets up that will never be destroyed.", s:"Daniel 2:36–45"},
-{t:"A barley loaf tumbles into the camp and flips a tent", r:2,c:0, f:"A loaf of barley bread rolled into the Midyani camp, struck a tent and turned it over.", s:"Shoftim 7:13"},
-{t:"His tent-mate, overheard at night by an enemy", r:2,c:1, f:"Gidon crept down to the camp at night and overheard the dream and its explanation. That gave him courage.", s:"Shoftim 7:9–15"},
-{t:"The sword of Gidon", r:2,c:2, f:"'This is nothing but the sword of Gidon.' Barley, a humble grain, stood for Yisrael.", s:"Shoftim 7:14"}
-]
-},
-chrono:{
-prompt:"Put these dreams in the order the events happened, not the order of the seforim.",
-anchor:{t:"Yosef's sheaves bow to his sheaf (Bereishis 37)"},
-events:[
-{t:"The butler's vine with three branches (Bereishis 40)"},
-{t:"Shlomo at Givon: 'Ask, what shall I give you?' (Melachim I 3)"},
-{t:"Nevuchadnetzar's great tree is cut down (Daniel 4)"},
-{t:"Daniel's four beasts from the sea, in Belshatzar's first year (Daniel 7)"},
-{t:"Zecharia's night vision of a rider among the myrtles, under Daryavesh (Zecharia 1)"}
-], anchorIndex:0,
-fact:"Daniel 7 comes after Daniel 4 in the sefer and also in time. Belshatzar reigned after Nevuchadnetzar. Zecharia's visions came once the Persians ruled.", s:"Bereishis 37:7; 40:9; Melachim I 3:5; Daniel 4; 7:1; Zecharia 1:7–8"
-},
-ko:[
-{q:"Longer?", a:"The time the Gemara counts until Yosef's dream came true", b:"Yaakov's years with Lavan", ans:"a", v:"Yosef 22 · Yaakov 20", f:"The Gemara counts 13 years from Yosef's sale to his appointment, plus 7 of plenty and 2 of famine. It learns that a dream can take up to 22 years to come true.", s:"Berachos 55b; Bereishis 31:41"},
-{q:"More?", a:"Olos Shlomo offered at Givon", b:"Songs Shlomo composed", ans:"b", v:"Songs 1,005 · Olos 1,000", f:"He also spoke 3,000 meshalim.", s:"Melachim I 3:4, 5:12"},
-{q:"More?", a:"Dream interpreters Rabbi Bana'ah visited in Yerushalayim", b:"Judges on a Sanhedrin Ketana", ans:"a", v:"Interpreters 24 · Judges 23", f:"Each of the 24 gave a different meaning, and all of them came true. The same daf has the prayer Ribono shel olam, ani shelach that many say during Birkas Kohanim.", s:"Berachos 55b"},
-{q:"More?", a:"Yosef's age when he was sold", b:"The years until he stood before Pharaoh", ans:"a", v:"Age 17 · Years 13", f:"He was 17 at the sale and 30 when he stood before Pharaoh.", s:"Bereishis 37:2, 41:46"},
-{q:"More?", a:"Horns on Daniel's fourth beast", b:"Ears of grain on one stalk in Pharaoh's dream", ans:"a", v:"Horns 10 · Ears 7", f:"A small eleventh horn later rose among the ten.", s:"Daniel 7:7–8; Bereishis 41:5"}
-],
-where:{q:"Drop a pin on Dotan, where Yosef found his brothers soon after his dreams.", lat:32.4140, lng:35.2470, full:5, zero:60, label:"Dotan (Tel Dotan)",
-f:"Yosef first looked for them in Shechem. A stranger sent him on to Dotan.", s:"Bereishis 37:14–17"},
-when:{q:"Rabbi Yaakov of Marvege, a Ba'al Tosafos in France, asked halachic questions in his dreams and wrote down the answers (She'elos U'Teshuvos Min HaShamayim). One responsum carries a date. What year?", ans:1203, lo:1198, hi:1208, min:1000, max:1500, zero:150,
-f:"Later poskim cited his dream answers as halachic rulings.", s:"Encyclopaedia Judaica, 'Jacob of Marvège'"}
-},
-{
-id:"coins", day:"Wednesday", title:"Coins", icon:"🪙",
-blurb:"Silver weighed out, coins minted, and the Rebbe's Sunday dollars.",
-tot:{
-prompt:"Was the money a payment, or a penalty?",
-a:"Payment", b:"Penalty",
-cards:[
-{t:"Redeeming a firstborn son", ans:"a", f:"Five shekalim, paid to a kohen. Chazal call the Torah's shekel a sela.", s:"Bamidbar 18:16; Bechoros 8:7"},
-{t:"Omri buys a hill from Shemer", ans:"a", f:"He paid two kikar of silver and named the city he built there Shomron, after the seller.", s:"Melachim I 16:24"},
-{t:"Dovid buys Aravna's threshing floor", ans:"a", f:"Shmuel II says 50 shekel of silver; Divrei Hayamim says 600 of gold. Zevachim 116b gives more than one way to reconcile them.", s:"Shmuel II 24:24; Divrei Hayamim I 21:25"},
-{t:"Avraham buys Me'aras Hamachpelah", ans:"a", f:"400 shekel 'over lasocher': silver weighed out at a standard merchants would accept, not coins.", s:"Bereishis 23:16"},
-{t:"An ox kills an eved", ans:"b", f:"The owner pays thirty shekel of silver, whatever the eved was worth.", s:"Shemos 21:32"},
-{t:"A thief is caught", ans:"b", f:"He pays double (kefel).", s:"Shemos 22:3"},
-{t:"A stolen ox is slaughtered or sold", ans:"b", f:"Five cattle for one ox, four sheep for one sheep.", s:"Shemos 21:37"},
-{t:"Pharaoh Necho fines Yehuda", ans:"b", f:"100 kikar of silver and one kikar of gold.", s:"Melachim II 23:33"}
-]
-},
-links:{
-rows:["Torah","Nach","Chazal"], cols:["Buying land","A person's price","Currency & denominations"],
-cards:[
-{t:"A hundred kesitah outside Shechem", r:0,c:0, f:"Yaakov bought the field where he camped for 100 kesitah. Rabbi Akiva heard that in Africa a coin (ma'ah) is called a kesitah.", s:"Bereishis 33:19; Rosh Hashanah 26a"},
-{t:"Twenty pieces of silver", r:0,c:1, f:"The brothers sold Yosef to the Yishmaelim for twenty pieces of silver.", s:"Bereishis 37:28"},
-{t:"Twenty gera make one", r:0,c:2, f:"'Twenty gera to the shekel': the Torah defines its own unit.", s:"Shemos 30:13"},
-{t:"Seventeen shekel, and the deed sealed in a clay jar", r:1,c:0, f:"During the siege, Yirmiyahu bought his cousin's field in Anasos as a sign that fields would be bought again in Eretz Yisrael.", s:"Yirmiyahu 32:9–15"},
-{t:"\"A goodly price at which I was valued\"", r:1,c:1, f:"Zecharia's wage was weighed out as thirty silver. Hashem calls it, ironically, 'the goodly price at which I was valued.'", s:"Zecharia 11:12–13"},
-{t:"A third of a shekel, every year", r:1,c:2, f:"In Nechemia's time the people took on a yearly third of a shekel for the Beis Hamikdash's service.", s:"Nechemia 10:33"},
-{t:"\"This field I sold so I could learn Torah\"", r:2,c:0, f:"Walking with Rabbi Chiya bar Abba, Rabbi Yochanan pointed out a field, a vineyard and an olive grove he had sold so he could learn Torah.", s:"Vayikra Rabbah 30:1"},
-{t:"A child ransomed in Rome for a fortune", r:2,c:1, f:"Rabbi Yehoshua heard a captive child in Rome answer him with a pasuk. He would not leave until he had ransomed the boy for a fortune. The boy became Rabbi Yishmael ben Elisha.", s:"Gittin 58a"},
-{t:"An old couple on one side, a young couple on the other", r:2,c:2, f:"Chazal teach that Avraham's coin had an old man and woman on one side and a young man and woman on the other. This is Chazal's teaching, not a coin found by archaeologists.", s:"Bava Kamma 97b"}
-]
-},
-chrono:{
-prompt:"Jewish coins through history. Put them in order (dates from historians and numismatists).",
-anchor:{t:"Small silver 'Yehud' coins under Persian rule"},
-events:[
-{t:"Bronze coins of the Chashmonai kings"},
-{t:"Coins of Hordos"},
-{t:"Silver shekels of the Great Revolt, 'Yerushalayim HaKedoshah'"},
-{t:"Bar Kochba revolt coins, struck over Roman ones"},
-{t:"The Rambam gives the weight of the Torah's shekel in Hilchos Shekalim"}
-], anchorIndex:0,
-fact:"In the Torah, payments were silver weighed on a scale. Minted Jewish coins appear only in the Second Temple era. (Yehud 4th c. BCE · Chashmonai late 2nd–1st c. BCE · Hordos 37–4 BCE · Great Revolt 66–70 CE · Bar Kochba 132–135 CE · Rambam c. 1180)", s:"Historians / numismatists"
-},
-ko:[
-{q:"Higher erech?", a:"A man over 60", b:"A boy aged 5–20", ans:"b", v:"Boy 20 · Man over 60 15", f:"A man aged 20–60 is 50, but after 60 his erech drops to 15.", s:"Vayikra 27:3–7"},
-{q:"More silver?", a:"Haman's offer to Achashverosh", b:"All the silver of the Mishkan", ans:"a", v:"Haman 10,000 kikar · Mishkan about 100", f:"The Mishkan's silver came from the half-shekel: 100 kikar and 1,775 shekel.", s:"Esther 3:9; Shemos 38:25–28"},
-{q:"More?", a:"Delilah's pay from each Pelishti lord", b:"Avimelech's gift to Avraham", ans:"a", v:"Delilah 1,100 · Avimelech 1,000", f:"Five lords at 1,100 each comes to 5,500 pieces of silver.", s:"Shoftim 16:5; Bereishis 20:16"},
-{q:"Worth more?", a:"An issar", b:"A perutah", ans:"a", v:"1 issar = 8 perutos", f:"The Gemara's main reckoning is 8 perutos to an issar. Another reckoning on the same daf gives 6.", s:"Kiddushin 12a"},
-{q:"More gold?", a:"Shlomo's yearly income", b:"Malkas Sheva's gift", ans:"a", v:"Shlomo 666 kikar · Malkas Sheva 120", f:"Malkas Sheva's 120 kikar was itself a huge gift.", s:"Melachim I 10:10, 10:14"}
-],
-where:{q:"Drop a pin on Beitar, the last fortress of the Bar Kochba revolt, south-west of Yerushalayim.", lat:31.7290, lng:35.1360, full:5, zero:60, label:"Beitar (today Battir)",
-f:"Beitar fell on Tisha B'Av.", s:"Mishnah Taanis 4:6"},
-when:{q:"In what year did the Lubavitcher Rebbe begin giving out dollars for tzedakah every Sunday?", ans:1986, lo:1985, hi:1987, min:1900, max:2020, zero:40,
-f:"The Rebbe, then in his eighties, stood for hours each week, handing each person a dollar to give to tzedakah. It applies the teaching that when two people meet, something good should come out of it for a third.", s:"Chabad.org"}
+ id:"stones", day:"Monday", title:"Stones", icon:"🪨",
+ blurb:"Stones that were written on, moved, piled up and built with.",
+ tot:{
+  prompt:"Was the stone written on, or was it moved?",
+  a:"Inscribed", b:"Moved",
+  cards:[
+   {t:"The luchos", ans:"a", f:"The writing was 'charus on the luchos'. Chazal read cherus, freedom: only one who toils in Torah is truly free.", s:"Shemos 32:16; Avos 6:2"},
+   {t:"The two shoham stones on the eifod", ans:"a", f:"Each stone carried six names of the shevatim, in order of birth.", s:"Shemos 28:9–10"},
+   {t:"The twelve stones of the choshen", ans:"a", f:"Each stone bore one shevet's name, in four rows of three.", s:"Shemos 28:17–21"},
+   {t:"The stone on the well in Charan", ans:"b", f:"Normally every shepherd was needed to roll it off. Yaakov moved it by himself.", s:"Bereishis 29:2–10"},
+   {t:"Dovid's sling stone", ans:"b", f:"It sank into Golias's forehead and he fell on his face.", s:"Shmuel I 17:49"},
+   {t:"Shimi ben Gera's stones", ans:"b", f:"As Dovid fled from Avshalom, Shimi threw stones at him and cursed him. Dovid did not let his men stop him.", s:"Shmuel II 16:5–13"},
+   {t:"The stone under Moshe at Refidim", ans:"b", f:"Aharon and Chur set a stone under him so he could sit while they held up his hands.", s:"Shemos 17:12"},
+   {t:"Great stones on the cave at Makeida", ans:"b", f:"Yehoshua had stones rolled over the cave where five fleeing kings were hiding.", s:"Yehoshua 10:16–18"}
+  ]
+ },
+ links:{
+  rows:["Torah","Nach","Chazal"], cols:["Landmark","Mizbeach","Writing"],
+  cards:[
+   {t:"A heap that two men named in two languages", r:0,c:0, f:"Lavan called the heap Yegar Sahadusa in Aramaic, and Yaakov called it Gal-Ed in Hebrew. Both mean 'heap of witness.'", s:"Bereishis 31:46–48"},
+   {t:"No iron may touch them", r:0,c:1, f:"The mizbeach must be built of whole stones that no iron has touched. Iron shortens life; the mizbeach lengthens it.", s:"Shemos 20:22; Devarim 27:5–6; Middos 3:4"},
+   {t:"Coat them in plaster first", r:0,c:2, f:"On Har Eival the stones were coated with lime (sid), and the Torah was written on them ba'er heitev, very clearly.", s:"Devarim 27:2–8"},
+   {t:"\"Until here Hashem helped us\"", r:1,c:0, f:"After a victory over the Pelishtim, Shmuel set up a stone and named it Even Ha'ezer.", s:"Shmuel I 7:12"},
+   {t:"One great stone, rolled over in a hurry", r:1,c:1, f:"During a battle the people were eating meat with the blood. Shaul had a great stone rolled over to slaughter on properly. It was the first mizbeach he built.", s:"Shmuel I 14:33–35"},
+   {t:"A leader copies the Torah on a mountain as the nation watches", r:1,c:2, f:"Yehoshua wrote mishneh Toras Moshe on the stones on Har Eival in front of all Yisrael.", s:"Yehoshua 8:32"},
+   {t:"Where lost property was announced in Yerushalayim", r:2,c:0, f:"Even Hato'en was a stone in Yerushalayim where finders and losers met to announce lost items and claim them by their signs.", s:"Bava Metzia 28b"},
+   {t:"Whitewashed twice a year, dug from virgin soil", r:2,c:1, f:"Mizbeach stones came from the Beis Kerem valley, dug below soil that had never been ploughed. They were whitewashed twice a year, before Pesach and before Sukkos.", s:"Middos 3:4"},
+   {t:"Marked in ink, then split along the lines by a creature", r:2,c:2, f:"The names on the eifod stones were first written in ink. Then the shamir was shown to them, and the stone split cleanly along the letters with no iron used.", s:"Sotah 48b"}
+  ]
+ },
+ chrono:{
+  prompt:"Crossing the Yarden. Put the events in order.",
+  anchor:{t:"The kohanim carrying the Aron step into the water"},
+  events:[
+   {t:"The water upstream stands in a single heap"},
+   {t:"The whole nation crosses on dry ground"},
+   {t:"One man from each shevet lifts a stone from where the kohanim stood"},
+   {t:"The kohanim step out and the river returns"},
+   {t:"Yehoshua sets up the twelve stones at Gilgal"}
+  ], anchorIndex:0,
+  fact:"There were two sets of twelve stones. Besides the stones set up at Gilgal, Yehoshua set up twelve in the riverbed, where the kohanim's feet had stood.", s:"Yehoshua 3:15–4:20; 4:9"
+ },
+ ko:[
+  {q:"Wider?", a:"The stone Mizbeach's base", b:"The Kodesh Hakodashim", ans:"a", v:"Mizbeach 32 amos · Kodesh Hakodashim 20", f:"The outer Mizbeach's base was wider than the whole Holy of Holies.", s:"Middos 3:1, 4:7"},
+  {q:"More?", a:"Names on ONE shoham stone", b:"Stones in ONE row of the choshen", ans:"a", v:"Shoham 6 · Choshen row 3", f:"Two shoham stones held all twelve names. The choshen had four rows of three stones.", s:"Shemos 28:10, 28:17"},
+  {q:"Taller?", a:"The Even Hashesiyah above the floor", b:"One Luach's thickness", ans:"b", v:"Luach 3 tefachim · Even Hashesiyah 3 fingerbreadths", f:"After the Aron was hidden, the Kohen Gadol placed the incense pan on this low stone on Yom Kippur.", s:"Mishnah Yoma 5:2; Bava Basra 14a"},
+  {q:"Longer?", a:"A foundation stone of Shlomo's palace complex", b:"Golias's height", ans:"a", v:"Stone 10 amos · Golias 6 amos and a zeres", f:"Shlomo's palace buildings rested on costly stones of 10 and 8 amos.", s:"Melachim I 7:1–12; Shmuel I 17:4"},
+  {q:"More?", a:"Rows in the choshen", b:"Stones Dovid picked from the stream", ans:"b", v:"Dovid 5 · Choshen rows 4", f:"Dovid chose five smooth stones and needed only one.", s:"Shmuel I 17:40; Shemos 28:17"}
+ ],
+ where:{q:"Drop a pin on Emek Ha'elah, where Dovid fought Golias, in the Shefelah west of Beis Lechem.", lat:31.6960, lng:34.9630, full:5, zero:60, label:"Emek Ha'elah",
+  f:"The Pelishtim camped on one hill and Yisrael on the other, with the valley between them.", s:"Shmuel I 17:1–3"},
+ when:{q:"In what year did Hordos begin rebuilding the Beis Hamikdash?", ans:-20, lo:-23, hi:-17, min:-400, max:200, zero:150,
+  f:"Historians give about 20/19 BCE. The Gemara says Bava ben Buta advised the rebuilding, and that 'whoever has not seen Hordos's building has never seen a beautiful building.'", s:"Bava Basra 3b–4a; full credit 23–17 BCE"}
 },
 {
-id:"names", day:"Thursday", title:"Names", icon:"📜",
-blurb:"Who gave a name, what it meant, and how it changed.",
-tot:{
-prompt:"Did the name come from Hashem, or was it given by a person?",
-a:"From Hashem", b:"Given by a person",
-cards:[
-{t:"Yitzchak", ans:"a", f:"Hashem told Avraham the name a year before he was born.", s:"Bereishis 17:19"},
-{t:"Yishmael", ans:"a", f:"A malach told Hagar the name before birth: 'for Hashem heard your affliction.'", s:"Bereishis 16:11"},
-{t:"Yoshiyahu", ans:"a", f:"A navi named him about three hundred years before his birth, in Yeravam's time.", s:"Melachim I 13:2"},
-{t:"Moshe", ans:"b", f:"Pharaoh's daughter named him, 'for I drew him from the water.'", s:"Shemos 2:10"},
-{t:"Binyamin", ans:"b", f:"Rachel called him Ben-Oni as she died. Yaakov renamed him Binyamin.", s:"Bereishis 35:18"},
-{t:"Beltshatzar", ans:"b", f:"Ashpenaz, the chief officer, gave Daniel a Bavli name.", s:"Daniel 1:7"},
-{t:"Shadrach", ans:"b", f:"Chananya's Bavli name, given by the same officer.", s:"Daniel 1:7"},
-{t:"Yehuda", ans:"b", f:"Leah: 'This time I will thank Hashem.'", s:"Bereishis 29:35"}
-],
-wrap:"The Yerushalmi lists four people named before they were born: Yitzchak, Yishmael, Shlomo and Yoshiyahu. (Yerushalmi Berachos 1:6)"
-},
-links:{
-rows:["Torah","Nach","Chazal"], cols:["A person","A place","A Name of Hashem"],
-cards:[
-{t:"\"This one will comfort us\"", r:0,c:0, f:"Lemech named his son Noach: 'this one will comfort us from our work.'", s:"Bereishis 5:29"},
-{t:"Named for an oath and seven ewes", r:0,c:1, f:"Avraham gave Avimelech seven ewes as witness, and both swore an oath there. Be'er Sheva holds both meanings, 'seven' and 'oath.'", s:"Bereishis 21:28–31"},
-{t:"\"I will be what I will be\"", r:0,c:2, f:"At the sneh, Moshe asked what name to give; Hashem answered Ehyeh asher ehyeh.", s:"Shemos 3:14"},
-{t:"\"From Hashem I asked for him\"", r:1,c:0, f:"Chana named Shmuel because she had asked Hashem for him.", s:"Shmuel I 1:20"},
-{t:"\"Today I rolled away the disgrace of Mitzrayim\"", r:1,c:1, f:"After the bris at the Yarden, the place was named Gilgal, from galosi, 'I rolled away.'", s:"Yehoshua 5:9"},
-{t:"\"That is My Name; My glory I give to no other\"", r:1,c:2, f:"'I am Hashem, that is My Name, and My glory I will not give to another.'", s:"Yeshayahu 42:8"},
-{t:"A sage who judged an innkeeper by his name", r:2,c:0, f:"Rabbi Meir paid attention to names. He was wary of an innkeeper named Kidor, from 'ki dor tahpuchos,' and he was right.", s:"Yoma 83b"},
-{t:"Two names joined into one", r:2,c:1, f:"Avraham called the place Yir'eh, and Shem called it Shalem. Hashem joined the two into Yerushalayim.", s:"Bereishis Rabbah 56:10"},
-{t:"Why you don't say this word in a bathhouse", r:2,c:2, f:"Shalom is one of Hashem's Names, so one does not greet a friend with 'shalom' in a bathhouse.", s:"Shabbos 10b"}
-]
-},
-chrono:{
-prompt:"Name changes. Put them in the order they happened.",
-anchor:{t:"Avram becomes Avraham"},
-events:[
-{t:"Yaakov is first called Yisrael, by the malach he wrestled"},
-{t:"Yosef becomes Tzafnas Pane'ach"},
-{t:"Hoshea becomes Yehoshua"},
-{t:"Elyakim becomes Yehoyakim, renamed by Pharaoh Necho"},
-{t:"Matanya becomes Tzidkiyahu, renamed by Nevuchadnetzar"}
-], anchorIndex:0,
-fact:"Hashem later confirmed Yaakov's new name himself (Bereishis 35:10). Even so, the Torah keeps calling him Yaakov too, while Avraham is never called Avram again.", s:"Bereishis 17:5; 32:29; 41:45; Bamidbar 13:16; Melachim II 23:34; 24:17; Berachos 13a"
-},
-ko:[
-{q:"More names, according to the Midrash?", a:"Moshe", b:"Yisro", ans:"a", v:"Moshe 10 · Yisro 7", f:"Of all of them, Hashem used only the name Pharaoh's daughter gave: Moshe.", s:"Vayikra Rabbah 1:3; Rashi Shemos 18:1"},
-{q:"Higher gematria?", a:"Avram", b:"Avraham", ans:"b", v:"Avraham 248 · Avram 243", f:"248 matches the count of a person's limbs. With the heh, Avraham was given mastery over all of them.", s:"Nedarim 32b"},
-{q:"Higher gematria?", a:"Hoshea", b:"Yehoshua", ans:"b", v:"Yehoshua 391 · Hoshea 381", f:"The yud taken from Sarai complained before Hashem until it was added to Yehoshua's name.", s:"Sanhedrin 107a"},
-{q:"How many people does each source say were named before birth?", a:"The Yerushalmi", b:"Pirkei d'Rabbi Eliezer", ans:"b", v:"Pirkei d'Rabbi Eliezer 6 · Yerushalmi 4", f:"Pirkei d'Rabbi Eliezer adds Moshe and the name of Moshiach.", s:"Yerushalmi Berachos 1:6; Pirkei d'Rabbi Eliezer 32"},
-{q:"More Hebrew letters?", a:"Maher-shalal-chash-baz", b:"Tzafnas Pane'ach", ans:"a", v:"Maher-shalal-chash-baz 10 · Tzafnas Pane'ach 8", f:"Yeshayahu gave his son this name as a prophecy that the spoils would soon be taken.", s:"Yeshayahu 8:1–4; Bereishis 41:45"}
-],
-where:{q:"Drop a pin on Charan, where Avram set out from at 75, and where eleven of Yaakov's sons were born.", lat:36.8650, lng:39.0310, full:50, zero:600, label:"Charan (today Harran, Turkey)",
-f:"Avram left Charan at 75. Yaakov later worked there for Lavan for twenty years.", s:"Bereishis 12:4; 29–31"},
-when:{q:"In what year did Emperor Joseph II order the Jews of the Habsburg lands to take fixed surnames and German first names?", ans:1787, lo:1786, hi:1788, min:1600, max:1950, zero:100,
-f:"The decree is dated July 23, 1787. Most of the well-known Galitzianer surnames date from it.", s:"YIVO Encyclopedia"}
-},
-{
-id:"bread", day:"Friday", title:"Bread", icon:"🍞",
-blurb:"Korbanos, grain, the man, and the matzah-machine debate.",
-tot:{
-prompt:"Was this bread chametz or matzah?",
-a:"Chametz", b:"Matzah",
-cards:[
-{t:"The shtei halechem of Shavuos", ans:"a", f:"Two leavened wheat loaves, the first offering from the new wheat.", s:"Vayikra 23:17"},
-{t:"Ten of the todah's forty loaves", ans:"a", f:"A korban todah came with 30 matzah loaves and 10 chametz ones.", s:"Vayikra 7:12–13"},
-{t:"Lechem hapanim", ans:"b", f:"Twelve loaves sat on the Shulchan all week, and they were matzah.", s:"Menachos 5:1"},
-{t:"Ordinary menachos", ans:"b", f:"'No mincha you bring to Hashem may be made chametz.'", s:"Vayikra 2:11"},
-{t:"What Lot baked for his guests", ans:"b", f:"'He baked matzos and they ate,' on the night before Sedom's destruction.", s:"Bereishis 19:3"},
-{t:"The nazir's basket", ans:"b", f:"At the end of his nezirus he brings loaves and wafers of matzah.", s:"Bamidbar 6:15"},
-{t:"Bread for the kohanim's inauguration", ans:"b", f:"The milu'im used matzah loaves, cakes and wafers.", s:"Shemos 29:2"},
-{t:"The dough carried out of Mitzrayim", ans:"b", f:"It had no time to rise, so they baked ugos matzos.", s:"Shemos 12:39"}
-],
-wrap:"Of all the menachos, only two came as chametz: the todah's loaves and the shtei halechem. (Menachos 5:1)"
-},
-links:{
-rows:["Wheat","Barley","The man"], cols:["Torah","Nach","Chazal"],
-cards:[
-{t:"Found in the field during this harvest", r:0,c:0, f:"Reuven found the duda'im 'in the days of the wheat harvest'.", s:"Bereishis 30:14"},
-{t:"A king sends 20,000 kor of it every year", r:0,c:1, f:"Shlomo paid Chiram 20,000 kor of wheat every year for the cedars and cypresses of Levanon.", s:"Melachim I 5:24–25"},
-{t:"The fruit Adam ate, according to one Tanna", r:0,c:2, f:"Rabbi Yehuda says the Tree of Knowledge was wheat, since a child cannot say 'Abba' and 'Imma' until he has tasted grain.", s:"Berachos 40a"},
-{t:"The one korban made of coarse flour of this grain", r:1,c:0, f:"The sotah brings barley flour, with no oil and no levonah.", s:"Bamidbar 5:15"},
-{t:"Twenty loaves feed a hundred men, with food left over", r:1,c:1, f:"A man brought Elisha twenty barley loaves. 'How can I set this before a hundred men?' They ate, and food was left over.", s:"Melachim II 4:42–44"},
-{t:"The Omer offering, brought on the second day of Pesach", r:1,c:2, f:"All menachos are wheat except two, the Omer and the sotah's offering, which are barley.", s:"Mishnah Sotah 2:1; Menachos 84a"},
-{t:"It tasted like honey wafers", r:2,c:0, f:"Its taste was like tzapichis bidvash, a wafer with honey.", s:"Shemos 16:31"},
-{t:"\"Grain from heaven,\" bread of the mighty", r:2,c:1, f:"'He gave them grain from heaven; each man ate the bread of the mighty.'", s:"Tehillim 78:24–25"},
-{t:"It tasted like whatever you wanted", r:2,c:2, f:"Each person tasted whatever he had in mind. That is how the Torah can describe it both as honey and as oil.", s:"Yoma 75a"}
-]
-},
-chrono:{
-prompt:"Put these melachos in the order the Mishnah lists them. It is not necessarily the order on a farm.",
-anchor:{t:"Kotzer: reaping"},
-events:[
-{t:"Zoreia: sowing"},
-{t:"Choresh: plowing"},
-{t:"Dash: threshing"},
-{t:"Tochen: grinding"},
-{t:"Ofeh: baking"}
-], anchorIndex:2,
-fact:"The Mishnah lists sowing before plowing. The Gemara explains that in Eretz Yisrael they plowed again after sowing.", s:"Mishnah Shabbos 7:2; Shabbos 73b"
-},
-ko:[
-{q:"Longer loaf?", a:"Lechem hapanim", b:"Shtei halechem", ans:"a", v:"Lechem hapanim 10 tefachim · Shtei halechem 7", f:"Lechem hapanim was 10 by 5 tefachim, and the shtei halechem 7 by 4.", s:"Mishnah Menachos 11:4"},
-{q:"More loaves?", a:"One korban todah", b:"The lechem hapanim", ans:"a", v:"Todah 40 · Lechem hapanim 12", f:"Ten each of four kinds. Most had to be eaten in one day and one night.", s:"Vayikra 7:12–15; Menachos 77b"},
-{q:"More flour per loaf?", a:"Lechem hapanim", b:"Shtei halechem", ans:"a", v:"Lechem hapanim 2 isaron · Shtei halechem 1", f:"Each shtei halechem loaf used one isaron, and each lechem hapanim loaf used two.", s:"Vayikra 24:5, 23:17"},
-{q:"Larger share of challah?", a:"A homemaker", b:"A professional baker", ans:"a", v:"Homemaker 1/24 · Baker 1/48", f:"A home batch is small, so a bigger share is needed for a respectable gift to the kohen.", s:"Mishnah Challah 2:7"},
-{q:"Larger by halachic volume?", a:"A kebeitzah", b:"A kezayis", ans:"a", v:"Kebeitzah is larger", f:"A common view puts a kezayis at about half a kebeitzah.", s:"Mishnah Berurah 486:1"}
-],
-where:{q:"Drop a pin on Beis Lechem, 'the house of bread,' where Rus gleaned in the barley harvest.", lat:31.7054, lng:35.2024, full:5, zero:60, label:"Beis Lechem",
-f:"Naomi and Rus arrived at the start of the barley harvest.", s:"Rus 1:22–2:3"},
-when:{q:"In what year did Isaac Singer of Alsace build the first known machine for rolling matzah dough?", ans:1838, lo:1837, hi:1839, min:1700, max:1950, zero:80,
-f:"By the 1850s the machine had reached Eastern Europe and set off a major halachic debate. Some poskim opposed machine matzah and others permitted or even preferred it, and the debate continues today.", s:"OU; Jonathan Sarna"}
+ id:"dreams", day:"Tuesday", title:"Dreams", icon:"🌙",
+ blurb:"Who dreamed, who explained, and how long it took to come true.",
+ tot:{
+  prompt:"Dreams and night visions: did the dreamer see a symbolic picture, or only hear a message?",
+  a:"No symbolic picture", b:"Symbolic picture",
+  cards:[
+   {t:"Avimelech, after taking Sarah", ans:"a", f:"Hashem came to him in a dream at night and warned him plainly.", s:"Bereishis 20:3"},
+   {t:"Lavan, chasing Yaakov", ans:"a", f:"'Be careful not to speak to Yaakov, good or bad.'", s:"Bereishis 31:24"},
+   {t:"Yaakov at Be'er Sheva, on the way to Mitzrayim", ans:"a", f:"In 'night visions' Hashem told him: do not fear going down to Mitzrayim.", s:"Bereishis 46:2–4"},
+   {t:"Hashem appears to Shlomo a second time", ans:"a", f:"It came 'as He appeared at Givon.' This time it held a warning along with the promise.", s:"Melachim I 9:2–9"},
+   {t:"Yaakov's speckled goats", ans:"b", f:"A malach explains the picture and also tells Yaakov to go home.", s:"Bereishis 31:10–13"},
+   {t:"Yosef's sun, moon and eleven stars", ans:"b", f:"Even Yaakov scolded him, but he 'kept the matter in mind.'", s:"Bereishis 37:9–11"},
+   {t:"The baker's three baskets", ans:"b", f:"Birds ate from the top basket. Within three days he was hanged.", s:"Bereishis 40:16–22"},
+   {t:"Pharaoh's seven ears of grain", ans:"b", f:"Seven thin ears swallowed seven full ones. It was Pharaoh's second dream that night.", s:"Bereishis 41:5–7"}
+  ]
+ },
+ links:{
+  rows:["Pharaoh (the cows)","Nevuchadnetzar (the statue)","A Midyani soldier"], cols:["What he saw","Who explained it","What it meant"],
+  cards:[
+   {t:"Gaunt animals swallow fat ones and look no fuller", r:0,c:0, f:"Seven lean cows ate seven fat ones, and 'it could not be known that they had eaten.'", s:"Bereishis 41:1–4, 21"},
+   {t:"A young Hebrew slave, brought from prison", r:0,c:1, f:"Yosef was shaved and changed his clothes before he stood in front of Pharaoh.", s:"Bereishis 41:14"},
+   {t:"Seven hungry years after seven of plenty", r:0,c:2, f:"Yosef told Pharaoh the dream was doubled because Hashem was hurrying to do it.", s:"Bereishis 41:32"},
+   {t:"A head of gold, feet of iron mixed with clay", r:1,c:0, f:"Head of gold, chest of silver, belly of copper, legs of iron, feet of iron and clay. A stone shattered it all.", s:"Daniel 2:31–35"},
+   {t:"A captive who first asked his friends to daven", r:1,c:1, f:"The king demanded the dream itself, not just its meaning. Daniel asked Chananya, Mishael and Azarya to daven, and it was revealed to him at night.", s:"Daniel 2:17–19"},
+   {t:"Four kingdoms, then one that lasts forever", r:1,c:2, f:"Each metal is a kingdom. The stone is a kingdom Hashem sets up that will never be destroyed.", s:"Daniel 2:36–45"},
+   {t:"A barley loaf tumbles into the camp and flips a tent", r:2,c:0, f:"A loaf of barley bread rolled into the Midyani camp, struck a tent and turned it over.", s:"Shoftim 7:13"},
+   {t:"His tent-mate, overheard at night by an enemy", r:2,c:1, f:"Gidon crept down to the camp at night and overheard the dream and its explanation. That gave him courage.", s:"Shoftim 7:9–15"},
+   {t:"The sword of Gidon", r:2,c:2, f:"'This is nothing but the sword of Gidon.' Barley, a humble grain, stood for Yisrael.", s:"Shoftim 7:14"}
+  ]
+ },
+ chrono:{
+  prompt:"Put these dreams in the order the events happened, not the order of the seforim.",
+  anchor:{t:"Yosef's sheaves bow to his sheaf (Bereishis 37)"},
+  events:[
+   {t:"The butler's vine with three branches (Bereishis 40)"},
+   {t:"Shlomo at Givon: 'Ask, what shall I give you?' (Melachim I 3)"},
+   {t:"Nevuchadnetzar's great tree is cut down (Daniel 4)"},
+   {t:"Daniel's four beasts from the sea, in Belshatzar's first year (Daniel 7)"},
+   {t:"Zecharia's night vision of a rider among the myrtles, under Daryavesh (Zecharia 1)"}
+  ], anchorIndex:0,
+  fact:"Daniel 7 comes after Daniel 4 in the sefer and also in time. Belshatzar reigned after Nevuchadnetzar. Zecharia's visions came once the Persians ruled.", s:"Bereishis 37:7; 40:9; Melachim I 3:5; Daniel 4; 7:1; Zecharia 1:7–8"
+ },
+ ko:[
+  {q:"Longer?", a:"The time the Gemara counts until Yosef's dream came true", b:"Yaakov's years with Lavan", ans:"a", v:"Yosef 22 · Yaakov 20", f:"The Gemara counts 13 years from Yosef's sale to his appointment, plus 7 of plenty and 2 of famine. It learns that a dream can take up to 22 years to come true.", s:"Berachos 55b; Bereishis 31:41"},
+  {q:"More?", a:"Olos Shlomo offered at Givon", b:"Songs Shlomo composed", ans:"b", v:"Songs 1,005 · Olos 1,000", f:"He also spoke 3,000 meshalim.", s:"Melachim I 3:4, 5:12"},
+  {q:"More?", a:"Dream interpreters Rabbi Bana'ah visited in Yerushalayim", b:"Judges on a Sanhedrin Ketana", ans:"a", v:"Interpreters 24 · Judges 23", f:"Each of the 24 gave a different meaning, and all of them came true. The same daf has the prayer Ribono shel olam, ani shelach that many say during Birkas Kohanim.", s:"Berachos 55b"},
+  {q:"More?", a:"Yosef's age when he was sold", b:"The years until he stood before Pharaoh", ans:"a", v:"Age 17 · Years 13", f:"He was 17 at the sale and 30 when he stood before Pharaoh.", s:"Bereishis 37:2, 41:46"},
+  {q:"More?", a:"Horns on Daniel's fourth beast", b:"Ears of grain on one stalk in Pharaoh's dream", ans:"a", v:"Horns 10 · Ears 7", f:"A small eleventh horn later rose among the ten.", s:"Daniel 7:7–8; Bereishis 41:5"}
+ ],
+ where:{q:"Drop a pin on Dotan, where Yosef found his brothers soon after his dreams.", lat:32.4140, lng:35.2470, full:5, zero:60, label:"Dotan (Tel Dotan)",
+  f:"Yosef first looked for them in Shechem. A stranger sent him on to Dotan.", s:"Bereishis 37:14–17"},
+ when:{q:"Rabbi Yaakov of Marvege, a Ba'al Tosafos in France, asked halachic questions in his dreams and wrote down the answers (She'elos U'Teshuvos Min HaShamayim). One responsum carries a date. What year?", ans:1203, lo:1198, hi:1208, min:1000, max:1500, zero:150,
+  f:"Later poskim cited his dream answers as halachic rulings.", s:"Encyclopaedia Judaica, 'Jacob of Marvège'"}
 },
 {
-id:"fire", day:"Motzei Shabbos", title:"Fire", icon:"🔥",
-blurb:"From Adam's first fire to the Talmud burned in Paris.",
-tot:{
-prompt:"Was the fire miraculous, or lit by people?",
-a:"Miraculous fire", b:"Lit by people",
-cards:[
-{t:"The Mishkan's first korbanos", ans:"a", f:"Fire came out from before Hashem and consumed the korban, and the people fell on their faces.", s:"Vayikra 9:24"},
-{t:"Shlomo dedicates the Beis Hamikdash", ans:"a", f:"When Shlomo finished davening, fire came down from heaven onto the mizbeach.", s:"Divrei Hayamim II 7:1"},
-{t:"Taveirah", ans:"a", f:"Fire from Hashem burned at the edge of the camp until Moshe davened. The place was named 'Burning.'", s:"Bamidbar 11:1–3"},
-{t:"Adam's first fire", ans:"b", f:"On the first Motzei Shabbos, Hashem gave Adam the idea to rub two stones together, and fire came out. That is why we make a bracha on fire at Havdalah.", s:"Pesachim 54a"},
-{t:"The Akeidah", ans:"b", f:"Avraham carried the fire and the knife himself, and Yitzchak carried the wood.", s:"Bereishis 22:6"},
-{t:"Shimshon's foxes", ans:"b", f:"He tied torches between pairs of foxes and sent them into the Pelishtim's grain.", s:"Shoftim 15:4–5"},
-{t:"Yoav's barley field", ans:"b", f:"Yoav ignored Avshalom's messages, so Avshalom had his servants set Yoav's field on fire. Yoav came at once.", s:"Shmuel II 14:29–31"},
-{t:"The first Beis Hamikdash", ans:"b", f:"Nevuzaradan burned the House of Hashem and every great house in Yerushalayim.", s:"Melachim II 25:8–9"}
-]
+ id:"coins", day:"Wednesday", title:"Coins", icon:"🪙",
+ blurb:"Silver weighed out, coins minted, and the Rebbe's Sunday dollars.",
+ tot:{
+  prompt:"Was the money a payment, or a penalty?",
+  a:"Payment", b:"Penalty",
+  cards:[
+   {t:"Redeeming a firstborn son", ans:"a", f:"Five shekalim, paid to a kohen. Chazal call the Torah's shekel a sela.", s:"Bamidbar 18:16; Bechoros 8:7"},
+   {t:"Omri buys a hill from Shemer", ans:"a", f:"He paid two kikar of silver and named the city he built there Shomron, after the seller.", s:"Melachim I 16:24"},
+   {t:"Dovid buys Aravna's threshing floor", ans:"a", f:"Shmuel II says 50 shekel of silver; Divrei Hayamim says 600 of gold. Zevachim 116b gives more than one way to reconcile them.", s:"Shmuel II 24:24; Divrei Hayamim I 21:25"},
+   {t:"Avraham buys Me'aras Hamachpelah", ans:"a", f:"400 shekel 'over lasocher': silver weighed out at a standard merchants would accept, not coins.", s:"Bereishis 23:16"},
+   {t:"An ox kills an eved", ans:"b", f:"The owner pays thirty shekel of silver, whatever the eved was worth.", s:"Shemos 21:32"},
+   {t:"A thief is caught", ans:"b", f:"He pays double (kefel).", s:"Shemos 22:3"},
+   {t:"A stolen ox is slaughtered or sold", ans:"b", f:"Five cattle for one ox, four sheep for one sheep.", s:"Shemos 21:37"},
+   {t:"Pharaoh Necho fines Yehuda", ans:"b", f:"100 kikar of silver and one kikar of gold.", s:"Melachim II 23:33"}
+  ]
+ },
+ links:{
+  rows:["Torah","Nach","Chazal"], cols:["Buying land","A person's price","Currency & denominations"],
+  cards:[
+   {t:"A hundred kesitah outside Shechem", r:0,c:0, f:"Yaakov bought the field where he camped for 100 kesitah. Rabbi Akiva heard that in Africa a coin (ma'ah) is called a kesitah.", s:"Bereishis 33:19; Rosh Hashanah 26a"},
+   {t:"Twenty pieces of silver", r:0,c:1, f:"The brothers sold Yosef to the Yishmaelim for twenty pieces of silver.", s:"Bereishis 37:28"},
+   {t:"Twenty gera make one", r:0,c:2, f:"'Twenty gera to the shekel': the Torah defines its own unit.", s:"Shemos 30:13"},
+   {t:"Seventeen shekel, and the deed sealed in a clay jar", r:1,c:0, f:"During the siege, Yirmiyahu bought his cousin's field in Anasos as a sign that fields would be bought again in Eretz Yisrael.", s:"Yirmiyahu 32:9–15"},
+   {t:"\"A goodly price at which I was valued\"", r:1,c:1, f:"Zecharia's wage was weighed out as thirty silver. Hashem calls it, ironically, 'the goodly price at which I was valued.'", s:"Zecharia 11:12–13"},
+   {t:"A third of a shekel, every year", r:1,c:2, f:"In Nechemia's time the people took on a yearly third of a shekel for the Beis Hamikdash's service.", s:"Nechemia 10:33"},
+   {t:"\"This field I sold so I could learn Torah\"", r:2,c:0, f:"Walking with Rabbi Chiya bar Abba, Rabbi Yochanan pointed out a field, a vineyard and an olive grove he had sold so he could learn Torah.", s:"Vayikra Rabbah 30:1"},
+   {t:"A child ransomed in Rome for a fortune", r:2,c:1, f:"Rabbi Yehoshua heard a captive child in Rome answer him with a pasuk. He would not leave until he had ransomed the boy for a fortune. The boy became Rabbi Yishmael ben Elisha.", s:"Gittin 58a"},
+   {t:"An old couple on one side, a young couple on the other", r:2,c:2, f:"Chazal teach that Avraham's coin had an old man and woman on one side and a young man and woman on the other. This is Chazal's teaching, not a coin found by archaeologists.", s:"Bava Kamma 97b"}
+  ]
+ },
+ chrono:{
+  prompt:"Jewish coins through history. Put them in order (dates from historians and numismatists).",
+  anchor:{t:"Small silver 'Yehud' coins under Persian rule"},
+  events:[
+   {t:"Bronze coins of the Chashmonai kings"},
+   {t:"Coins of Hordos"},
+   {t:"Silver shekels of the Great Revolt, 'Yerushalayim HaKedoshah'"},
+   {t:"Bar Kochba revolt coins, struck over Roman ones"},
+   {t:"The Rambam gives the weight of the Torah's shekel in Hilchos Shekalim"}
+  ], anchorIndex:0,
+  fact:"In the Torah, payments were silver weighed on a scale. Minted Jewish coins appear only in the Second Temple era. (Yehud 4th c. BCE · Chashmonai late 2nd–1st c. BCE · Hordos 37–4 BCE · Great Revolt 66–70 CE · Bar Kochba 132–135 CE · Rambam c. 1180)", s:"Historians / numismatists"
+ },
+ ko:[
+  {q:"Higher erech?", a:"A man over 60", b:"A boy aged 5–20", ans:"b", v:"Boy 20 · Man over 60 15", f:"A man aged 20–60 is 50, but after 60 his erech drops to 15.", s:"Vayikra 27:3–7"},
+  {q:"More silver?", a:"Haman's offer to Achashverosh", b:"All the silver of the Mishkan", ans:"a", v:"Haman 10,000 kikar · Mishkan about 100", f:"The Mishkan's silver came from the half-shekel: 100 kikar and 1,775 shekel.", s:"Esther 3:9; Shemos 38:25–28"},
+  {q:"More?", a:"Delilah's pay from each Pelishti lord", b:"Avimelech's gift to Avraham", ans:"a", v:"Delilah 1,100 · Avimelech 1,000", f:"Five lords at 1,100 each comes to 5,500 pieces of silver.", s:"Shoftim 16:5; Bereishis 20:16"},
+  {q:"Worth more?", a:"An issar", b:"A perutah", ans:"a", v:"1 issar = 8 perutos", f:"The Gemara's main reckoning is 8 perutos to an issar. Another reckoning on the same daf gives 6.", s:"Kiddushin 12a"},
+  {q:"More gold?", a:"Shlomo's yearly income", b:"Malkas Sheva's gift", ans:"a", v:"Shlomo 666 kikar · Malkas Sheva 120", f:"Malkas Sheva's 120 kikar was itself a huge gift.", s:"Melachim I 10:10, 10:14"}
+ ],
+ where:{q:"Drop a pin on Beitar, the last fortress of the Bar Kochba revolt, south-west of Yerushalayim.", lat:31.7290, lng:35.1360, full:5, zero:60, label:"Beitar (today Battir)",
+  f:"Beitar fell on Tisha B'Av.", s:"Mishnah Taanis 4:6"},
+ when:{q:"In what year did the Lubavitcher Rebbe begin giving out dollars for tzedakah every Sunday?", ans:1986, lo:1985, hi:1987, min:1900, max:2020, zero:40,
+  f:"The Rebbe, then in his eighties, stood for hours each week, handing each person a dollar to give to tzedakah. It applies the teaching that when two people meet, something good should come out of it for a third.", s:"Chabad.org"}
 },
-links:{
-rows:["Torah","Nach","Chazal"], cols:["Punishment","Not consumed by fire","Light"],
-cards:[
-{t:"250 men holding pans of ketores", r:0,c:0, f:"Fire came out from Hashem and consumed Korach's 250 men who offered ketores.", s:"Bamidbar 16:35"},
-{t:"A bush in the wilderness", r:0,c:1, f:"'The bush was burning in fire, but the bush was not consumed.'", s:"Shemos 3:2"},
-{t:"A pillar that went ahead of them at night", r:0,c:2, f:"The pillar of fire went ahead leha'ir lahem, to give them light, so they could travel by day and by night.", s:"Shemos 13:21"},
-{t:"Two captains and their men, on a hilltop", r:1,c:0, f:"Achazya sent captains of fifty to seize Eliyahu. Fire came down twice. The third captain begged, and he was spared.", s:"Melachim II 1:9–15"},
-{t:"Three men walk out with not even the smell of smoke", r:1,c:1, f:"Chananya, Mishael and Azarya came out of the furnace without a hair singed and with no smell of fire.", s:"Daniel 3:27"},
-{t:"Ten of gold in the Heichal", r:1,c:2, f:"Shlomo made ten golden menoros for the Heichal, five on the right and five on the left.", s:"Melachim I 7:49"},
-{t:"Ours is one-sixtieth of it", r:2,c:0, f:"Chazal teach that ordinary fire is one-sixtieth of the fire of Gehinom.", s:"Berachos 57b"},
-{t:"Avraham in Ur Kasdim", r:2,c:1, f:"Nimrod threw Avraham into a fiery furnace in Ur Kasdim, and Hashem saved him.", s:"Pesachim 118a"},
-{t:"Don't make the bracha until you can use it", r:2,c:2, f:"The bracha on the Havdalah flame is said only once you can benefit from its light.", s:"Mishnah Berachos 8:6"}
-]
+{
+ id:"names", day:"Thursday", title:"Names", icon:"📜",
+ blurb:"Who gave a name, what it meant, and how it changed.",
+ tot:{
+  prompt:"Did the name come from Hashem, or was it given by a person?",
+  a:"From Hashem", b:"Given by a person",
+  cards:[
+   {t:"Yitzchak", ans:"a", f:"Hashem told Avraham the name a year before he was born.", s:"Bereishis 17:19"},
+   {t:"Yishmael", ans:"a", f:"A malach told Hagar the name before birth: 'for Hashem heard your affliction.'", s:"Bereishis 16:11"},
+   {t:"Yoshiyahu", ans:"a", f:"A navi named him about three hundred years before his birth, in Yeravam's time.", s:"Melachim I 13:2"},
+   {t:"Moshe", ans:"b", f:"Pharaoh's daughter named him, 'for I drew him from the water.'", s:"Shemos 2:10"},
+   {t:"Binyamin", ans:"b", f:"Rachel called him Ben-Oni as she died. Yaakov renamed him Binyamin.", s:"Bereishis 35:18"},
+   {t:"Beltshatzar", ans:"b", f:"Ashpenaz, the chief officer, gave Daniel a Bavli name.", s:"Daniel 1:7"},
+   {t:"Shadrach", ans:"b", f:"Chananya's Bavli name, given by the same officer.", s:"Daniel 1:7"},
+   {t:"Yehuda", ans:"b", f:"Leah: 'This time I will thank Hashem.'", s:"Bereishis 29:35"}
+  ],
+  wrap:"The Yerushalmi lists four people named before they were born: Yitzchak, Yishmael, Shlomo and Yoshiyahu. (Yerushalmi Berachos 1:6)"
+ },
+ links:{
+  rows:["Torah","Nach","Chazal"], cols:["A person","A place","A Name of Hashem"],
+  cards:[
+   {t:"\"This one will comfort us\"", r:0,c:0, f:"Lemech named his son Noach: 'this one will comfort us from our work.'", s:"Bereishis 5:29"},
+   {t:"Named for an oath and seven ewes", r:0,c:1, f:"Avraham gave Avimelech seven ewes as witness, and both swore an oath there. Be'er Sheva holds both meanings, 'seven' and 'oath.'", s:"Bereishis 21:28–31"},
+   {t:"\"I will be what I will be\"", r:0,c:2, f:"At the sneh, Moshe asked what name to give; Hashem answered Ehyeh asher ehyeh.", s:"Shemos 3:14"},
+   {t:"\"From Hashem I asked for him\"", r:1,c:0, f:"Chana named Shmuel because she had asked Hashem for him.", s:"Shmuel I 1:20"},
+   {t:"\"Today I rolled away the disgrace of Mitzrayim\"", r:1,c:1, f:"After the bris at the Yarden, the place was named Gilgal, from galosi, 'I rolled away.'", s:"Yehoshua 5:9"},
+   {t:"\"That is My Name; My glory I give to no other\"", r:1,c:2, f:"'I am Hashem, that is My Name, and My glory I will not give to another.'", s:"Yeshayahu 42:8"},
+   {t:"A sage who judged an innkeeper by his name", r:2,c:0, f:"Rabbi Meir paid attention to names. He was wary of an innkeeper named Kidor, from 'ki dor tahpuchos,' and he was right.", s:"Yoma 83b"},
+   {t:"Two names joined into one", r:2,c:1, f:"Avraham called the place Yir'eh, and Shem called it Shalem. Hashem joined the two into Yerushalayim.", s:"Bereishis Rabbah 56:10"},
+   {t:"Why you don't say this word in a bathhouse", r:2,c:2, f:"Shalom is one of Hashem's Names, so one does not greet a friend with 'shalom' in a bathhouse.", s:"Shabbos 10b"}
+  ]
+ },
+ chrono:{
+  prompt:"Name changes. Put them in the order they happened.",
+  anchor:{t:"Avram becomes Avraham"},
+  events:[
+   {t:"Yaakov is first called Yisrael, by the malach he wrestled"},
+   {t:"Yosef becomes Tzafnas Pane'ach"},
+   {t:"Hoshea becomes Yehoshua"},
+   {t:"Elyakim becomes Yehoyakim, renamed by Pharaoh Necho"},
+   {t:"Matanya becomes Tzidkiyahu, renamed by Nevuchadnetzar"}
+  ], anchorIndex:0,
+  fact:"Hashem later confirmed Yaakov's new name himself (Bereishis 35:10). Even so, the Torah keeps calling him Yaakov too, while Avraham is never called Avram again.", s:"Bereishis 17:5; 32:29; 41:45; Bamidbar 13:16; Melachim II 23:34; 24:17; Berachos 13a"
+ },
+ ko:[
+  {q:"More names, according to the Midrash?", a:"Moshe", b:"Yisro", ans:"a", v:"Moshe 10 · Yisro 7", f:"Of all of them, Hashem used only the name Pharaoh's daughter gave: Moshe.", s:"Vayikra Rabbah 1:3; Rashi Shemos 18:1"},
+  {q:"Higher gematria?", a:"Avram", b:"Avraham", ans:"b", v:"Avraham 248 · Avram 243", f:"248 matches the count of a person's limbs. With the heh, Avraham was given mastery over all of them.", s:"Nedarim 32b"},
+  {q:"Higher gematria?", a:"Hoshea", b:"Yehoshua", ans:"b", v:"Yehoshua 391 · Hoshea 381", f:"The yud taken from Sarai complained before Hashem until it was added to Yehoshua's name.", s:"Sanhedrin 107a"},
+  {q:"How many people does each source say were named before birth?", a:"The Yerushalmi", b:"Pirkei d'Rabbi Eliezer", ans:"b", v:"Pirkei d'Rabbi Eliezer 6 · Yerushalmi 4", f:"Pirkei d'Rabbi Eliezer adds Moshe and the name of Moshiach.", s:"Yerushalmi Berachos 1:6; Pirkei d'Rabbi Eliezer 32"},
+  {q:"More Hebrew letters?", a:"Maher-shalal-chash-baz", b:"Tzafnas Pane'ach", ans:"a", v:"Maher-shalal-chash-baz 10 · Tzafnas Pane'ach 8", f:"Yeshayahu gave his son this name as a prophecy that the spoils would soon be taken.", s:"Yeshayahu 8:1–4; Bereishis 41:45"}
+ ],
+ where:{q:"Drop a pin on Charan, where Avram set out from at 75, and where eleven of Yaakov's sons were born.", lat:36.8650, lng:39.0310, full:50, zero:600, label:"Charan (today Harran, Turkey)",
+  f:"Avram left Charan at 75. Yaakov later worked there for Lavan for twenty years.", s:"Bereishis 12:4; 29–31"},
+ when:{q:"In what year did Emperor Joseph II order the Jews of the Habsburg lands to take fixed surnames and German first names?", ans:1787, lo:1786, hi:1788, min:1600, max:1950, zero:100,
+  f:"The decree is dated July 23, 1787. Most of the well-known Galitzianer surnames date from it.", s:"YIVO Encyclopedia"}
 },
-chrono:{
-prompt:"Har HaCarmel. Put the events in order.",
-anchor:{t:"Eliyahu challenges the prophets of Baal"},
-events:[
-{t:"They call out and dance around their mizbeach until noon"},
-{t:"Eliyahu digs a trench and has water poured three times"},
-{t:"Eliyahu davens: 'Aneini Hashem, aneini'"},
-{t:"Fire falls and consumes the korban, the stones and the water"},
-{t:"The people cry: 'Hashem Hu HaElokim'"}
-], anchorIndex:0,
-fact:"Twelve jars of water were poured in all, four jars three times, during a drought. We say 'Hashem Hu HaElokim' seven times at the end of Ne'ilah.", s:"Melachim I 18:21–39"
+{
+ id:"bread", day:"Friday", title:"Bread", icon:"🍞",
+ blurb:"Korbanos, grain, the man, and the matzah-machine debate.",
+ tot:{
+  prompt:"Was this bread chametz or matzah?",
+  a:"Chametz", b:"Matzah",
+  cards:[
+   {t:"The shtei halechem of Shavuos", ans:"a", f:"Two leavened wheat loaves, the first offering from the new wheat.", s:"Vayikra 23:17"},
+   {t:"Ten of the todah's forty loaves", ans:"a", f:"A korban todah came with 30 matzah loaves and 10 chametz ones.", s:"Vayikra 7:12–13"},
+   {t:"Lechem hapanim", ans:"b", f:"Twelve loaves sat on the Shulchan all week, and they were matzah.", s:"Menachos 5:1"},
+   {t:"Ordinary menachos", ans:"b", f:"'No mincha you bring to Hashem may be made chametz.'", s:"Vayikra 2:11"},
+   {t:"What Lot baked for his guests", ans:"b", f:"'He baked matzos and they ate,' on the night before Sedom's destruction.", s:"Bereishis 19:3"},
+   {t:"The nazir's basket", ans:"b", f:"At the end of his nezirus he brings loaves and wafers of matzah.", s:"Bamidbar 6:15"},
+   {t:"Bread for the kohanim's inauguration", ans:"b", f:"The milu'im used matzah loaves, cakes and wafers.", s:"Shemos 29:2"},
+   {t:"The dough carried out of Mitzrayim", ans:"b", f:"It had no time to rise, so they baked ugos matzos.", s:"Shemos 12:39"}
+  ],
+  wrap:"Of all the menachos, only two came as chametz: the todah's loaves and the shtei halechem. (Menachos 5:1)"
+ },
+ links:{
+  rows:["Wheat","Barley","The man"], cols:["Torah","Nach","Chazal"],
+  cards:[
+   {t:"Found in the field during this harvest", r:0,c:0, f:"Reuven found the duda'im 'in the days of the wheat harvest'.", s:"Bereishis 30:14"},
+   {t:"A king sends 20,000 kor of it every year", r:0,c:1, f:"Shlomo paid Chiram 20,000 kor of wheat every year for the cedars and cypresses of Levanon.", s:"Melachim I 5:24–25"},
+   {t:"The fruit Adam ate, according to one Tanna", r:0,c:2, f:"Rabbi Yehuda says the Tree of Knowledge was wheat, since a child cannot say 'Abba' and 'Imma' until he has tasted grain.", s:"Berachos 40a"},
+   {t:"The one korban made of coarse flour of this grain", r:1,c:0, f:"The sotah brings barley flour, with no oil and no levonah.", s:"Bamidbar 5:15"},
+   {t:"Twenty loaves feed a hundred men, with food left over", r:1,c:1, f:"A man brought Elisha twenty barley loaves. 'How can I set this before a hundred men?' They ate, and food was left over.", s:"Melachim II 4:42–44"},
+   {t:"The Omer offering, brought on the second day of Pesach", r:1,c:2, f:"All menachos are wheat except two, the Omer and the sotah's offering, which are barley.", s:"Mishnah Sotah 2:1; Menachos 84a"},
+   {t:"It tasted like honey wafers", r:2,c:0, f:"Its taste was like tzapichis bidvash, a wafer with honey.", s:"Shemos 16:31"},
+   {t:"\"Grain from heaven,\" bread of the mighty", r:2,c:1, f:"'He gave them grain from heaven; each man ate the bread of the mighty.'", s:"Tehillim 78:24–25"},
+   {t:"It tasted like whatever you wanted", r:2,c:2, f:"Each person tasted whatever he had in mind. That is how the Torah can describe it both as honey and as oil.", s:"Yoma 75a"}
+  ]
+ },
+ chrono:{
+  prompt:"Put these melachos in the order the Mishnah lists them. It is not necessarily the order on a farm.",
+  anchor:{t:"Kotzer: reaping"},
+  events:[
+   {t:"Zoreia: sowing"},
+   {t:"Choresh: plowing"},
+   {t:"Dash: threshing"},
+   {t:"Tochen: grinding"},
+   {t:"Ofeh: baking"}
+  ], anchorIndex:2,
+  fact:"The Mishnah lists sowing before plowing. The Gemara explains that in Eretz Yisrael they plowed again after sowing.", s:"Mishnah Shabbos 7:2; Shabbos 73b"
+ },
+ ko:[
+  {q:"Longer loaf?", a:"Lechem hapanim", b:"Shtei halechem", ans:"a", v:"Lechem hapanim 10 tefachim · Shtei halechem 7", f:"Lechem hapanim was 10 by 5 tefachim, and the shtei halechem 7 by 4.", s:"Mishnah Menachos 11:4"},
+  {q:"More loaves?", a:"One korban todah", b:"The lechem hapanim", ans:"a", v:"Todah 40 · Lechem hapanim 12", f:"Ten each of four kinds. Most had to be eaten in one day and one night.", s:"Vayikra 7:12–15; Menachos 77b"},
+  {q:"More flour per loaf?", a:"Lechem hapanim", b:"Shtei halechem", ans:"a", v:"Lechem hapanim 2 isaron · Shtei halechem 1", f:"Each shtei halechem loaf used one isaron, and each lechem hapanim loaf used two.", s:"Vayikra 24:5, 23:17"},
+  {q:"Larger share of challah?", a:"A homemaker", b:"A professional baker", ans:"a", v:"Homemaker 1/24 · Baker 1/48", f:"A home batch is small, so a bigger share is needed for a respectable gift to the kohen.", s:"Mishnah Challah 2:7"},
+  {q:"Larger by halachic volume?", a:"A kebeitzah", b:"A kezayis", ans:"a", v:"Kebeitzah is larger", f:"A common view puts a kezayis at about half a kebeitzah.", s:"Mishnah Berurah 486:1"}
+ ],
+ where:{q:"Drop a pin on Beis Lechem, 'the house of bread,' where Rus gleaned in the barley harvest.", lat:31.7054, lng:35.2024, full:5, zero:60, label:"Beis Lechem",
+  f:"Naomi and Rus arrived at the start of the barley harvest.", s:"Rus 1:22–2:3"},
+ when:{q:"In what year did Isaac Singer of Alsace build the first known machine for rolling matzah dough?", ans:1838, lo:1837, hi:1839, min:1700, max:1950, zero:80,
+  f:"By the 1850s the machine had reached Eastern Europe and set off a major halachic debate. Some poskim opposed machine matzah and others permitted or even preferred it, and the debate continues today.", s:"OU; Jonathan Sarna"}
 },
-ko:[
-{q:"More?", a:"Prophets of Baal", b:"Prophets of the Asherah", ans:"a", v:"Baal 450 · Asherah 400", f:"Both groups were called to the Carmel, and they ate at Izevel's table.", s:"Melachim I 18:19"},
-{q:"More?", a:"Shimshon's foxes", b:"Korach's men with ketores", ans:"a", v:"Foxes 300 · Korach's men 250", f:"The foxes were tied in pairs, so there were 150 torches.", s:"Shoftim 15:4; Bamidbar 16:35"},
-{q:"More pesukim?", a:"Parshas Tzav (the fire that must never go out)", b:"Parshas Shemini (fire from heaven)", ans:"a", v:"Tzav 97 · Shemini 91", f:"'A constant fire shall burn on the mizbeach; it shall not go out.'", s:"Vayikra 6:6; Masoretic counts"},
-{q:"More?", a:"Dates for bringing wood for the mizbeach", b:"Days of Chanukah", ans:"a", v:"Wood 9 · Chanukah 8", f:"Families who brought wood in Ezra's time kept the privilege on fixed dates, including Tu B'Av.", s:"Mishnah Taanis 4:5"},
-{q:"More brachos?", a:"Regular Motzei Shabbos Havdalah", b:"Ordinary Friday-night Kiddush", ans:"a", v:"Havdalah 4 · Kiddush 2", f:"Wine, besamim, fire and hamavdil. At borei me'orei ha'eish we look at our fingernails by the light.", s:"Shulchan Aruch OC 296:1, 298:3"}
-],
-where:{q:"Drop a pin on Har HaCarmel, the ridge above today's Chaifa.", lat:32.6620, lng:35.0880, full:15, zero:80, label:"Har HaCarmel (traditional site, Muhraka)",
-f:"The exact site is not certain, so anywhere along the ridge gets full credit.", s:"Melachim I 18"},
-when:{q:"In what year were 24 wagonloads of Talmud manuscripts burned in Paris?", ans:1242, lo:1240, hi:1244, min:1000, max:1500, zero:150,
-f:"The Maharam of Rothenburg saw the burning and wrote the kinah Sha'ali Serufah Ba'eish, which Ashkenazim say on Tisha B'Av.", s:"Encyclopaedia Judaica; some historians date it 1240–1244"}
+{
+ id:"fire", day:"Motzei Shabbos", title:"Fire", icon:"🔥",
+ blurb:"From Adam's first fire to the Talmud burned in Paris.",
+ tot:{
+  prompt:"Was the fire miraculous, or lit by people?",
+  a:"Miraculous fire", b:"Lit by people",
+  cards:[
+   {t:"The Mishkan's first korbanos", ans:"a", f:"Fire came out from before Hashem and consumed the korban, and the people fell on their faces.", s:"Vayikra 9:24"},
+   {t:"Shlomo dedicates the Beis Hamikdash", ans:"a", f:"When Shlomo finished davening, fire came down from heaven onto the mizbeach.", s:"Divrei Hayamim II 7:1"},
+   {t:"Taveirah", ans:"a", f:"Fire from Hashem burned at the edge of the camp until Moshe davened. The place was named 'Burning.'", s:"Bamidbar 11:1–3"},
+   {t:"Adam's first fire", ans:"b", f:"On the first Motzei Shabbos, Hashem gave Adam the idea to rub two stones together, and fire came out. That is why we make a bracha on fire at Havdalah.", s:"Pesachim 54a"},
+   {t:"The Akeidah", ans:"b", f:"Avraham carried the fire and the knife himself, and Yitzchak carried the wood.", s:"Bereishis 22:6"},
+   {t:"Shimshon's foxes", ans:"b", f:"He tied torches between pairs of foxes and sent them into the Pelishtim's grain.", s:"Shoftim 15:4–5"},
+   {t:"Yoav's barley field", ans:"b", f:"Yoav ignored Avshalom's messages, so Avshalom had his servants set Yoav's field on fire. Yoav came at once.", s:"Shmuel II 14:29–31"},
+   {t:"The first Beis Hamikdash", ans:"b", f:"Nevuzaradan burned the House of Hashem and every great house in Yerushalayim.", s:"Melachim II 25:8–9"}
+  ]
+ },
+ links:{
+  rows:["Torah","Nach","Chazal"], cols:["Punishment","Not consumed by fire","Light"],
+  cards:[
+   {t:"250 men holding pans of ketores", r:0,c:0, f:"Fire came out from Hashem and consumed Korach's 250 men who offered ketores.", s:"Bamidbar 16:35"},
+   {t:"A bush in the wilderness", r:0,c:1, f:"'The bush was burning in fire, but the bush was not consumed.'", s:"Shemos 3:2"},
+   {t:"A pillar that went ahead of them at night", r:0,c:2, f:"The pillar of fire went ahead leha'ir lahem, to give them light, so they could travel by day and by night.", s:"Shemos 13:21"},
+   {t:"Two captains and their men, on a hilltop", r:1,c:0, f:"Achazya sent captains of fifty to seize Eliyahu. Fire came down twice. The third captain begged, and he was spared.", s:"Melachim II 1:9–15"},
+   {t:"Three men walk out with not even the smell of smoke", r:1,c:1, f:"Chananya, Mishael and Azarya came out of the furnace without a hair singed and with no smell of fire.", s:"Daniel 3:27"},
+   {t:"Ten of gold in the Heichal", r:1,c:2, f:"Shlomo made ten golden menoros for the Heichal, five on the right and five on the left.", s:"Melachim I 7:49"},
+   {t:"Ours is one-sixtieth of it", r:2,c:0, f:"Chazal teach that ordinary fire is one-sixtieth of the fire of Gehinom.", s:"Berachos 57b"},
+   {t:"Avraham in Ur Kasdim", r:2,c:1, f:"Nimrod threw Avraham into a fiery furnace in Ur Kasdim, and Hashem saved him.", s:"Pesachim 118a"},
+   {t:"Don't make the bracha until you can use it", r:2,c:2, f:"The bracha on the Havdalah flame is said only once you can benefit from its light.", s:"Mishnah Berachos 8:6"}
+  ]
+ },
+ chrono:{
+  prompt:"Har HaCarmel. Put the events in order.",
+  anchor:{t:"Eliyahu challenges the prophets of Baal"},
+  events:[
+   {t:"They call out and dance around their mizbeach until noon"},
+   {t:"Eliyahu digs a trench and has water poured three times"},
+   {t:"Eliyahu davens: 'Aneini Hashem, aneini'"},
+   {t:"Fire falls and consumes the korban, the stones and the water"},
+   {t:"The people cry: 'Hashem Hu HaElokim'"}
+  ], anchorIndex:0,
+  fact:"Twelve jars of water were poured in all, four jars three times, during a drought. We say 'Hashem Hu HaElokim' seven times at the end of Ne'ilah.", s:"Melachim I 18:21–39"
+ },
+ ko:[
+  {q:"More?", a:"Prophets of Baal", b:"Prophets of the Asherah", ans:"a", v:"Baal 450 · Asherah 400", f:"Both groups were called to the Carmel, and they ate at Izevel's table.", s:"Melachim I 18:19"},
+  {q:"More?", a:"Shimshon's foxes", b:"Korach's men with ketores", ans:"a", v:"Foxes 300 · Korach's men 250", f:"The foxes were tied in pairs, so there were 150 torches.", s:"Shoftim 15:4; Bamidbar 16:35"},
+  {q:"More pesukim?", a:"Parshas Tzav (the fire that must never go out)", b:"Parshas Shemini (fire from heaven)", ans:"a", v:"Tzav 97 · Shemini 91", f:"'A constant fire shall burn on the mizbeach; it shall not go out.'", s:"Vayikra 6:6; Masoretic counts"},
+  {q:"More?", a:"Dates for bringing wood for the mizbeach", b:"Days of Chanukah", ans:"a", v:"Wood 9 · Chanukah 8", f:"Families who brought wood in Ezra's time kept the privilege on fixed dates, including Tu B'Av.", s:"Mishnah Taanis 4:5"},
+  {q:"More brachos?", a:"Regular Motzei Shabbos Havdalah", b:"Ordinary Friday-night Kiddush", ans:"a", v:"Havdalah 4 · Kiddush 2", f:"Wine, besamim, fire and hamavdil. At borei me'orei ha'eish we look at our fingernails by the light.", s:"Shulchan Aruch OC 296:1, 298:3"}
+ ],
+ where:{q:"Drop a pin on Har HaCarmel, the ridge above today's Chaifa.", lat:32.6620, lng:35.0880, full:15, zero:80, label:"Har HaCarmel (traditional site, Muhraka)",
+  f:"The exact site is not certain, so anywhere along the ridge gets full credit.", s:"Melachim I 18"},
+ when:{q:"In what year were 24 wagonloads of Talmud manuscripts burned in Paris?", ans:1242, lo:1240, hi:1244, min:1000, max:1500, zero:150,
+  f:"The Maharam of Rothenburg saw the burning and wrote the kinah Sha'ali Serufah Ba'eish, which Ashkenazim say on Tisha B'Av.", s:"Encyclopaedia Judaica; some historians date it 1240–1244"}
 }
 ];
+
 </script>
 <script>
-const REPO_ISSUES = "https://github.com/productmanage45-jpg/jewish-spark/issues/new";
-const GAMES = ["This or That","Links","Chrono","Knockout","Where & When"];
-const $ = s => document.querySelector(s);
-const app = $("#app");
-let ST = null; // current play state
-const store = {
-get(k){try{return JSON.parse(localStorage.getItem("jspark_"+k))}catch(e){return null}},
-set(k,v){try{localStorage.setItem("jspark_"+k,JSON.stringify(v))}catch(e){}}
+const REPO_ISSUES="https://github.com/productmanage45-jpg/jewish-spark/issues/new";
+const GAMES=[["This or That","Sort the cards into two piles","var(--c3)"],["Links","Fill the grid: every card fits one row and one column","var(--c2)"],["Chrono","Put the events in order","var(--c6)"],["Knockout","Pick the winner of each matchup","var(--c4)"],["Where & When","Drop a pin, slide to the year","var(--c0)"]];
+const DAYC=["var(--c1)","var(--c5)","var(--c0)","var(--c4)","var(--c3)","var(--c2)","var(--c6)"];
+const PAL=["var(--c0)","var(--c1)","var(--c2)","var(--c3)","var(--c4)","var(--c5)","var(--c6)"];
+const $=s=>document.querySelector(s), app=$("#app");
+const store={get(k){try{return JSON.parse(localStorage.getItem("jspark_"+k))}catch(e){return null}},set(k,v){try{localStorage.setItem("jspark_"+k,JSON.stringify(v))}catch(e){}}};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const factCard=(t,f,s,d=0)=>`<div class="fact" style="animation-delay:${d}ms">${t?`<b>${t}</b>`:""}<p>${esc(f)}</p>${s?`<span class="src">${esc(s)}</span>`:""}</div>`;
+const medalOf=p=>p>=90?["Gold","#e8b923"]:p>=70?["Silver","#b9c0c7"]:p>=50?["Bronze","#c9824b"]:["Completed","#c8a8f6"];
+const yearLabel=y=>y<0?`${-y} BCE`:y<1000?`${y} CE`:`${y}`;
+const tilt=()=>(Math.random()*6-3).toFixed(1);
+let ST=null;
+const toast=m=>{const d=document.createElement("div");d.className="toast";d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),2200)};
+
+/* ---- drag helper: drag el onto any [data-drop]; tap zones also call onDrop ---- */
+function dragify(el,onDrop){
+  el.addEventListener("pointerdown",e=>{
+    e.preventDefault(); el.setPointerCapture(e.pointerId);
+    const sx=e.clientX,sy=e.clientY; let hot=null;
+    el.classList.add("dragging");
+    const zoneAt=(x,y)=>[...document.querySelectorAll("[data-drop]")].find(z=>{const r=z.getBoundingClientRect();return x>=r.left&&x<=r.right&&y>=r.top&&y<=r.bottom});
+    const mv=ev=>{const dx=ev.clientX-sx,dy=ev.clientY-sy;el.style.transform=`translate(${dx}px,${dy}px) rotate(${dx/18}deg) scale(1.04)`;
+      const z=zoneAt(ev.clientX,ev.clientY); if(z!==hot){hot&&hot.classList.remove("hot");hot=z;hot&&hot.classList.add("hot")}};
+    const up=ev=>{el.removeEventListener("pointermove",mv);el.removeEventListener("pointerup",up);el.removeEventListener("pointercancel",up);
+      el.classList.remove("dragging"); hot&&hot.classList.remove("hot");
+      const z=zoneAt(ev.clientX,ev.clientY);
+      if(z){onDrop(z)} else {el.style.transition="transform .25s";el.style.transform="";setTimeout(()=>el.style.transition="",260)}};
+    el.addEventListener("pointermove",mv);el.addEventListener("pointerup",up);el.addEventListener("pointercancel",up);
+  });
+}
+function deckHTML(texts,colors,leftLabel){
+  if(!texts.length) return "";
+  const n=texts.length; let h=`<div class="deck">`;
+  for(let k=Math.min(n,3)-1;k>=1;k--) h+=`<div class="pc under" style="background:${colors[k]};transform:translate(${k*7}px,${k*7}px) rotate(${k*3}deg)"></div>`;
+  h+=`<div class="pc topc" id="topc" style="background:${colors[0]};--r:${tilt()}deg">${esc(texts[0])}</div><span class="left">${n} card${n>1?"s":""} left</span></div>`;
+  return h;
+}
+
+/* ---- home ---- */
+window.home=function(){
+  ST=null; scrollTo(0,0);
+  const fan=[["var(--c1)",-24,-40],["var(--c3)",-8,-14],["var(--c5)",8,12],["var(--c0)",22,38]].map((c,k)=>`<i style="background:${c[0]};transform:translateX(${c[2]}px) rotate(${c[1]}deg);animation-delay:${k*90}ms"></i>`).join("");
+  app.innerHTML=`<section class="hero"><div><h1>Seven days. Five games a day.</h1><p>Each day takes one everyday thing, like oil, stones or bread, and opens it up through Torah. All seven days are unlocked for testing, so play them in any order.</p></div><div class="fan">${fan}</div></section>
+  <div class="days">${EDITIONS.map((e,i)=>{const r=store.get("res_"+e.id);return `<button class="day" style="background:${DAYC[i]};animation-delay:${i*50}ms" onclick="openDay(${i})"><small>${e.day}</small><h3>${e.title}</h3><span>${esc(e.blurb)}</span><span class="st">${r?`${medalOf(r.total)[0]} · ${r.total}%`:"Play"}</span></button>`}).join("")}</div>
+  <div class="card fb"><h3 style="margin:0 0 6px">Feedback on the whole app</h3>
+   <textarea id="gfb" placeholder="What did you like? What was confusing? Any facts that looked wrong?"></textarea>
+   <div class="row" style="margin-top:10px"><button class="btn" onclick="sendFb('General','',$('#gfb').value)">Send feedback</button><button class="btn ghost" onclick="copyFb('General','',$('#gfb').value)">Copy feedback</button></div>
+   <p class="small">"Send" opens a GitHub form, which needs a free GitHub account. No account? Tap "Copy" and paste it to whoever invited you.</p></div>`;
 };
-const shuffle = a => {a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
-const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const fact = (f,s) => `<div class="fact">${esc(f)}${s?`<span class="src">${esc(s)}</span>`:""}</div>`;
-const medalOf = p => p>=90?["🥇","Gold"]:p>=70?["🥈","Silver"]:p>=50?["🥉","Bronze"]:["⭐","Completed"];
-const yearLabel = y => y<0?`${-y} BCE`:y<1000?`${y} CE`:`${y}`;
-function home(){
-ST=null; window.scrollTo(0,0);
-app.innerHTML = `
-<div class="card sys"><b>Welcome, tester!</b> Each day has one theme and five short games. All seven days are open, so play them in any order. When you finish a day, please leave quick feedback. It takes about 6–11 minutes per day.</div>
-<div class="grid7">${EDITIONS.map((e,i)=>{const r=store.get("res_"+e.id);return `
-<div class="ed" onclick="start(${i})"><div class="ic">${e.icon}</div><div class="d">${e.day}</div><h3>${e.title}</h3><p>${esc(e.blurb)}</p>
-<div class="res">${r?`${medalOf(r.total)[0]} ${r.total}% · play again`:"▶ Play"}</div></div>`}).join("")}</div>
-<div class="card sys" style="margin-top:14px"><b>General feedback</b> about the whole app:
-<textarea id="gfb" placeholder="What did you like? What was confusing? Any errors in the facts?"></textarea>
-<div class="row" style="margin-top:8px"><button class="primary" onclick="sendFb('General','',$('#gfb').value)">Send feedback</button><button onclick="copyFb('General','',$('#gfb').value)">Copy feedback</button></div>
-<div class="small" style="margin-top:6px">"Send" opens a GitHub feedback form, which needs a free GitHub account. No account? Use "Copy" and send it to whoever invited you.</div></div>`;
+
+/* ---- day screen ---- */
+window.openDay=function(i){
+  if(!ST||ST.i!==i) ST={e:EDITIONS[i],i,scores:[null,null,null,null,null],g:0};
+  scrollTo(0,0);
+  const e=ST.e, done=ST.scores.filter(s=>s!=null).length;
+  app.innerHTML=`<section class="dayhead" style="background:${DAYC[i]}"><small>${e.day} · Week 1</small><h1>${e.title}</h1><div>${esc(e.blurb)}</div></section>
+  <div class="glist">${GAMES.map((g,k)=>`<button class="gitem" style="animation-delay:${k*60}ms" onclick="play(${k})"><span class="sw" style="background:${g[2]}"></span><span><b>${g[0]}</b><em>${g[1]}</em></span><span class="stt">${ST.scores[k]!=null?`<span class="mark y">✓</span> ${ST.scores[k]}%`:"Play ›"}</span></button>`).join("")}</div>
+  ${done===5?`<div class="next"><button class="btn" onclick="finish()">See my medal</button></div>`:""}`;
+};
+window.play=function(k){ST.g=k;scrollTo(0,0);[tot,links,chrono,ko,ww][k]()};
+function gameHead(sub,q){
+  const [n,,c]=GAMES[ST.g];
+  return `<div class="gtop"><button class="back" aria-label="Back" onclick="openDay(${ST.i})">←</button><span class="small">${ST.e.title}</span><div class="dots">${GAMES.map((g,k)=>`<i style="${ST.scores[k]!=null||k===ST.g?`background:${g[2]}`:""}"></i>`).join("")}</div></div>
+  <section class="banner" style="background:${c}"><small>${sub||"Game "+(ST.g+1)+" of 5"}</small><h2>${n}</h2>${q?`<div class="q">${esc(q)}</div>`:""}</section>`;
 }
-function start(i){
-const e=EDITIONS[i];
-ST={e,i,g:0,scores:[null,null,null,null,null]};
-renderGame();
+function done(score,label){
+  ST.scores[ST.g]=score;
+  const nxt=ST.scores.findIndex(s=>s==null);
+  return `<div class="next"><button class="btn" onclick="${nxt<0?"finish()":`play(${nxt})`}">${nxt<0?"See my medal →":"Next: "+GAMES[nxt][0]+" →"}</button></div>`;
 }
-function header(){
-return `<div class="small">${ST.e.icon} ${ST.e.day} · ${ST.e.title}</div>
-<div class="steps">${GAMES.map((n,k)=>`<span class="${k===ST.g?"on":ST.scores[k]!=null?"done":""}">${k+1}. ${n}</span>`).join("")}</div>`;
+
+/* ---- This or That ---- */
+function tot(){
+  const t=ST.e.tot;
+  const S=ST.tt={deck:shuffle(t.cards.map((_,k)=>k)),a:[],b:[],col:{}};
+  t.cards.forEach((_,k)=>S.col[k]=PAL[k%7]);
+  drawTot();
 }
-function next(score){ST.scores[ST.g]=score;ST.g++;window.scrollTo(0,0);renderGame()}
-function renderGame(){
-if(ST.g>=5) return finish();
-[renderTot,renderLinks,renderChrono,renderKo,renderWW][ST.g]();
+function drawTot(reveal){
+  const t=ST.e.tot,S=ST.tt;
+  const pile=(side)=>S[side].map(k=>{const c=t.cards[k];const ok=c.ans===side;
+    return `<div class="pc ${reveal?(ok?"right":"wrong"):""}" style="background:${S.col[k]};transform:rotate(${(k%3-1)*2}deg)" ${reveal?"":`onclick="event.stopPropagation();totBack(${k})"`}>${esc(c.t)}${reveal?`<span class="mark ${ok?"y":"n"}">${ok?"✓":"✗"}</span>`:""}</div>`}).join("");
+  app.innerHTML=gameHead("",t.prompt)+`
+   <div class="bins"><div class="bin zone" data-drop="a" onclick="totDrop('a')"><h3>${esc(t.a)}</h3>${pile("a")}</div><div class="bin zone" data-drop="b" onclick="totDrop('b')"><h3>${esc(t.b)}</h3>${pile("b")}</div></div>
+   ${reveal?"":S.deck.length?deckHTML(S.deck.map(k=>t.cards[k].t),S.deck.map(k=>S.col[k]))+`<p class="hint">Drag the card into a pile, or tap a pile. Tap a sorted card to take it back.</p>`
+     :`<div class="next"><button class="btn" onclick="totSubmit()">Check my piles</button></div>`}
+   <div id="tres"></div>`;
+  const tc=$("#topc"); if(tc) dragify(tc,z=>totDrop(z.dataset.drop));
 }
-const nextBtn = (score,label="Next game →") => `<div style="margin-top:14px"><button class="primary" onclick="next(${score})">${ST.g===4?"See results →":label}</button></div>`;
-/* ---------- This or That ---------- */
-function renderTot(){
-const t=ST.e.tot; const order=ST.totOrder||(ST.totOrder=shuffle(t.cards.map((_,k)=>k))); ST.totSel=ST.totSel||{};
-app.innerHTML = header()+`<div class="card"><h2>This or That</h2><p class="prompt">${esc(t.prompt)}</p>
-${order.map(k=>{const c=t.cards[k];const s=ST.totSel[k];return `<div class="tot-row"><div class="t">${esc(c.t)}</div>
-<button class="${s==="a"?"sel":""}" onclick="totPick(${k},'a')">${esc(t.a)}</button>
-<button class="${s==="b"?"sel":""}" onclick="totPick(${k},'b')">${esc(t.b)}</button></div>`}).join("")}
-<div style="margin-top:14px"><button class="primary" id="totgo" ${Object.keys(ST.totSel).length<t.cards.length?"disabled":""} onclick="totSubmit()">Submit</button></div></div>`;
+window.totDrop=s=>{const S=ST.tt;if(!S.deck.length)return;S[s].push(S.deck.shift());drawTot()};
+window.totBack=k=>{const S=ST.tt;S.a=S.a.filter(x=>x!==k);S.b=S.b.filter(x=>x!==k);S.deck.unshift(k);drawTot()};
+window.totSubmit=()=>{
+  const t=ST.e.tot,S=ST.tt; drawTot(true);
+  const right=S.a.filter(k=>t.cards[k].ans==="a").length+S.b.filter(k=>t.cards[k].ans==="b").length;
+  const sc=Math.round(right/t.cards.length*100);
+  $("#tres").innerHTML=`<div class="facts"><div><span class="score">${right}/${t.cards.length} sorted correctly</span></div>
+   ${t.cards.map((c,k)=>factCard(`${c.ans===( S.a.includes(k)?"a":"b")?'<span class="mark y">✓</span>':'<span class="mark n">✗</span>'} ${esc(c.t)} → ${esc(c.ans==="a"?t.a:t.b)}`,c.f,c.s,k*40)).join("")}
+   ${t.wrap?factCard("The hidden connection",t.wrap,"",400):""}</div>${done(sc)}`;
+};
+
+/* ---- Links ---- */
+function links(){
+  const L=ST.e.links;
+  ST.lk={deck:shuffle(L.cards.map((_,k)=>k)),placed:{},miss:0,first:0,tried:{}};
+  drawLinks();
 }
-function totPick(k,v){ST.totSel[k]=v;renderTot()}
-function totSubmit(){
-const t=ST.e.tot; let right=0;
-const rows=ST.totOrder.map(k=>{const c=t.cards[k];const ok=ST.totSel[k]===c.ans;if(ok)right++;
-return `<div class="tot-row"><div class="t">${esc(c.t)} → <b>${esc(c.ans==="a"?t.a:t.b)}</b> <span class="${ok?"ok":"no"}">${ok?"✓":"✗"}</span></div>${fact(c.f,c.s)}</div>`}).join("");
-const sc=Math.round(right/t.cards.length*100);
-app.innerHTML = header()+`<div class="card"><h2>This or That: ${right}/${t.cards.length}</h2>${rows}
-${t.wrap?`<div class="fact"><b>The connection:</b> ${esc(t.wrap)}</div>`:""}${nextBtn(sc)}</div>`;
-ST.totOrder=null;ST.totSel=null;
+function drawLinks(flashKey){
+  const L=ST.e.links,S=ST.lk,complete=Object.keys(S.placed).length===9;
+  let g=`<div></div>`+L.cols.map(c=>`<div class="lh col">${esc(c)}</div>`).join("");
+  L.rows.forEach((r,ri)=>{g+=`<div class="lh">${esc(r)}</div>`;for(let ci=0;ci<3;ci++){const key=ri+"_"+ci,k=S.placed[key];
+    g+=k!=null?`<div class="lc filled" style="background:${PAL[(ri*3+ci)%7]}">${esc(L.cards[k].t)}</div>`:`<div class="lc zone ${flashKey===key?"flash":""}" data-drop="${key}" onclick="lkDrop('${key}')">${complete?"":"＋"}</div>`}});
+  const locked=S.miss>=3;
+  app.innerHTML=gameHead("","Each card belongs where its row and its column meet.")+`<div class="lg">${g}</div>
+   <div class="lives">Mistakes allowed: ${[0,1,2].map(k=>`<i class="${k<S.miss?"lost":""}"></i>`).join("")} ${locked?"<span>Practice mode: your score is locked, but finish the grid.</span>":""}</div>
+   ${complete?"":deckHTML(S.deck.map(k=>L.cards[k].t),S.deck.map((k,j)=>PAL[(k+2)%7]))+`<p class="hint">Drag the card onto its square, or tap the square.</p>`}
+   <div id="lres"></div>`;
+  const tc=$("#topc"); if(tc) dragify(tc,z=>lkDrop(z.dataset.drop));
+  if(complete) linksDone();
 }
-/* ---------- Links ---------- */
-function renderLinks(){
-const L=ST.e.links;
-if(!ST.lk) ST.lk={pool:shuffle(L.cards.map((_,k)=>k)),placed:{},sel:null,mistakes:0,firstTry:0,tried:{}};
-const S=ST.lk; const done=Object.keys(S.placed).length===9;
-let g=`<div></div>`+L.cols.map(c=>`<div class="h">${esc(c)}</div>`).join("");
-L.rows.forEach((r,ri)=>{g+=`<div class="h">${esc(r)}</div>`;for(let ci=0;ci<3;ci++){const key=ri+"_"+ci;const k=S.placed[key];
-g+= k!=null?`<div class="cell filled">${esc(L.cards[k].t)}</div>`:`<div class="cell" id="c${key}" onclick="lkDrop(${ri},${ci})">${S.sel!=null?"＋":""}</div>`}});
-const locked=S.mistakes>=3;
-app.innerHTML = header()+`<div class="card"><h2>Links</h2><p class="prompt">Tap a card, then tap the cell where its row and its column both fit.</p>
-<div class="lgrid">${g}</div>
-<div class="status">Mistakes: ${"●".repeat(Math.min(S.mistakes,3))}${"○".repeat(Math.max(0,3-S.mistakes))} ${locked?" · Practice mode: your score is locked, but keep going to finish.":""}</div>
-${done?linksReveal():`<div class="pool">${S.pool.map(k=>`<div class="chip ${S.sel===k?"sel":""}" onclick="lkSel(${k})">${esc(L.cards[k].t)}</div>`).join("")}</div>`}</div>`;
+window.lkDrop=key=>{
+  const L=ST.e.links,S=ST.lk; if(!S.deck.length)return; const k=S.deck[0],c=L.cards[k],[r,ci]=key.split("_").map(Number);
+  const first=!S.tried[k]; S.tried[k]=1;
+  if(c.r===r&&c.c===ci){ if(first&&S.miss<3)S.first++; S.placed[key]=k; S.deck.shift(); drawLinks(); }
+  else { S.miss++; drawLinks(key); }
+};
+function linksDone(){
+  const L=ST.e.links,S=ST.lk,sc=Math.round(S.first/9*100);
+  $("#lres").innerHTML=`<div class="facts"><div><span class="score">${S.first}/9 on the first try</span></div>${L.cards.map((c,k)=>factCard(`${esc(L.rows[c.r])} × ${esc(L.cols[c.c])}: ${esc(c.t)}`,c.f,c.s,k*40)).join("")}</div>${done(sc)}`;
 }
-function lkSel(k){ST.lk.sel=ST.lk.sel===k?null:k;renderLinks()}
-function lkDrop(r,c){
-const S=ST.lk,L=ST.e.links; if(S.sel==null) return; const k=S.sel, card=L.cards[k];
-const first=!S.tried[k]; S.tried[k]=true;
-if(card.r===r&&card.c===c){ if(first&&S.mistakes<3) S.firstTry++; S.placed[r+"_"+c]=k; S.pool=S.pool.filter(x=>x!==k); S.sel=null; renderLinks(); }
-else { S.mistakes++; renderLinks(); const el=$("#c"+r+"_"+c); if(el){el.classList.add("flash");setTimeout(()=>el.classList.remove("flash"),500)} }
+
+/* ---- Chrono ---- */
+function chrono(){
+  const C=ST.e.chrono; const full=C.events.map(x=>({t:x.t})); full.splice(C.anchorIndex,0,{t:C.anchor.t,anchor:1});
+  full.forEach((x,i)=>{x.pos=i;x.col=PAL[(i+ST.i)%7]});
+  ST.ch={full,queue:shuffle(full.filter(x=>!x.anchor)),line:[full.find(x=>x.anchor)],right:0};
+  drawChrono();
 }
-function linksReveal(){
-const L=ST.e.links,S=ST.lk; const sc=Math.round(S.firstTry/9*100);
-const out=`<h3 class="sys">Grid complete: ${S.firstTry}/9 placed on the first try</h3>`+
-L.cards.map(c=>`<div style="margin:8px 0"><b>${esc(L.rows[c.r])} · ${esc(L.cols[c.c])}:</b> ${esc(c.t)}${fact(c.f,c.s)}</div>`).join("")+nextBtn(sc);
-ST.lk=null; return out;
+function drawChrono(){
+  const S=ST.ch,C=ST.e.chrono,cur=S.queue[0];
+  let h=`<div class="tl"><span class="lab a">First</span><span class="lab b">Last</span>`;
+  const gap=i=>cur?`<div class="gap live zone" data-drop="${i}" onclick="chPlace(${i})">place here</div>`:"";
+  S.line.forEach((ev,i)=>{h+=gap(i)+`<div class="ev ${ev.res==="bad"?"bad":""}"><div class="pc" style="background:${ev.col}">${ev.anchor?'<span class="tag">START</span>':""}<span>${esc(ev.t)}</span>${ev.res?`<span class="mark ${ev.res==="good"?"y":"n"}">${ev.res==="good"?"✓":"↕"}</span>`:""}</div></div>`});
+  h+=gap(S.line.length)+`</div>`;
+  app.innerHTML=gameHead(cur?`Card ${6-S.queue.length} of 5`:"",C.prompt)+h+
+   (cur?deckHTML(S.queue.map(x=>x.t),S.queue.map(x=>x.col))+`<p class="hint">Drag the card to its spot on the timeline, or tap a gap.</p>`:"")+`<div id="cres"></div>`;
+  const tc=$("#topc"); if(tc) dragify(tc,z=>chPlace(+z.dataset.drop));
+  if(!cur){ const sc=Math.round(S.right/5*100);
+    $("#cres").innerHTML=`<div class="facts"><div><span class="score">${S.right}/5 placed correctly</span></div>${factCard("Why it matters",C.fact,C.s)}</div>${done(sc)}`; }
 }
-/* ---------- Chrono ---------- */
-function renderChrono(){
-const C=ST.e.chrono;
-if(!ST.ch){
-const full=C.events.slice(); full.splice(C.anchorIndex,0,{t:C.anchor.t,anchor:true});
-full.forEach((x,i)=>x.pos=i);
-ST.ch={full, queue:shuffle(full.filter(x=>!x.anchor)), line:[full.find(x=>x.anchor)], right:0, last:null};
+window.chPlace=i=>{
+  const S=ST.ch,cur=S.queue.shift(); if(!cur)return;
+  const b=S.line[i-1],a=S.line[i]; const ok=(!b||b.pos<cur.pos)&&(!a||a.pos>cur.pos);
+  cur.res=ok?"good":"bad"; if(ok)S.right++;
+  S.line.push(cur); S.line.sort((x,y)=>x.pos-y.pos); drawChrono();
+};
+
+/* ---- Knockout ---- */
+function ko(){ST.kk={i:0,right:0,flip:ST.e.ko.map(()=>Math.random()<.5)};drawKo()}
+function drawKo(){
+  const K=ST.e.ko,S=ST.kk;
+  if(S.i>=K.length){const sc=Math.round(S.right/K.length*100);
+    app.innerHTML=gameHead("Done")+`<div class="facts"><div><span class="score">${S.right}/${K.length} matchups won</span></div></div>${done(sc)}`;return}
+  const m=K[S.i],o=S.flip[S.i]?[["b",m.b],["a",m.a]]:[["a",m.a],["b",m.b]];
+  app.innerHTML=gameHead(`Round ${S.i+1} of ${K.length}`)+`<div class="kq">${esc(m.q)}</div>
+   <div class="ko">${o.map(([k,t],j)=>`<button class="kc" id="k_${k}" style="background:${PAL[(S.i*2+j+1)%7]}" onclick="koPick('${k}')">${esc(t)}</button>`).join("")}</div><div id="kres"></div>`;
 }
-const S=ST.ch; const cur=S.queue[0];
-let tl=`<div class="tl">`;
-S.line.forEach((ev,i)=>{ if(cur) tl+=`<button class="slot" onclick="chPlace(${i})">⬇ Place here</button>`;
-tl+=`<div class="ev ${ev.anchor?"anchor":ev.res||""}">${ev.anchor?"📌 ":""}${esc(ev.t)}${ev.res==="bad"?' <span class="no">✗ moved to its right spot</span>':ev.res==="good"?' <span class="ok">✓</span>':""}</div>`});
-if(cur) tl+=`<button class="slot" onclick="chPlace(${S.line.length})">⬇ Place here</button>`;
-tl+=`</div>`;
-app.innerHTML = header()+`<div class="card"><h2>Chrono</h2><p class="prompt">${esc(C.prompt)} The first one goes at the top.</p>
-${cur?`<div class="small">Card ${6-S.queue.length} of 5. Where does this go?</div><div class="current">${esc(cur.t)}</div>`:`<h3 class="sys">${S.right}/5 placed correctly</h3>`}
-${tl}${cur?"":fact(C.fact,C.s)+nextBtn(Math.round(S.right/5*100))}</div>`;
-if(!cur) ST.ch=null;
-}
-function chPlace(i){
-const S=ST.ch; const cur=S.queue.shift();
-const before=S.line[i-1], after=S.line[i];
-const ok=(!before||before.pos<cur.pos)&&(!after||after.pos>cur.pos);
-cur.res=ok?"good":"bad"; if(ok) S.right++;
-S.line.push(cur); S.line.sort((a,b)=>a.pos-b.pos);
-renderChrono();
-}
-/* ---------- Knockout ---------- */
-function renderKo(){
-const K=ST.e.ko;
-if(!ST.ko) ST.ko={i:0,right:0,flip:K.map(()=>Math.random()<.5),answered:false};
-const S=ST.ko;
-if(S.i>=K.length){ const sc=Math.round(S.right/K.length*100); ST.ko=null;
-app.innerHTML=header()+`<div class="card"><h2>Knockout: ${S.right}/${K.length}</h2>${nextBtn(sc)}</div>`; return; }
-const m=K[S.i]; const opts=S.flip[S.i]?[["b",m.b],["a",m.a]]:[["a",m.a],["b",m.b]];
-app.innerHTML = header()+`<div class="card"><h2>Knockout</h2><div class="small">Matchup ${S.i+1} of ${K.length}</div>
-<p style="font-size:20px;margin:8px 0">${esc(m.q)}</p>
-<div class="ko">${opts.map(([k,t])=>`<button id="ko_${k}" onclick="koPick('${k}')" ${S.answered?"disabled":""}>${esc(t)}</button>`).join("")}</div>
-<div id="kores"></div></div>`;
-}
-function koPick(k){
-const S=ST.ko,m=ST.e.ko[S.i]; if(S.answered) return; S.answered=true;
-const ok=k===m.ans; if(ok) S.right++;
-$("#ko_"+m.ans).classList.add("right"); if(!ok) $("#ko_"+k).classList.add("wrong");
-document.querySelectorAll(".ko button").forEach(b=>b.disabled=true);
-$("#kores").innerHTML=`<div class="${ok?"ok":"no"}" style="margin-top:6px">${ok?"✓ Correct":"✗ Not this time"}: ${esc(m.v)}</div>${fact(m.f,m.s)}
-<div style="margin-top:12px"><button class="primary" onclick="ST.ko.i++;ST.ko.answered=false;renderKo()">Continue →</button></div>`;
-}
-/* ---------- Where & When ---------- */
-function distKm(a,b,c,d){const R=6371,t=x=>x*Math.PI/180;const dl=t(c-a),dn=t(d-b);const h=Math.sin(dl/2)**2+Math.cos(t(a))*Math.cos(t(c))*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
-function renderWW(){
-const W=ST.e.where,Y=ST.e.when;
-if(!ST.ww) ST.ww={phase:"where",pin:null,whereScore:0,year:Math.round((Y.min+Y.max)/2)};
-const S=ST.ww;
-if(S.phase==="where"){
-app.innerHTML=header()+`<div class="card"><h2>Where & When · Where</h2><p class="prompt">${esc(W.q)}</p>
-<div id="map"></div><div class="small" id="mapnote">Tap the map to drop your pin. Zoom in for more accuracy.</div>
-<div style="margin-top:10px"><button class="primary" id="wgo" disabled onclick="wwSubmit()">Lock in my pin</button></div><div id="wres"></div></div>`;
-setTimeout(initMap,30);
-} else if(S.phase==="when"){
-app.innerHTML=header()+`<div class="card"><h2>Where & When · When</h2><p class="prompt">${esc(Y.q)}</p>
-<div class="yr" id="yrv">${yearLabel(S.year)}</div>
-<input type="range" id="yr" min="${Y.min}" max="${Y.max}" value="${S.year}" oninput="ST.ww.year=+this.value;$('#yrv').textContent=yearLabel(+this.value)">
-<div class="row small" style="justify-content:space-between"><span>${yearLabel(Y.min)}</span><span>${yearLabel(Y.max)}</span></div>
-<div class="row" style="margin-top:6px"><button onclick="nudge(-10)">−10</button><button onclick="nudge(-1)">−1</button><button onclick="nudge(1)">+1</button><button onclick="nudge(10)">+10</button></div>
-<div style="margin-top:12px"><button class="primary" onclick="whenSubmit()">Lock in my year</button></div><div id="yres"></div></div>`;
-}
-}
-function nudge(n){const Y=ST.e.when;ST.ww.year=Math.max(Y.min,Math.min(Y.max,ST.ww.year+n));$("#yr").value=ST.ww.year;$("#yrv").textContent=yearLabel(ST.ww.year)}
+window.koPick=k=>{
+  const S=ST.kk,m=ST.e.ko[S.i]; if(S.lock)return; S.lock=1;
+  const ok=k===m.ans; if(ok)S.right++;
+  document.querySelectorAll(".kc").forEach(b=>{b.disabled=true;b.classList.add("shown")});
+  const w=$("#k_"+m.ans),p=$("#k_"+k); p.classList.add("pick");
+  w.insertAdjacentHTML("beforeend",`<span class="mark y">✓</span>`); if(!ok){p.insertAdjacentHTML("beforeend",`<span class="mark n">✗</span>`);} else {document.querySelectorAll(".kc").forEach(b=>{if(b!==w)b.classList.add("lose")})}
+  $("#kres").innerHTML=`<div class="facts">${factCard((ok?"Correct! ":"Not this time. ")+esc(m.v),m.f,m.s)}</div><div class="next"><button class="btn" onclick="ST.kk.i++;ST.kk.lock=0;drawKo()">${S.i+1<ST.e.ko.length?"Next round →":"Finish →"}</button></div>`;
+};
+
+/* ---- Where & When ---- */
+function distKm(a,b,c,d){const R=6371,t=x=>x*Math.PI/180,dl=t(c-a),dn=t(d-b),h=Math.sin(dl/2)**2+Math.cos(t(a))*Math.cos(t(c))*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
 let MAP=null,MARK=null;
-function initMap(){
-const W=ST.e.where;
-if(typeof L==="undefined"){ $("#mapnote").innerHTML="The map couldn't load here. Open the GitHub version of the game to use it. You can skip this question for now.";
-$("#wgo").disabled=false; $("#wgo").textContent="Skip (map unavailable)"; ST.ww.noMap=true; return; }
-const far=W.zero>200;
-MAP=L.map("map").setView(far?[33.5,37.5]:[31.9,35.1], far?5:7);
-let terr=0;L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:12,attribution:"© OpenStreetMap"}).on("tileerror",()=>{if(++terr===4&&!ST.ww.pin){$("#mapnote").innerHTML="The map pictures didn't load in this viewer. Open the GitHub version to play this round, or skip it.";const b=$("#wgo");b.disabled=false;b.textContent="Skip (map unavailable)";ST.ww.noMap=true;}}).addTo(MAP);
-MAP.on("click",ev=>{ if(ST.ww.locked) return; if(ST.ww.noMap){ST.ww.noMap=false;$('#wgo').textContent='Lock in my pin';} ST.ww.pin=[ev.latlng.lat,ev.latlng.lng];
-if(MARK) MARK.setLatLng(ev.latlng); else MARK=L.circleMarker(ev.latlng,{radius:9,color:'#c8692b',fillOpacity:.9}).addTo(MAP); $("#wgo").disabled=false; });
-MARK=null;
+function ww(){const Y=ST.e.when;ST.w={pin:null,ws:null,year:Math.round((Y.min+Y.max)/2)};drawWhere()}
+function drawWhere(){
+  const W=ST.e.where;
+  app.innerHTML=gameHead("Part 1 of 2 · Where",W.q)+`<div id="map"></div><p class="hint" id="mapnote" style="margin-top:8px">Tap the map to drop your pin. Zoom in for accuracy.</p>
+   <div class="next"><button class="btn" id="wgo" disabled onclick="whereLock()">Lock in my pin</button></div><div id="wres"></div>`;
+  setTimeout(()=>{
+    if(typeof L==="undefined"){$("#mapnote").textContent="The map couldn't load here. Open the GitHub version to play this round, or skip it.";const b=$("#wgo");b.disabled=false;b.textContent="Skip this round";ST.w.noMap=1;return}
+    const far=W.zero>200; MAP=L.map("map").setView(far?[33.5,37.5]:[31.9,35.1],far?5:7); MARK=null; let te=0;
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:12,attribution:"© OpenStreetMap"}).on("tileerror",()=>{if(++te===4&&!ST.w.pin){$("#mapnote").textContent="The map pictures didn't load in this viewer. Open the GitHub version to play this round, or skip it.";const b=$("#wgo");b.disabled=false;b.textContent="Skip this round";ST.w.noMap=1}}).addTo(MAP);
+    MAP.on("click",ev=>{if(ST.w.locked)return;ST.w.noMap=0;ST.w.pin=[ev.latlng.lat,ev.latlng.lng];
+      if(MARK)MARK.setLatLng(ev.latlng);else MARK=L.circleMarker(ev.latlng,{radius:10,color:"#1f1d1a",weight:2,fillColor:"#f59a4f",fillOpacity:1}).addTo(MAP);
+      const b=$("#wgo");b.disabled=false;b.textContent="Lock in my pin"});
+  },30);
 }
-function wwSubmit(){
-const W=ST.e.where,S=ST.ww;
-if(S.noMap){ S.whereScore=null; }
-else{
-S.locked=true; const d=distKm(S.pin[0],S.pin[1],W.lat,W.lng);
-S.whereScore=d<=W.full?100:d>=W.zero?0:Math.round(100*(W.zero-d)/(W.zero-W.full));
-L.circleMarker([W.lat,W.lng],{radius:9,color:"#2e8b57",fillOpacity:.8}).addTo(MAP).bindTooltip(W.label,{permanent:true});
-L.polyline([S.pin,[W.lat,W.lng]],{color:"#c8692b",dashArray:"4 6"}).addTo(MAP);
-MAP.fitBounds([S.pin,[W.lat,W.lng]],{padding:[40,40],maxZoom:10});
-$("#wres").innerHTML=`<div style="margin-top:8px"><b>${Math.round(d)} km away</b>, ${S.whereScore}% for this round.</div>`;
-}
-$("#wgo").remove();
-$("#wres").innerHTML+=fact(W.f,W.s)+`<div style="margin-top:10px"><button class="primary" onclick="ST.ww.phase='when';renderWW()">Next: When →</button></div>`;
-}
-function whenSubmit(){
-const Y=ST.e.when,S=ST.ww; const y=S.year;
-const off=y<Y.lo?Y.lo-y:y>Y.hi?y-Y.hi:0;
-const ws=off===0?100:off>=Y.zero?0:Math.round(100*(Y.zero-off)/Y.zero);
-const sc=S.whereScore==null?ws:Math.round((S.whereScore+ws)/2);
-document.querySelectorAll("#app button").forEach(b=>b.disabled=true); $("#yr").disabled=true;
-$("#yres").innerHTML=`<div style="margin-top:10px"><b>Answer: ${yearLabel(Y.ans)}</b> (full credit ${yearLabel(Y.lo)}–${yearLabel(Y.hi)}). You said ${yearLabel(y)}, ${ws}% for this round.</div>${fact(Y.f,Y.s)}${nextBtn(sc)}`;
-ST.ww=null;
-}
-/* ---------- Results & feedback ---------- */
-function finish(){
-const tot=Math.round(ST.scores.reduce((a,b)=>a+b,0)/5); const [m,n]=medalOf(tot);
-store.set("res_"+ST.e.id,{total:tot,scores:ST.scores,at:Date.now()});
-window.scrollTo(0,0);
-app.innerHTML=`<div class="card"><div class="small">${ST.e.icon} ${ST.e.day} · ${ST.e.title}</div>
-<div class="medal">${m}</div><h2 style="text-align:center">${n}: ${tot}%</h2>
-<table class="scores">${GAMES.map((g,k)=>`<tr><td>${g}</td><td>${ST.scores[k]}%</td></tr>`).join("")}</table>
-<p class="small" style="text-align:center">Gold 90+ · Silver 70+ · Bronze 50+</p></div>
-<div class="card sys"><b>How was ${ST.e.title} day?</b>
-<div class="stars" id="stars">${[1,2,3,4,5].map(k=>`<span onclick="rate(${k})">☆</span>`).join("")}</div>
-<textarea id="fb" placeholder="Too easy or too hard? Which game was most and least fun? Any fact that looked wrong?"></textarea>
-<div class="row" style="margin-top:8px"><button class="primary" onclick="dayFb()">Send feedback</button><button onclick="dayFb(true)">Copy feedback</button></div>
-<div class="small" style="margin-top:6px">"Send" opens a GitHub feedback form, which needs a free GitHub account. No account? Use "Copy" and send it to whoever invited you.</div></div>
-<div class="row"><button onclick="start(${ST.i})">Play again</button><button class="primary" onclick="home()">All days</button>
-${ST.i<6?`<button onclick="start(${ST.i+1})">Next: ${EDITIONS[ST.i+1].title} →</button>`:""}</div>`;
-ST.rating=0;
-}
-function rate(k){ST.rating=k;$("#stars").innerHTML=[1,2,3,4,5].map(j=>`<span onclick="rate(${j})">${j<=k?"★":"☆"}</span>`).join("")}
-function fbText(day,extra,text){return `Day: ${day}\n${extra}\nFeedback:\n${text||"(none)"}\n\n— sent from Jewish Spark beta, ${navigator.userAgent.includes("Mobile")?"phone":"computer"}`}
-function dayFb(copy){
-const extra=`Score: ${Math.round(ST.scores.reduce((a,b)=>a+b,0)/5)}% (${GAMES.map((g,k)=>g+" "+ST.scores[k]+"%").join(", ")})\nRating: ${ST.rating||"-"}/5`;
-copy?copyFb(ST.e.title,extra,$("#fb").value):sendFb(ST.e.title,extra,$("#fb").value);
-}
-function sendFb(day,extra,text){
-const url=REPO_ISSUES+"?labels=feedback&title="+encodeURIComponent("Feedback: "+day)+"&body="+encodeURIComponent(fbText(day,extra,text));
-const a=document.createElement("a");a.href=url;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();
-}
-function copyFb(day,extra,text){
-const t=fbText(day,extra,text);
-(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>alertBox("Copied! Paste it in a message or email."),()=>{const ta=document.createElement("textarea");ta.value=t;ta.style.marginTop="8px";document.querySelector("#app .card.sys:last-of-type, #app").appendChild(ta);ta.select();alertBox("Select the text below and copy it.")});
-}
-function alertBox(msg){const d=document.createElement("div");d.textContent=msg;d.style.cssText="position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#2b2420;color:#fff;padding:10px 16px;border-radius:10px;font:14px system-ui;z-index:2000";document.body.appendChild(d);setTimeout(()=>d.remove(),2200)}
+window.whereLock=()=>{
+  const W=ST.e.where,S=ST.w; $("#wgo").parentNode.remove();
+  if(S.noMap){S.ws=null}else{S.locked=1;const d=distKm(S.pin[0],S.pin[1],W.lat,W.lng);
+    S.ws=d<=W.full?100:d>=W.zero?0:Math.round(100*(W.zero-d)/(W.zero-W.full));
+    L.circleMarker([W.lat,W.lng],{radius:10,color:"#1f1d1a",weight:2,fillColor:"#2f9e58",fillOpacity:1}).addTo(MAP).bindTooltip(W.label,{permanent:true});
+    L.polyline([S.pin,[W.lat,W.lng]],{color:"#1f1d1a",dashArray:"5 6"}).addTo(MAP); MAP.fitBounds([S.pin,[W.lat,W.lng]],{padding:[50,50],maxZoom:10});
+    $("#wres").innerHTML=`<div class="facts"><div><span class="score">${Math.round(d)} km away · ${S.ws}%</span></div></div>`}
+  $("#wres").innerHTML+=`<div class="facts">${factCard(W.label,W.f,W.s)}</div><div class="next"><button class="btn" onclick="drawWhen()">Part 2: When →</button></div>`;
+};
+window.drawWhen=()=>{
+  const Y=ST.e.when,S=ST.w; scrollTo(0,0);
+  app.innerHTML=gameHead("Part 2 of 2 · When",Y.q)+`<div class="yearbox"><div class="ruler"><div class="ticks"></div><div class="ans" id="ans"></div><div class="knob" id="knob"></div><div class="bub" id="bub"></div><input type="range" id="yr" min="${Y.min}" max="${Y.max}" value="${S.year}" aria-label="Year"></div>
+   <div class="ends"><span>${yearLabel(Y.min)}</span><span>${yearLabel(Y.max)}</span></div>
+   <div class="nudge"><button onclick="nudge(-10)">−10</button><button onclick="nudge(-1)">−1</button><button onclick="nudge(1)">+1</button><button onclick="nudge(10)">+10</button></div></div>
+   <div class="next"><button class="btn" id="ygo" onclick="whenLock()">Lock in my year</button></div><div id="yres"></div>`;
+  $("#yr").oninput=e=>{S.year=+e.target.value;setKnob()}; setKnob();
+};
+function pct(y){const Y=ST.e.when;return (y-Y.min)/(Y.max-Y.min)*100}
+function setKnob(){const p=pct(ST.w.year)+"%";$("#knob").style.left=p;$("#bub").style.left=p;$("#bub").textContent=yearLabel(ST.w.year);$("#yr").value=ST.w.year}
+window.nudge=n=>{const Y=ST.e.when;if(ST.w.ylock)return;ST.w.year=Math.max(Y.min,Math.min(Y.max,ST.w.year+n));setKnob()};
+window.whenLock=()=>{
+  const Y=ST.e.when,S=ST.w; S.ylock=1; $("#yr").disabled=true; $("#ygo").parentNode.remove();
+  const off=S.year<Y.lo?Y.lo-S.year:S.year>Y.hi?S.year-Y.hi:0, ys=off===0?100:off>=Y.zero?0:Math.round(100*(Y.zero-off)/Y.zero);
+  const a=$("#ans");a.style.left=pct(Y.ans)+"%";a.style.display="block";
+  const sc=S.ws==null?ys:Math.round((S.ws+ys)/2);
+  $("#yres").innerHTML=`<div class="facts"><div><span class="score">Answer: ${yearLabel(Y.ans)} · you said ${yearLabel(S.year)} · ${ys}%</span></div>${factCard(`Full credit ${yearLabel(Y.lo)}–${yearLabel(Y.hi)}`,Y.f,Y.s)}</div>${done(sc)}`;
+};
+
+/* ---- results ---- */
+window.finish=()=>{
+  scrollTo(0,0);
+  const tot=Math.round(ST.scores.reduce((a,b)=>a+(b||0),0)/5),[name,col]=medalOf(tot);
+  store.set("res_"+ST.e.id,{total:tot,scores:ST.scores,at:Date.now()});
+  const medal=`<svg class="medal" viewBox="0 0 150 170"><path d="M45 0h25l20 60H65z" fill="#79a9f5" stroke="#1f1d1a" stroke-width="3"/><path d="M105 0H80L60 60h25z" fill="#f5a3bf" stroke="#1f1d1a" stroke-width="3"/><circle cx="75" cy="105" r="55" fill="${col}" stroke="#1f1d1a" stroke-width="3"/><circle cx="75" cy="105" r="40" fill="none" stroke="#1f1d1a" stroke-width="2" stroke-dasharray="4 5"/><text x="75" y="116" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-weight="700" font-size="30" fill="#1f1d1a">${tot}%</text></svg>`;
+  const conf=tot>=50?Array.from({length:26},(_,k)=>`<i class="conf" style="left:${Math.random()*100}%;background:${PAL[k%7]};animation-delay:${Math.random()*.8}s"></i>`).join(""):"";
+  app.innerHTML=`<section class="card res" style="background:${DAYC[ST.i]}">${conf}${medal}<h1>${name}</h1><div>${ST.e.day} · ${ST.e.title}</div>
+   <div class="bars">${GAMES.map((g,k)=>`<div class="bar"><span>${g[0]}</span><span class="tr"><i style="background:${g[2]}" data-w="${ST.scores[k]}"></i></span><span>${ST.scores[k]}%</span></div>`).join("")}</div>
+   <div class="small" style="color:var(--ink)">Gold 90+ · Silver 70+ · Bronze 50+</div></section>
+  <section class="card fb"><h3 style="margin:0">How was ${ST.e.title} day?</h3>
+   <div class="stars" id="stars">${[1,2,3,4,5].map(k=>`<span onclick="rate(${k})">☆</span>`).join("")}</div>
+   <textarea id="fb" placeholder="Too easy or too hard? Which game was most and least fun? Did any fact look wrong?"></textarea>
+   <div class="row" style="margin-top:10px"><button class="btn" onclick="dayFb()">Send feedback</button><button class="btn ghost" onclick="dayFb(1)">Copy feedback</button></div>
+   <p class="small">"Send" opens a GitHub form, which needs a free GitHub account. No account? Tap "Copy" and paste it to whoever invited you.</p></section>
+  <div class="row" style="justify-content:space-between;margin-top:16px"><button class="btn ghost" onclick="ST.scores=[null,null,null,null,null];openDay(${ST.i})">Play again</button>${ST.i<6?`<button class="btn" onclick="ST=null;openDay(${ST.i+1})">Next: ${EDITIONS[ST.i+1].title} →</button>`:`<button class="btn" onclick="home()">All days</button>`}</div>`;
+  ST.rating=0; setTimeout(()=>document.querySelectorAll(".bar i").forEach(i=>i.style.width=i.dataset.w+"%"),80);
+};
+window.rate=k=>{ST.rating=k;$("#stars").innerHTML=[1,2,3,4,5].map(j=>`<span onclick="rate(${j})">${j<=k?"★":"☆"}</span>`).join("")};
+const fbText=(day,extra,text)=>`Day: ${day}\n${extra}\nFeedback:\n${text||"(none)"}\n\n— sent from Jewish Spark beta, ${/Mobi/.test(navigator.userAgent)?"phone":"computer"}`;
+window.dayFb=copy=>{const extra=`Score: ${Math.round(ST.scores.reduce((a,b)=>a+(b||0),0)/5)}% (${GAMES.map((g,k)=>g[0]+" "+ST.scores[k]+"%").join(", ")})\nRating: ${ST.rating||"-"}/5`;copy?copyFb(ST.e.title,extra,$("#fb").value):sendFb(ST.e.title,extra,$("#fb").value)};
+window.sendFb=(day,extra,text)=>{const a=document.createElement("a");a.href=REPO_ISSUES+"?labels=feedback&title="+encodeURIComponent("Feedback: "+day)+"&body="+encodeURIComponent(fbText(day,extra,text));a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove()};
+window.copyFb=(day,extra,text)=>{const t=fbText(day,extra,text);(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast("Copied! Paste it in a message or email."),()=>{const ta=document.createElement("textarea");ta.value=t;app.appendChild(ta);ta.select();toast("Select the text at the bottom and copy it.")})};
+
 home();
 </script>
 </body>
