@@ -243,5 +243,8 @@
 "coins_hs_0": 0,
 "names_hs_0": 0,
 "bread_hs_0": 1,
-"fire_hs_0": "stones_ko_1:2"
+"fire_hs_0": "stones_ko_1:2",
+"oil_x_0": 0,
+"oil_x_1": 1,
+"oil_x_2": "oil_x_3:2"
 }
