@@ -135,7 +135,7 @@ textarea{width:100%;min-height:90px;font:16px "DM Sans";padding:10px;border-radi
 .bins{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .bin{background:rgba(255,255,255,.6);border:2px dashed #b9bdd6;border-radius:20px;min-height:250px;padding:10px;display:flex;flex-direction:column;gap:9px;cursor:pointer}
 .bin h3{margin:0 0 2px;font:800 17px "Bricolage Grotesque",sans-serif;text-align:center;color:#fff;background:var(--k);border-radius:12px;padding:8px 6px}
-.bin .pc{display:flex;align-items:center;gap:8px;font:700 13px/1.25 "DM Sans";padding:7px 9px;animation:pop .3s ease both;cursor:grab;--ps:28px}
+.bin .pc{overflow-wrap:anywhere;display:flex;align-items:center;gap:8px;font:700 13px/1.25 "DM Sans";padding:7px 9px;animation:pop .3s ease both;cursor:grab;--ps:28px}
 .bin .pc .picw{width:36px;height:36px}
 .bin .pc.wrong{border-color:var(--bad);box-shadow:0 4px 0 var(--bad);animation:shake .5s ease}
 .bin .pc.right{border-color:var(--ok);box-shadow:0 4px 0 var(--ok)}
@@ -186,6 +186,10 @@ textarea{width:100%;min-height:90px;font:16px "DM Sans";padding:10px;border-radi
 .ladder span{flex:1;text-align:center;font:700 12px "DM Sans";padding:6px 2px;border-radius:10px;background:#fff;border:2px solid var(--line);color:var(--soft)}
 .ladder span.on{background:var(--m);border-color:var(--m);color:#fff;transform:scale(1.06)}
 .ladder span.gone{opacity:.4;text-decoration:line-through}
+.feedback{background:#fff7e0;border:2px solid var(--c1);border-radius:12px;padding:9px 12px;font:700 14px "DM Sans";margin-bottom:10px;text-align:center}
+.hsphoto{position:relative;border-radius:20px;overflow:hidden;margin-bottom:14px;box-shadow:0 5px 0 var(--line);border:2px solid var(--line)}
+.hsphoto img{display:block;width:100%;height:220px;object-fit:cover}
+.hsphoto span{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 9px;background:linear-gradient(transparent,rgba(20,18,50,.85));color:#fff;font:700 13.5px "DM Sans"}
 .lkbar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font:700 13px "DM Sans";margin-bottom:10px}
 .lkbar i{display:inline-block;width:16px;height:16px;border-radius:50%;background:var(--c3);margin-left:4px;vertical-align:-3px}
 .lkbar i.lost{background:#cfd2e3}
@@ -219,7 +223,7 @@ textarea{width:100%;min-height:90px;font:16px "DM Sans";padding:10px;border-radi
 .ruler .ticks{position:absolute;left:0;right:0;top:18px;height:22px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 10%),repeating-linear-gradient(90deg,#b9bdd6 0 1px,transparent 1px 2%);background-size:100% 22px,100% 12px;background-repeat:no-repeat;background-position:0 0,0 10px;border-bottom:2px solid var(--ink)}
 .ruler input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer;margin:0;height:56px}
 .ruler .knob{position:absolute;top:6px;width:22px;height:44px;background:var(--k);border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25);border-radius:11px;transform:translateX(-50%);pointer-events:none}
-.ruler .bub{position:absolute;top:-38px;transform:translateX(-50%);background:var(--ink);color:#fff;font:800 16px "DM Sans";padding:5px 11px;border-radius:10px;white-space:nowrap;pointer-events:none}
+.ruler .ybub{position:absolute;top:-38px;transform:translateX(-50%);background:var(--ink);color:#fff;font:800 16px "DM Sans";padding:5px 11px;border-radius:10px;white-space:nowrap;pointer-events:none}
 .ruler .ans{position:absolute;top:6px;width:8px;height:44px;background:var(--ok);border-radius:4px;transform:translateX(-50%);display:none}
 .ends{display:flex;justify-content:space-between;font:700 12px "DM Sans";color:var(--soft)}
 .nudge{display:flex;gap:8px;justify-content:center;margin-top:10px}
@@ -1473,7 +1477,7 @@ const EDITIONS=[
  }
 ];
 
-const PICS={"P":{"oil":{"tot":["🪨","🕯️","👑","🪕","🏛️","🐎","👶","🕎"],"links":["🪕","👑","🏛️","🐎","👶","🕯️"],"chrono":["🕯️","🪨","👑","🏛️","🐎","🕎"],"ko":["🪕","👑","👶","🏛️","🕯️","🪕","🪕","🐎","🕎","🕯️"]},"stones":{"tot":["🪨","🔟","💎","⛰️","🔥","🪨","🌊","🧱"],"links":["🔟","💎","⛰️","🔥","🪨","🌊"],"chrono":["🔟","🪨","💎","🪨","🔥","🧱"],"ko":["🌊","🔟","🔟","💎","⛰️","🔥","🔥","🪨","🧱","🔟"]},"dreams":{"tot":["🤴","🪜","🌾","🍇","🐄","👑","🗿","🦁"],"links":["🌾","🐄","🦁","🗿","🪜","🍇"],"chrono":["🌾","🤴","🪜","🍇","👑","🗿"],"ko":["🪜","🌾","🌾","🍇","🐄","🍇","🗿","👑","🦁","🌾"]},"coins":{"tot":["🏜️","🕳️","🪙","🌾","🏰","🏺","💍","🛡️"],"links":["🏜️","🌾","🏺","🏰","🕳️","💍"],"chrono":["🕳️","🏜️","🌾","🏺","💍","🛡️"],"ko":["🏜️","🏺","💍","🏰","🌾","🕳️","🪙","🕳️","🌾","🏰"]},"names":{"tot":["⭐","⛺","😄","🤼","🏺","🧭","🎺","🦁"],"links":["⭐","🧭","⛺","🎺","😄","🦁"],"chrono":["🧭","⭐","🤼","🏺","🎺","🦁"],"ko":["⭐","🤼","😄","⭐","😄","⛺","🧭","🎺","🏺","🧭"]},"bread":{"tot":["🍷","☁️","🍞","🫓","🌾","🥖","🧺","⬜"],"links":["🫓","🥖","☁️","🌾","🍞","🧺"],"chrono":["☁️","🍷","🫓","🌾","🧺","⬜"],"ko":["🫓","🍞","🧺","🫓","🥖","🌾","🫓","☁️","🫓","🥖"]},"fire":{"tot":["🏺","🐏","🌳","🌙","⛰️","⚡","🧱","🕎"],"links":["🌳","🧱","⛰️","🏺","🌙","🕎"],"chrono":["⛰️","🐏","🌳","⚡","🧱","🕎"],"ko":["🌙","🕎","⛰️","🌳","🧱","🏺","🐏","🌳","⚡","🕎"]}},"F":{"🕯️":"1F56F","🔥":"1F525","🕎":"1F54E","🪨":"1FAA8","👑":"1F451","🫗":"1FAD7","🤲":"1F932","🏺":"1F3FA","🫒":"1FAD2","🖌️":"1F58C","🥞":"1F95E","🌳":"1F333","📯":"1F4EF","🫙":"1FAD9","⚖️":"2696","🤒":"1F912","🔨":"1F528","🧺":"1F9FA","💧":"1F4A7","🪵":"1FAB5","⚙️":"2699","📐":"1F4D0","🐑":"1F411","🐂":"1F402","🎋":"1F38B","🌿":"1F33F","🫓":"1FAD3","🔟":"1F51F","💎":"1F48E","💠":"1F4A0","🪣":"1FAA3","🎯":"1F3AF","😠":"1F620","🪑":"1FA91","⛰️":"26F0","🤝":"1F91D","⛏️":"26CF","🧱":"1F9F1","🙏":"1F64F","🔄":"1F504","🏔️":"1F3D4","📢":"1F4E2","🤍":"1F90D","🐛":"1F41B","🌊":"1F30A","🏞️":"1F3DE","👣":"1F463","💦":"1F4A6","🚪":"1F6AA","🔤":"1F524","📏":"1F4CF","🏰":"1F3F0","🧍":"1F9CD","🟩":"1F7E9","🤴":"1F934","🏃":"1F3C3","🐪":"1F42A","🐐":"1F410","🌙":"1F319","🌾":"1F33E","🐄":"1F404","⛓️":"26D3","🍂":"1F342","🗿":"1F5FF","⛺":"26FA","👂":"1F442","⚔️":"2694","🍇":"1F347","🎁":"1F381","🪓":"1FA93","🐻":"1F43B","🐎":"1F40E","⏳":"23F3","🎶":"1F3B6","🔮":"1F52E","🧒":"1F9D2","📅":"1F4C5","🐏":"1F40F","👶":"1F476","🕳️":"1F573","🦹":"1F9B9","🔪":"1F52A","🪙":"1FA99","💰":"1F4B0","📆":"1F4C6","📖":"1F4D6","🏛️":"1F3DB","👫":"1F46B","🥉":"1F949","🛡️":"1F6E1","👴":"1F474","✂️":"2702","🫘":"1FAD8","😄":"1F604","📜":"1F4DC","✋":"270B","🙌":"1F64C","⛵":"26F5","💫":"1F4AB","🌀":"1F300","✨":"2728","🏨":"1F3E8","🏙️":"1F3D9","🛁":"1F6C1","⭐":"2B50","🤼":"1F93C","🧭":"1F9ED","🏕️":"1F3D5","🧔":"1F9D4","📗":"1F4D7","📘":"1F4D8","🪧":"1FAA7","🍞":"1F35E","🥖":"1F956","🥣":"1F963","👼":"1F47C","🧈":"1F9C8","🏜️":"1F3DC","🚢":"1F6A2","🌱":"1F331","🍯":"1F36F","☁️":"2601","😋":"1F60B","🏠":"1F3E0","👨‍🍳":"1F468-200D-1F373","🥚":"1F95A","😤":"1F624","🦊":"1F98A","🏚️":"1F3DA","🌫️":"1F32B","👃":"1F443","🌋":"1F30B","📣":"1F4E3","💃":"1F483","⚡":"26A1","🗣️":"1F5E3","🍷":"1F377","🍶":"1F376","✍️":"270D","🔗":"1F517","🥊":"1F94A","🗺️":"1F5FA","📍":"1F4CD","🏅":"1F3C5","❓":"2753","🪕":"1FA95","💡":"1F4A1","🦁":"1F981","⬜":"2B1C","🗑️":"1F5D1","🪜":"1FA9C","💍":"1F48D","🎺":"1F3BA"}};
+const PICS={"P":{"oil":{"tot":["🪨","🕯️","👑","🪕","🏛️","🐎","👶","🕎"],"links":["🪕","👑","🏛️","🐎","👶","🕯️","🕎","🪨"],"chrono":["🕯️","🪨","👑","🏛️","🐎","🕎"],"ko":["🪕","👑","👶","🏛️","🕯️","🪕","🪕","🐎","🕎","🕯️"]},"stones":{"tot":["🪨","🔟","💎","⛰️","🔥","🪨","🌊","🧱"],"links":["🔟","💎","⛰️","🔥","🪨","🌊","🪨","🧱"],"chrono":["🔟","🪨","💎","🪨","🔥","🧱"],"ko":["🌊","🔟","🔟","💎","⛰️","🔥","🔥","🪨","🧱","🔟"]},"dreams":{"tot":["🤴","🪜","🌾","🍇","🐄","👑","🗿","🦁"],"links":["🌾","🐄","🦁","🗿","🪜","🍇","👑","🤴"],"chrono":["🌾","🤴","🪜","🍇","👑","🗿"],"ko":["🪜","🌾","🌾","🍇","🐄","🍇","🗿","👑","🦁","🌾"]},"coins":{"tot":["🏜️","🕳️","🪙","🌾","🏰","🏺","💍","🛡️"],"links":["🏜️","🌾","🏺","🏰","🕳️","💍","🪙","🛡️"],"chrono":["🕳️","🏜️","🌾","🏺","💍","🛡️"],"ko":["🏜️","🏺","💍","🏰","🌾","🕳️","🪙","🕳️","🌾","🏰"]},"names":{"tot":["⭐","⛺","😄","🤼","🏺","🧭","🎺","🦁"],"links":["⭐","🧭","⛺","🎺","😄","🦁","🤼","🏺"],"chrono":["🧭","⭐","🤼","🏺","🎺","🦁"],"ko":["⭐","🤼","😄","⭐","😄","⛺","🧭","🎺","🏺","🧭"]},"bread":{"tot":["🍷","☁️","🍞","🫓","🌾","🥖","🧺","⬜"],"links":["🫓","🥖","☁️","🌾","🍞","🧺","⬜","🍷"],"chrono":["☁️","🍷","🫓","🌾","🧺","⬜"],"ko":["🫓","🍞","🧺","🫓","🥖","🌾","🫓","☁️","🫓","🥖"]},"fire":{"tot":["🏺","🐏","🌳","🌙","⛰️","⚡","🧱","🕎"],"links":["🌳","🧱","⛰️","🏺","🌙","🕎","⚡","🐏"],"chrono":["⛰️","🐏","🌳","⚡","🧱","🕎"],"ko":["🌙","🕎","⛰️","🌳","🧱","🏺","🐏","🌳","⚡","🕎"]}},"F":{"🕯️":"1F56F","🔥":"1F525","🕎":"1F54E","🪨":"1FAA8","👑":"1F451","🫗":"1FAD7","🤲":"1F932","🏺":"1F3FA","🫒":"1FAD2","🖌️":"1F58C","🥞":"1F95E","🌳":"1F333","📯":"1F4EF","🫙":"1FAD9","⚖️":"2696","🤒":"1F912","🔨":"1F528","🧺":"1F9FA","💧":"1F4A7","🪵":"1FAB5","⚙️":"2699","📐":"1F4D0","🐑":"1F411","🐂":"1F402","🎋":"1F38B","🌿":"1F33F","🫓":"1FAD3","🔟":"1F51F","💎":"1F48E","💠":"1F4A0","🪣":"1FAA3","🎯":"1F3AF","😠":"1F620","🪑":"1FA91","⛰️":"26F0","🤝":"1F91D","⛏️":"26CF","🧱":"1F9F1","🙏":"1F64F","🔄":"1F504","🏔️":"1F3D4","📢":"1F4E2","🤍":"1F90D","🐛":"1F41B","🌊":"1F30A","🏞️":"1F3DE","👣":"1F463","💦":"1F4A6","🚪":"1F6AA","🔤":"1F524","📏":"1F4CF","🏰":"1F3F0","🧍":"1F9CD","🟩":"1F7E9","🤴":"1F934","🏃":"1F3C3","🐪":"1F42A","🐐":"1F410","🌙":"1F319","🌾":"1F33E","🐄":"1F404","⛓️":"26D3","🍂":"1F342","🗿":"1F5FF","⛺":"26FA","👂":"1F442","⚔️":"2694","🍇":"1F347","🎁":"1F381","🪓":"1FA93","🐻":"1F43B","🐎":"1F40E","⏳":"23F3","🎶":"1F3B6","🔮":"1F52E","🧒":"1F9D2","📅":"1F4C5","🐏":"1F40F","👶":"1F476","🕳️":"1F573","🦹":"1F9B9","🔪":"1F52A","🪙":"1FA99","💰":"1F4B0","📆":"1F4C6","📖":"1F4D6","🏛️":"1F3DB","👫":"1F46B","🥉":"1F949","🛡️":"1F6E1","👴":"1F474","✂️":"2702","🫘":"1FAD8","😄":"1F604","📜":"1F4DC","✋":"270B","🙌":"1F64C","⛵":"26F5","💫":"1F4AB","🌀":"1F300","✨":"2728","🏨":"1F3E8","🏙️":"1F3D9","🛁":"1F6C1","⭐":"2B50","🤼":"1F93C","🧭":"1F9ED","🏕️":"1F3D5","🧔":"1F9D4","📗":"1F4D7","📘":"1F4D8","🪧":"1FAA7","🍞":"1F35E","🥖":"1F956","🥣":"1F963","👼":"1F47C","🧈":"1F9C8","🏜️":"1F3DC","🚢":"1F6A2","🌱":"1F331","🍯":"1F36F","☁️":"2601","😋":"1F60B","🏠":"1F3E0","👨‍🍳":"1F468-200D-1F373","🥚":"1F95A","😤":"1F624","🦊":"1F98A","🏚️":"1F3DA","🌫️":"1F32B","👃":"1F443","🌋":"1F30B","📣":"1F4E3","💃":"1F483","⚡":"26A1","🗣️":"1F5E3","🍷":"1F377","🍶":"1F376","✍️":"270D","🔗":"1F517","🥊":"1F94A","🗺️":"1F5FA","📍":"1F4CD","🏅":"1F3C5","❓":"2753","⬜":"2B1C","🗑️":"1F5D1","🪕":"1FA95","💡":"1F4A1","🦁":"1F981","💍":"1F48D","🎺":"1F3BA","🪜":"1FA9C"}};
 const LINKS2={
  "oil": {
   "title": "Anointed with oil",
@@ -1486,7 +1490,10 @@ const LINKS2={
    "M1": "Anointed while another king still reigned",
    "VL1": "Anointed king in Yerushalayim",
    "VR1": "The oil was poured on his head",
-   "M2": "Anointed at Hashem's House"
+   "M2": "Anointed at Hashem's House",
+   "VL2": "Happened after the Beis HaMikdash was built",
+   "VR2": "Written in the Chumash",
+   "M3": "Oil used on an object, not a person"
   },
   "cards": [
    {
@@ -1524,6 +1531,18 @@ const LINKS2={
     "p": "🕯️",
     "f": "At the door of the Ohel Moed, Moshe poured the anointing oil on Aharon's head.",
     "s": "Vayikra 8:3-12"
+   },
+   {
+    "f": "In the rededicated Beis HaMikdash, one sealed flask of oil lit the Menorah for eight nights.",
+    "s": "Shabbos 21b",
+    "n": "The Chanukah flask",
+    "p": "🕎"
+   },
+   {
+    "f": "Yaakov poured oil on top of the stone he had slept on and called the place Beis El.",
+    "s": "Bereishis 28:18-19",
+    "n": "Yaakov's stone",
+    "p": "🪨"
    }
   ]
  },
@@ -1538,7 +1557,10 @@ const LINKS2={
    "M1": "A mountain where a mizbeach was built",
    "VL1": "Set up after crossing the Yarden",
    "VR1": "Covered with water",
-   "M2": "Set up by Yehoshua"
+   "M2": "Set up by Yehoshua",
+   "VL2": "Set up as a monument or a sign",
+   "VR2": "Set up by a ruler of the people",
+   "M3": "Tied to the place of the Beis HaMikdash"
   },
   "cards": [
    {
@@ -1576,6 +1598,18 @@ const LINKS2={
     "p": "🌊",
     "f": "Yehoshua also set up twelve stones in the middle of the river, where the kohanim had stood. The water flowed back over them.",
     "s": "Yehoshua 4:9, 18"
+   },
+   {
+    "f": "Yaakov set up the stone as a matzeivah. Chazal teach the place he slept was Har HaMoriah.",
+    "s": "Bereishis 28:18; Rashi 28:17",
+    "n": "Yaakov's pillar",
+    "p": "🪨"
+   },
+   {
+    "f": "Hordos, king of Yehuda, rebuilt the Beis HaMikdash and its walls. The Kosel is part of that wall.",
+    "s": "Bava Basra 4a",
+    "n": "The Kosel stones",
+    "p": "🧱"
    }
   ]
  },
@@ -1590,7 +1624,10 @@ const LINKS2={
    "M1": "Lived in Bavel",
    "VL1": "Saw malachim in a night vision",
    "VR1": "Dreamed about a tree or a vine",
-   "M2": "His dream brought good news"
+   "M2": "His dream brought good news",
+   "VL2": "Hashem promised him something in the dream",
+   "VR2": "Not from Bnei Yisrael",
+   "M3": "A king"
   },
   "cards": [
    {
@@ -1628,6 +1665,18 @@ const LINKS2={
     "p": "🍇",
     "f": "A vine with three branches. Yosef told him he'd be back at his post in three days.",
     "s": "Bereishis 40:9-13"
+   },
+   {
+    "f": "Hashem told Shlomo to ask for anything, and promised him wisdom, riches and honor.",
+    "s": "Melachim I 3:5-13",
+    "n": "Shlomo",
+    "p": "👑"
+   },
+   {
+    "f": "The king of Gerar. Hashem warned him in a dream to return Sarah.",
+    "s": "Bereishis 20:2-7",
+    "n": "Avimelech",
+    "p": "🤴"
    }
   ]
  },
@@ -1642,7 +1691,10 @@ const LINKS2={
    "M1": "Bought land in the days of the kings",
    "VL1": "Thrown into a pit",
    "VR1": "Silver counted in kikar (talents)",
-   "M2": "Was given the king's signet ring"
+   "M2": "Was given the king's signet ring",
+   "VL2": "Lived in Paroh's palace",
+   "VR2": "Lived after the first Beis HaMikdash was destroyed",
+   "M3": "Tied to a shekel coin"
   },
   "cards": [
    {
@@ -1680,6 +1732,18 @@ const LINKS2={
     "p": "💍",
     "f": "He offered Achashverosh 10,000 kikar of silver, and the king handed him his signet ring.",
     "s": "Esther 3:9-10"
+   },
+   {
+    "f": "Raised in Paroh's palace. Rashi: Hashem showed Moshe a coin of fire to explain the half-shekel.",
+    "s": "Shemos 2:10; Rashi, Shemos 30:13",
+    "n": "Moshe",
+    "p": "🪙"
+   },
+   {
+    "f": "He led the revolt against Rome about 60 years after the second churban, and struck his own shekel coins.",
+    "s": "Bar Kochba coins",
+    "n": "Bar Kochba",
+    "p": "🛡️"
    }
   ]
  },
@@ -1694,7 +1758,10 @@ const LINKS2={
    "M1": "Known by two names",
    "VL1": "Linked to laughter",
    "VR1": "Given a name tied to an idol",
-   "M2": "Nearly killed, then saved by a malach"
+   "M2": "Nearly killed, then saved by a malach",
+   "VL2": "One of the three Avos",
+   "VR2": "Explained a foreign king's dream",
+   "M3": "Spent his last years in Mitzrayim"
   },
   "cards": [
    {
@@ -1732,6 +1799,18 @@ const LINKS2={
     "p": "🦁",
     "f": "Nevuchadnetzar named him Beltshatzar, after his god. In the lions' den, a malach shut the lions' mouths.",
     "s": "Daniel 4:5; 6:23"
+   },
+   {
+    "f": "Yaakov, the third of the Avos, went down to Mitzrayim and lived there 17 years.",
+    "s": "Bereishis 47:28",
+    "n": "Yaakov",
+    "p": "🤼"
+   },
+   {
+    "f": "Yosef explained Paroh's dreams and lived out his life in Mitzrayim.",
+    "s": "Bereishis 41; 50:22",
+    "n": "Yosef",
+    "p": "🏺"
    }
   ]
  },
@@ -1746,7 +1825,10 @@ const LINKS2={
    "M1": "Measured by the omer",
    "VL1": "A double portion for Shabbos",
    "VR1": "Made of barley",
-   "M2": "Tied to a miracle of extra food"
+   "M2": "Tied to a miracle of extra food",
+   "VL2": "Eaten at a Shabbos or Yom Tov meal",
+   "VR2": "Given to feed others",
+   "M3": "No miracle involved"
   },
   "cards": [
    {
@@ -1784,6 +1866,18 @@ const LINKS2={
     "p": "🧺",
     "f": "Twenty barley loaves fed a hundred men, with food left over.",
     "s": "Melachim II 4:42-44"
+   },
+   {
+    "f": "Machine matzah is eaten at the Seder.",
+    "s": "Alsace, 1838",
+    "n": "Machine matzah",
+    "p": "⬜"
+   },
+   {
+    "f": "Malki-tzedek brought out bread and wine for Avraham and his men after the war.",
+    "s": "Bereishis 14:18",
+    "n": "Malki-tzedek's bread",
+    "p": "🍷"
    }
   ]
  },
@@ -1798,7 +1892,10 @@ const LINKS2={
    "M1": "Paired with the words 'asher hotzeisicha'",
    "VL1": "Fire seen by all Bnei Yisrael in the midbar",
    "VR1": "Told by Chazal, not written in Tanach",
-   "M2": "Gave light at night"
+   "M2": "Gave light at night",
+   "VL2": "Fire sent by Hashem",
+   "VR2": "On Har HaMoriah, the site of the Beis HaMikdash",
+   "M3": "A korban on a mizbeach"
   },
   "cards": [
    {
@@ -1836,12 +1933,24 @@ const LINKS2={
     "p": "🕎",
     "f": "One flask of oil burned for eight nights. The story is in the Gemara, not in Tanach.",
     "s": "Shabbos 21b"
+   },
+   {
+    "f": "Fire from Hashem came down and consumed Eliyahu's korban.",
+    "s": "Melachim I 18:38",
+    "n": "Eliyahu on Carmel",
+    "p": "⚡"
+   },
+   {
+    "f": "The Akeidah was on Har HaMoriah. Avraham offered the ram on the mizbeach.",
+    "s": "Bereishis 22:2,13; Divrei HaYamim II 3:1",
+    "n": "The Akeidah",
+    "p": "🐏"
    }
   ]
  }
 };
 
-const PHOTOS={"oil_tot_0": "stones_ch_5", "oil_tot_1": "oil_lk_5", "oil_tot_2": "oil_lk_1", "oil_tot_3": "oil_lk_0", "oil_tot_4": "oil_lk_2", "oil_tot_5": "oil_lk_3", "oil_tot_6": "oil_lk_4", "oil_tot_7": "oil_tot_2", "oil_lk_0": "oil_lk_0", "oil_lk_1": "oil_lk_1", "oil_lk_2": "oil_lk_2", "oil_lk_3": "oil_lk_3", "oil_lk_4": "oil_lk_4", "oil_lk_5": "oil_lk_5", "oil_ch_0": "oil_lk_5", "oil_ch_1": "stones_ch_5", "oil_ch_2": "oil_lk_1", "oil_ch_3": "oil_lk_2", "oil_ch_4": "oil_lk_3", "oil_ch_5": "oil_tot_2", "oil_ko_0": "oil_lk_0", "oil_ko_1": "oil_lk_1", "oil_ko_2": "oil_lk_4", "oil_ko_3": "oil_lk_2", "oil_ko_4": "oil_lk_5", "oil_ko_5": "oil_lk_0", "oil_ko_6": "oil_lk_0", "oil_ko_7": "oil_lk_3", "oil_ko_8": "oil_tot_2", "oil_ko_9": "oil_lk_5", "oil_day_0": "oil_day_0", "stones_tot_0": "stones_ch_5", "stones_tot_1": "stones_lk_0", "stones_tot_2": "stones_lk_1", "stones_tot_3": "stones_lk_2", "stones_tot_4": "stones_lk_3", "stones_tot_5": "stones_lk_4", "stones_tot_6": "stones_lk_5", "stones_tot_7": "stones_ko_1", "stones_lk_0": "stones_lk_0", "stones_lk_1": "stones_lk_1", "stones_lk_2": "stones_lk_2", "stones_lk_3": "stones_lk_3", "stones_lk_4": "stones_lk_4", "stones_lk_5": "stones_lk_5", "stones_ch_0": "stones_lk_0", "stones_ch_1": "stones_ch_5", "stones_ch_2": "stones_lk_1", "stones_ch_3": "stones_lk_4", "stones_ch_4": "stones_lk_3", "stones_ch_5": "stones_ko_1", "stones_ko_0": "stones_lk_5", "stones_ko_1": "stones_lk_0", "stones_ko_2": "stones_lk_0", "stones_ko_3": "stones_lk_1", "stones_ko_4": "stones_lk_2", "stones_ko_5": "stones_lk_3", "stones_ko_6": "stones_lk_3", "stones_ko_7": "stones_lk_4", "stones_ko_8": "stones_ko_1", "stones_ko_9": "stones_lk_0", "stones_day_0": "stones_day_0", "dreams_tot_0": "dreams_lkd_0", "dreams_tot_1": "dreams_lk_4", "dreams_tot_2": "dreams_lk_0", "dreams_tot_3": "dreams_lk_5", "dreams_tot_4": "dreams_lk_1", "dreams_tot_5": "dreams_tot_3", "dreams_tot_6": "dreams_lk_3", "dreams_tot_7": "dreams_lk_2", "dreams_lk_0": "dreams_lk_0", "dreams_lk_1": "dreams_lk_1", "dreams_lk_2": "dreams_lk_2", "dreams_lk_3": "dreams_lk_3", "dreams_lk_4": "dreams_lk_4", "dreams_lk_5": "dreams_lk_5", "dreams_ch_0": "dreams_lk_0", "dreams_ch_1": "dreams_lkd_0", "dreams_ch_2": "dreams_lk_4", "dreams_ch_3": "dreams_lk_5", "dreams_ch_4": "dreams_tot_3", "dreams_ch_5": "dreams_lk_3", "dreams_ko_0": "dreams_lk_4", "dreams_ko_1": "dreams_lk_0", "dreams_ko_2": "dreams_lk_0", "dreams_ko_3": "dreams_lk_5", "dreams_ko_4": "dreams_lk_1", "dreams_ko_5": "dreams_lk_5", "dreams_ko_6": "dreams_lk_3", "dreams_ko_7": "dreams_tot_3", "dreams_ko_8": "dreams_lk_2", "dreams_ko_9": "dreams_lk_0", "dreams_day_0": "dreams_day_0", "coins_tot_0": "coins_lk_0", "coins_tot_1": "coins_lk_4", "coins_tot_2": "coins_ch_3", "coins_tot_3": "coins_lk_1", "coins_tot_4": "coins_lk_3", "coins_tot_5": "coins_lk_2", "coins_tot_6": "coins_lk_5", "coins_tot_7": "coins_ch_4", "coins_lk_0": "coins_lk_0", "coins_lk_1": "coins_lk_1", "coins_lk_2": "coins_lk_2", "coins_lk_3": "coins_lk_3", "coins_lk_4": "coins_lk_4", "coins_lk_5": "coins_lk_5", "coins_ch_0": "coins_lk_4", "coins_ch_1": "coins_lk_0", "coins_ch_2": "coins_lk_1", "coins_ch_3": "coins_lk_2", "coins_ch_4": "coins_lk_5", "coins_ch_5": "coins_ch_4", "coins_ko_0": "coins_lk_0", "coins_ko_1": "coins_lk_2", "coins_ko_2": "coins_lk_5", "coins_ko_3": "coins_lk_3", "coins_ko_4": "coins_lk_1", "coins_ko_5": "coins_lk_4", "coins_ko_6": "coins_ch_3", "coins_ko_7": "coins_lk_4", "coins_ko_8": "coins_lk_1", "coins_ko_9": "coins_lk_3", "coins_day_0": "coins_day_0", "names_tot_0": "names_lk_0", "names_tot_1": "names_lk_2", "names_tot_2": "names_lk_4", "names_tot_3": "names_ch_1", "names_tot_4": "names_ch_2", "names_tot_5": "names_lk_1", "names_tot_6": "names_lk_3", "names_tot_7": "names_lk_5", "names_lk_0": "names_lk_0", "names_lk_1": "names_lk_1", "names_lk_2": "names_lk_2", "names_lk_3": "names_lk_3", "names_lk_4": "names_lk_4", "names_lk_5": "names_lk_5", "names_ch_0": "names_lk_1", "names_ch_1": "names_lk_0", "names_ch_2": "names_ch_1", "names_ch_3": "names_ch_2", "names_ch_4": "names_lk_3", "names_ch_5": "names_lk_5", "names_ko_0": "names_lk_0", "names_ko_1": "names_ch_1", "names_ko_2": "names_lk_4", "names_ko_3": "names_lk_0", "names_ko_4": "names_lk_4", "names_ko_5": "names_lk_2", "names_ko_6": "names_lk_1", "names_ko_7": "names_lk_3", "names_ko_8": "names_ch_2", "names_ko_9": "names_lk_1", "names_day_0": "names_day_0", "bread_tot_0": "dreams_lk_5", "bread_tot_1": "bread_lk_2", "bread_tot_2": "bread_lk_4", "bread_tot_3": "bread_lk_0", "bread_tot_4": "bread_lk_3", "bread_tot_5": "bread_lk_1", "bread_tot_6": "bread_lk_5", "bread_tot_7": "bread_lkd_0", "bread_lk_0": "bread_lk_0", "bread_lk_1": "bread_lk_1", "bread_lk_2": "bread_lk_2", "bread_lk_3": "bread_lk_3", "bread_lk_4": "bread_lk_4", "bread_lk_5": "bread_lk_5", "bread_ch_0": "bread_lk_2", "bread_ch_1": "dreams_lk_5", "bread_ch_2": "bread_lk_0", "bread_ch_3": "bread_lk_3", "bread_ch_4": "bread_lk_5", "bread_ch_5": "bread_lkd_0", "bread_ko_0": "bread_lk_0", "bread_ko_1": "bread_lk_4", "bread_ko_2": "bread_lk_5", "bread_ko_3": "bread_lk_0", "bread_ko_4": "bread_lk_1", "bread_ko_5": "bread_lk_3", "bread_ko_6": "bread_lk_0", "bread_ko_7": "bread_lk_2", "bread_ko_8": "bread_lk_0", "bread_ko_9": "bread_lk_1", "bread_day_0": "bread_day_0", "fire_tot_0": "fire_lk_3", "fire_tot_1": "fire_tot_4", "fire_tot_2": "fire_lk_0", "fire_tot_3": "fire_lk_4", "fire_tot_4": "fire_lk_2", "fire_tot_5": "fire_ch_0", "fire_tot_6": "fire_lk_1", "fire_tot_7": "fire_lk_5", "fire_lk_0": "fire_lk_0", "fire_lk_1": "fire_lk_1", "fire_lk_2": "fire_lk_2", "fire_lk_3": "fire_lk_3", "fire_lk_4": "fire_lk_4", "fire_lk_5": "fire_lk_5", "fire_ch_0": "fire_lk_2", "fire_ch_1": "fire_tot_4", "fire_ch_2": "fire_lk_0", "fire_ch_3": "fire_ch_0", "fire_ch_4": "fire_lk_1", "fire_ch_5": "fire_lk_5", "fire_ko_0": "fire_lk_4", "fire_ko_1": "fire_lk_5", "fire_ko_2": "fire_lk_2", "fire_ko_3": "fire_lk_0", "fire_ko_4": "fire_lk_1", "fire_ko_5": "fire_lk_3", "fire_ko_6": "fire_tot_4", "fire_ko_7": "fire_lk_0", "fire_ko_8": "fire_ch_0", "fire_ko_9": "fire_lk_5", "fire_day_0": "fire_day_0"};const CREDITS={"https://commons.wikimedia.org/wiki/File:Bottle_of_olive_oil.jpg": ["File:Bottle of olive oil.jpg", "margenauer from Pixabay", "CC0", "https://commons.wikimedia.org/wiki/File:Bottle_of_olive_oil.jpg"], "https://commons.wikimedia.org/wiki/File:Pile_of_field_stones_-_geograph.org.uk_-_4530038.jpg": ["File:Pile of field stones - geograph.org.uk - 4530038.jpg", "Russel Wills", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Pile_of_field_stones_-_geograph.org.uk_-_4530038.jpg"], "https://commons.wikimedia.org/wiki/File:Night_Sky_Stars_Trees_02.jpg": ["File:Night Sky Stars Trees 02.jpg", "Michael J. Bennett", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Night_Sky_Stars_Trees_02.jpg"], "https://commons.wikimedia.org/wiki/File:Ancient_silver_coins_(27070650645).jpg": ["File:Ancient silver coins (27070650645).jpg", "Thomas Quine", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Ancient_silver_coins_(27070650645).jpg"], "https://commons.wikimedia.org/wiki/File:Book_of_Esther,_Hebrew,_c._1700-1800_AD_-_Royal_Ontario_Museum_-_DSC09614.JPG": ["File:Book of Esther, Hebrew, c. 1700-1800 AD - Royal Ontario Museum - DSC09614.JPG", "Daderot", "CC0", "https://commons.wikimedia.org/wiki/File:Book_of_Esther,_Hebrew,_c._1700-1800_AD_-_Royal_Ontario_Museum_-_DSC09614.JPG"], "https://commons.wikimedia.org/wiki/File:Challah_Bread_Six_Braid_1.JPG": ["File:Challah Bread Six Braid 1.JPG", "Aviv Hod", "CC BY 3.0", "https://commons.wikimedia.org/wiki/File:Challah_Bread_Six_Braid_1.JPG"], "https://commons.wikimedia.org/wiki/File:Campfire_flames_at_night.jpg": ["File:Campfire flames at night.jpg", "Marc-Lautenbacher", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Campfire_flames_at_night.jpg"], "https://commons.wikimedia.org/wiki/File:Oil_menorahs,_eighth_night_of_Hanukkah.jpg": ["File:Oil menorahs, eighth night of Hanukkah.jpg", "סול במול", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Oil_menorahs,_eighth_night_of_Hanukkah.jpg"], "https://commons.wikimedia.org/wiki/File:A_musical_instrument._A_harp.jpg": ["File:A musical instrument. A harp.jpg", "Eacquahdennis", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:A_musical_instrument._A_harp.jpg"], "https://commons.wikimedia.org/wiki/File:Red_marble_Ionic_columns._-_Royal_Palace_of_G%C3%B6d%C3%B6ll%C5%91.JPG": ["File:Red marble Ionic columns. - Royal Palace of Gödöllő.JPG", "Globetrotter19", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Red_marble_Ionic_columns._-_Royal_Palace_of_G%C3%B6d%C3%B6ll%C5%91.JPG"], "https://commons.wikimedia.org/wiki/File:Gorai_Beach,_Horse_Chariot_1.jpg": ["File:Gorai Beach, Horse Chariot 1.jpg", "Rangan Datta Wiki", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Gorai_Beach,_Horse_Chariot_1.jpg"], "https://www.flickr.com/photos/91431940@N00/109229251": ["Candle", "Krassy Can Do It", "CC BY-ND 2.0", "https://www.flickr.com/photos/91431940@N00/109229251"], "https://commons.wikimedia.org/wiki/File:The10Commandments.png": ["File:The10Commandments.png", "Alkivar", "Public domain", "https://commons.wikimedia.org/wiki/File:The10Commandments.png"], "https://commons.wikimedia.org/wiki/File:Gem.pebbles.800pix.jpg": ["File:Gem.pebbles.800pix.jpg", "Arpingstone", "Public domain", "https://commons.wikimedia.org/wiki/File:Gem.pebbles.800pix.jpg"], "https://commons.wikimedia.org/wiki/File:Mount_ebal,_near_nablus_5.jpg": ["File:Mount ebal, near nablus 5.jpg", "Someone35", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Mount_ebal,_near_nablus_5.jpg"], "https://commons.wikimedia.org/wiki/File:Stones_River_McFaddenFord_P8160137_Stones_River_McFaddenFord.JPG": ["File:Stones River McFaddenFord P8160137 Stones River McFaddenFord.JPG", "Chris Light", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Stones_River_McFaddenFord_P8160137_Stones_River_McFaddenFord.JPG"], "https://www.flickr.com/photos/42381661@N04/4189367178": ["Jordan River", "Seetheholyland.net", "CC BY-SA 2.0", "https://www.flickr.com/photos/42381661@N04/4189367178"], "https://commons.wikimedia.org/wiki/File:Western_Wall_at_night_(20063).jpg": ["File:Western Wall at night (20063).jpg", "Rhododendrites", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Western_Wall_at_night_(20063).jpg"], "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Weizengarben_auf_einem_Feld.jpeg": ["File:Van Gogh - Weizengarben auf einem Feld.jpeg", "Vincent van Gogh", "Public domain", "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Weizengarben_auf_einem_Feld.jpeg"], "https://commons.wikimedia.org/wiki/File:Grazing_cows_near_Ales_Stenar.jpg": ["File:Grazing cows near Ales Stenar.jpg", "OleNeitzel", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Grazing_cows_near_Ales_Stenar.jpg"], "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg": ["File:Lion (Panthera leo) male 6y.jpg", "Charles J. Sharp", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg"], "https://commons.wikimedia.org/wiki/File:2023-08-25_-_grapes_on_the_vine_-_3_strands_dangling_side_by_side_-_(HiRes_focus_stack).jpg": ["File:2023-08-25 - grapes on the vine - 3 strands dangling side by side - (HiRes focus stack).jpg", "Franz van Duns", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:2023-08-25_-_grapes_on_the_vine_-_3_strands_dangling_side_by_side_-_(HiRes_focus_stack).jpg"], "https://commons.wikimedia.org/wiki/File:Lorenzo_Bellotto_-_View_of_a_Palace_Courtyard,_1765,_SC_1956.48.jpg": ["File:Lorenzo Bellotto - View of a Palace Courtyard, 1765, SC 1956.48.jpg", "Lorenzo Bellotto", "Public domain", "https://commons.wikimedia.org/wiki/File:Lorenzo_Bellotto_-_View_of_a_Palace_Courtyard,_1765,_SC_1956.48.jpg"], "https://commons.wikimedia.org/wiki/File:Israel-2013-Aerial_00-Negev-Makhtesh_Ramon.jpg": ["File:Israel-2013-Aerial 00-Negev-Makhtesh Ramon.jpg", "Godot13", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Israel-2013-Aerial_00-Negev-Makhtesh_Ramon.jpg"], "https://commons.wikimedia.org/wiki/File:Threshing_place,_Santorini,_Greece.jpg": ["File:Threshing place, Santorini, Greece.jpg", "Stan Zurek", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Threshing_place,_Santorini,_Greece.jpg"], "https://commons.wikimedia.org/wiki/File:Jar_with_lid,_baked_clay_-_Museo_Egizio,_Turin_S_13049_p03.jpg": ["File:Jar with lid, baked clay - Museo Egizio, Turin S 13049 p03.jpg", "", "CC0", "https://commons.wikimedia.org/wiki/File:Jar_with_lid,_baked_clay_-_Museo_Egizio,_Turin_S_13049_p03.jpg"], "https://commons.wikimedia.org/wiki/File:Signet-ring_Black_Prince_Louvre_OA9597.jpg": ["File:Signet-ring Black Prince Louvre OA9597.jpg", "Unknown artistUnknown artist", "Public domain", "https://commons.wikimedia.org/wiki/File:Signet-ring_Black_Prince_Louvre_OA9597.jpg"], "https://commons.wikimedia.org/wiki/File:Uralelectromed_silver_bar_2016_Ag_99_99.jpg": ["File:Uralelectromed silver bar 2016 Ag 99 99.jpg", "Ssr", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Uralelectromed_silver_bar_2016_Ag_99_99.jpg"], "https://commons.wikimedia.org/wiki/File:Purple_starry_sky_(Unsplash).jpg": ["File:Purple starry sky (Unsplash).jpg", "Dawid Zawiła davealmine", "CC0", "https://commons.wikimedia.org/wiki/File:Purple_starry_sky_(Unsplash).jpg"], "https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg": ["File:Plastic-compass.jpg", "Evan-Amos", "Public domain", "https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg"], "https://commons.wikimedia.org/wiki/File:Bedouin_Tent,_Syrian_Desert_(5079932783).jpg": ["File:Bedouin Tent, Syrian Desert (5079932783).jpg", "yeowatzup", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Bedouin_Tent,_Syrian_Desert_(5079932783).jpg"], "https://commons.wikimedia.org/wiki/File:Shofar-16-Zachi-Evenor.jpg": ["File:Shofar-16-Zachi-Evenor.jpg", "Zachi Evenor", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Shofar-16-Zachi-Evenor.jpg"], "https://commons.wikimedia.org/wiki/File:The_child_is_smiling_brightly.jpg": ["File:The child is smiling brightly.jpg", "Hauwasysy", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:The_child_is_smiling_brightly.jpg"], "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_old_male_Chobe.jpg": ["File:Lion (Panthera leo) old male Chobe.jpg", "Charles J. Sharp", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_old_male_Chobe.jpg"], "https://commons.wikimedia.org/wiki/File:Dwellings_and_pirogues_on_the_Mekong_bank_of_Don_Det_Laos_at_sunrise_with_pink_clouds.jpg": ["File:Dwellings and pirogues on the Mekong bank of Don Det Laos at sunrise with pink clouds.jpg", "Basile Morin", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Dwellings_and_pirogues_on_the_Mekong_bank_of_Don_Det_Laos_at_sunrise_with_pink_clouds.jpg"], "https://commons.wikimedia.org/wiki/File:Flatbread_on_counter.jpg": ["File:Flatbread on counter.jpg", "Shisma", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Flatbread_on_counter.jpg"], "https://commons.wikimedia.org/wiki/File:Baguettes_-_stonesoup.jpg": ["File:Baguettes - stonesoup.jpg", "jules / stonesoup", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Baguettes_-_stonesoup.jpg"], "https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg": ["File:Cirrus uncinus clouds in the morning sky.jpg", "ADARSHluck", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg"], "https://commons.wikimedia.org/wiki/File:Barley_field,_Ehrenbach,_detail.jpg": ["File:Barley field, Ehrenbach, detail.jpg", "Gerda Arendt", "CC0", "https://commons.wikimedia.org/wiki/File:Barley_field,_Ehrenbach,_detail.jpg"], "https://commons.wikimedia.org/wiki/File:Challah_bread_on_a_pan.jpg": ["File:Challah bread on a pan.jpg", "Eden Aviv", "CC0", "https://commons.wikimedia.org/wiki/File:Challah_bread_on_a_pan.jpg"], "https://commons.wikimedia.org/wiki/File:Bread_Basket_02.jpg": ["File:Bread Basket 02.jpg", "Gurnoor ghuman", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Bread_Basket_02.jpg"], "https://commons.wikimedia.org/wiki/File:Shmurah_Matzah_01.jpg": ["File:Shmurah Matzah 01.jpg", "Jacek Proszyk", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Shmurah_Matzah_01.jpg"], "https://commons.wikimedia.org/wiki/File:Mount_Sinai_BW_4.jpg": ["File:Mount Sinai BW 4.jpg", "Berthold Werner", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Mount_Sinai_BW_4.jpg"], "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Neolithic_Pottery_-_28349010132.jpg": ["File:Ancient Greece Neolithic Pottery - 28349010132.jpg", "Gary Todd", "CC0", "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Neolithic_Pottery_-_28349010132.jpg"], "https://commons.wikimedia.org/wiki/File:Visitors_at_the_2024_Easter_fire_in_Rottorf,_2024_03_30.jpg": ["File:Visitors at the 2024 Easter fire in Rottorf, 2024 03 30.jpg", "Friedrich Haag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Visitors_at_the_2024_Easter_fire_in_Rottorf,_2024_03_30.jpg"], "https://commons.wikimedia.org/wiki/File:Ming_Gold_Crown.jpg": ["File:Ming Gold Crown.jpg", "Gary Todd", "CC0", "https://commons.wikimedia.org/wiki/File:Ming_Gold_Crown.jpg"], "https://commons.wikimedia.org/wiki/File:Newborn_baby_sleeps_in_a_basket.jpg": ["File:Newborn baby sleeps in a basket.jpg", "Elizabeth", "CC0", "https://commons.wikimedia.org/wiki/File:Newborn_baby_sleeps_in_a_basket.jpg"], "https://commons.wikimedia.org/wiki/File:Caiobadner_-_mount_carmel.JPG": ["File:Caiobadner - mount carmel.JPG", "Chadner", "Public domain", "https://commons.wikimedia.org/wiki/File:Caiobadner_-_mount_carmel.JPG"], "https://commons.wikimedia.org/wiki/File:Gold_ore_(Camp_Bird_Vein,_Tertiary;_Camp_Bird_Mine,_San_Juan_Mountains,_Colorado,_USA)_2.jpg": ["File:Gold ore (Camp Bird Vein, Tertiary; Camp Bird Mine, San Juan Mountains, Colorado, USA) 2.jpg", "James St. John", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Gold_ore_(Camp_Bird_Vein,_Tertiary;_Camp_Bird_Mine,_San_Juan_Mountains,_Colorado,_USA)_2.jpg"], "https://commons.wikimedia.org/wiki/File:Wooden_ladder_@_Plaine_des_Tamarins.jpg": ["File:Wooden ladder @ Plaine des Tamarins.jpg", "Rémih", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wooden_ladder_@_Plaine_des_Tamarins.jpg"], "https://www.flickr.com/photos/37873897@N06/5662903919": ["One Tree Hill in Samaria", "Flavio~", "CC BY 2.0", "https://www.flickr.com/photos/37873897@N06/5662903919"], "https://commons.wikimedia.org/wiki/File:A_Portland_ram_at_Shipley,_West_Sussex,_England.JPG": ["File:A Portland ram at Shipley, West Sussex, England.JPG", "Acabashi", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:A_Portland_ram_at_Shipley,_West_Sussex,_England.JPG"], "https://commons.wikimedia.org/wiki/File:Hanukkah_candles_and_latkes.jpg": ["File:Hanukkah candles and latkes.jpg", "Eden Aviv", "CC0", "https://commons.wikimedia.org/wiki/File:Hanukkah_candles_and_latkes.jpg"], "https://commons.wikimedia.org/wiki/File:Germany,_King%27s_Throne_Room,_Munich,_Munich_Residence.jpg": ["File:Germany, King's Throne Room, Munich, Munich Residence.jpg", "Wilfredo Rodríguez (Wilfredor)", "CC0", "https://commons.wikimedia.org/wiki/File:Germany,_King%27s_Throne_Room,_Munich,_Munich_Residence.jpg"], "https://commons.wikimedia.org/wiki/File:Victoria_Cave_entrance_chamber_-_geograph.org.uk_-_3211633.jpg": ["File:Victoria Cave entrance chamber - geograph.org.uk - 3211633.jpg", "Karl and Ali", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Victoria_Cave_entrance_chamber_-_geograph.org.uk_-_3211633.jpg"], "https://commons.wikimedia.org/wiki/File:Morella_cerifera_6zz.jpg": ["File:Morella cerifera 6zz.jpg", "Photo by David J. Stang", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Morella_cerifera_6zz.jpg"], "https://commons.wikimedia.org/wiki/File:Blast_furnace_gas_flame.JPG": ["File:Blast furnace gas flame.JPG", "Borvan53", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Blast_furnace_gas_flame.JPG"]};
+const PHOTOS={"oil_tot_0": "stones_ch_5", "oil_tot_1": "oil_lk_5", "oil_tot_2": "oil_lk_1", "oil_tot_3": "oil_lk_0", "oil_tot_4": "oil_lk_2", "oil_tot_5": "oil_lk_3", "oil_tot_6": "oil_lk_4", "oil_tot_7": "oil_tot_2", "oil_lk_0": "oil_lk_0", "oil_lk_1": "oil_lk_1", "oil_lk_2": "oil_lk_2", "oil_lk_3": "oil_lk_3", "oil_lk_4": "oil_lk_4", "oil_lk_5": "oil_lk_5", "oil_lk_6": "oil_tot_2", "oil_lk_7": "stones_ch_5", "oil_ch_0": "oil_lk_5", "oil_ch_1": "stones_ch_5", "oil_ch_2": "oil_lk_1", "oil_ch_3": "oil_lk_2", "oil_ch_4": "oil_lk_3", "oil_ch_5": "oil_tot_2", "oil_ko_0": "oil_lk_0", "oil_ko_1": "oil_lk_1", "oil_ko_2": "oil_lk_4", "oil_ko_3": "oil_lk_2", "oil_ko_4": "oil_lk_5", "oil_ko_5": "oil_lk_0", "oil_ko_6": "oil_lk_0", "oil_ko_7": "oil_lk_3", "oil_ko_8": "oil_tot_2", "oil_ko_9": "oil_lk_5", "oil_day_0": "oil_day_0", "oil_hs_0": "oil_hs_0", "stones_tot_0": "stones_ch_5", "stones_tot_1": "stones_lk_0", "stones_tot_2": "stones_lk_1", "stones_tot_3": "stones_lk_2", "stones_tot_4": "stones_lk_3", "stones_tot_5": "stones_lk_4", "stones_tot_6": "stones_lk_5", "stones_tot_7": "stones_ko_1", "stones_lk_0": "stones_lk_0", "stones_lk_1": "stones_lk_1", "stones_lk_2": "stones_lk_2", "stones_lk_3": "stones_lk_3", "stones_lk_4": "stones_lk_4", "stones_lk_5": "stones_lk_5", "stones_lk_6": "stones_ch_5", "stones_lk_7": "stones_ko_1", "stones_ch_0": "stones_lk_0", "stones_ch_1": "stones_ch_5", "stones_ch_2": "stones_lk_1", "stones_ch_3": "stones_lk_4", "stones_ch_4": "stones_lk_3", "stones_ch_5": "stones_ko_1", "stones_ko_0": "stones_lk_5", "stones_ko_1": "stones_lk_0", "stones_ko_2": "stones_lk_0", "stones_ko_3": "stones_lk_1", "stones_ko_4": "stones_lk_2", "stones_ko_5": "stones_lk_3", "stones_ko_6": "stones_lk_3", "stones_ko_7": "stones_lk_4", "stones_ko_8": "stones_ko_1", "stones_ko_9": "stones_lk_0", "stones_day_0": "stones_day_0", "stones_hs_0": "stones_hs_0", "dreams_tot_0": "dreams_lkd_0", "dreams_tot_1": "dreams_lk_4", "dreams_tot_2": "dreams_lk_0", "dreams_tot_3": "dreams_lk_5", "dreams_tot_4": "dreams_lk_1", "dreams_tot_5": "dreams_tot_3", "dreams_tot_6": "dreams_lk_3", "dreams_tot_7": "dreams_lk_2", "dreams_lk_0": "dreams_lk_0", "dreams_lk_1": "dreams_lk_1", "dreams_lk_2": "dreams_lk_2", "dreams_lk_3": "dreams_lk_3", "dreams_lk_4": "dreams_lk_4", "dreams_lk_5": "dreams_lk_5", "dreams_lk_6": "dreams_tot_3", "dreams_lk_7": "dreams_lkd_0", "dreams_ch_0": "dreams_lk_0", "dreams_ch_1": "dreams_lkd_0", "dreams_ch_2": "dreams_lk_4", "dreams_ch_3": "dreams_lk_5", "dreams_ch_4": "dreams_tot_3", "dreams_ch_5": "dreams_lk_3", "dreams_ko_0": "dreams_lk_4", "dreams_ko_1": "dreams_lk_0", "dreams_ko_2": "dreams_lk_0", "dreams_ko_3": "dreams_lk_5", "dreams_ko_4": "dreams_lk_1", "dreams_ko_5": "dreams_lk_5", "dreams_ko_6": "dreams_lk_3", "dreams_ko_7": "dreams_tot_3", "dreams_ko_8": "dreams_lk_2", "dreams_ko_9": "dreams_lk_0", "dreams_day_0": "dreams_day_0", "dreams_hs_0": "dreams_hs_0", "coins_tot_0": "coins_lk_0", "coins_tot_1": "coins_lk_4", "coins_tot_2": "coins_ch_3", "coins_tot_3": "coins_lk_1", "coins_tot_4": "coins_lk_3", "coins_tot_5": "coins_lk_2", "coins_tot_6": "coins_lk_5", "coins_tot_7": "coins_ch_4", "coins_lk_0": "coins_lk_0", "coins_lk_1": "coins_lk_1", "coins_lk_2": "coins_lk_2", "coins_lk_3": "coins_lk_3", "coins_lk_4": "coins_lk_4", "coins_lk_5": "coins_lk_5", "coins_lk_6": "coins_ch_3", "coins_lk_7": "coins_ch_4", "coins_ch_0": "coins_lk_4", "coins_ch_1": "coins_lk_0", "coins_ch_2": "coins_lk_1", "coins_ch_3": "coins_lk_2", "coins_ch_4": "coins_lk_5", "coins_ch_5": "coins_ch_4", "coins_ko_0": "coins_lk_0", "coins_ko_1": "coins_lk_2", "coins_ko_2": "coins_lk_5", "coins_ko_3": "coins_lk_3", "coins_ko_4": "coins_lk_1", "coins_ko_5": "coins_lk_4", "coins_ko_6": "coins_ch_3", "coins_ko_7": "coins_lk_4", "coins_ko_8": "coins_lk_1", "coins_ko_9": "coins_lk_3", "coins_day_0": "coins_day_0", "coins_hs_0": "coins_hs_0", "names_tot_0": "names_lk_0", "names_tot_1": "names_lk_2", "names_tot_2": "names_lk_4", "names_tot_3": "names_ch_1", "names_tot_4": "names_ch_2", "names_tot_5": "names_lk_1", "names_tot_6": "names_lk_3", "names_tot_7": "names_lk_5", "names_lk_0": "names_lk_0", "names_lk_1": "names_lk_1", "names_lk_2": "names_lk_2", "names_lk_3": "names_lk_3", "names_lk_4": "names_lk_4", "names_lk_5": "names_lk_5", "names_lk_6": "names_ch_1", "names_lk_7": "names_ch_2", "names_ch_0": "names_lk_1", "names_ch_1": "names_lk_0", "names_ch_2": "names_ch_1", "names_ch_3": "names_ch_2", "names_ch_4": "names_lk_3", "names_ch_5": "names_lk_5", "names_ko_0": "names_lk_0", "names_ko_1": "names_ch_1", "names_ko_2": "names_lk_4", "names_ko_3": "names_lk_0", "names_ko_4": "names_lk_4", "names_ko_5": "names_lk_2", "names_ko_6": "names_lk_1", "names_ko_7": "names_lk_3", "names_ko_8": "names_ch_2", "names_ko_9": "names_lk_1", "names_day_0": "names_day_0", "names_hs_0": "names_hs_0", "bread_tot_0": "dreams_lk_5", "bread_tot_1": "bread_lk_2", "bread_tot_2": "bread_lk_4", "bread_tot_3": "bread_lk_0", "bread_tot_4": "bread_lk_3", "bread_tot_5": "bread_lk_1", "bread_tot_6": "bread_lk_5", "bread_tot_7": "bread_lkd_0", "bread_lk_0": "bread_lk_0", "bread_lk_1": "bread_lk_1", "bread_lk_2": "bread_lk_2", "bread_lk_3": "bread_lk_3", "bread_lk_4": "bread_lk_4", "bread_lk_5": "bread_lk_5", "bread_lk_6": "bread_lkd_0", "bread_lk_7": "dreams_lk_5", "bread_ch_0": "bread_lk_2", "bread_ch_1": "dreams_lk_5", "bread_ch_2": "bread_lk_0", "bread_ch_3": "bread_lk_3", "bread_ch_4": "bread_lk_5", "bread_ch_5": "bread_lkd_0", "bread_ko_0": "bread_lk_0", "bread_ko_1": "bread_lk_4", "bread_ko_2": "bread_lk_5", "bread_ko_3": "bread_lk_0", "bread_ko_4": "bread_lk_1", "bread_ko_5": "bread_lk_3", "bread_ko_6": "bread_lk_0", "bread_ko_7": "bread_lk_2", "bread_ko_8": "bread_lk_0", "bread_ko_9": "bread_lk_1", "bread_day_0": "bread_day_0", "bread_hs_0": "bread_hs_0", "fire_tot_0": "fire_lk_3", "fire_tot_1": "fire_tot_4", "fire_tot_2": "fire_lk_0", "fire_tot_3": "fire_lk_4", "fire_tot_4": "fire_lk_2", "fire_tot_5": "fire_ch_0", "fire_tot_6": "fire_lk_1", "fire_tot_7": "fire_lk_5", "fire_lk_0": "fire_lk_0", "fire_lk_1": "fire_lk_1", "fire_lk_2": "fire_lk_2", "fire_lk_3": "fire_lk_3", "fire_lk_4": "fire_lk_4", "fire_lk_5": "fire_lk_5", "fire_lk_6": "fire_ch_0", "fire_lk_7": "fire_tot_4", "fire_ch_0": "fire_lk_2", "fire_ch_1": "fire_tot_4", "fire_ch_2": "fire_lk_0", "fire_ch_3": "fire_ch_0", "fire_ch_4": "fire_lk_1", "fire_ch_5": "fire_lk_5", "fire_ko_0": "fire_lk_4", "fire_ko_1": "fire_lk_5", "fire_ko_2": "fire_lk_2", "fire_ko_3": "fire_lk_0", "fire_ko_4": "fire_lk_1", "fire_ko_5": "fire_lk_3", "fire_ko_6": "fire_tot_4", "fire_ko_7": "fire_lk_0", "fire_ko_8": "fire_ch_0", "fire_ko_9": "fire_lk_5", "fire_day_0": "fire_day_0", "fire_hs_0": "fire_hs_0"};const CREDITS={"https://commons.wikimedia.org/wiki/File:Bottle_of_olive_oil.jpg": ["File:Bottle of olive oil.jpg", "margenauer from Pixabay", "CC0", "https://commons.wikimedia.org/wiki/File:Bottle_of_olive_oil.jpg"], "https://commons.wikimedia.org/wiki/File:Pile_of_field_stones_-_geograph.org.uk_-_4530038.jpg": ["File:Pile of field stones - geograph.org.uk - 4530038.jpg", "Russel Wills", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Pile_of_field_stones_-_geograph.org.uk_-_4530038.jpg"], "https://commons.wikimedia.org/wiki/File:Night_Sky_Stars_Trees_02.jpg": ["File:Night Sky Stars Trees 02.jpg", "Michael J. Bennett", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Night_Sky_Stars_Trees_02.jpg"], "https://commons.wikimedia.org/wiki/File:Ancient_silver_coins_(27070650645).jpg": ["File:Ancient silver coins (27070650645).jpg", "Thomas Quine", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Ancient_silver_coins_(27070650645).jpg"], "https://commons.wikimedia.org/wiki/File:Book_of_Esther,_Hebrew,_c._1700-1800_AD_-_Royal_Ontario_Museum_-_DSC09614.JPG": ["File:Book of Esther, Hebrew, c. 1700-1800 AD - Royal Ontario Museum - DSC09614.JPG", "Daderot", "CC0", "https://commons.wikimedia.org/wiki/File:Book_of_Esther,_Hebrew,_c._1700-1800_AD_-_Royal_Ontario_Museum_-_DSC09614.JPG"], "https://commons.wikimedia.org/wiki/File:Challah_Bread_Six_Braid_1.JPG": ["File:Challah Bread Six Braid 1.JPG", "Aviv Hod", "CC BY 3.0", "https://commons.wikimedia.org/wiki/File:Challah_Bread_Six_Braid_1.JPG"], "https://commons.wikimedia.org/wiki/File:Campfire_flames_at_night.jpg": ["File:Campfire flames at night.jpg", "Marc-Lautenbacher", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Campfire_flames_at_night.jpg"], "https://commons.wikimedia.org/wiki/File:Oil_menorahs,_eighth_night_of_Hanukkah.jpg": ["File:Oil menorahs, eighth night of Hanukkah.jpg", "סול במול", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Oil_menorahs,_eighth_night_of_Hanukkah.jpg"], "https://commons.wikimedia.org/wiki/File:A_musical_instrument._A_harp.jpg": ["File:A musical instrument. A harp.jpg", "Eacquahdennis", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:A_musical_instrument._A_harp.jpg"], "https://commons.wikimedia.org/wiki/File:Red_marble_Ionic_columns._-_Royal_Palace_of_G%C3%B6d%C3%B6ll%C5%91.JPG": ["File:Red marble Ionic columns. - Royal Palace of Gödöllő.JPG", "Globetrotter19", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Red_marble_Ionic_columns._-_Royal_Palace_of_G%C3%B6d%C3%B6ll%C5%91.JPG"], "https://commons.wikimedia.org/wiki/File:Gorai_Beach,_Horse_Chariot_1.jpg": ["File:Gorai Beach, Horse Chariot 1.jpg", "Rangan Datta Wiki", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Gorai_Beach,_Horse_Chariot_1.jpg"], "https://www.flickr.com/photos/91431940@N00/109229251": ["Candle", "Krassy Can Do It", "CC BY-ND 2.0", "https://www.flickr.com/photos/91431940@N00/109229251"], "https://commons.wikimedia.org/wiki/File:The10Commandments.png": ["File:The10Commandments.png", "Alkivar", "Public domain", "https://commons.wikimedia.org/wiki/File:The10Commandments.png"], "https://commons.wikimedia.org/wiki/File:Gem.pebbles.800pix.jpg": ["File:Gem.pebbles.800pix.jpg", "Arpingstone", "Public domain", "https://commons.wikimedia.org/wiki/File:Gem.pebbles.800pix.jpg"], "https://commons.wikimedia.org/wiki/File:Mount_ebal,_near_nablus_5.jpg": ["File:Mount ebal, near nablus 5.jpg", "Someone35", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Mount_ebal,_near_nablus_5.jpg"], "https://commons.wikimedia.org/wiki/File:Stones_River_McFaddenFord_P8160137_Stones_River_McFaddenFord.JPG": ["File:Stones River McFaddenFord P8160137 Stones River McFaddenFord.JPG", "Chris Light", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Stones_River_McFaddenFord_P8160137_Stones_River_McFaddenFord.JPG"], "https://www.flickr.com/photos/42381661@N04/4189367178": ["Jordan River", "Seetheholyland.net", "CC BY-SA 2.0", "https://www.flickr.com/photos/42381661@N04/4189367178"], "https://commons.wikimedia.org/wiki/File:Western_Wall_at_night_(20063).jpg": ["File:Western Wall at night (20063).jpg", "Rhododendrites", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Western_Wall_at_night_(20063).jpg"], "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Weizengarben_auf_einem_Feld.jpeg": ["File:Van Gogh - Weizengarben auf einem Feld.jpeg", "Vincent van Gogh", "Public domain", "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Weizengarben_auf_einem_Feld.jpeg"], "https://commons.wikimedia.org/wiki/File:Grazing_cows_near_Ales_Stenar.jpg": ["File:Grazing cows near Ales Stenar.jpg", "OleNeitzel", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Grazing_cows_near_Ales_Stenar.jpg"], "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg": ["File:Lion (Panthera leo) male 6y.jpg", "Charles J. Sharp", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg"], "https://commons.wikimedia.org/wiki/File:2023-08-25_-_grapes_on_the_vine_-_3_strands_dangling_side_by_side_-_(HiRes_focus_stack).jpg": ["File:2023-08-25 - grapes on the vine - 3 strands dangling side by side - (HiRes focus stack).jpg", "Franz van Duns", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:2023-08-25_-_grapes_on_the_vine_-_3_strands_dangling_side_by_side_-_(HiRes_focus_stack).jpg"], "https://commons.wikimedia.org/wiki/File:Lorenzo_Bellotto_-_View_of_a_Palace_Courtyard,_1765,_SC_1956.48.jpg": ["File:Lorenzo Bellotto - View of a Palace Courtyard, 1765, SC 1956.48.jpg", "Lorenzo Bellotto", "Public domain", "https://commons.wikimedia.org/wiki/File:Lorenzo_Bellotto_-_View_of_a_Palace_Courtyard,_1765,_SC_1956.48.jpg"], "https://commons.wikimedia.org/wiki/File:Israel-2013-Aerial_00-Negev-Makhtesh_Ramon.jpg": ["File:Israel-2013-Aerial 00-Negev-Makhtesh Ramon.jpg", "Godot13", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Israel-2013-Aerial_00-Negev-Makhtesh_Ramon.jpg"], "https://commons.wikimedia.org/wiki/File:Threshing_place,_Santorini,_Greece.jpg": ["File:Threshing place, Santorini, Greece.jpg", "Stan Zurek", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Threshing_place,_Santorini,_Greece.jpg"], "https://commons.wikimedia.org/wiki/File:Jar_with_lid,_baked_clay_-_Museo_Egizio,_Turin_S_13049_p03.jpg": ["File:Jar with lid, baked clay - Museo Egizio, Turin S 13049 p03.jpg", "", "CC0", "https://commons.wikimedia.org/wiki/File:Jar_with_lid,_baked_clay_-_Museo_Egizio,_Turin_S_13049_p03.jpg"], "https://commons.wikimedia.org/wiki/File:Signet-ring_Black_Prince_Louvre_OA9597.jpg": ["File:Signet-ring Black Prince Louvre OA9597.jpg", "Unknown artistUnknown artist", "Public domain", "https://commons.wikimedia.org/wiki/File:Signet-ring_Black_Prince_Louvre_OA9597.jpg"], "https://commons.wikimedia.org/wiki/File:Uralelectromed_silver_bar_2016_Ag_99_99.jpg": ["File:Uralelectromed silver bar 2016 Ag 99 99.jpg", "Ssr", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Uralelectromed_silver_bar_2016_Ag_99_99.jpg"], "https://commons.wikimedia.org/wiki/File:Purple_starry_sky_(Unsplash).jpg": ["File:Purple starry sky (Unsplash).jpg", "Dawid Zawiła davealmine", "CC0", "https://commons.wikimedia.org/wiki/File:Purple_starry_sky_(Unsplash).jpg"], "https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg": ["File:Plastic-compass.jpg", "Evan-Amos", "Public domain", "https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg"], "https://commons.wikimedia.org/wiki/File:Bedouin_Tent,_Syrian_Desert_(5079932783).jpg": ["File:Bedouin Tent, Syrian Desert (5079932783).jpg", "yeowatzup", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Bedouin_Tent,_Syrian_Desert_(5079932783).jpg"], "https://commons.wikimedia.org/wiki/File:Shofar-16-Zachi-Evenor.jpg": ["File:Shofar-16-Zachi-Evenor.jpg", "Zachi Evenor", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Shofar-16-Zachi-Evenor.jpg"], "https://commons.wikimedia.org/wiki/File:The_child_is_smiling_brightly.jpg": ["File:The child is smiling brightly.jpg", "Hauwasysy", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:The_child_is_smiling_brightly.jpg"], "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_old_male_Chobe.jpg": ["File:Lion (Panthera leo) old male Chobe.jpg", "Charles J. Sharp", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_old_male_Chobe.jpg"], "https://commons.wikimedia.org/wiki/File:Dwellings_and_pirogues_on_the_Mekong_bank_of_Don_Det_Laos_at_sunrise_with_pink_clouds.jpg": ["File:Dwellings and pirogues on the Mekong bank of Don Det Laos at sunrise with pink clouds.jpg", "Basile Morin", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Dwellings_and_pirogues_on_the_Mekong_bank_of_Don_Det_Laos_at_sunrise_with_pink_clouds.jpg"], "https://commons.wikimedia.org/wiki/File:Flatbread_on_counter.jpg": ["File:Flatbread on counter.jpg", "Shisma", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Flatbread_on_counter.jpg"], "https://commons.wikimedia.org/wiki/File:Baguettes_-_stonesoup.jpg": ["File:Baguettes - stonesoup.jpg", "jules / stonesoup", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Baguettes_-_stonesoup.jpg"], "https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg": ["File:Cirrus uncinus clouds in the morning sky.jpg", "ADARSHluck", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg"], "https://commons.wikimedia.org/wiki/File:Barley_field,_Ehrenbach,_detail.jpg": ["File:Barley field, Ehrenbach, detail.jpg", "Gerda Arendt", "CC0", "https://commons.wikimedia.org/wiki/File:Barley_field,_Ehrenbach,_detail.jpg"], "https://commons.wikimedia.org/wiki/File:Challah_bread_on_a_pan.jpg": ["File:Challah bread on a pan.jpg", "Eden Aviv", "CC0", "https://commons.wikimedia.org/wiki/File:Challah_bread_on_a_pan.jpg"], "https://commons.wikimedia.org/wiki/File:Bread_Basket_02.jpg": ["File:Bread Basket 02.jpg", "Gurnoor ghuman", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Bread_Basket_02.jpg"], "https://commons.wikimedia.org/wiki/File:Shmurah_Matzah_01.jpg": ["File:Shmurah Matzah 01.jpg", "Jacek Proszyk", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Shmurah_Matzah_01.jpg"], "https://commons.wikimedia.org/wiki/File:Mount_Sinai_BW_4.jpg": ["File:Mount Sinai BW 4.jpg", "Berthold Werner", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Mount_Sinai_BW_4.jpg"], "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Neolithic_Pottery_-_28349010132.jpg": ["File:Ancient Greece Neolithic Pottery - 28349010132.jpg", "Gary Todd", "CC0", "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Neolithic_Pottery_-_28349010132.jpg"], "https://commons.wikimedia.org/wiki/File:Visitors_at_the_2024_Easter_fire_in_Rottorf,_2024_03_30.jpg": ["File:Visitors at the 2024 Easter fire in Rottorf, 2024 03 30.jpg", "Friedrich Haag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Visitors_at_the_2024_Easter_fire_in_Rottorf,_2024_03_30.jpg"], "https://commons.wikimedia.org/wiki/File:Ming_Gold_Crown.jpg": ["File:Ming Gold Crown.jpg", "Gary Todd", "CC0", "https://commons.wikimedia.org/wiki/File:Ming_Gold_Crown.jpg"], "https://commons.wikimedia.org/wiki/File:Newborn_baby_sleeps_in_a_basket.jpg": ["File:Newborn baby sleeps in a basket.jpg", "Elizabeth", "CC0", "https://commons.wikimedia.org/wiki/File:Newborn_baby_sleeps_in_a_basket.jpg"], "https://commons.wikimedia.org/wiki/File:Caiobadner_-_mount_carmel.JPG": ["File:Caiobadner - mount carmel.JPG", "Chadner", "Public domain", "https://commons.wikimedia.org/wiki/File:Caiobadner_-_mount_carmel.JPG"], "https://commons.wikimedia.org/wiki/File:Gold_ore_(Camp_Bird_Vein,_Tertiary;_Camp_Bird_Mine,_San_Juan_Mountains,_Colorado,_USA)_2.jpg": ["File:Gold ore (Camp Bird Vein, Tertiary; Camp Bird Mine, San Juan Mountains, Colorado, USA) 2.jpg", "James St. John", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Gold_ore_(Camp_Bird_Vein,_Tertiary;_Camp_Bird_Mine,_San_Juan_Mountains,_Colorado,_USA)_2.jpg"], "https://commons.wikimedia.org/wiki/File:Wooden_ladder_@_Plaine_des_Tamarins.jpg": ["File:Wooden ladder @ Plaine des Tamarins.jpg", "Rémih", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wooden_ladder_@_Plaine_des_Tamarins.jpg"], "https://www.flickr.com/photos/37873897@N06/5662903919": ["One Tree Hill in Samaria", "Flavio~", "CC BY 2.0", "https://www.flickr.com/photos/37873897@N06/5662903919"], "https://commons.wikimedia.org/wiki/File:A_Portland_ram_at_Shipley,_West_Sussex,_England.JPG": ["File:A Portland ram at Shipley, West Sussex, England.JPG", "Acabashi", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:A_Portland_ram_at_Shipley,_West_Sussex,_England.JPG"], "https://commons.wikimedia.org/wiki/File:Hanukkah_candles_and_latkes.jpg": ["File:Hanukkah candles and latkes.jpg", "Eden Aviv", "CC0", "https://commons.wikimedia.org/wiki/File:Hanukkah_candles_and_latkes.jpg"], "https://commons.wikimedia.org/wiki/File:Germany,_King%27s_Throne_Room,_Munich,_Munich_Residence.jpg": ["File:Germany, King's Throne Room, Munich, Munich Residence.jpg", "Wilfredo Rodríguez (Wilfredor)", "CC0", "https://commons.wikimedia.org/wiki/File:Germany,_King%27s_Throne_Room,_Munich,_Munich_Residence.jpg"], "https://commons.wikimedia.org/wiki/File:Victoria_Cave_entrance_chamber_-_geograph.org.uk_-_3211633.jpg": ["File:Victoria Cave entrance chamber - geograph.org.uk - 3211633.jpg", "Karl and Ali", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Victoria_Cave_entrance_chamber_-_geograph.org.uk_-_3211633.jpg"], "https://commons.wikimedia.org/wiki/File:Morella_cerifera_6zz.jpg": ["File:Morella cerifera 6zz.jpg", "Photo by David J. Stang", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Morella_cerifera_6zz.jpg"], "https://commons.wikimedia.org/wiki/File:Blast_furnace_gas_flame.JPG": ["File:Blast furnace gas flame.JPG", "Borvan53", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Blast_furnace_gas_flame.JPG"], "https://commons.wikimedia.org/wiki/File:Bethlehem._Geboortekerk_Exterieur_Panorama,_GD009767.jpg": ["File:Bethlehem. Geboortekerk Exterieur Panorama, GD009767.jpg", "Unknown", "Public domain", "https://commons.wikimedia.org/wiki/File:Bethlehem._Geboortekerk_Exterieur_Panorama,_GD009767.jpg"], "https://commons.wikimedia.org/wiki/File:El-Jib_Gibeon_(good_typical_native_village)_%27City_build_on_a_hill%27_LOC_matpc.18994.jpg": ["File:El-Jib Gibeon (good typical native village) 'City build on a hill' LOC matpc.18994.jpg", "Matson Collection", "Public domain", "https://commons.wikimedia.org/wiki/File:El-Jib_Gibeon_(good_typical_native_village)_%27City_build_on_a_hill%27_LOC_matpc.18994.jpg"], "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg": ["File:Hebron Cave of the Patriarchs.jpg", "Utilisateur:Djampa - User:Djampa", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg"], "https://commons.wikimedia.org/wiki/File:Jabbok.jpg": ["File:Jabbok.jpg", "", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Jabbok.jpg"], "https://commons.wikimedia.org/wiki/File:Acacia_in_Ein_Khadra_Desert_Oasis_00_(87).jpg": ["File:Acacia in Ein Khadra Desert Oasis 00 (87).jpg", "لا روسا", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Acacia_in_Ein_Khadra_Desert_Oasis_00_(87).jpg"]};
 </script>
 <script>
 const REPO_ISSUES="https://github.com/productmanage45-jpg/jewish-spark/issues/new";
@@ -1856,11 +1965,11 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 /* picture: OpenMoji SVG, falls back to the system emoji if it can't load */
 const pic=e=>{const f=PICS.F[e];return f?`<img class="pic" src="${OM}${f}.svg" alt="" draggable="false" onerror="this.outerHTML='<span class=&quot;emo&quot;>${e}</span>'">`:`<span class="emo">${e}</span>`};
-const IMG="https://cdn.jsdelivr.net/gh/productmanage45-jpg/jewish-spark@844270fd61fc2a52d71a0a385ecf9686ff2072c6/img/";
+const IMG="https://cdn.jsdelivr.net/gh/productmanage45-jpg/jewish-spark@039b301f14aa47d8718396af866a01fdc34eae4d/img/";
 const picw=(e,k,key)=>key&&PHOTOS[key]?`<span class="phw"${k?` style="--k:${k}"`:""}><span class="emo">${e}</span><img class="photo" src="${IMG}${PHOTOS[key]}.jpg" alt="" draggable="false" onerror="this.remove()"></span>`:`<span class="picw"${k?` style="--k:${k}"`:""}>${pic(e)}</span>`;
 const PP=()=>PICS.P[ST.e.id];
 const factCard=(t,f,s,d=0,e,key)=>`<div class="fact" style="animation-delay:${d}ms">${e?picw(e,0,key):""}<div>${t?`<b>${t}</b>`:""}<p>${esc(f)}</p>${s?`<span class="src">${esc(s)}</span>`:""}</div></div>`;
-const medalOf=p=>p>=90?["Gold","#f2c230"]:p>=70?["Silver","#c3c9d6"]:p>=50?["Bronze","#d38a52"]:["Completed","#8f6cf0"];
+const medalOf=p=>p>=100?["Perfect","#8f6cf0"]:p>=90?["Gold","#f2c230"]:p>=70?["Silver","#c3c9d6"]:p>=50?["Bronze","#d38a52"]:["Completed","#8f6cf0"];
 const yearLabel=y=>ST&&ST.e.when.era==="am"?`year ${y}`:y<0?`${-y} BCE`:y<1000?`${y} CE`:`${y}`;
 let ST=null;
 const toast=m=>{const d=document.createElement("div");d.className="toast";d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),2200)};
@@ -1930,109 +2039,119 @@ function done(score){
   return `<div class="next"><button class="btn" onclick="${nxt<0?"finish()":`play(${nxt})`}">${nxt<0?"See my medal →":"Next: "+GAMES[nxt][0]+" →"}</button></div>`;
 }
 
-/* ---- This or That ---- */
+/* ---- medals: the same ladder in every game ---- */
+const MEDALS=[["Perfect",100,"#8f6cf0"],["Gold",90,"#f2c230"],["Silver",75,"#aab3c2"],["Bronze",55,"#d38a52"],["Out",20,"#e5484d"]];
+const medal=steps=>MEDALS[Math.min(4,Math.max(0,steps))];
+const ladder=steps=>{const st=Math.min(4,steps);return `<div class="ladder">${MEDALS.map((m,k)=>`<span class="${k===st?"on":""} ${k<st?"gone":""}" style="--m:${m[2]}">${m[0]}</span>`).join("")}</div>`};
+const medalBadge=(steps,detail)=>{const m=medal(steps);return `<div><span class="lkmedal" style="--m:${m[2]}">${m[0]}${detail?" · "+detail:""}</span></div>`};
+
+/* ---- This or That: sort, check, see how many are right, adjust ---- */
+const TOT_TRIES=4;
 function tot(){
   const t=ST.e.tot;
-  ST.tt={deck:shuffle(t.cards.map((_,k)=>k)),a:[],b:[],col:t.cards.map((_,k)=>PAL[k%7])};
+  ST.tt={deck:shuffle(t.cards.map((_,k)=>k)),a:[],b:[],col:t.cards.map((_,k)=>PAL[k%7]),miss:0,last:null,done:false};
   drawTot();
 }
-function drawTot(reveal){
-  const t=ST.e.tot,S=ST.tt,P=PP().tot;
+function drawTot(){
+  const t=ST.e.tot,S=ST.tt,P=PP().tot,reveal=S.done;
   const pile=side=>S[side].length?S[side].map(k=>{const c=t.cards[k],ok=c.ans===side;
     return `<div class="pc ${reveal?(ok?"right":"wrong"):""}" data-k="${k}" style="--k:${S.col[k]}">${picw(P[k],S.col[k],ST.e.id+"_tot_"+k)}<span>${esc(c.t)}</span>${reveal?`<span class="mark ${ok?"y":"n"}">${ok?"✓":"✗"}</span>`:""}</div>`}).join(""):`<div class="empty">${reveal?"":"Drop cards here"}</div>`;
-  app.innerHTML=gameHead("",t.prompt)+`
+  app.innerHTML=gameHead("",t.prompt)+ladder(S.miss)+
+   (S.last!=null&&!reveal?`<div class="feedback">${S.last} of ${t.cards.length} are in the right pile. ${TOT_TRIES-S.miss} check${TOT_TRIES-S.miss===1?"":"s"} left.</div>`:"")+`
    <div class="bins"><div class="bin zone" data-drop="a" style="--k:var(--c3)" onclick="totDrop('a')"><h3>${esc(t.a)}</h3>${pile("a")}</div><div class="bin zone" data-drop="b" style="--k:var(--c6)" onclick="totDrop('b')"><h3>${esc(t.b)}</h3>${pile("b")}</div></div>
-   ${reveal?"":(S.deck.length?deckHTML(S.deck.map(k=>({t:t.cards[k].t,p:P[k],k:S.col[k],key:ST.e.id+"_tot_"+k})))+`<p class="hint">Drag the card into a pile, or tap a pile. Changed your mind? Tap a sorted card to switch piles, or drag it back to the deck.</p>`
-     :`<p class="hint">Changed your mind? Tap a card to switch piles, or drag it back to the deck.</p><div class="next"><button class="btn" onclick="totSubmit()">Check my piles</button></div>`)}
+   ${reveal?"":(S.deck.length?deckHTML(S.deck.map(k=>({t:t.cards[k].t,p:P[k],k:S.col[k],key:ST.e.id+"_tot_"+k})))+`<p class="hint">Drag the card into a pile, or tap a pile. Tap a sorted card to switch piles.</p>`
+     :`<div class="next" style="justify-content:center"><button class="btn" onclick="totSubmit()">Check</button></div><p class="hint">Tap a card to switch piles before you check.</p>`)}
    <div id="tres"></div>`;
-  if(reveal) return;
-  const tc=$("#topc"); if(tc) dragify(tc,z=>totDrop(z.dataset.drop));
+  if(reveal) return totResult();
+  const tc=$("#topc"); if(tc) dragify(tc,z=>z.dataset.drop!=="deck"&&totDrop(z.dataset.drop));
   document.querySelectorAll(".bin .pc").forEach(el=>{const k=+el.dataset.k;dragify(el,z=>totMove(k,z.dataset.drop),()=>totMove(k,S.a.includes(k)?"b":"a"))});
 }
-window.totDrop=s=>{const S=ST.tt;if(!S.deck.length)return;S[s].push(S.deck.shift());drawTot()};
-window.totMove=(k,dest)=>{const S=ST.tt;const from=S.a.includes(k)?"a":"b";if(dest===from)return drawTot();
+window.totDrop=s=>{const S=ST.tt;if(!S.deck.length||S.done)return;S[s].push(S.deck.shift());drawTot()};
+window.totMove=(k,dest)=>{const S=ST.tt;if(S.done)return;const from=S.a.includes(k)?"a":"b";if(dest===from)return drawTot();
   S.a=S.a.filter(x=>x!==k);S.b=S.b.filter(x=>x!==k);if(dest==="deck")S.deck.unshift(k);else S[dest].push(k);drawTot()};
 window.totSubmit=()=>{
-  const t=ST.e.tot,S=ST.tt,P=PP().tot; drawTot(true);
+  const t=ST.e.tot,S=ST.tt;
   const right=S.a.filter(k=>t.cards[k].ans==="a").length+S.b.filter(k=>t.cards[k].ans==="b").length;
-  const sc=Math.round(right/t.cards.length*100);
-  $("#tres").innerHTML=`<div class="facts"><div><span class="score">${right}/${t.cards.length} sorted correctly</span></div>
-   ${t.cards.map((c,k)=>factCard(`${c.ans===(S.a.includes(k)?"a":"b")?'<span class="mark y">✓</span>':'<span class="mark n">✗</span>'} ${esc(c.t)} → ${esc(c.ans==="a"?t.a:t.b)}`,c.f,c.s,k*40,P[k],ST.e.id+"_tot_"+k)).join("")}
-   ${t.wrap?factCard("The hidden connection",t.wrap,"",400,"💡"):""}</div>${done(sc)}`;
+  if(right===t.cards.length){S.done=true;toast("All in the right piles!");return drawTot()}
+  S.miss++; S.last=right;
+  if(S.miss>=TOT_TRIES){S.done=true;toast("Out of checks. Here are the answers.")} else toast(`${right} of ${t.cards.length} are right. Move some and check again.`);
+  drawTot();
 };
+function totResult(){
+  const t=ST.e.tot,S=ST.tt,P=PP().tot,m=medal(S.miss);
+  $("#tres").innerHTML=`<div class="facts">${medalBadge(S.miss,`${S.miss} wrong check${S.miss===1?"":"s"}`)}
+   ${t.cards.map((c,k)=>factCard(`${esc(c.t)} → ${esc(c.ans==="a"?t.a:t.b)}`,c.f,c.s,k*40,P[k],ST.e.id+"_tot_"+k)).join("")}</div>${done(m[1])}`;
+}
 
-/* ---- Links (Spark-style web: place everything, then Check) ---- */
-const LK_GUESSES=3, LK_HINTS=2;
-const LK_MEDALS=[["Perfect",100,"#8f6cf0"],["Gold",90,"#f2c230"],["Silver",75,"#aab3c2"],["Bronze",55,"#d38a52"],["Out",20,"#e5484d"]];
-const LK_SPOTS=["L0","R0","L1","R1","L2","R2"];
-const LK_TOUCH={L0:["T0","M0","VL0"],R0:["T1","M0","VR0"],L1:["VL0","M1","VL1"],R1:["VR0","M1","VR1"],L2:["VL1","M2"],R2:["VR1","M2"]};
+/* ---- Links (Spark-style web: 4 rounds, place the round's cards, then check) ---- */
+const LK_ROUNDS=4, LK_HINTS=2;
+const LK_SPOTS=["L0","R0","L1","R1","L2","R2","L3","R3"];
+const LK_TOUCH={L0:["T0","M0","VL0"],R0:["T1","M0","VR0"],L1:["VL0","M1","VL1"],R1:["VR0","M1","VR1"],L2:["VL1","M2","VL2"],R2:["VR1","M2","VR2"],L3:["VL2","M3"],R3:["VR2","M3"]};
 function links(){
-  ST.lk={placed:{},locked:{},deck:shuffle([0,1,2,3,4,5]),miss:0,hints:0,out:false,flash:[],done:false};
+  ST.lk={round:0,placed:{},locked:{},deck:shuffle([0,1]),miss:0,hints:0,flash:[],done:false};
   drawLinks();
 }
-function lkStep(){const S=ST.lk;return S.out?4:Math.min(4,S.miss+S.hints)}
-function lkLadder(){const st=lkStep();return `<div class="ladder">${LK_MEDALS.map((m,k)=>`<span class="${k===st?"on":""} ${k<st?"gone":""}" style="--m:${m[2]}">${m[0]}</span>`).join("")}</div>`}
+function lkSteps(){const S=ST.lk;return S.miss+S.hints}
 const lkCol=i=>PAL[(i+2)%7];
 function drawLinks(){
-  const D=LINKS2[ST.e.id],S=ST.lk,cur=S.deck[0];
-  const bub=b=>`<div class="bub" id="b_${b}">${esc(D.b[b])}</div>`;
-  const spot=sp=>{const i=S.placed[sp];
-    if(i==null) return `<div class="spot zone ${S.done?"":"open"}" id="s_${sp}" ${S.done?"":`data-drop="${sp}" onclick="lkPlace('${sp}')"`}>${S.done?"":"＋"}</div>`;
+  const D=LINKS2[ST.e.id],S=ST.lk,cur=S.deck[0],rows=Math.min(S.round+1,LK_ROUNDS);
+  const shown=new Set(); LK_SPOTS.forEach(sp=>{if(+sp[1]<rows)LK_TOUCH[sp].forEach(b=>shown.add(b))});
+  const bub=b=>shown.has(b)?`<div class="bub" id="b_${b}">${esc(D.b[b])}</div>`:`<div class="bub ghost"></div>`;
+  const spot=sp=>{const i=S.placed[sp],open=!S.done&&+sp[1]===S.round&&!S.locked[sp];
+    if(i==null) return `<div class="spot zone ${open?"open":""}" id="s_${sp}" ${open?`data-drop="${sp}" onclick="lkPlace('${sp}')"`:""}>${open?"＋":""}</div>`;
     const c=D.cards[i],lock=S.locked[sp];
-    return `<div class="spot full ${lock?"locked":""} ${S.flash.includes(sp)?"flash":""}" id="s_${sp}" style="--k:${lock?"var(--ok)":lkCol(i)}" ${!lock&&!S.done?`data-drop="${sp}" data-sp="${sp}"`:""}>${picw(c.p,lkCol(i),ST.e.id+"_lk_"+i)}<b>${esc(c.n)}</b>${lock?'<span class="mark y">✓</span>':""}</div>`};
+    return `<div class="spot full ${lock?"locked":""} ${S.flash.includes(sp)?"flash":""}" id="s_${sp}" style="--k:${lock?"var(--ok)":lkCol(i)}" ${!lock?`data-drop="${sp}" data-sp="${sp}"`:""}>${picw(c.p,lkCol(i),ST.e.id+"_lk_"+i)}<b>${esc(c.n)}</b>${lock?'<span class="mark y">✓</span>':""}</div>`};
   let g=`<div class="web" id="web"><svg class="wires" id="wires"></svg><div class="wr">${bub("T0")}<div></div>${bub("T1")}</div>`;
-  for(let r=0;r<3;r++){g+=`<div class="wr">${spot("L"+r)}${bub("M"+r)}${spot("R"+r)}</div>`; if(r<2) g+=`<div class="wr">${bub("VL"+r)}<div></div>${bub("VR"+r)}</div>`;}
+  for(let r=0;r<rows;r++){g+=`<div class="wr">${spot("L"+r)}${bub("M"+r)}${spot("R"+r)}</div>`; if(r<LK_ROUNDS-1&&(shown.has("VL"+r)||shown.has("VR"+r))) g+=`<div class="wr">${bub("VL"+r)}<div></div>${bub("VR"+r)}</div>`;}
   g+=`</div>`;
-  const allIn=!S.deck.length&&!S.done;
-  app.innerHTML=gameHead("",`Each card goes on the spot whose clues all fit it. Place all six, then check.`)+lkLadder()+
-   `<div class="lkbar"><span>Wrong checks left: ${[0,1,2].map(k=>`<i class="${k<S.miss?"lost":""}"></i>`).join("")}</span>
+  const roundFull=!S.done&&!S.deck.length&&!S.locked["L"+S.round];
+  app.innerHTML=gameHead(S.done?"":`Round ${S.round+1} of ${LK_ROUNDS}`,`Each card goes on the spot whose clues all fit it. Place this round's cards, then check.`)+
+   ladder(lkSteps())+`<div class="lkbar"><span>${S.miss} wrong check${S.miss===1?"":"s"}</span>
     <button class="hintb" ${S.done||S.hints>=LK_HINTS?"disabled":""} onclick="lkHint()">💡 Hint (${LK_HINTS-S.hints} left)</button></div>`+
-   (S.out?`<div class="outmsg">You're out of checks. Here are the right answers.</div>`:"")+g+
+   (lkSteps()>=4&&!S.done?`<div class="outmsg">You're out, so your medal is set. Keep going to finish the web.</div>`:"")+g+
    (cur!=null?deckHTML(S.deck.map(i=>({t:D.cards[i].n,p:D.cards[i].p,k:lkCol(i),key:ST.e.id+"_lk_"+i})))+
-     `<p class="hint">Drag a card onto a spot, or tap a spot. Tap a placed card to take it back. You'll only find out what's right when you check.</p>`:"")+
-   (allIn?`<div class="next" style="justify-content:center"><button class="btn" onclick="lkCheck()">Check my links</button></div><p class="hint">Want to change something? Tap a card to take it back.</p>`:"")+`<div id="lres"></div>`;
+     `<p class="hint">Drag a card onto a spot, or tap a spot. Tap a placed card to take it back.</p>`:"")+
+   (roundFull?`<div class="next" style="justify-content:center"><button class="btn" onclick="lkCheck()">Check</button></div>`:"")+`<div id="lres"></div>`;
   requestAnimationFrame(lkWires);
-  const tc=$("#topc"); if(tc) dragify(tc,z=>z.dataset.drop&&LK_SPOTS.includes(z.dataset.drop)&&lkPlace(z.dataset.drop));
+  const tc=$("#topc"); if(tc) dragify(tc,z=>LK_SPOTS.includes(z.dataset.drop)&&lkPlace(z.dataset.drop));
   document.querySelectorAll(".spot.full[data-sp]").forEach(el=>{const sp=el.dataset.sp;dragify(el,z=>{const to=z.dataset.drop;if(to==="deck")lkBack(sp);else if(LK_SPOTS.includes(to))lkMove(sp,to)},()=>lkBack(sp))});
   if(S.done) linksDone();
 }
 function lkWires(){
   const web=$("#web"),svg=$("#wires"); if(!web||!svg) return;
   const R=web.getBoundingClientRect(); svg.setAttribute("viewBox",`0 0 ${R.width} ${R.height}`);
-  const c=id=>{const e=document.getElementById(id);if(!e)return null;const r=e.getBoundingClientRect();return [r.left-R.left+r.width/2,r.top-R.top+r.height/2]};
+  const c=id=>{const e=document.getElementById(id);if(!e||e.classList.contains("ghost"))return null;const r=e.getBoundingClientRect();return [r.left-R.left+r.width/2,r.top-R.top+r.height/2]};
   let h=""; Object.entries(LK_TOUCH).forEach(([sp,bs])=>bs.forEach(b=>{const a=c("s_"+sp),z=c("b_"+b);if(a&&z)h+=`<line x1="${a[0]}" y1="${a[1]}" x2="${z[0]}" y2="${z[1]}" class="${ST.lk.locked[sp]?"on":""}"/>`}));
   svg.innerHTML=h;
 }
-window.lkPlace=sp=>{const S=ST.lk;if(S.done||S.locked[sp]||!S.deck.length)return;
+const lkOpen=sp=>{const S=ST.lk;return !S.done&&+sp[1]===S.round&&!S.locked[sp]};
+window.lkPlace=sp=>{const S=ST.lk;if(!lkOpen(sp)||!S.deck.length)return;
   const i=S.deck.shift(); if(S.placed[sp]!=null) S.deck.unshift(S.placed[sp]); S.placed[sp]=i; S.flash=[]; drawLinks()};
-window.lkBack=sp=>{const S=ST.lk;if(S.locked[sp]||S.placed[sp]==null)return;S.deck.unshift(S.placed[sp]);delete S.placed[sp];S.flash=[];drawLinks()};
-window.lkMove=(from,to)=>{const S=ST.lk;if(S.locked[to]||from===to)return drawLinks();const a=S.placed[from],b=S.placed[to];S.placed[to]=a;if(b!=null)S.placed[from]=b;else delete S.placed[from];S.flash=[];drawLinks()};
+window.lkBack=sp=>{const S=ST.lk;if(!lkOpen(sp)||S.placed[sp]==null)return;S.deck.unshift(S.placed[sp]);delete S.placed[sp];S.flash=[];drawLinks()};
+window.lkMove=(from,to)=>{const S=ST.lk;if(!lkOpen(to)||from===to)return drawLinks();const a=S.placed[from],b=S.placed[to];S.placed[to]=a;if(b!=null)S.placed[from]=b;else delete S.placed[from];S.flash=[];drawLinks()};
+function lkNextRound(){const S=ST.lk;S.round++;if(S.round>=LK_ROUNDS){S.done=true}else S.deck=shuffle([S.round*2,S.round*2+1])}
 window.lkCheck=()=>{
-  const S=ST.lk; if(S.deck.length)return; const wrong=[];
-  LK_SPOTS.forEach((sp,j)=>{if(S.locked[sp])return; if(S.placed[sp]===j) S.locked[sp]=true; else wrong.push(sp)});
-  if(!wrong.length){S.done=true;toast("All correct!");return drawLinks()}
-  S.miss++; toast(`${6-wrong.length} of 6 right. ${wrong.length} card${wrong.length>1?"s go":" goes"} back.`);
+  const S=ST.lk,r=S.round,sps=["L"+r,"R"+r],wrong=[];
+  sps.forEach(sp=>{const j=LK_SPOTS.indexOf(sp);if(S.placed[sp]===j)S.locked[sp]=true;else wrong.push(sp)});
+  if(!wrong.length){toast(r<LK_ROUNDS-1?"Both right! On to the next round.":"All linked!");lkNextRound();return drawLinks()}
+  S.miss++; toast(wrong.length===2?"Neither is right. Try again.":"One of them is right. Try again.");
   S.flash=wrong; drawLinks();
-  setTimeout(()=>{ if(ST.lk!==S)return;
-    wrong.forEach(sp=>{S.deck.push(S.placed[sp]);delete S.placed[sp]}); S.deck=shuffle(S.deck); S.flash=[];
-    if(S.miss>=LK_GUESSES){S.out=true;LK_SPOTS.forEach((sp,j)=>{S.placed[sp]=j;S.locked[sp]=true});S.deck=[];S.done=true}
-    drawLinks()},800);
+  setTimeout(()=>{if(ST.lk!==S)return; sps.forEach(sp=>{if(!S.locked[sp]&&S.placed[sp]!=null){S.deck.push(S.placed[sp]);delete S.placed[sp]}}); S.flash=[]; drawLinks()},800);
 };
 window.lkHint=()=>{
-  const S=ST.lk; if(S.done||S.hints>=LK_HINTS)return;
-  const j=LK_SPOTS.findIndex((sp,k)=>!S.locked[sp]); if(j<0)return; const sp=LK_SPOTS[j];
-  // take the right card from wherever it is, and lock it in its spot
-  S.deck=S.deck.filter(x=>x!==j); LK_SPOTS.forEach(o=>{if(o!==sp&&S.placed[o]===j)delete S.placed[o]});
+  const S=ST.lk; if(S.done||S.hints>=LK_HINTS)return; const r=S.round;
+  const sp=["L"+r,"R"+r].find(s=>!S.locked[s]); const j=LK_SPOTS.indexOf(sp);
+  S.deck=S.deck.filter(x=>x!==j); ["L"+r,"R"+r].forEach(o=>{if(o!==sp&&S.placed[o]===j)delete S.placed[o]});
   if(S.placed[sp]!=null&&S.placed[sp]!==j) S.deck.unshift(S.placed[sp]);
   S.placed[sp]=j; S.locked[sp]=true; S.hints++; S.flash=[];
   toast(`Hint: "${LINKS2[ST.e.id].cards[j].n}" is locked in its spot.`);
-  if(LK_SPOTS.every(o=>S.locked[o])) S.done=true;
+  if(S.locked["L"+r]&&S.locked["R"+r]) lkNextRound();
   drawLinks();
 };
 function linksDone(){
-  const D=LINKS2[ST.e.id],S=ST.lk,st=lkStep(),m=LK_MEDALS[st];
+  const D=LINKS2[ST.e.id],S=ST.lk,m=medal(lkSteps());
   const facts=D.cards.map((c,k)=>factCard(`${esc(c.n)}: ${LK_TOUCH[LK_SPOTS[k]].map(b=>esc(D.b[b])).join(" · ")}`,c.f,c.s,k*40,c.p,ST.e.id+"_lk_"+k)).join("");
-  $("#lres").innerHTML=`<div class="facts"><div class="lkmedal" style="--m:${m[2]}">${m[0]} · ${S.miss} wrong check${S.miss===1?"":"s"} · ${S.hints} hint${S.hints===1?"":"s"}</div>${facts}</div>${done(m[1])}`;
+  $("#lres").innerHTML=`<div class="facts">${medalBadge(lkSteps(),`${S.miss} wrong check${S.miss===1?"":"s"} · ${S.hints} hint${S.hints===1?"":"s"}`)}${facts}</div>${done(m[1])}`;
 }
 
 /* ---- Chrono ---- */
@@ -2048,11 +2167,11 @@ function drawChrono(){
   let h=`<div class="tl ${cur?"zone":""}" id="tl" ${cur?`data-drop="tl" onclick="chTap(event)"`:""}><span class="lab a">Earlier</span><span class="lab b">Later</span>`;
   S.line.forEach((ev,i)=>{h+=`<div class="ev ${ev.res==="bad"?"bad":""}" data-i="${i}"><div class="pc" style="--k:${ev.col}">${picw(ev.p,ev.col,ev.key)}<span class="evt"><span class="yr">${esc(ev.y)}</span>${esc(ev.t)}</span>${ev.res?`<span class="mark ${ev.res==="good"?"y":"n"}">${ev.res==="good"?"✓":"↕"}</span>`:""}</div></div>`});
   h+=`</div>`;
-  app.innerHTML=gameHead(cur?`Card ${6-S.queue.length} of 5`:"",C.prompt)+h+
+  app.innerHTML=gameHead(cur?`Card ${6-S.queue.length} of 5`:"",C.prompt)+ladder(S.full.length-1-S.queue.length-S.right)+h+
    (cur?deckHTML(S.queue.map(x=>({t:x.t,p:x.p,k:x.col,key:x.key})))+`<p class="hint">Drag the card onto the timeline where you think it belongs, or tap the timeline at that point.</p>`:"")+`<div id="cres"></div>`;
   const tc=$("#topc"); if(tc) dragify(tc,(z,ev)=>{chClear();if(z.dataset.drop==="tl")chPlace(chIndex(ev.clientY))},null,(z,ev)=>{chClear();if(z&&z.dataset.drop==="tl"){const i=chIndex(ev.clientY),evs=[...document.querySelectorAll(".ev")];if(evs[i])evs[i].classList.add("before");else if(evs.length)evs[evs.length-1].classList.add("after")}});
-  if(!cur){ const sc=Math.round(S.right/5*100);
-    $("#cres").innerHTML=`<div class="facts"><div><span class="score">${S.right}/5 placed correctly</span></div>${S.full.map((x,k)=>factCard(`${esc(x.y)}: ${esc(x.t)}`,"",x.s,k*40,x.p,x.key)).join("")}${factCard("Did you know?",C.fact,C.s,300,"💡")}</div>${done(sc)}`; }
+  if(!cur){ const steps=5-S.right,sc=medal(steps)[1];
+    $("#cres").innerHTML=`<div class="facts">${medalBadge(steps,`${S.right}/5 placed correctly`)}${S.full.map((x,k)=>factCard(`${esc(x.y)}: ${esc(x.t)}`,"",x.s,k*40,x.p,x.key)).join("")}${factCard("Did you know?",C.fact,C.s,300,"💡")}</div>${done(sc)}`; }
 }
 function chClear(){document.querySelectorAll(".ev.before,.ev.after").forEach(e=>e.classList.remove("before","after"))}
 function chIndex(y){const evs=[...document.querySelectorAll(".ev")];let i=0;for(const e of evs){const r=e.getBoundingClientRect();if(y>r.top+r.height/2)i++}return i}
@@ -2065,70 +2184,65 @@ window.chPlace=i=>{
 };
 
 /* ---- Knockout ---- */
-function ko(){ST.kk={i:0,right:0,flip:ST.e.ko.map(()=>Math.random()<.5)};drawKo()}
+function ko(){ST.kk={i:0,miss:0,flip:ST.e.ko.map(()=>Math.random()<.5)};drawKo()}
 function drawKo(){
   const K=ST.e.ko,S=ST.kk,P=PP().ko;
-  if(S.i>=K.length){const sc=Math.round(S.right/K.length*100);
-    app.innerHTML=gameHead("Done")+`<div class="facts"><div><span class="score">${S.right}/${K.length} matchups won</span></div></div>${done(sc)}`;return}
+  if(S.i>=K.length){const m=medal(S.miss);
+    app.innerHTML=gameHead("Done")+ladder(S.miss)+`<div class="facts">${medalBadge(S.miss,`${K.length-S.miss}/${K.length} matchups won`)}</div>${done(m[1])}`;return}
   const m=K[S.i],pa=P[S.i*2],pb=P[S.i*2+1],o=S.flip[S.i]?[["b",m.b,pb,S.i*2+1],["a",m.a,pa,S.i*2]]:[["a",m.a,pa,S.i*2],["b",m.b,pb,S.i*2+1]];
   const cols=[PAL[(S.i*2+1)%7],PAL[(S.i*2+4)%7]];
-  app.innerHTML=gameHead(`Round ${S.i+1} of ${K.length}`)+`<div class="kq">${esc(m.q)}</div>
+  app.innerHTML=gameHead(`Round ${S.i+1} of ${K.length}`)+ladder(S.miss)+`<div class="kq">${esc(m.q)}</div>
    <div class="ko">${o.map(([k,t,p,ix],j)=>`<button class="kc" id="k_${k}" style="--k:${cols[j]}" onclick="koPick('${k}')">${picw(p,cols[j],ST.e.id+"_ko_"+ix)}<span>${esc(t)}</span></button>`).join(`<span class="vs">VS</span>`)}</div><div id="kres"></div>`;
 }
 window.koPick=k=>{
   const S=ST.kk,m=ST.e.ko[S.i]; if(S.lock)return; S.lock=1;
-  const ok=k===m.ans; if(ok)S.right++;
+  const ok=k===m.ans; if(!ok)S.miss++;
   document.querySelectorAll(".kc").forEach(b=>b.disabled=true);
   const w=$("#k_"+m.ans),p=$("#k_"+k); p.classList.add("pick");
   w.insertAdjacentHTML("beforeend",`<span class="mark y">✓</span>`); if(!ok)p.insertAdjacentHTML("beforeend",`<span class="mark n">✗</span>`); else document.querySelectorAll(".kc").forEach(b=>{if(b!==w)b.classList.add("lose")});
+  const lad=document.querySelector(".ladder"); if(lad) lad.outerHTML=ladder(S.miss);
   $("#kres").innerHTML=`<div class="facts">${factCard((ok?"Correct! ":"Not this time. ")+esc(m.v),m.f,m.s,0,ok?"🎉":"🤔")}</div><div class="next"><button class="btn" onclick="ST.kk.i++;ST.kk.lock=0;drawKo()">${S.i+1<ST.e.ko.length?"Next round →":"Finish →"}</button></div>`;
 };
 
-/* ---- Where & When ---- */
+/* ---- Where & When: one photo, pin the place and slide the year ---- */
 function distKm(a,b,c,d){const R=6371,t=x=>x*Math.PI/180,dl=t(c-a),dn=t(d-b),h=Math.sin(dl/2)**2+Math.cos(t(a))*Math.cos(t(c))*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))}
 let MAP=null,MARK=null;
-function ww(){const Y=ST.e.when;ST.w={pin:null,ws:null,year:Math.round((Y.min+Y.max)/2)};drawWhere()}
-function drawWhere(){
-  const W=ST.e.where;
-  app.innerHTML=gameHead("Part 1 of 2 · Where",W.q,"📍")+`<div id="map" style="--k:var(--c0)"></div><p class="hint" id="mapnote" style="margin-top:12px">Tap the map to drop your pin. Zoom in for accuracy.</p>
-   <div class="next"><button class="btn" id="wgo" disabled onclick="whereLock()">Lock in my pin</button></div><div id="wres"></div>`;
-  setTimeout(()=>{
-    if(typeof L==="undefined"){$("#mapnote").textContent="The map couldn't load here. Open the GitHub version to play this round, or skip it.";const b=$("#wgo");b.disabled=false;b.textContent="Skip this round";ST.w.noMap=1;return}
-    const far=W.zero>200; MAP=L.map("map").setView(far?[33.5,37.5]:[31.9,35.1],far?5:7); MARK=null; let te=0;
-    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:12,attribution:"© OpenStreetMap"}).on("tileerror",()=>{if(++te===4&&!ST.w.pin){$("#mapnote").textContent="The map pictures didn't load in this viewer. Open the GitHub version to play this round, or skip it.";const b=$("#wgo");b.disabled=false;b.textContent="Skip this round";ST.w.noMap=1}}).addTo(MAP);
-    MAP.on("click",ev=>{if(ST.w.locked)return;ST.w.noMap=0;ST.w.pin=[ev.latlng.lat,ev.latlng.lng];
-      if(MARK)MARK.setLatLng(ev.latlng);else MARK=L.circleMarker(ev.latlng,{radius:10,color:"#fff",weight:3,fillColor:"#8f6cf0",fillOpacity:1}).addTo(MAP);
-      const b=$("#wgo");b.disabled=false;b.textContent="Lock in my pin"});
-  },30);
-}
-window.whereLock=()=>{
-  const W=ST.e.where,S=ST.w; $("#wgo").parentNode.remove();
-  if(S.noMap){S.ws=null}else{S.locked=1;const d=distKm(S.pin[0],S.pin[1],W.lat,W.lng);
-    S.ws=d<=W.full?100:d>=W.zero?0:Math.round(100*(W.zero-d)/(W.zero-W.full));
-    L.circleMarker([W.lat,W.lng],{radius:10,color:"#fff",weight:3,fillColor:"#22a06b",fillOpacity:1}).addTo(MAP).bindTooltip(W.label,{permanent:true});
-    L.polyline([S.pin,[W.lat,W.lng]],{color:"#23214a",dashArray:"5 6"}).addTo(MAP); MAP.fitBounds([S.pin,[W.lat,W.lng]],{padding:[50,50],maxZoom:10});
-    $("#wres").innerHTML=`<div class="facts"><div><span class="score">${Math.round(d)} km away · ${S.ws}%</span></div></div>`}
-  $("#wres").innerHTML+=`<div class="facts">${factCard(W.label,W.f,W.s,0,"📍")}</div><div class="next"><button class="btn" onclick="drawWhen()">Part 2: When →</button></div>`;
-};
-window.drawWhen=()=>{
-  const Y=ST.e.when,S=ST.w; scrollTo(0,0);
-  app.innerHTML=gameHead("Part 2 of 2 · When",Y.q,"📅")+`<div class="yearbox" style="--k:var(--c0)"><div class="ruler"><div class="ticks"></div><div class="ans" id="ans"></div><div class="knob" id="knob"></div><div class="bub" id="bub"></div><input type="range" id="yr" min="${Y.min}" max="${Y.max}" value="${S.year}" aria-label="Year"></div>
+function ww(){const Y=ST.e.when;ST.w={pin:null,year:Math.round((Y.min+Y.max)/2),locked:false,noMap:0};drawWW()}
+function drawWW(){
+  const W=ST.e.where,Y=ST.e.when,S=ST.w,key=ST.e.id+"_hs_0";
+  const photo=PHOTOS[key]?`<div class="hsphoto"><img src="${IMG}${PHOTOS[key]}.jpg" alt="" onerror="this.parentNode.remove()"><span>${esc(W.clue||"A photo of the place. Pin where it is, then slide to the year it happened.")}</span></div>`:"";
+  app.innerHTML=gameHead("",W.q,"📍")+photo+
+   `<div id="map" style="--k:var(--c0)"></div><p class="hint" id="mapnote" style="margin-top:10px">Tap the map to drop your pin.</p>
+   <div class="yearbox" style="--k:var(--c0);margin-top:14px"><div class="small" style="text-align:center;margin:-36px 0 44px;font-weight:700;color:var(--ink)">${esc(Y.q)}</div><div class="ruler"><div class="ticks"></div><div class="ans" id="ans"></div><div class="knob" id="knob"></div><div class="ybub" id="bub"></div><input type="range" id="yr" min="${Y.min}" max="${Y.max}" value="${S.year}" aria-label="Year"></div>
    <div class="ends"><span>${yearLabel(Y.min)}</span><span>${yearLabel(Y.max)}</span></div>
    <div class="nudge"><button onclick="nudge(-10)">−10</button><button onclick="nudge(-1)">−1</button><button onclick="nudge(1)">+1</button><button onclick="nudge(10)">+10</button></div></div>
-   <div class="next"><button class="btn" id="ygo" onclick="whenLock()">Lock in my year</button></div><div id="yres"></div>`;
+   <div class="next"><button class="btn" id="wgo" disabled onclick="wwLock()">Lock in</button></div><div id="wres"></div>`;
   $("#yr").oninput=e=>{S.year=+e.target.value;setKnob()}; setKnob();
-};
+  setTimeout(()=>{
+    const skip=msg=>{$("#mapnote").textContent=msg;const b=$("#wgo");b.disabled=false;S.noMap=1};
+    if(typeof L==="undefined") return skip("The map couldn't load here, so only the year counts. Open the GitHub version for the map.");
+    const far=W.zero>200; MAP=L.map("map").setView(far?[33.5,37.5]:[31.9,35.1],far?5:7); MARK=null; let te=0;
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:12,attribution:"© OpenStreetMap"}).on("tileerror",()=>{if(++te===4&&!S.pin)skip("The map didn't load in this viewer, so only the year counts. Open the GitHub version for the map.")}).addTo(MAP);
+    MAP.on("click",ev=>{if(S.locked)return;S.noMap=0;S.pin=[ev.latlng.lat,ev.latlng.lng];
+      if(MARK)MARK.setLatLng(ev.latlng);else MARK=L.circleMarker(ev.latlng,{radius:10,color:"#fff",weight:3,fillColor:"#8f6cf0",fillOpacity:1}).addTo(MAP);
+      $("#wgo").disabled=false});
+  },30);
+}
 function pct(y){const Y=ST.e.when;return (y-Y.min)/(Y.max-Y.min)*100}
 function setKnob(){const p=pct(ST.w.year)+"%";$("#knob").style.left=p;$("#bub").style.left=p;$("#bub").textContent=yearLabel(ST.w.year);$("#yr").value=ST.w.year}
-window.nudge=n=>{const Y=ST.e.when;if(ST.w.ylock)return;ST.w.year=Math.max(Y.min,Math.min(Y.max,ST.w.year+n));setKnob()};
-window.whenLock=()=>{
-  const Y=ST.e.when,S=ST.w; S.ylock=1; $("#yr").disabled=true; $("#ygo").parentNode.remove();
+window.nudge=n=>{const Y=ST.e.when;if(ST.w.locked)return;ST.w.year=Math.max(Y.min,Math.min(Y.max,ST.w.year+n));setKnob()};
+window.wwLock=()=>{
+  const W=ST.e.where,Y=ST.e.when,S=ST.w; S.locked=true; $("#yr").disabled=true; $("#wgo").parentNode.remove();
+  let ws=null,dtxt="";
+  if(!S.noMap&&S.pin){const d=distKm(S.pin[0],S.pin[1],W.lat,W.lng); ws=d<=W.full?100:d>=W.zero?0:Math.round(100*(W.zero-d)/(W.zero-W.full)); dtxt=`${Math.round(d)} km away`;
+    L.circleMarker([W.lat,W.lng],{radius:10,color:"#fff",weight:3,fillColor:"#22a06b",fillOpacity:1}).addTo(MAP).bindTooltip(W.label,{permanent:true});
+    L.polyline([S.pin,[W.lat,W.lng]],{color:"#23214a",dashArray:"5 6"}).addTo(MAP); MAP.fitBounds([S.pin,[W.lat,W.lng]],{padding:[50,50],maxZoom:10});}
   const off=S.year<Y.lo?Y.lo-S.year:S.year>Y.hi?S.year-Y.hi:0, ys=off===0?100:off>=Y.zero?0:Math.round(100*(Y.zero-off)/Y.zero);
   const a=$("#ans");a.style.left=pct(Y.ans)+"%";a.style.display="block";
-  const sc=S.ws==null?ys:Math.round((S.ws+ys)/2);
-  $("#yres").innerHTML=`<div class="facts"><div><span class="score">Answer: ${yearLabel(Y.ans)} · you said ${yearLabel(S.year)} · ${ys}%</span></div>${factCard(`Full credit ${yearLabel(Y.lo)}–${yearLabel(Y.hi)}`,Y.f,Y.s,0,"📅")}</div>${done(sc)}`;
+  const acc=ws==null?ys:Math.round((ws+ys)/2), steps=acc>=90?0:acc>=75?1:acc>=55?2:acc>=35?3:4, m=medal(steps);
+  $("#wres").innerHTML=`<div class="facts">${medalBadge(steps,`${dtxt?dtxt+" · ":""}you said ${yearLabel(S.year)}, answer ${yearLabel(Y.ans)}`)}
+   ${factCard(W.label,W.f,W.s,0,"📍")}${factCard(`Full credit for ${yearLabel(Y.lo)} to ${yearLabel(Y.hi)}`,Y.f,Y.s,60,"📅")}</div>${done(m[1])}`;
 };
-
 /* ---- results ---- */
 window.finish=()=>{
   scrollTo(0,0);
@@ -2138,7 +2252,7 @@ window.finish=()=>{
   const conf=tot>=50?Array.from({length:26},(_,k)=>`<i class="conf" style="left:${Math.random()*100}%;background:${PAL[k%7]};animation-delay:${Math.random()*.8}s"></i>`).join(""):"";
   app.innerHTML=`<section class="res">${conf}${medal}<h1>${name}</h1><div style="opacity:.8">${ST.e.day} · ${ST.e.title}</div>
    <div class="bars">${GAMES.map((g,k)=>`<div class="bar">${pic(g[3])}<span>${g[0]}</span><span class="tr"><i style="background:${g[2]}" data-w="${ST.scores[k]}"></i></span><span>${ST.scores[k]}%</span></div>`).join("")}</div>
-   <div class="small" style="color:#fff;opacity:.7">Gold 90+ · Silver 70+ · Bronze 50+</div></section>
+   <div class="small" style="color:#fff;opacity:.7">Perfect = every game perfect · Gold 90+ · Silver 70+ · Bronze 50+</div></section>
   <section class="card fb"><h3 style="margin:0">How was ${ST.e.title} day?</h3>
    <div class="stars" id="stars">${[1,2,3,4,5].map(k=>`<span onclick="rate(${k})">☆</span>`).join("")}</div>
    <textarea id="fb" placeholder="Too easy or too hard? Which game was most and least fun? Did any fact look wrong?"></textarea>
