@@ -305,107 +305,125 @@ const EDITIONS=[
   "day": "Sunday",
   "title": "Oil",
   "icon": "🫒",
-  "blurb": "From Yaakov's stone and Dovid HaMelech to the Rambam, the Rema and the first public menorah.",
+  "blurb": "Anointed kings, the Menorah, and oil that never ran out.",
   "tot": {
-   "prompt": "Is it in Tanakh, or from after Tanakh?",
-   "a": "In Tanakh",
-   "b": "After Tanakh",
+   "prompt": "Did it happen in Yerushalayim, or somewhere else?",
+   "a": "Yerushalayim",
+   "b": "Somewhere else",
    "cards": [
     {
      "t": "Yaakov pours oil on his stone",
-     "ans": "a",
-     "f": "In Chumash, Bereishis 28.",
-     "s": "Bereishis 28:18"
+     "ans": "b",
+     "f": "At Beis El, north of Yerushalayim.",
+     "s": "Bereishis 28:19"
     },
     {
      "t": "Moshe anoints Aharon",
-     "ans": "a",
-     "f": "In Chumash, Vayikra 8.",
-     "s": "Vayikra 8:12"
+     "ans": "b",
+     "f": "At the Mishkan, in the midbar.",
+     "s": "Vayikra 8:3-12"
+    },
+    {
+     "t": "Shmuel anoints Shaul",
+     "ans": "b",
+     "f": "At the edge of a town in the land of Tzuf, where Shmuel lived.",
+     "s": "Shmuel I 9:5-10:1"
     },
     {
      "t": "Shmuel anoints Dovid",
+     "ans": "b",
+     "f": "At Yishai's house in Beis Lechem.",
+     "s": "Shmuel I 16:1-13"
+    },
+    {
+     "t": "Tzadok the kohen anoints Shlomo",
      "ans": "a",
-     "f": "In Navi, Shmuel I 16.",
-     "s": "Shmuel I 16:13"
+     "f": "At the Gichon spring, just below the City of Dovid.",
+     "s": "Melachim I 1:33-39"
+    },
+    {
+     "t": "The general Yehu is anointed king",
+     "ans": "b",
+     "f": "In Ramos Gilad, across the Yarden.",
+     "s": "Melachim II 9:1-6"
+    },
+    {
+     "t": "Boy-king Yoash is anointed at age 7",
+     "ans": "a",
+     "f": "Inside the Beis HaMikdash.",
+     "s": "Melachim II 11:4-12"
     },
     {
      "t": "One flask burns for eight nights",
-     "ans": "b",
-     "f": "Chanukah happened after the last nevi'im. The story is told in the Gemara and in Al HaNissim.",
+     "ans": "a",
+     "f": "In the Beis HaMikdash, when the Chashmonaim rededicated it.",
      "s": "Shabbos 21b"
-    },
-    {
-     "t": "Vinegar burns like oil",
-     "ans": "b",
-     "f": "His daughter filled the Shabbos lamp with vinegar by mistake. It burned all Shabbos, until they used it for Havdalah.",
-     "s": "Taanis 25a"
-    },
-    {
-     "t": "Sell your shirt to buy Chanukah oil",
-     "ans": "b",
-     "f": "The Rambam: even a poor man who lives on tzedakah should sell his clothes to buy oil for Chanukah lights.",
-     "s": "Hilchos Megillah v'Chanukah 4:12"
-    },
-    {
-     "t": "Olive oil is best for Chanukah",
-     "ans": "b",
-     "f": "The Rema calls olive oil the best way to do the mitzvah, and notes that many light with wax candles.",
-     "s": "Rema, Orach Chaim 673:1"
-    },
-    {
-     "t": "A menorah by the Liberty Bell",
-     "ans": "b",
-     "f": "Lit on Chanukah 1974, after the Rebbe called for spreading the Chanukah lights.",
-     "s": "Chabad.org"
     }
    ]
   },
   "chrono": {
    "prompt": "Put these in order, earliest first.",
-   "anchorIndex": 0,
+   "anchorIndex": 1,
    "anchor": {
-    "t": "Shmuel anoints Dovid from a horn",
-    "y": "c. 2883",
-    "s": "Shmuel I 16:13",
-    "n": "Dovid"
+    "t": "Moshe anoints Aharon at the Mishkan",
+    "y": "2449",
+    "s": "Vayikra 8:12",
+    "n": "Aharon"
    },
    "events": [
+    {
+     "t": "Yaakov pours oil on the stone at Beis El",
+     "y": "2185",
+     "s": "Bereishis 28:18",
+     "n": "Yaakov's stone"
+    },
+    {
+     "t": "Shmuel anoints Shaul from a flask",
+     "y": "c. 2882",
+     "s": "Shmuel I 10:1",
+     "n": "Shaul"
+    },
+    {
+     "t": "Tzadok anoints Shlomo at the Gichon",
+     "y": "2924",
+     "s": "Melachim I 1:39",
+     "n": "Shlomo"
+    },
+    {
+     "t": "Elisha's student anoints Yehu in Ramos Gilad",
+     "y": "c. 3055",
+     "s": "Melachim II 9:6",
+     "n": "Yehu"
+    },
     {
      "t": "One flask of oil burns for eight nights",
      "y": "3622 (164 BCE)",
      "s": "Shabbos 21b",
      "n": "The Chanukah flask"
-    },
-    {
-     "t": "Rabbi Chanina ben Dosa's vinegar burns like oil",
-     "y": "c. 3830 (c. 70 CE)",
-     "s": "Taanis 24b-25a; Berachos 17b",
-     "n": "Rabbi Chanina ben Dosa"
-    },
-    {
-     "t": "The Rambam rules a poor man should sell his shirt to buy Chanukah oil",
-     "y": "c. 4938 (c. 1178)",
-     "s": "Rambam, Hilchos Megillah v'Chanukah 4:12",
-     "n": "The Rambam"
-    },
-    {
-     "t": "The Rema writes that olive oil is best for Chanukah lights",
-     "y": "c. 5330 (c. 1570)",
-     "s": "Rema, Orach Chaim 673:1",
-     "n": "The Rema"
-    },
-    {
-     "t": "A menorah is lit by the Liberty Bell in Philadelphia",
-     "y": "5735 (1974)",
-     "s": "Chabad.org; Philadelphia Inquirer, 2014",
-     "n": "The first public menorah"
     }
    ],
-   "fact": "From Dovid's anointing to the first public menorah is about 2,850 years.",
+   "fact": "From Yaakov's stone to the Chanukah flask is more than 1,400 years.",
    "s": "Seder Olam"
   },
   "ko": [
+   {
+    "q": "Who reigned longer?",
+    "a": "Dovid",
+    "b": "Shaul",
+    "ans": "a",
+    "v": "Dovid 40 years · Shaul 2 years",
+    "f": "Dovid ruled 40 years: 7 in Chevron and 33 in Yerushalayim. The pasuk counts Shaul's reign as two years.",
+    "s": "Melachim I 2:11; Shmuel I 13:1"
+   },
+   {
+    "q": "Who was younger when he became king?",
+    "a": "Yoash",
+    "b": "Shlomo",
+    "ans": "a",
+    "v": "Yoash 7 · Shlomo 12",
+    "f": "Yoash was seven. Chazal say Shlomo was twelve.",
+    "s": "Melachim II 12:1; Rashi, Melachim I 3:7"
+   },
    {
     "q": "Who lived longer?",
     "a": "Aharon",
@@ -416,6 +434,15 @@ const EDITIONS=[
     "s": "Bamidbar 33:39; Shmuel II 5:4"
    },
    {
+    "q": "Whose family kept the throne longer?",
+    "a": "Dovid",
+    "b": "Yehu",
+    "ans": "a",
+    "v": "Dovid over 400 years · Yehu 4 generations",
+    "f": "Hashem promised Yehu four generations of kings after him. Beis Dovid ruled until the churban.",
+    "s": "Melachim II 10:30"
+   },
+   {
     "q": "Which lasted more days?",
     "a": "The Chanukah flask",
     "b": "Aharon",
@@ -423,33 +450,6 @@ const EDITIONS=[
     "v": "Chanukah 8 days · Aharon's inauguration 7 days",
     "f": "Aharon and his sons stayed at the Ohel Moed for the seven days of the miluim. The flask burned eight nights.",
     "s": "Vayikra 8:33; Shabbos 21b"
-   },
-   {
-    "q": "Whose light burned longer?",
-    "a": "The Chanukah flask",
-    "b": "Rabbi Chanina ben Dosa",
-    "ans": "a",
-    "v": "Chanukah 8 days · the vinegar about one day",
-    "f": "Rabbi Chanina's vinegar burned from Erev Shabbos until Havdalah. The Chanukah flask burned for eight days.",
-    "s": "Taanis 25a; Shabbos 21b"
-   },
-   {
-    "q": "Who lived earlier?",
-    "a": "The Rambam",
-    "b": "The Rema",
-    "ans": "a",
-    "v": "Rambam 1100s · Rema 1500s",
-    "f": "The Rambam finished the Mishneh Torah around 1178. The Rema wrote his notes about 400 years later.",
-    "s": "Mishneh Torah; Shulchan Aruch"
-   },
-   {
-    "q": "Which happened farther from Eretz Yisroel?",
-    "a": "The first public menorah",
-    "b": "Yaakov's stone",
-    "ans": "a",
-    "v": "Philadelphia · Beis El",
-    "f": "Beis El is in Eretz Yisroel, north of Yerushalayim. Philadelphia is about 9,000 km away.",
-    "s": "Bereishis 28:19"
    }
   ],
   "where": {
@@ -486,34 +486,34 @@ const EDITIONS=[
     "s": "Vayikra 8:12"
    },
    {
+    "n": "Shaul",
+    "w": "From shevet Binyamin, the first king of Bnei Yisroel. Shmuel anointed him while he was out looking for his father's lost donkeys.",
+    "s": "Shmuel I 10:1"
+   },
+   {
     "n": "Dovid",
     "w": "The youngest son of Yishai, a shepherd from Beis Lechem. Shmuel anointed him quietly while Shaul was still king. He later wrote Tehillim.",
     "s": "Shmuel I 16:13"
    },
    {
+    "n": "Shlomo",
+    "w": "Dovid's son with Bas Sheva. He was anointed in a hurry when his brother Adoniyahu tried to take the throne, and he built the first Beis HaMikdash.",
+    "s": "Melachim I 1:39"
+   },
+   {
+    "n": "Yehu",
+    "w": "An army commander in the kingdom of Yisroel. He was anointed to wipe out the house of Achav, and he destroyed the Baal worship in the land.",
+    "s": "Melachim II 9:6"
+   },
+   {
+    "n": "Yoash",
+    "w": "The only one of Beis Dovid saved when Asalya killed the royal family. He was hidden in the Beis HaMikdash for six years, then crowned at seven.",
+    "s": "Melachim II 11:12"
+   },
+   {
     "n": "The Chanukah flask",
-    "w": "When the Chashmonaim took back the Beis HaMikdash from the Greeks, they found one sealed flask of pure oil, enough for one day. It lasted eight.",
+    "w": "When the Chashmonaim took back the Beis HaMikdash, they found one sealed flask of pure oil, enough for one day. It lasted eight.",
     "s": "Shabbos 21b"
-   },
-   {
-    "n": "Rabbi Chanina ben Dosa",
-    "w": "A Tanna famous for his tefillos being answered. He was very poor; a bas kol said the whole world is fed in his merit, while he lived on a little carob all week.",
-    "s": "Taanis 24b-25a; Berachos 17b"
-   },
-   {
-    "n": "The Rambam",
-    "w": "Rabbi Moshe ben Maimon, born in Córdoba, Spain. He wrote the Mishneh Torah, a code of all of halacha, and was a doctor in Egypt.",
-    "s": "Rambam, Hilchos Megillah v'Chanukah 4:12"
-   },
-   {
-    "n": "The Rema",
-    "w": "Rabbi Moshe Isserles, Rav of Kraków. His notes on the Shulchan Aruch, called the Mapah, give the Ashkenazi minhagim.",
-    "s": "Rema, Orach Chaim 673:1"
-   },
-   {
-    "n": "The first public menorah",
-    "w": "In 1973 the Lubavitcher Rebbe began Mivtza Chanukah. A year later Rabbi Avraham Shemtov lit a small wooden menorah by the Liberty Bell. Today about 15,000 public menorahs are lit around the world.",
-    "s": "Chabad.org; Philadelphia Inquirer, 2014"
    }
   ]
  },
@@ -1390,56 +1390,56 @@ const EDITIONS=[
   "day": "Friday",
   "title": "Bread",
   "icon": "🍞",
-  "blurb": "Korbanos, grain, the man, and the matzah-machine debate.",
+  "blurb": "Malki-tzedek's bread, the man, the Lechem HaPanim, and machine matzah.",
   "tot": {
    "prompt": "Was it eaten in the Mishkan or Beis HaMikdash, or outside?",
    "a": "In the Mikdash",
    "b": "Outside",
    "cards": [
     {
-     "t": "Malki-tzedek brings bread and wine to Avraham",
+     "t": "Malki-tzedek greets Avraham with bread and wine",
      "ans": "b",
      "f": "Malki-tzedek came out to meet Avraham after the war.",
      "s": "Bereishis 14:17-18"
     },
     {
-     "t": "The man starts to fall in the midbar",
+     "t": "The man falls from heaven each morning",
      "ans": "b",
      "f": "The man was gathered and eaten in the camp.",
      "s": "Shemos 16:16"
     },
     {
-     "t": "A double portion of man falls for Shabbos",
+     "t": "Lechem Mishneh: two loaves at each Shabbos meal",
      "ans": "b",
      "f": "Lechem mishneh is on every Jewish table on Shabbos.",
      "s": "Shabbos 117b"
     },
     {
-     "t": "The Lechem HaPanim is set out in the Mishkan",
+     "t": "Lechem HaPanim: 12 loaves on the golden Shulchan",
      "ans": "a",
      "f": "The kohanim ate it in a holy place.",
      "s": "Vayikra 24:9"
     },
     {
-     "t": "The first Omer is brought in Eretz Yisrael",
+     "t": "The Omer: barley brought on the 2nd day of Pesach",
      "ans": "a",
      "f": "After a handful was burned, the kohanim ate the rest in the Mikdash.",
      "s": "Menachos 10:4"
     },
     {
-     "t": "The first Shtei HaLechem are brought",
+     "t": "Shtei HaLechem: two wheat loaves brought on Shavuos",
      "ans": "a",
      "f": "The kohanim ate the two loaves in the Mikdash.",
      "s": "Vayikra 23:20"
     },
     {
-     "t": "Elisha's twenty loaves feed a hundred men",
+     "t": "Elisha's 20 loaves feed 100 men",
      "ans": "b",
      "f": "Elisha's students ate them at Gilgal.",
      "s": "Melachim II 4:38-44"
     },
     {
-     "t": "The first matzah-baking machine is invented",
+     "t": "Machine matzah, first made in 1838",
      "ans": "b",
      "f": "Machine matzah is eaten at the Seder at home.",
      "s": "Alsace, 1838"
@@ -1548,56 +1548,56 @@ const EDITIONS=[
    "s": "Yehoshua 5:10-11"
   },
   "when": {
-   "q": "In what year was the first matzah machine invented?",
-   "era": "ce",
-   "ans": 1838,
-   "lo": 1836,
-   "hi": 1840,
-   "min": 1700,
-   "max": 2000,
-   "zero": 60,
-   "f": "It was invented in Alsace in 1838. Some rabbanim welcomed it and others forbade it.",
-   "s": "Alsace, 1838"
+   "q": "In what year did Bnei Yisroel bring the first Omer in Eretz Yisroel?",
+   "era": "am",
+   "ans": 2488,
+   "lo": 2487,
+   "hi": 2489,
+   "min": 2000,
+   "max": 3000,
+   "zero": 150,
+   "f": "They crossed the Yarden in 2488, forty years after leaving Mitzrayim, and brought the Omer that Pesach at Gilgal.",
+   "s": "Yehoshua 4:19, 5:10-11; Seder Olam"
   },
   "who": [
    {
     "n": "Malki-tzedek's bread",
-    "w": "Malki-tzedek brings bread and wine to Avraham",
+    "w": "King of Shalem (later Yerushalayim) and a kohen to Hashem. Chazal say he was Shem, the son of Noach. He came out to bless Avraham after Avraham won the war of the kings.",
     "s": "Bereishis 14:18"
    },
    {
     "n": "The man",
-    "w": "The man starts to fall in the midbar",
+    "w": "Food that fell from heaven every morning for 40 years in the midbar. Chazal say it tasted like whatever the person wanted.",
     "s": "Shemos 16:14"
    },
    {
     "n": "Lechem Mishneh",
-    "w": "A double portion of man falls for Shabbos",
+    "w": "On Friday a double portion of man fell, and none fell on Shabbos. That's why we make HaMotzi on two whole loaves at every Shabbos meal.",
     "s": "Shemos 16:22"
    },
    {
     "n": "Lechem HaPanim",
-    "w": "The Lechem HaPanim is set out in the Mishkan",
+    "w": "Twelve loaves set on the golden Shulchan every Shabbos. A week later the kohanim ate the old ones, and Chazal say they were still warm.",
     "s": "Shemos 40:23"
    },
    {
     "n": "The Omer",
-    "w": "The first Omer is brought in Eretz Yisrael",
+    "w": "An omer of barley brought on the second day of Pesach. Until it was brought, no one could eat the new grain, and Sefiras HaOmer counts from that day.",
     "s": "Yehoshua 5:11"
    },
    {
     "n": "Shtei HaLechem",
-    "w": "The first Shtei HaLechem are brought",
+    "w": "Two loaves of wheat bread brought on Shavuos. They are one of the only korbanos made of chametz.",
     "s": "Vayikra 23:17"
    },
    {
     "n": "Elisha's twenty loaves",
-    "w": "Elisha's twenty loaves feed a hundred men",
+    "w": "During a famine, a man brought Elisha twenty barley loaves from his first harvest. Elisha had them served to a hundred men, and there was food left over.",
     "s": "Melachim II 4:42-44"
    },
    {
     "n": "Machine matzah",
-    "w": "The first matzah-baking machine is invented",
+    "w": "In 1838 a machine for making matzah was invented in Alsace, France. Some rabbanim welcomed it and others forbade it. Today both hand and machine matzah are baked.",
     "s": "Alsace, 1838"
    }
   ]
@@ -1821,7 +1821,7 @@ const EDITIONS=[
  }
 ];
 
-const PICS={"P":{"oil":{"tot":["🪨","🕯️","🪕","🕎","🪔","📜","🫒","🕎"],"links":["🪕","🕯️","🕎","🪔","📜","🫒","🕎","🪨"],"chrono":["🪕","🕎","🪔","📜","🫒","🕎"],"ko":["🕯️","🪕","🕎","🕯️","🕎","🪔","📜","🫒","🕎","🪨"],"who":["🪨","🕯️","🪕","🕎","🪔","📜","🫒","🕎"]},"stones":{"tot":["🪨","🔟","💎","⛰️","🔥","🪨","🌊","🧱"],"links":["🔟","💎","⛰️","🔥","🪨","🌊","🪨","🧱"],"chrono":["🔟","🪨","💎","🪨","🔥","🧱"],"ko":["🌊","🔟","🔟","💎","⛰️","🔥","🔥","🪨","🧱","🔟"],"who":["🪨","🔟","💎","⛰️","🔥","🪨","🌊","🧱"]},"dreams":{"tot":["🤴","🪜","🌾","🍇","🐄","👑","🗿","🦁"],"links":["🌾","🐄","🦁","🗿","🪜","🍇","👑","🤴"],"chrono":["🌾","🤴","🪜","🍇","👑","🗿"],"ko":["🪜","🌾","🌾","🍇","🐄","🍇","🗿","👑","🦁","🌾"],"who":["🤴","🪜","🌾","🍇","🐄","👑","🗿","🦁"]},"coins":{"tot":["🏜️","🕳️","🪙","🌾","🏰","🏺","💍","🛡️"],"links":["🏜️","🌾","🏺","🏰","🕳️","💍","🪙","🛡️"],"chrono":["🕳️","🏜️","🌾","🏺","💍","🛡️"],"ko":["🏜️","🏺","💍","🏰","🌾","🕳️","🪙","🕳️","🌾","🏰"],"who":["🏜️","🕳️","🪙","🌾","🏰","🏺","💍","🛡️"]},"names":{"tot":["⭐","⛺","😄","🤼","🏺","🧭","🎺","🦁"],"links":["⭐","🧭","⛺","🎺","😄","🦁","🤼","🏺"],"chrono":["🧭","⭐","🤼","🏺","🎺","🦁"],"ko":["⭐","🤼","😄","⭐","😄","⛺","🧭","🎺","🏺","🧭"],"who":["⭐","⛺","😄","🤼","🏺","🧭","🎺","🦁"]},"bread":{"tot":["🍷","☁️","🍞","🫓","🌾","🥖","🧺","⬜"],"links":["🫓","🥖","☁️","🌾","🍞","🧺","⬜","🍷"],"chrono":["☁️","🍷","🫓","🌾","🧺","⬜"],"ko":["🫓","🍞","🧺","🫓","🥖","🌾","🫓","☁️","🫓","🥖"],"who":["🍷","☁️","🍞","🫓","🌾","🥖","🧺","⬜"]},"fire":{"tot":["🏺","🐏","🌳","🌙","⛰️","⚡","🧱","🕎"],"links":["🌳","🧱","⛰️","🏺","🌙","🕎","⚡","🐏"],"chrono":["⛰️","🐏","🌳","⚡","🧱","🕎"],"ko":["🌙","🕎","⛰️","🌳","🧱","🏺","🐏","🌳","⚡","🕎"],"who":["🏺","🐏","🌳","🌙","⛰️","⚡","🧱","🕎"]}},"F":{"🕯️":"1F56F","🔥":"1F525","🕎":"1F54E","🪨":"1FAA8","👑":"1F451","🫗":"1FAD7","🤲":"1F932","🏺":"1F3FA","🫒":"1FAD2","🖌️":"1F58C","🥞":"1F95E","🌳":"1F333","📯":"1F4EF","🫙":"1FAD9","⚖️":"2696","🤒":"1F912","🔨":"1F528","🧺":"1F9FA","💧":"1F4A7","🪵":"1FAB5","⚙️":"2699","📐":"1F4D0","🐑":"1F411","🐂":"1F402","🎋":"1F38B","🌿":"1F33F","🫓":"1FAD3","🔟":"1F51F","💎":"1F48E","💠":"1F4A0","🪣":"1FAA3","🎯":"1F3AF","😠":"1F620","🪑":"1FA91","⛰️":"26F0","🤝":"1F91D","⛏️":"26CF","🧱":"1F9F1","🙏":"1F64F","🔄":"1F504","🏔️":"1F3D4","📢":"1F4E2","🤍":"1F90D","🐛":"1F41B","🌊":"1F30A","🏞️":"1F3DE","👣":"1F463","💦":"1F4A6","🚪":"1F6AA","🔤":"1F524","📏":"1F4CF","🏰":"1F3F0","🧍":"1F9CD","🟩":"1F7E9","🤴":"1F934","🏃":"1F3C3","🐪":"1F42A","🐐":"1F410","🌙":"1F319","🌾":"1F33E","🐄":"1F404","⛓️":"26D3","🍂":"1F342","🗿":"1F5FF","⛺":"26FA","👂":"1F442","⚔️":"2694","🍇":"1F347","🎁":"1F381","🪓":"1FA93","🐻":"1F43B","🐎":"1F40E","⏳":"23F3","🎶":"1F3B6","🔮":"1F52E","🧒":"1F9D2","📅":"1F4C5","🐏":"1F40F","👶":"1F476","🕳️":"1F573","🦹":"1F9B9","🔪":"1F52A","🪙":"1FA99","💰":"1F4B0","📆":"1F4C6","📖":"1F4D6","🏛️":"1F3DB","👫":"1F46B","🥉":"1F949","🛡️":"1F6E1","👴":"1F474","✂️":"2702","🫘":"1FAD8","😄":"1F604","📜":"1F4DC","✋":"270B","🙌":"1F64C","⛵":"26F5","💫":"1F4AB","🌀":"1F300","✨":"2728","🏨":"1F3E8","🏙️":"1F3D9","🛁":"1F6C1","⭐":"2B50","🤼":"1F93C","🧭":"1F9ED","🏕️":"1F3D5","🧔":"1F9D4","📗":"1F4D7","📘":"1F4D8","🪧":"1FAA7","🍞":"1F35E","🥖":"1F956","🥣":"1F963","👼":"1F47C","🧈":"1F9C8","🏜️":"1F3DC","🚢":"1F6A2","🌱":"1F331","🍯":"1F36F","☁️":"2601","😋":"1F60B","🏠":"1F3E0","👨‍🍳":"1F468-200D-1F373","🥚":"1F95A","😤":"1F624","🦊":"1F98A","🏚️":"1F3DA","🌫️":"1F32B","👃":"1F443","🌋":"1F30B","📣":"1F4E3","💃":"1F483","⚡":"26A1","🗣️":"1F5E3","🍷":"1F377","🍶":"1F376","✍️":"270D","🔗":"1F517","🥊":"1F94A","🗺️":"1F5FA","📍":"1F4CD","🏅":"1F3C5","❓":"2753","💡":"1F4A1","🗑️":"1F5D1","💍":"1F48D","🪜":"1FA9C","🎺":"1F3BA","🪕":"1FA95","🦁":"1F981","⬜":"2B1C","🪔":"1FA94"}};
+const PICS={"P":{"oil":{"tot":["🪨","🕯️","👑","🪕","🏛️","🐎","👶","🕎"],"links":["🪕","👑","🏛️","🐎","👶","🕯️","🕎","🪨"],"chrono":["🕯️","🪨","👑","🏛️","🐎","🕎"],"ko":["🪕","👑","👶","🏛️","🕯️","🪕","🪕","🐎","🕎","🕯️"],"who":["🪨","🕯️","👑","🪕","🏛️","🐎","👶","🕎"]},"stones":{"tot":["🪨","🔟","💎","⛰️","🔥","🪨","🌊","🧱"],"links":["🔟","💎","⛰️","🔥","🪨","🌊","🪨","🧱"],"chrono":["🔟","🪨","💎","🪨","🔥","🧱"],"ko":["🌊","🔟","🔟","💎","⛰️","🔥","🔥","🪨","🧱","🔟"],"who":["🪨","🔟","💎","⛰️","🔥","🪨","🌊","🧱"]},"dreams":{"tot":["🤴","🪜","🌾","🍇","🐄","👑","🗿","🦁"],"links":["🌾","🐄","🦁","🗿","🪜","🍇","👑","🤴"],"chrono":["🌾","🤴","🪜","🍇","👑","🗿"],"ko":["🪜","🌾","🌾","🍇","🐄","🍇","🗿","👑","🦁","🌾"],"who":["🤴","🪜","🌾","🍇","🐄","👑","🗿","🦁"]},"coins":{"tot":["🏜️","🕳️","🪙","🌾","🏰","🏺","💍","🛡️"],"links":["🏜️","🌾","🏺","🏰","🕳️","💍","🪙","🛡️"],"chrono":["🕳️","🏜️","🌾","🏺","💍","🛡️"],"ko":["🏜️","🏺","💍","🏰","🌾","🕳️","🪙","🕳️","🌾","🏰"],"who":["🏜️","🕳️","🪙","🌾","🏰","🏺","💍","🛡️"]},"names":{"tot":["⭐","⛺","😄","🤼","🏺","🧭","🎺","🦁"],"links":["⭐","🧭","⛺","🎺","😄","🦁","🤼","🏺"],"chrono":["🧭","⭐","🤼","🏺","🎺","🦁"],"ko":["⭐","🤼","😄","⭐","😄","⛺","🧭","🎺","🏺","🧭"],"who":["⭐","⛺","😄","🤼","🏺","🧭","🎺","🦁"]},"bread":{"tot":["🍷","☁️","🍞","🫓","🌾","🥖","🧺","⬜"],"links":["🫓","🥖","☁️","🌾","🍞","🧺","⬜","🍷"],"chrono":["☁️","🍷","🫓","🌾","🧺","⬜"],"ko":["🫓","🍞","🧺","🫓","🥖","🌾","🫓","☁️","🫓","🥖"],"who":["🍷","☁️","🍞","🫓","🌾","🥖","🧺","⬜"]},"fire":{"tot":["🏺","🐏","🌳","🌙","⛰️","⚡","🧱","🕎"],"links":["🌳","🧱","⛰️","🏺","🌙","🕎","⚡","🐏"],"chrono":["⛰️","🐏","🌳","⚡","🧱","🕎"],"ko":["🌙","🕎","⛰️","🌳","🧱","🏺","🐏","🌳","⚡","🕎"],"who":["🏺","🐏","🌳","🌙","⛰️","⚡","🧱","🕎"]}},"F":{"🕯️":"1F56F","🔥":"1F525","🕎":"1F54E","🪨":"1FAA8","👑":"1F451","🫗":"1FAD7","🤲":"1F932","🏺":"1F3FA","🫒":"1FAD2","🖌️":"1F58C","🥞":"1F95E","🌳":"1F333","📯":"1F4EF","🫙":"1FAD9","⚖️":"2696","🤒":"1F912","🔨":"1F528","🧺":"1F9FA","💧":"1F4A7","🪵":"1FAB5","⚙️":"2699","📐":"1F4D0","🐑":"1F411","🐂":"1F402","🎋":"1F38B","🌿":"1F33F","🫓":"1FAD3","🔟":"1F51F","💎":"1F48E","💠":"1F4A0","🪣":"1FAA3","🎯":"1F3AF","😠":"1F620","🪑":"1FA91","⛰️":"26F0","🤝":"1F91D","⛏️":"26CF","🧱":"1F9F1","🙏":"1F64F","🔄":"1F504","🏔️":"1F3D4","📢":"1F4E2","🤍":"1F90D","🐛":"1F41B","🌊":"1F30A","🏞️":"1F3DE","👣":"1F463","💦":"1F4A6","🚪":"1F6AA","🔤":"1F524","📏":"1F4CF","🏰":"1F3F0","🧍":"1F9CD","🟩":"1F7E9","🤴":"1F934","🏃":"1F3C3","🐪":"1F42A","🐐":"1F410","🌙":"1F319","🌾":"1F33E","🐄":"1F404","⛓️":"26D3","🍂":"1F342","🗿":"1F5FF","⛺":"26FA","👂":"1F442","⚔️":"2694","🍇":"1F347","🎁":"1F381","🪓":"1FA93","🐻":"1F43B","🐎":"1F40E","⏳":"23F3","🎶":"1F3B6","🔮":"1F52E","🧒":"1F9D2","📅":"1F4C5","🐏":"1F40F","👶":"1F476","🕳️":"1F573","🦹":"1F9B9","🔪":"1F52A","🪙":"1FA99","💰":"1F4B0","📆":"1F4C6","📖":"1F4D6","🏛️":"1F3DB","👫":"1F46B","🥉":"1F949","🛡️":"1F6E1","👴":"1F474","✂️":"2702","🫘":"1FAD8","😄":"1F604","📜":"1F4DC","✋":"270B","🙌":"1F64C","⛵":"26F5","💫":"1F4AB","🌀":"1F300","✨":"2728","🏨":"1F3E8","🏙️":"1F3D9","🛁":"1F6C1","⭐":"2B50","🤼":"1F93C","🧭":"1F9ED","🏕️":"1F3D5","🧔":"1F9D4","📗":"1F4D7","📘":"1F4D8","🪧":"1FAA7","🍞":"1F35E","🥖":"1F956","🥣":"1F963","👼":"1F47C","🧈":"1F9C8","🏜️":"1F3DC","🚢":"1F6A2","🌱":"1F331","🍯":"1F36F","☁️":"2601","😋":"1F60B","🏠":"1F3E0","👨‍🍳":"1F468-200D-1F373","🥚":"1F95A","😤":"1F624","🦊":"1F98A","🏚️":"1F3DA","🌫️":"1F32B","👃":"1F443","🌋":"1F30B","📣":"1F4E3","💃":"1F483","⚡":"26A1","🗣️":"1F5E3","🍷":"1F377","🍶":"1F376","✍️":"270D","🔗":"1F517","🥊":"1F94A","🗺️":"1F5FA","📍":"1F4CD","🏅":"1F3C5","❓":"2753","🪔":"1FA94","🗑️":"1F5D1","🎺":"1F3BA","💡":"1F4A1","💍":"1F48D","🪕":"1FA95","🐦‍⬛":"1F426-200D-2B1B","🪜":"1FA9C","⬜":"2B1C","🥯":"1F96F","🦁":"1F981"}};
 const LINKS2={
  "oil": {
   "title": "Anointed with oil",
@@ -1847,39 +1847,39 @@ const LINKS2={
     "s": "Shmuel I 16:10-13; 17:12-14"
    },
    {
-    "n": "Aharon",
-    "p": "🕯️",
+    "n": "Shaul",
+    "p": "👑",
     "f": "Shmuel took the flask of oil and poured it on Shaul's head. Chazal: Dovid and Shlomo, whose kingdoms lasted, were anointed from a horn; Shaul and Yehu from a flask.",
     "s": "Shmuel I 9:21, 10:1; Megillah 14a"
    },
    {
-    "n": "The Chanukah flask",
-    "p": "🕎",
+    "n": "Shlomo",
+    "p": "🏛️",
     "f": "Tzadok took the horn of oil from the Ohel and anointed Shlomo at the Gichon in Yerushalayim, while Dovid was still alive.",
     "s": "Melachim I 1:38-39"
    },
    {
-    "n": "Rabbi Chanina ben Dosa",
-    "p": "🪔",
+    "n": "Yehu",
+    "p": "🐎",
     "f": "Elisha's student took him into an inner room and poured the oil on his head, while Yehoram still sat on the throne.",
     "s": "Melachim II 9:1-6"
    },
    {
-    "n": "The Rambam",
-    "p": "📜",
+    "n": "Yoash",
+    "p": "👶",
     "f": "Yehoyada the kohen crowned and anointed seven-year-old Yoash inside the Beis HaMikdash.",
     "s": "Melachim II 11:12, 21"
    },
    {
-    "n": "The Rema",
-    "p": "🫒",
+    "n": "Aharon",
+    "p": "🕯️",
     "f": "At the door of the Ohel Moed, Moshe poured the anointing oil on Aharon's head.",
     "s": "Vayikra 8:3-12"
    },
    {
     "f": "In the rededicated Beis HaMikdash, one sealed flask of oil lit the Menorah for eight nights.",
     "s": "Shabbos 21b",
-    "n": "The first public menorah",
+    "n": "The Chanukah flask",
     "p": "🕎"
    },
    {
@@ -2293,12 +2293,12 @@ const LINKS2={
   ]
  }
 };
-const LINKSR={"oil":[{"title":"Two menorahs","b":{"T0":"Seven lamps","T1":"Eight lights","M0":"Lit in the evening"},"cards":[{"n":"The Menorah in the Mishkan","p":"🕯️","img":"oil_ko_2","f":"Seven lamps, lit by Aharon every evening to burn until morning.","s":"Shemos 25:37; 27:21"},{"n":"The Chanukah menorah","p":"🕎","img":"oil_tot_2","f":"Eight lights, lit after nightfall for the eight days of Chanukah.","s":"Shabbos 21b"}]},{"title":"Oil in the Mishkan","b":{"T0":"Mixed with spices","T1":"Only the first drop from crushed olives","M0":"Commanded in Sefer Shemos","VL0":"Put on a person's head","VR0":"The number seven","B":"Part of becoming tahor"},"cards":[{"n":"Shemen HaMishchah","p":"🫗","img":"oil_ko_7","f":"The anointing oil, made with myrrh, cinnamon, cane and cassia, and poured on Aharon's head.","s":"Shemos 30:23-30; Vayikra 8:12"},{"n":"Oil for the Menorah","p":"💧","img":"oil_ko_1","f":"Pure olive oil, 'kasis': the first drop from olives crushed in a mortar, for the Menorah's seven lamps.","s":"Shemos 27:20; Rashi"},{"n":"The metzora's oil","p":"🤲","img":"oil_tot_5","f":"When a metzora became tahor, the kohen sprinkled the oil seven times, put it on his ear, thumb and toe, and the rest on his head.","s":"Vayikra 14:15-18"}]},{"title":"Anointed kings","b":{"T0":"Youngest of eight brothers","T1":"From shevet Binyamin","M0":"Anointed by Shmuel","VL0":"Anointed from a horn (keren)","VR0":"Anointed from a flask (pach)","M1":"Anointed while another king still reigned"},"cards":[{"n":"Dovid","p":"🪕","img":"oil_lk_0","f":"Shmuel took the horn of oil and anointed him among his brothers. He was the youngest of Yishai's eight sons.","s":"Shmuel I 16:10-13; 17:12-14"},{"n":"Shaul","p":"👑","img":"oil_lk_1","f":"Shmuel poured a flask of oil on Shaul's head. Chazal: Dovid and Shlomo, whose kingdoms lasted, were anointed from a horn; Shaul and Yehu from a flask.","s":"Shmuel I 9:21, 10:1; Megillah 14a"},{"n":"Shlomo","p":"🏛️","img":"oil_lk_2","f":"Tzadok anointed Shlomo with the horn of oil at the Gichon, while Dovid was still alive.","s":"Melachim I 1:38-39"},{"n":"Yehu","p":"🐎","img":"oil_lk_3","f":"Elisha's student poured a flask of oil on his head in an inner room, while Yehoram still sat on the throne.","s":"Melachim II 9:1-6"}]},{"title":"Oil stories","b":{"T0":"Lasted eight days","T1":"Vinegar burned instead of oil","M0":"A miracle told in the Gemara","VL0":"Linked to the Menorah of the Beis HaMikdash","VR0":"Happened to a woman at home","M1":"Oil that never ran out","VL1":"Oil kept flowing into vessels","VR1":"A navi helped a widow","B":"Sold the oil to pay a debt"},"cards":[{"n":"The Chanukah flask","p":"🕎","img":"fire_ko_7","f":"One sealed flask lit the Menorah of the Beis HaMikdash for eight days.","s":"Shabbos 21b"},{"n":"Rabbi Chanina's vinegar","p":"🪔","img":"oil_tot_0","f":"His daughter filled the Shabbos lamp with vinegar by mistake. He said: the One who told oil to burn will tell vinegar to burn. It burned until Havdalah.","s":"Taanis 25a"},{"n":"Zecharya's menorah","p":"✨","img":"oil_ko_8","f":"A vision of a golden menorah with two olive trees pouring oil into its bowl without end. It is read on Shabbos Chanukah.","s":"Zecharya 4:2-3, 12"},{"n":"The widow of Tzarfas","p":"🏺","img":"oil_tot_7","f":"She gave Eliyahu bread made from her last oil. Her jug of oil never ran out until the rain came.","s":"Melachim I 17:12-16"},{"n":"Elisha's widow","p":"🫙","img":"coins_lk_2","f":"Her one jug filled every jar she borrowed and stopped only when the jars ran out. Elisha told her to sell the oil and pay her debt.","s":"Melachim II 4:1-7"}]}]};
+const LINKSR={"oil":[{"title":"Two menorahs","b":{"T0":"Seven lamps","T1":"Eight lights","M0":"Lit in the evening"},"cards":[{"n":"The Menorah in the Mishkan","p":"🕯️","img":"oil_ko_2","f":"Seven lamps, lit by Aharon every evening to burn until morning.","s":"Shemos 25:37; 27:21"},{"n":"The Chanukah menorah","p":"🕎","img":"oil_tot_2","f":"Eight lights, lit after nightfall for the eight days of Chanukah.","s":"Shabbos 21b"}]},{"title":"Oil in the Mishkan","b":{"T0":"Mixed with spices","T1":"Only the first drop from crushed olives","M0":"Commanded in Sefer Shemos","VL0":"Put on a person's head","VR0":"The number seven","B":"Part of becoming tahor"},"cards":[{"n":"Shemen HaMishchah","p":"🫗","img":"oil_ko_7","f":"The anointing oil, made with myrrh, cinnamon, cane and cassia, and poured on Aharon's head.","s":"Shemos 30:23-30; Vayikra 8:12"},{"n":"Oil for the Menorah","p":"💧","img":"oil_ko_1","f":"Pure olive oil, 'kasis': the first drop from olives crushed in a mortar, for the Menorah's seven lamps.","s":"Shemos 27:20; Rashi"},{"n":"The metzora's oil","p":"🤲","img":"oil_tot_5","f":"When a metzora became tahor, the kohen sprinkled the oil seven times, put it on his ear, thumb and toe, and the rest on his head.","s":"Vayikra 14:15-18"}]},{"title":"Anointed kings","b":{"T0":"Youngest of eight brothers","T1":"From shevet Binyamin","M0":"Anointed by Shmuel","VL0":"Anointed from a horn (keren)","VR0":"Anointed from a flask (pach)","M1":"Anointed while another king still reigned"},"cards":[{"n":"Dovid","p":"🪕","img":"oil_lk_0","f":"Shmuel took the horn of oil and anointed him among his brothers. He was the youngest of Yishai's eight sons.","s":"Shmuel I 16:10-13; 17:12-14"},{"n":"Shaul","p":"👑","img":"oil_lk_1","f":"Shmuel poured a flask of oil on Shaul's head. Chazal: Dovid and Shlomo, whose kingdoms lasted, were anointed from a horn; Shaul and Yehu from a flask.","s":"Shmuel I 9:21, 10:1; Megillah 14a"},{"n":"Shlomo","p":"🏛️","img":"oil_lk_2","f":"Tzadok anointed Shlomo with the horn of oil at the Gichon, while Dovid was still alive.","s":"Melachim I 1:38-39"},{"n":"Yehu","p":"🐎","img":"oil_lk_3","f":"Elisha's student poured a flask of oil on his head in an inner room, while Yehoram still sat on the throne.","s":"Melachim II 9:1-6"}]},{"title":"Oil stories","b":{"T0":"Lasted eight days","T1":"Vinegar burned instead of oil","M0":"A miracle told in the Gemara","VL0":"Linked to the Menorah of the Beis HaMikdash","VR0":"Happened to a woman at home","M1":"Oil that never ran out","VL1":"Oil kept flowing into vessels","VR1":"A navi helped a widow","B":"Sold the oil to pay a debt"},"cards":[{"n":"The Chanukah flask","p":"🕎","img":"fire_ko_7","f":"One sealed flask lit the Menorah of the Beis HaMikdash for eight days.","s":"Shabbos 21b"},{"n":"Rabbi Chanina's vinegar","p":"🪔","img":"oil_tot_0","f":"His daughter filled the Shabbos lamp with vinegar by mistake. He said: the One who told oil to burn will tell vinegar to burn. It burned until Havdalah.","s":"Taanis 25a"},{"n":"Zecharya's menorah","p":"✨","img":"oil_ko_8","f":"A vision of a golden menorah with two olive trees pouring oil into its bowl without end. It is read on Shabbos Chanukah.","s":"Zecharya 4:2-3, 12"},{"n":"The widow of Tzarfas","p":"🏺","img":"oil_tot_7","f":"She gave Eliyahu bread made from her last oil. Her jug of oil never ran out until the rain came.","s":"Melachim I 17:12-16"},{"n":"Elisha's widow","p":"🫙","img":"coins_lk_2","f":"Her one jug filled every jar she borrowed and stopped only when the jars ran out. Elisha told her to sell the oil and pay her debt.","s":"Melachim II 4:1-7"}]}],"bread":[{"title":"Matzah and chametz","b":{"T0":"Must not rise","T1":"Must be chametz","M0":"Part of a Yom Tov"},"cards":[{"n":"Matzah at the Seder","p":"🫓","img":"bread_lkd_0","f":"Eaten on the first night of Pesach, to remember the dough that had no time to rise when we left Mitzrayim.","s":"Shemos 12:18, 39"},{"n":"Shtei HaLechem","p":"🥖","img":"bread_lk_1","f":"Two loaves of chametz wheat bread, brought in the Beis HaMikdash on Shavuos.","s":"Vayikra 23:17"}]},{"title":"Shabbos breads","b":{"T0":"Set out on a golden table","T1":"Fell from heaven","M0":"Stayed fresh by a miracle","VL0":"Changed or eaten every Shabbos","VR0":"The Friday double portion","B":"On every Shabbos table today"},"cards":[{"n":"Lechem HaPanim","p":"🫓","img":"bread_lk_0","f":"Twelve loaves on the golden Shulchan, replaced every Shabbos. Chazal say they were still warm a week later.","s":"Vayikra 24:5-9; Chagigah 26b"},{"n":"The man","p":"☁️","img":"bread_lk_2","f":"Man left overnight rotted, but the double portion that fell on Friday stayed fresh for Shabbos.","s":"Shemos 16:20-24"},{"n":"Lechem Mishneh","p":"🍞","img":"bread_lk_4","f":"Two whole loaves at every Shabbos meal, for the double portion of man that fell on Friday.","s":"Shemos 16:22; Shabbos 117b"}]},{"title":"Barley and the harvest","b":{"T0":"Starts the count to Shavuos","T1":"Brought to the kohen in a basket","M0":"From the first of the harvest","VL0":"Made of barley","VR0":"Linked to Shavuos","M1":"In the days of the Shoftim"},"cards":[{"n":"The Omer","p":"🌾","img":"bread_lk_3","f":"An omer of the first barley, brought on the second day of Pesach. Sefiras HaOmer counts from that day.","s":"Vayikra 23:10-16"},{"n":"Bikkurim","p":"🍇","img":"bread_ch_1","f":"The first fruits of the seven species, brought in a basket to the Beis HaMikdash starting from Shavuos.","s":"Devarim 26:1-4; Bikkurim 1:3"},{"n":"Gidon's barley loaf","p":"🥯","img":"bread_ch_2","f":"A Midyani soldier dreamed that a loaf of barley bread rolled into the camp and knocked over a tent. Gidon heard it and knew he would win.","s":"Shoftim 7:13-15"},{"n":"Rus in Boaz's field","p":"🌱","img":"bread_tot_6","f":"Rus gleaned barley in Boaz's field, and he shared his bread with her. Megillas Rus is read on Shavuos.","s":"Rus 1:1, 2:14-17"}]},{"title":"Bread from Hashem","b":{"T0":"Brought by a malach","T1":"Her flour never ran out","M0":"Fed Eliyahu HaNavi","VL0":"Bread that appeared by a miracle","VR0":"During the drought in Achav's time","M1":"Hashem sent food in a surprising way","VL1":"Bread in a time of hunger","VR1":"Food brought to a navi","B":"Twenty loaves fed a hundred men"},"cards":[{"n":"Eliyahu's cake","p":"🔥","img":"bread_ko_3","f":"Eliyahu fell asleep under a broom tree. A malach woke him with a cake baked on hot stones, and he walked forty days on its strength.","s":"Melachim I 19:5-8"},{"n":"The widow of Tzarfas","p":"🥣","img":"bread_tot_0","f":"She baked her last flour into bread for Eliyahu. Her jar of flour and jug of oil did not run out until the rain came.","s":"Melachim I 17:10-16"},{"n":"Rabbi Chanina's oven","p":"🧱","img":"bread_tot_4","f":"Rabbi Chanina ben Dosa's wife was so poor she heated an empty oven on Erev Shabbos. A neighbor peeked in, and it was full of bread.","s":"Taanis 24b-25a"},{"n":"Eliyahu's ravens","p":"🐦‍⬛","img":"bread_ko_1","f":"During the drought, Eliyahu hid by Nachal Kris, and ravens brought him bread and meat every morning and evening.","s":"Melachim I 17:3-6"},{"n":"Elisha's twenty loaves","p":"🧺","img":"bread_lk_5","f":"In a famine, a man brought Elisha twenty barley loaves. A hundred men ate, and there was food left over.","s":"Melachim II 4:38, 42-44"}]}]};
 
-const PHOTOS={"oil_lk_0_0": "oil_ko_2", "oil_lk_0_1": "oil_tot_2", "oil_lk_1_0": "oil_ko_7", "oil_lk_1_1": "oil_ko_1", "oil_lk_1_2": "oil_tot_5", "oil_lk_2_0": "oil_lk_0", "oil_lk_2_1": "oil_lk_1", "oil_lk_2_2": "oil_lk_2", "oil_lk_2_3": "oil_lk_3", "oil_lk_3_0": "fire_ko_7", "oil_lk_3_1": "oil_tot_0", "oil_lk_3_2": "oil_ko_8", "oil_lk_3_3": "oil_tot_7", "oil_lk_3_4": "coins_lk_2", "oil_tot_0": "stones_lkd_2", "oil_tot_1": "oil_lk_5", "oil_tot_2": "oil_lk_0", "oil_tot_3": "oil_tot_2", "oil_tot_4": "oil_tot_0", "oil_tot_5": "oil_x_0", "oil_tot_6": "oil_x_1", "oil_tot_7": "oil_x_2", "oil_who_0": "stones_lkd_2", "oil_who_1": "oil_lk_5", "oil_who_2": "oil_lk_0", "oil_who_3": "oil_tot_2", "oil_who_4": "oil_tot_0", "oil_who_5": "oil_x_0", "oil_who_6": "oil_x_1", "oil_who_7": "oil_x_2", "oil_lk_0": "oil_lk_0", "oil_lk_1": "oil_lk_5", "oil_lk_2": "oil_tot_2", "oil_lk_3": "oil_tot_0", "oil_lk_4": "oil_x_0", "oil_lk_5": "oil_x_1", "oil_lk_6": "oil_x_2", "oil_lk_7": "stones_lkd_2", "oil_ch_0": "oil_lk_0", "oil_ch_1": "oil_tot_2", "oil_ch_2": "oil_tot_0", "oil_ch_3": "oil_x_0", "oil_ch_4": "oil_x_1", "oil_ch_5": "oil_x_2", "oil_ko_0": "oil_lk_5", "oil_ko_1": "oil_lk_0", "oil_ko_2": "oil_tot_2", "oil_ko_3": "oil_lk_5", "oil_ko_4": "oil_tot_2", "oil_ko_5": "oil_tot_0", "oil_ko_6": "oil_x_0", "oil_ko_7": "oil_x_1", "oil_ko_8": "oil_x_2", "oil_ko_9": "stones_lkd_2", "oil_day_0": "oil_day_0", "oil_hs_0": "oil_hs_0", "stones_tot_0": "stones_ch_5", "stones_tot_1": "stones_lk_0", "stones_tot_2": "stones_lk_1", "stones_tot_3": "stones_lk_2", "stones_tot_4": "stones_lk_3", "stones_tot_5": "stones_lk_4", "stones_tot_6": "stones_lk_5", "stones_tot_7": "stones_ko_1", "stones_who_0": "stones_ch_5", "stones_who_1": "stones_lk_0", "stones_who_2": "stones_lk_1", "stones_who_3": "stones_lk_2", "stones_who_4": "stones_lk_3", "stones_who_5": "stones_lk_4", "stones_who_6": "stones_lk_5", "stones_who_7": "stones_ko_1", "stones_lk_0": "stones_lk_0", "stones_lk_1": "stones_lk_1", "stones_lk_2": "stones_lk_2", "stones_lk_3": "stones_lk_3", "stones_lk_4": "stones_lk_4", "stones_lk_5": "stones_lk_5", "stones_lk_6": "stones_ch_5", "stones_lk_7": "stones_ko_1", "stones_ch_0": "stones_lk_0", "stones_ch_1": "stones_ch_5", "stones_ch_2": "stones_lk_1", "stones_ch_3": "stones_lk_4", "stones_ch_4": "stones_lk_3", "stones_ch_5": "stones_ko_1", "stones_ko_0": "stones_lk_5", "stones_ko_1": "stones_lk_0", "stones_ko_2": "stones_lk_0", "stones_ko_3": "stones_lk_1", "stones_ko_4": "stones_lk_2", "stones_ko_5": "stones_lk_3", "stones_ko_6": "stones_lk_3", "stones_ko_7": "stones_lk_4", "stones_ko_8": "stones_ko_1", "stones_ko_9": "stones_lk_0", "stones_day_0": "stones_day_0", "stones_hs_0": "stones_hs_0", "dreams_tot_0": "dreams_lkd_0", "dreams_tot_1": "dreams_lk_4", "dreams_tot_2": "dreams_lk_0", "dreams_tot_3": "dreams_lk_5", "dreams_tot_4": "dreams_lk_1", "dreams_tot_5": "dreams_tot_3", "dreams_tot_6": "dreams_lk_3", "dreams_tot_7": "dreams_lk_2", "dreams_who_0": "dreams_lkd_0", "dreams_who_1": "dreams_lk_4", "dreams_who_2": "dreams_lk_0", "dreams_who_3": "dreams_lk_5", "dreams_who_4": "dreams_lk_1", "dreams_who_5": "dreams_tot_3", "dreams_who_6": "dreams_lk_3", "dreams_who_7": "dreams_lk_2", "dreams_lk_0": "dreams_lk_0", "dreams_lk_1": "dreams_lk_1", "dreams_lk_2": "dreams_lk_2", "dreams_lk_3": "dreams_lk_3", "dreams_lk_4": "dreams_lk_4", "dreams_lk_5": "dreams_lk_5", "dreams_lk_6": "dreams_tot_3", "dreams_lk_7": "dreams_lkd_0", "dreams_ch_0": "dreams_lk_0", "dreams_ch_1": "dreams_lkd_0", "dreams_ch_2": "dreams_lk_4", "dreams_ch_3": "dreams_lk_5", "dreams_ch_4": "dreams_tot_3", "dreams_ch_5": "dreams_lk_3", "dreams_ko_0": "dreams_lk_4", "dreams_ko_1": "dreams_lk_0", "dreams_ko_2": "dreams_lk_0", "dreams_ko_3": "dreams_lk_5", "dreams_ko_4": "dreams_lk_1", "dreams_ko_5": "dreams_lk_5", "dreams_ko_6": "dreams_lk_3", "dreams_ko_7": "dreams_tot_3", "dreams_ko_8": "dreams_lk_2", "dreams_ko_9": "dreams_lk_0", "dreams_day_0": "dreams_day_0", "dreams_hs_0": "dreams_hs_0", "coins_tot_0": "coins_lk_0", "coins_tot_1": "coins_lk_4", "coins_tot_2": "coins_ch_3", "coins_tot_3": "coins_lk_1", "coins_tot_4": "coins_lk_3", "coins_tot_5": "coins_lk_2", "coins_tot_6": "coins_lk_5", "coins_tot_7": "coins_ch_4", "coins_who_0": "coins_lk_0", "coins_who_1": "coins_lk_4", "coins_who_2": "coins_ch_3", "coins_who_3": "coins_lk_1", "coins_who_4": "coins_lk_3", "coins_who_5": "coins_lk_2", "coins_who_6": "coins_lk_5", "coins_who_7": "coins_ch_4", "coins_lk_0": "coins_lk_0", "coins_lk_1": "coins_lk_1", "coins_lk_2": "coins_lk_2", "coins_lk_3": "coins_lk_3", "coins_lk_4": "coins_lk_4", "coins_lk_5": "coins_lk_5", "coins_lk_6": "coins_ch_3", "coins_lk_7": "coins_ch_4", "coins_ch_0": "coins_lk_4", "coins_ch_1": "coins_lk_0", "coins_ch_2": "coins_lk_1", "coins_ch_3": "coins_lk_2", "coins_ch_4": "coins_lk_5", "coins_ch_5": "coins_ch_4", "coins_ko_0": "coins_lk_0", "coins_ko_1": "coins_lk_2", "coins_ko_2": "coins_lk_5", "coins_ko_3": "coins_lk_3", "coins_ko_4": "coins_lk_1", "coins_ko_5": "coins_lk_4", "coins_ko_6": "coins_ch_3", "coins_ko_7": "coins_lk_4", "coins_ko_8": "coins_lk_1", "coins_ko_9": "coins_lk_3", "coins_day_0": "coins_day_0", "coins_hs_0": "coins_hs_0", "names_tot_0": "names_lk_0", "names_tot_1": "names_lk_2", "names_tot_2": "names_lk_4", "names_tot_3": "names_ch_1", "names_tot_4": "names_ch_2", "names_tot_5": "names_lk_1", "names_tot_6": "names_lk_3", "names_tot_7": "names_lk_5", "names_who_0": "names_lk_0", "names_who_1": "names_lk_2", "names_who_2": "names_lk_4", "names_who_3": "names_ch_1", "names_who_4": "names_ch_2", "names_who_5": "names_lk_1", "names_who_6": "names_lk_3", "names_who_7": "names_lk_5", "names_lk_0": "names_lk_0", "names_lk_1": "names_lk_1", "names_lk_2": "names_lk_2", "names_lk_3": "names_lk_3", "names_lk_4": "names_lk_4", "names_lk_5": "names_lk_5", "names_lk_6": "names_ch_1", "names_lk_7": "names_ch_2", "names_ch_0": "names_lk_1", "names_ch_1": "names_lk_0", "names_ch_2": "names_ch_1", "names_ch_3": "names_ch_2", "names_ch_4": "names_lk_3", "names_ch_5": "names_lk_5", "names_ko_0": "names_lk_0", "names_ko_1": "names_ch_1", "names_ko_2": "names_lk_4", "names_ko_3": "names_lk_0", "names_ko_4": "names_lk_4", "names_ko_5": "names_lk_2", "names_ko_6": "names_lk_1", "names_ko_7": "names_lk_3", "names_ko_8": "names_ch_2", "names_ko_9": "names_lk_1", "names_day_0": "names_day_0", "names_hs_0": "names_hs_0", "bread_tot_0": "dreams_lk_5", "bread_tot_1": "bread_lk_2", "bread_tot_2": "bread_lk_4", "bread_tot_3": "bread_lk_0", "bread_tot_4": "bread_lk_3", "bread_tot_5": "bread_lk_1", "bread_tot_6": "bread_lk_5", "bread_tot_7": "bread_lkd_0", "bread_who_0": "dreams_lk_5", "bread_who_1": "bread_lk_2", "bread_who_2": "bread_lk_4", "bread_who_3": "bread_lk_0", "bread_who_4": "bread_lk_3", "bread_who_5": "bread_lk_1", "bread_who_6": "bread_lk_5", "bread_who_7": "bread_lkd_0", "bread_lk_0": "bread_lk_0", "bread_lk_1": "bread_lk_1", "bread_lk_2": "bread_lk_2", "bread_lk_3": "bread_lk_3", "bread_lk_4": "bread_lk_4", "bread_lk_5": "bread_lk_5", "bread_lk_6": "bread_lkd_0", "bread_lk_7": "dreams_lk_5", "bread_ch_0": "bread_lk_2", "bread_ch_1": "dreams_lk_5", "bread_ch_2": "bread_lk_0", "bread_ch_3": "bread_lk_3", "bread_ch_4": "bread_lk_5", "bread_ch_5": "bread_lkd_0", "bread_ko_0": "bread_lk_0", "bread_ko_1": "bread_lk_4", "bread_ko_2": "bread_lk_5", "bread_ko_3": "bread_lk_0", "bread_ko_4": "bread_lk_1", "bread_ko_5": "bread_lk_3", "bread_ko_6": "bread_lk_0", "bread_ko_7": "bread_lk_2", "bread_ko_8": "bread_lk_0", "bread_ko_9": "bread_lk_1", "bread_day_0": "bread_day_0", "bread_hs_0": "bread_hs_0", "fire_tot_0": "fire_lk_3", "fire_tot_1": "fire_tot_4", "fire_tot_2": "fire_lk_0", "fire_tot_3": "fire_lk_4", "fire_tot_4": "fire_lk_2", "fire_tot_5": "fire_ch_0", "fire_tot_6": "fire_lk_1", "fire_tot_7": "fire_lk_5", "fire_who_0": "fire_lk_3", "fire_who_1": "fire_tot_4", "fire_who_2": "fire_lk_0", "fire_who_3": "fire_lk_4", "fire_who_4": "fire_lk_2", "fire_who_5": "fire_ch_0", "fire_who_6": "fire_lk_1", "fire_who_7": "fire_lk_5", "fire_lk_0": "fire_lk_0", "fire_lk_1": "fire_lk_1", "fire_lk_2": "fire_lk_2", "fire_lk_3": "fire_lk_3", "fire_lk_4": "fire_lk_4", "fire_lk_5": "fire_lk_5", "fire_lk_6": "fire_ch_0", "fire_lk_7": "fire_tot_4", "fire_ch_0": "fire_lk_2", "fire_ch_1": "fire_tot_4", "fire_ch_2": "fire_lk_0", "fire_ch_3": "fire_ch_0", "fire_ch_4": "fire_lk_1", "fire_ch_5": "fire_lk_5", "fire_ko_0": "fire_lk_4", "fire_ko_1": "fire_lk_5", "fire_ko_2": "fire_lk_2", "fire_ko_3": "fire_lk_0", "fire_ko_4": "fire_lk_1", "fire_ko_5": "fire_lk_3", "fire_ko_6": "fire_tot_4", "fire_ko_7": "fire_lk_0", "fire_ko_8": "fire_ch_0", "fire_ko_9": "fire_lk_5", "fire_day_0": "fire_day_0", "fire_hs_0": "fire_hs_0"};const CREDITS={"https://commons.wikimedia.org/wiki/File:Bottle_of_olive_oil.jpg": ["File:Bottle of olive oil.jpg", "margenauer from Pixabay", "CC0", "https://commons.wikimedia.org/wiki/File:Bottle_of_olive_oil.jpg"], "https://commons.wikimedia.org/wiki/File:Pile_of_field_stones_-_geograph.org.uk_-_4530038.jpg": ["File:Pile of field stones - geograph.org.uk - 4530038.jpg", "Russel Wills", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Pile_of_field_stones_-_geograph.org.uk_-_4530038.jpg"], "https://commons.wikimedia.org/wiki/File:Night_Sky_Stars_Trees_02.jpg": ["File:Night Sky Stars Trees 02.jpg", "Michael J. Bennett", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Night_Sky_Stars_Trees_02.jpg"], "https://commons.wikimedia.org/wiki/File:Ancient_silver_coins_(27070650645).jpg": ["File:Ancient silver coins (27070650645).jpg", "Thomas Quine", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Ancient_silver_coins_(27070650645).jpg"], "https://commons.wikimedia.org/wiki/File:Book_of_Esther,_Hebrew,_c._1700-1800_AD_-_Royal_Ontario_Museum_-_DSC09614.JPG": ["File:Book of Esther, Hebrew, c. 1700-1800 AD - Royal Ontario Museum - DSC09614.JPG", "Daderot", "CC0", "https://commons.wikimedia.org/wiki/File:Book_of_Esther,_Hebrew,_c._1700-1800_AD_-_Royal_Ontario_Museum_-_DSC09614.JPG"], "https://commons.wikimedia.org/wiki/File:Challah_Bread_Six_Braid_1.JPG": ["File:Challah Bread Six Braid 1.JPG", "Aviv Hod", "CC BY 3.0", "https://commons.wikimedia.org/wiki/File:Challah_Bread_Six_Braid_1.JPG"], "https://commons.wikimedia.org/wiki/File:Campfire_flames_at_night.jpg": ["File:Campfire flames at night.jpg", "Marc-Lautenbacher", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Campfire_flames_at_night.jpg"], "https://commons.wikimedia.org/wiki/File:Oil_Lamp_(4752005479).jpg": ["File:Oil Lamp (4752005479).jpg", "carrotmadman6 from Mauritius", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Oil_Lamp_(4752005479).jpg"], "https://commons.wikimedia.org/wiki/File:Oil_menorahs,_eighth_night_of_Hanukkah.jpg": ["File:Oil menorahs, eighth night of Hanukkah.jpg", "סול במול", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Oil_menorahs,_eighth_night_of_Hanukkah.jpg"], "https://commons.wikimedia.org/wiki/File:Clay_jars_Nesebar.jpg": ["File:Clay jars Nesebar.jpg", "Fjmustak", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Clay_jars_Nesebar.jpg"], "https://commons.wikimedia.org/wiki/File:A_musical_instrument._A_harp.jpg": ["File:A musical instrument. A harp.jpg", "Eacquahdennis", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:A_musical_instrument._A_harp.jpg"], "https://commons.wikimedia.org/wiki/File:Red_marble_Ionic_columns._-_Royal_Palace_of_G%C3%B6d%C3%B6ll%C5%91.JPG": ["File:Red marble Ionic columns. - Royal Palace of Gödöllő.JPG", "Globetrotter19", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Red_marble_Ionic_columns._-_Royal_Palace_of_G%C3%B6d%C3%B6ll%C5%91.JPG"], "https://commons.wikimedia.org/wiki/File:Gorai_Beach,_Horse_Chariot_1.jpg": ["File:Gorai Beach, Horse Chariot 1.jpg", "Rangan Datta Wiki", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Gorai_Beach,_Horse_Chariot_1.jpg"], "https://www.flickr.com/photos/91431940@N00/109229251": ["Candle", "Krassy Can Do It", "CC BY-ND 2.0", "https://www.flickr.com/photos/91431940@N00/109229251"], "https://commons.wikimedia.org/wiki/File:DM_-_Starobrn%C4%9Bnsk%C3%A1_bazilika_(05).jpg": ["File:DM - Starobrněnská bazilika (05).jpg", "Dominikmatus", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:DM_-_Starobrn%C4%9Bnsk%C3%A1_bazilika_(05).jpg"], "https://commons.wikimedia.org/wiki/File:Canelle_Cinnamomum_burmanni_Luc_Viatour.jpg": ["File:Canelle Cinnamomum burmanni Luc Viatour.jpg", "Luc Viatour", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Canelle_Cinnamomum_burmanni_Luc_Viatour.jpg"], "https://commons.wikimedia.org/wiki/File:The10Commandments.png": ["File:The10Commandments.png", "Alkivar", "Public domain", "https://commons.wikimedia.org/wiki/File:The10Commandments.png"], "https://commons.wikimedia.org/wiki/File:Gem.pebbles.800pix.jpg": ["File:Gem.pebbles.800pix.jpg", "Arpingstone", "Public domain", "https://commons.wikimedia.org/wiki/File:Gem.pebbles.800pix.jpg"], "https://commons.wikimedia.org/wiki/File:Mount_ebal,_near_nablus_5.jpg": ["File:Mount ebal, near nablus 5.jpg", "Someone35", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Mount_ebal,_near_nablus_5.jpg"], "https://commons.wikimedia.org/wiki/File:Stones_River_McFaddenFord_P8160137_Stones_River_McFaddenFord.JPG": ["File:Stones River McFaddenFord P8160137 Stones River McFaddenFord.JPG", "Chris Light", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Stones_River_McFaddenFord_P8160137_Stones_River_McFaddenFord.JPG"], "https://www.flickr.com/photos/42381661@N04/4189367178": ["Jordan River", "Seetheholyland.net", "CC BY-SA 2.0", "https://www.flickr.com/photos/42381661@N04/4189367178"], "https://commons.wikimedia.org/wiki/File:Cairn_at_Garvera,_Surselva,_Graubuenden,_Switzerland.jpg": ["File:Cairn at Garvera, Surselva, Graubuenden, Switzerland.jpg", "Tinelot Wittermans", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Cairn_at_Garvera,_Surselva,_Graubuenden,_Switzerland.jpg"], "https://commons.wikimedia.org/wiki/File:Western_Wall_at_night_(20063).jpg": ["File:Western Wall at night (20063).jpg", "Rhododendrites", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Western_Wall_at_night_(20063).jpg"], "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Weizengarben_auf_einem_Feld.jpeg": ["File:Van Gogh - Weizengarben auf einem Feld.jpeg", "Vincent van Gogh", "Public domain", "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Weizengarben_auf_einem_Feld.jpeg"], "https://commons.wikimedia.org/wiki/File:Grazing_cows_near_Ales_Stenar.jpg": ["File:Grazing cows near Ales Stenar.jpg", "OleNeitzel", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Grazing_cows_near_Ales_Stenar.jpg"], "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg": ["File:Lion (Panthera leo) male 6y.jpg", "Charles J. Sharp", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg"], "https://commons.wikimedia.org/wiki/File:2023-08-25_-_grapes_on_the_vine_-_3_strands_dangling_side_by_side_-_(HiRes_focus_stack).jpg": ["File:2023-08-25 - grapes on the vine - 3 strands dangling side by side - (HiRes focus stack).jpg", "Franz van Duns", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:2023-08-25_-_grapes_on_the_vine_-_3_strands_dangling_side_by_side_-_(HiRes_focus_stack).jpg"], "https://commons.wikimedia.org/wiki/File:Lorenzo_Bellotto_-_View_of_a_Palace_Courtyard,_1765,_SC_1956.48.jpg": ["File:Lorenzo Bellotto - View of a Palace Courtyard, 1765, SC 1956.48.jpg", "Lorenzo Bellotto", "Public domain", "https://commons.wikimedia.org/wiki/File:Lorenzo_Bellotto_-_View_of_a_Palace_Courtyard,_1765,_SC_1956.48.jpg"], "https://commons.wikimedia.org/wiki/File:Israel-2013-Aerial_00-Negev-Makhtesh_Ramon.jpg": ["File:Israel-2013-Aerial 00-Negev-Makhtesh Ramon.jpg", "Godot13", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Israel-2013-Aerial_00-Negev-Makhtesh_Ramon.jpg"], "https://commons.wikimedia.org/wiki/File:Threshing_place,_Santorini,_Greece.jpg": ["File:Threshing place, Santorini, Greece.jpg", "Stan Zurek", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Threshing_place,_Santorini,_Greece.jpg"], "https://commons.wikimedia.org/wiki/File:Jar_with_lid,_baked_clay_-_Museo_Egizio,_Turin_S_13049_p03.jpg": ["File:Jar with lid, baked clay - Museo Egizio, Turin S 13049 p03.jpg", "", "CC0", "https://commons.wikimedia.org/wiki/File:Jar_with_lid,_baked_clay_-_Museo_Egizio,_Turin_S_13049_p03.jpg"], "https://commons.wikimedia.org/wiki/File:Signet-ring_Black_Prince_Louvre_OA9597.jpg": ["File:Signet-ring Black Prince Louvre OA9597.jpg", "Unknown artistUnknown artist", "Public domain", "https://commons.wikimedia.org/wiki/File:Signet-ring_Black_Prince_Louvre_OA9597.jpg"], "https://commons.wikimedia.org/wiki/File:Uralelectromed_silver_bar_2016_Ag_99_99.jpg": ["File:Uralelectromed silver bar 2016 Ag 99 99.jpg", "Ssr", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Uralelectromed_silver_bar_2016_Ag_99_99.jpg"], "https://commons.wikimedia.org/wiki/File:Purple_starry_sky_(Unsplash).jpg": ["File:Purple starry sky (Unsplash).jpg", "Dawid Zawiła davealmine", "CC0", "https://commons.wikimedia.org/wiki/File:Purple_starry_sky_(Unsplash).jpg"], "https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg": ["File:Plastic-compass.jpg", "Evan-Amos", "Public domain", "https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg"], "https://commons.wikimedia.org/wiki/File:Bedouin_Tent,_Syrian_Desert_(5079932783).jpg": ["File:Bedouin Tent, Syrian Desert (5079932783).jpg", "yeowatzup", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Bedouin_Tent,_Syrian_Desert_(5079932783).jpg"], "https://commons.wikimedia.org/wiki/File:Shofar-16-Zachi-Evenor.jpg": ["File:Shofar-16-Zachi-Evenor.jpg", "Zachi Evenor", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Shofar-16-Zachi-Evenor.jpg"], "https://commons.wikimedia.org/wiki/File:The_child_is_smiling_brightly.jpg": ["File:The child is smiling brightly.jpg", "Hauwasysy", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:The_child_is_smiling_brightly.jpg"], "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_old_male_Chobe.jpg": ["File:Lion (Panthera leo) old male Chobe.jpg", "Charles J. Sharp", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_old_male_Chobe.jpg"], "https://commons.wikimedia.org/wiki/File:Dwellings_and_pirogues_on_the_Mekong_bank_of_Don_Det_Laos_at_sunrise_with_pink_clouds.jpg": ["File:Dwellings and pirogues on the Mekong bank of Don Det Laos at sunrise with pink clouds.jpg", "Basile Morin", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Dwellings_and_pirogues_on_the_Mekong_bank_of_Don_Det_Laos_at_sunrise_with_pink_clouds.jpg"], "https://commons.wikimedia.org/wiki/File:Flatbread_on_counter.jpg": ["File:Flatbread on counter.jpg", "Shisma", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Flatbread_on_counter.jpg"], "https://commons.wikimedia.org/wiki/File:Baguettes_-_stonesoup.jpg": ["File:Baguettes - stonesoup.jpg", "jules / stonesoup", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Baguettes_-_stonesoup.jpg"], "https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg": ["File:Cirrus uncinus clouds in the morning sky.jpg", "ADARSHluck", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg"], "https://commons.wikimedia.org/wiki/File:Barley_field,_Ehrenbach,_detail.jpg": ["File:Barley field, Ehrenbach, detail.jpg", "Gerda Arendt", "CC0", "https://commons.wikimedia.org/wiki/File:Barley_field,_Ehrenbach,_detail.jpg"], "https://commons.wikimedia.org/wiki/File:Challah_bread_on_a_pan.jpg": ["File:Challah bread on a pan.jpg", "Eden Aviv", "CC0", "https://commons.wikimedia.org/wiki/File:Challah_bread_on_a_pan.jpg"], "https://commons.wikimedia.org/wiki/File:Bread_Basket_02.jpg": ["File:Bread Basket 02.jpg", "Gurnoor ghuman", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Bread_Basket_02.jpg"], "https://commons.wikimedia.org/wiki/File:Shmurah_Matzah_01.jpg": ["File:Shmurah Matzah 01.jpg", "Jacek Proszyk", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Shmurah_Matzah_01.jpg"], "https://commons.wikimedia.org/wiki/File:Mount_Sinai_BW_4.jpg": ["File:Mount Sinai BW 4.jpg", "Berthold Werner", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Mount_Sinai_BW_4.jpg"], "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Neolithic_Pottery_-_28349010132.jpg": ["File:Ancient Greece Neolithic Pottery - 28349010132.jpg", "Gary Todd", "CC0", "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Neolithic_Pottery_-_28349010132.jpg"], "https://commons.wikimedia.org/wiki/File:Visitors_at_the_2024_Easter_fire_in_Rottorf,_2024_03_30.jpg": ["File:Visitors at the 2024 Easter fire in Rottorf, 2024 03 30.jpg", "Friedrich Haag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Visitors_at_the_2024_Easter_fire_in_Rottorf,_2024_03_30.jpg"], "https://commons.wikimedia.org/wiki/File:Ming_Gold_Crown.jpg": ["File:Ming Gold Crown.jpg", "Gary Todd", "CC0", "https://commons.wikimedia.org/wiki/File:Ming_Gold_Crown.jpg"], "https://commons.wikimedia.org/wiki/File:Caiobadner_-_mount_carmel.JPG": ["File:Caiobadner - mount carmel.JPG", "Chadner", "Public domain", "https://commons.wikimedia.org/wiki/File:Caiobadner_-_mount_carmel.JPG"], "https://commons.wikimedia.org/wiki/File:Gold_ore_(Camp_Bird_Vein,_Tertiary;_Camp_Bird_Mine,_San_Juan_Mountains,_Colorado,_USA)_2.jpg": ["File:Gold ore (Camp Bird Vein, Tertiary; Camp Bird Mine, San Juan Mountains, Colorado, USA) 2.jpg", "James St. John", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Gold_ore_(Camp_Bird_Vein,_Tertiary;_Camp_Bird_Mine,_San_Juan_Mountains,_Colorado,_USA)_2.jpg"], "https://commons.wikimedia.org/wiki/File:Wooden_ladder_@_Plaine_des_Tamarins.jpg": ["File:Wooden ladder @ Plaine des Tamarins.jpg", "Rémih", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wooden_ladder_@_Plaine_des_Tamarins.jpg"], "https://www.flickr.com/photos/37873897@N06/5662903919": ["One Tree Hill in Samaria", "Flavio~", "CC BY 2.0", "https://www.flickr.com/photos/37873897@N06/5662903919"], "https://commons.wikimedia.org/wiki/File:A_Portland_ram_at_Shipley,_West_Sussex,_England.JPG": ["File:A Portland ram at Shipley, West Sussex, England.JPG", "Acabashi", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:A_Portland_ram_at_Shipley,_West_Sussex,_England.JPG"], "https://commons.wikimedia.org/wiki/File:Hanukkah_candles_and_latkes.jpg": ["File:Hanukkah candles and latkes.jpg", "Eden Aviv", "CC0", "https://commons.wikimedia.org/wiki/File:Hanukkah_candles_and_latkes.jpg"], "https://commons.wikimedia.org/wiki/File:A_modern,_nickelplate_Hanukkah_menorah_with_5_candles_lit.jpg": ["File:A modern, nickelplate Hanukkah menorah with 5 candles lit.jpg", "Gatorfan252525", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:A_modern,_nickelplate_Hanukkah_menorah_with_5_candles_lit.jpg"], "https://commons.wikimedia.org/wiki/File:Olive_oil_from_Oneglia.jpg": ["File:Olive oil from Oneglia.jpg", "Lemone", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Olive_oil_from_Oneglia.jpg"], "https://commons.wikimedia.org/wiki/File:A_Hanukkah_menorah_(Chanukiah).jpg": ["File:A Hanukkah menorah (Chanukiah).jpg", "Daniel Dimitrov", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:A_Hanukkah_menorah_(Chanukiah).jpg"], "https://commons.wikimedia.org/wiki/File:Germany,_King%27s_Throne_Room,_Munich,_Munich_Residence.jpg": ["File:Germany, King's Throne Room, Munich, Munich Residence.jpg", "Wilfredo Rodríguez (Wilfredor)", "CC0", "https://commons.wikimedia.org/wiki/File:Germany,_King%27s_Throne_Room,_Munich,_Munich_Residence.jpg"], "https://commons.wikimedia.org/wiki/File:Victoria_Cave_entrance_chamber_-_geograph.org.uk_-_3211633.jpg": ["File:Victoria Cave entrance chamber - geograph.org.uk - 3211633.jpg", "Karl and Ali", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Victoria_Cave_entrance_chamber_-_geograph.org.uk_-_3211633.jpg"], "https://commons.wikimedia.org/wiki/File:Morella_cerifera_6zz.jpg": ["File:Morella cerifera 6zz.jpg", "Photo by David J. Stang", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Morella_cerifera_6zz.jpg"], "https://commons.wikimedia.org/wiki/File:Blast_furnace_gas_flame.JPG": ["File:Blast furnace gas flame.JPG", "Borvan53", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Blast_furnace_gas_flame.JPG"], "https://commons.wikimedia.org/wiki/File:Bethlehem._Geboortekerk_Exterieur_Panorama,_GD009767.jpg": ["File:Bethlehem. Geboortekerk Exterieur Panorama, GD009767.jpg", "Unknown", "Public domain", "https://commons.wikimedia.org/wiki/File:Bethlehem._Geboortekerk_Exterieur_Panorama,_GD009767.jpg"], "https://commons.wikimedia.org/wiki/File:El-Jib_Gibeon_(good_typical_native_village)_%27City_build_on_a_hill%27_LOC_matpc.18994.jpg": ["File:El-Jib Gibeon (good typical native village) 'City build on a hill' LOC matpc.18994.jpg", "Matson Collection", "Public domain", "https://commons.wikimedia.org/wiki/File:El-Jib_Gibeon_(good_typical_native_village)_%27City_build_on_a_hill%27_LOC_matpc.18994.jpg"], "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg": ["File:Hebron Cave of the Patriarchs.jpg", "Utilisateur:Djampa - User:Djampa", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg"], "https://commons.wikimedia.org/wiki/File:Jabbok.jpg": ["File:Jabbok.jpg", "", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Jabbok.jpg"], "https://commons.wikimedia.org/wiki/File:Acacia_in_Ein_Khadra_Desert_Oasis_00_(87).jpg": ["File:Acacia in Ein Khadra Desert Oasis 00 (87).jpg", "لا روسا", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Acacia_in_Ein_Khadra_Desert_Oasis_00_(87).jpg"], "https://commons.wikimedia.org/wiki/File:Mishneh_Torah_by_Maimonides.jpg": ["File:Mishneh Torah by Maimonides.jpg", "Maimonides (text); Mateo da Cambio (illumination)", "Public domain", "https://commons.wikimedia.org/wiki/File:Mishneh_Torah_by_Maimonides.jpg"], "https://commons.wikimedia.org/wiki/File:Remuh_Synagogue-Kazimierz-Krak%C3%B3w.jpg": ["File:Remuh Synagogue-Kazimierz-Kraków.jpg", "Yair Haklai", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Remuh_Synagogue-Kazimierz-Krak%C3%B3w.jpg"], "https://commons.wikimedia.org/wiki/File:World%27s_Largest_Menorah_in_2023.jpg": ["File:World's Largest Menorah in 2023.jpg", "Chabad Lubavitch", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:World%27s_Largest_Menorah_in_2023.jpg"]};
+const PHOTOS={"oil_lk_0_0": "oil_ko_2", "oil_lk_0_1": "oil_tot_2", "oil_lk_1_0": "oil_ko_7", "oil_lk_1_1": "oil_ko_1", "oil_lk_1_2": "oil_tot_5", "oil_lk_2_0": "oil_lk_0", "oil_lk_2_1": "oil_lk_1", "oil_lk_2_2": "oil_lk_2", "oil_lk_2_3": "oil_lk_3", "oil_lk_3_0": "fire_ko_7", "oil_lk_3_1": "oil_tot_0", "oil_lk_3_2": "oil_ko_8", "oil_lk_3_3": "oil_tot_7", "oil_lk_3_4": "coins_lk_2", "bread_lk_0_0": "bread_lkd_0", "bread_lk_0_1": "bread_lk_1", "bread_lk_1_0": "bread_lk_0", "bread_lk_1_1": "bread_lk_2", "bread_lk_1_2": "bread_lk_4", "bread_lk_2_0": "bread_lk_3", "bread_lk_2_1": "bread_ch_1", "bread_lk_2_2": "bread_ch_2", "bread_lk_2_3": "bread_tot_6", "bread_lk_3_0": "bread_ko_3", "bread_lk_3_1": "bread_tot_0", "bread_lk_3_2": "bread_tot_4", "bread_lk_3_3": "bread_ko_1", "bread_lk_3_4": "bread_lk_5", "oil_tot_0": "stones_lkd_2", "oil_tot_1": "oil_lk_5", "oil_tot_2": "oil_lk_1", "oil_tot_3": "oil_lk_0", "oil_tot_4": "oil_lk_2", "oil_tot_5": "oil_lk_3", "oil_tot_6": "oil_lk_4", "oil_tot_7": "oil_tot_2", "oil_who_0": "stones_lkd_2", "oil_who_1": "oil_lk_5", "oil_who_2": "oil_lk_1", "oil_who_3": "oil_lk_0", "oil_who_4": "oil_lk_2", "oil_who_5": "oil_lk_3", "oil_who_6": "oil_lk_4", "oil_who_7": "oil_tot_2", "oil_lk_0": "oil_lk_0", "oil_lk_1": "oil_lk_1", "oil_lk_2": "oil_lk_2", "oil_lk_3": "oil_lk_3", "oil_lk_4": "oil_lk_4", "oil_lk_5": "oil_lk_5", "oil_lk_6": "oil_tot_2", "oil_lk_7": "stones_lkd_2", "oil_ch_0": "oil_lk_5", "oil_ch_1": "stones_lkd_2", "oil_ch_2": "oil_lk_1", "oil_ch_3": "oil_lk_2", "oil_ch_4": "oil_lk_3", "oil_ch_5": "oil_tot_2", "oil_ko_0": "oil_lk_0", "oil_ko_1": "oil_lk_1", "oil_ko_2": "oil_lk_4", "oil_ko_3": "oil_lk_2", "oil_ko_4": "oil_lk_5", "oil_ko_5": "oil_lk_0", "oil_ko_6": "oil_lk_0", "oil_ko_7": "oil_lk_3", "oil_ko_8": "oil_tot_2", "oil_ko_9": "oil_lk_5", "oil_day_0": "oil_day_0", "oil_hs_0": "oil_hs_0", "stones_tot_0": "stones_ch_5", "stones_tot_1": "stones_lk_0", "stones_tot_2": "stones_lk_1", "stones_tot_3": "stones_lk_2", "stones_tot_4": "stones_lk_3", "stones_tot_5": "stones_lk_4", "stones_tot_6": "stones_lk_5", "stones_tot_7": "stones_ko_1", "stones_who_0": "stones_ch_5", "stones_who_1": "stones_lk_0", "stones_who_2": "stones_lk_1", "stones_who_3": "stones_lk_2", "stones_who_4": "stones_lk_3", "stones_who_5": "stones_lk_4", "stones_who_6": "stones_lk_5", "stones_who_7": "stones_ko_1", "stones_lk_0": "stones_lk_0", "stones_lk_1": "stones_lk_1", "stones_lk_2": "stones_lk_2", "stones_lk_3": "stones_lk_3", "stones_lk_4": "stones_lk_4", "stones_lk_5": "stones_lk_5", "stones_lk_6": "stones_ch_5", "stones_lk_7": "stones_ko_1", "stones_ch_0": "stones_lk_0", "stones_ch_1": "stones_ch_5", "stones_ch_2": "stones_lk_1", "stones_ch_3": "stones_lk_4", "stones_ch_4": "stones_lk_3", "stones_ch_5": "stones_ko_1", "stones_ko_0": "stones_lk_5", "stones_ko_1": "stones_lk_0", "stones_ko_2": "stones_lk_0", "stones_ko_3": "stones_lk_1", "stones_ko_4": "stones_lk_2", "stones_ko_5": "stones_lk_3", "stones_ko_6": "stones_lk_3", "stones_ko_7": "stones_lk_4", "stones_ko_8": "stones_ko_1", "stones_ko_9": "stones_lk_0", "stones_day_0": "stones_day_0", "stones_hs_0": "stones_hs_0", "dreams_tot_0": "dreams_lkd_0", "dreams_tot_1": "dreams_lk_4", "dreams_tot_2": "dreams_lk_0", "dreams_tot_3": "dreams_lk_5", "dreams_tot_4": "dreams_lk_1", "dreams_tot_5": "dreams_tot_3", "dreams_tot_6": "dreams_lk_3", "dreams_tot_7": "dreams_lk_2", "dreams_who_0": "dreams_lkd_0", "dreams_who_1": "dreams_lk_4", "dreams_who_2": "dreams_lk_0", "dreams_who_3": "dreams_lk_5", "dreams_who_4": "dreams_lk_1", "dreams_who_5": "dreams_tot_3", "dreams_who_6": "dreams_lk_3", "dreams_who_7": "dreams_lk_2", "dreams_lk_0": "dreams_lk_0", "dreams_lk_1": "dreams_lk_1", "dreams_lk_2": "dreams_lk_2", "dreams_lk_3": "dreams_lk_3", "dreams_lk_4": "dreams_lk_4", "dreams_lk_5": "dreams_lk_5", "dreams_lk_6": "dreams_tot_3", "dreams_lk_7": "dreams_lkd_0", "dreams_ch_0": "dreams_lk_0", "dreams_ch_1": "dreams_lkd_0", "dreams_ch_2": "dreams_lk_4", "dreams_ch_3": "dreams_lk_5", "dreams_ch_4": "dreams_tot_3", "dreams_ch_5": "dreams_lk_3", "dreams_ko_0": "dreams_lk_4", "dreams_ko_1": "dreams_lk_0", "dreams_ko_2": "dreams_lk_0", "dreams_ko_3": "dreams_lk_5", "dreams_ko_4": "dreams_lk_1", "dreams_ko_5": "dreams_lk_5", "dreams_ko_6": "dreams_lk_3", "dreams_ko_7": "dreams_tot_3", "dreams_ko_8": "dreams_lk_2", "dreams_ko_9": "dreams_lk_0", "dreams_day_0": "dreams_day_0", "dreams_hs_0": "dreams_hs_0", "coins_tot_0": "coins_lk_0", "coins_tot_1": "coins_lk_4", "coins_tot_2": "coins_ch_3", "coins_tot_3": "coins_lk_1", "coins_tot_4": "coins_lk_3", "coins_tot_5": "coins_lk_2", "coins_tot_6": "coins_lk_5", "coins_tot_7": "coins_ch_4", "coins_who_0": "coins_lk_0", "coins_who_1": "coins_lk_4", "coins_who_2": "coins_ch_3", "coins_who_3": "coins_lk_1", "coins_who_4": "coins_lk_3", "coins_who_5": "coins_lk_2", "coins_who_6": "coins_lk_5", "coins_who_7": "coins_ch_4", "coins_lk_0": "coins_lk_0", "coins_lk_1": "coins_lk_1", "coins_lk_2": "coins_lk_2", "coins_lk_3": "coins_lk_3", "coins_lk_4": "coins_lk_4", "coins_lk_5": "coins_lk_5", "coins_lk_6": "coins_ch_3", "coins_lk_7": "coins_ch_4", "coins_ch_0": "coins_lk_4", "coins_ch_1": "coins_lk_0", "coins_ch_2": "coins_lk_1", "coins_ch_3": "coins_lk_2", "coins_ch_4": "coins_lk_5", "coins_ch_5": "coins_ch_4", "coins_ko_0": "coins_lk_0", "coins_ko_1": "coins_lk_2", "coins_ko_2": "coins_lk_5", "coins_ko_3": "coins_lk_3", "coins_ko_4": "coins_lk_1", "coins_ko_5": "coins_lk_4", "coins_ko_6": "coins_ch_3", "coins_ko_7": "coins_lk_4", "coins_ko_8": "coins_lk_1", "coins_ko_9": "coins_lk_3", "coins_day_0": "coins_day_0", "coins_hs_0": "coins_hs_0", "names_tot_0": "names_lk_0", "names_tot_1": "names_lk_2", "names_tot_2": "names_lk_4", "names_tot_3": "names_ch_1", "names_tot_4": "names_ch_2", "names_tot_5": "names_lk_1", "names_tot_6": "names_lk_3", "names_tot_7": "names_lk_5", "names_who_0": "names_lk_0", "names_who_1": "names_lk_2", "names_who_2": "names_lk_4", "names_who_3": "names_ch_1", "names_who_4": "names_ch_2", "names_who_5": "names_lk_1", "names_who_6": "names_lk_3", "names_who_7": "names_lk_5", "names_lk_0": "names_lk_0", "names_lk_1": "names_lk_1", "names_lk_2": "names_lk_2", "names_lk_3": "names_lk_3", "names_lk_4": "names_lk_4", "names_lk_5": "names_lk_5", "names_lk_6": "names_ch_1", "names_lk_7": "names_ch_2", "names_ch_0": "names_lk_1", "names_ch_1": "names_lk_0", "names_ch_2": "names_ch_1", "names_ch_3": "names_ch_2", "names_ch_4": "names_lk_3", "names_ch_5": "names_lk_5", "names_ko_0": "names_lk_0", "names_ko_1": "names_ch_1", "names_ko_2": "names_lk_4", "names_ko_3": "names_lk_0", "names_ko_4": "names_lk_4", "names_ko_5": "names_lk_2", "names_ko_6": "names_lk_1", "names_ko_7": "names_lk_3", "names_ko_8": "names_ch_2", "names_ko_9": "names_lk_1", "names_day_0": "names_day_0", "names_hs_0": "names_hs_0", "bread_tot_0": "dreams_lk_5", "bread_tot_1": "bread_lk_2", "bread_tot_2": "bread_lk_4", "bread_tot_3": "bread_lk_0", "bread_tot_4": "bread_lk_3", "bread_tot_5": "bread_lk_1", "bread_tot_6": "bread_lk_5", "bread_tot_7": "bread_ko_0", "bread_who_0": "dreams_lk_5", "bread_who_1": "bread_lk_2", "bread_who_2": "bread_lk_4", "bread_who_3": "bread_lk_0", "bread_who_4": "bread_lk_3", "bread_who_5": "bread_lk_1", "bread_who_6": "bread_lk_5", "bread_who_7": "bread_ko_0", "bread_lk_0": "bread_lk_0", "bread_lk_1": "bread_lk_1", "bread_lk_2": "bread_lk_2", "bread_lk_3": "bread_lk_3", "bread_lk_4": "bread_lk_4", "bread_lk_5": "bread_lk_5", "bread_lk_6": "bread_ko_0", "bread_lk_7": "dreams_lk_5", "bread_ch_0": "bread_lk_2", "bread_ch_1": "dreams_lk_5", "bread_ch_2": "bread_lk_0", "bread_ch_3": "bread_lk_3", "bread_ch_4": "bread_lk_5", "bread_ch_5": "bread_ko_0", "bread_ko_0": "bread_lk_0", "bread_ko_1": "bread_lk_4", "bread_ko_2": "bread_lk_5", "bread_ko_3": "bread_lk_0", "bread_ko_4": "bread_lk_1", "bread_ko_5": "bread_lk_3", "bread_ko_6": "bread_lk_0", "bread_ko_7": "bread_lk_2", "bread_ko_8": "bread_lk_0", "bread_ko_9": "bread_lk_1", "bread_day_0": "bread_day_0", "bread_hs_0": "bread_hs_0", "fire_tot_0": "fire_lk_3", "fire_tot_1": "fire_tot_4", "fire_tot_2": "fire_lk_0", "fire_tot_3": "fire_lk_4", "fire_tot_4": "fire_lk_2", "fire_tot_5": "fire_ch_0", "fire_tot_6": "fire_lk_1", "fire_tot_7": "fire_lk_5", "fire_who_0": "fire_lk_3", "fire_who_1": "fire_tot_4", "fire_who_2": "fire_lk_0", "fire_who_3": "fire_lk_4", "fire_who_4": "fire_lk_2", "fire_who_5": "fire_ch_0", "fire_who_6": "fire_lk_1", "fire_who_7": "fire_lk_5", "fire_lk_0": "fire_lk_0", "fire_lk_1": "fire_lk_1", "fire_lk_2": "fire_lk_2", "fire_lk_3": "fire_lk_3", "fire_lk_4": "fire_lk_4", "fire_lk_5": "fire_lk_5", "fire_lk_6": "fire_ch_0", "fire_lk_7": "fire_tot_4", "fire_ch_0": "fire_lk_2", "fire_ch_1": "fire_tot_4", "fire_ch_2": "fire_lk_0", "fire_ch_3": "fire_ch_0", "fire_ch_4": "fire_lk_1", "fire_ch_5": "fire_lk_5", "fire_ko_0": "fire_lk_4", "fire_ko_1": "fire_lk_5", "fire_ko_2": "fire_lk_2", "fire_ko_3": "fire_lk_0", "fire_ko_4": "fire_lk_1", "fire_ko_5": "fire_lk_3", "fire_ko_6": "fire_tot_4", "fire_ko_7": "fire_lk_0", "fire_ko_8": "fire_ch_0", "fire_ko_9": "fire_lk_5", "fire_day_0": "fire_day_0", "fire_hs_0": "fire_hs_0"};const CREDITS={"https://commons.wikimedia.org/wiki/File:Bottle_of_olive_oil.jpg": ["File:Bottle of olive oil.jpg", "margenauer from Pixabay", "CC0", "https://commons.wikimedia.org/wiki/File:Bottle_of_olive_oil.jpg"], "https://commons.wikimedia.org/wiki/File:Pile_of_field_stones_-_geograph.org.uk_-_4530038.jpg": ["File:Pile of field stones - geograph.org.uk - 4530038.jpg", "Russel Wills", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Pile_of_field_stones_-_geograph.org.uk_-_4530038.jpg"], "https://commons.wikimedia.org/wiki/File:Night_Sky_Stars_Trees_02.jpg": ["File:Night Sky Stars Trees 02.jpg", "Michael J. Bennett", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Night_Sky_Stars_Trees_02.jpg"], "https://commons.wikimedia.org/wiki/File:Ancient_silver_coins_(27070650645).jpg": ["File:Ancient silver coins (27070650645).jpg", "Thomas Quine", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Ancient_silver_coins_(27070650645).jpg"], "https://commons.wikimedia.org/wiki/File:Book_of_Esther,_Hebrew,_c._1700-1800_AD_-_Royal_Ontario_Museum_-_DSC09614.JPG": ["File:Book of Esther, Hebrew, c. 1700-1800 AD - Royal Ontario Museum - DSC09614.JPG", "Daderot", "CC0", "https://commons.wikimedia.org/wiki/File:Book_of_Esther,_Hebrew,_c._1700-1800_AD_-_Royal_Ontario_Museum_-_DSC09614.JPG"], "https://commons.wikimedia.org/wiki/File:Challah_Bread_Six_Braid_1.JPG": ["File:Challah Bread Six Braid 1.JPG", "Aviv Hod", "CC BY 3.0", "https://commons.wikimedia.org/wiki/File:Challah_Bread_Six_Braid_1.JPG"], "https://commons.wikimedia.org/wiki/File:Campfire_flames_at_night.jpg": ["File:Campfire flames at night.jpg", "Marc-Lautenbacher", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Campfire_flames_at_night.jpg"], "https://commons.wikimedia.org/wiki/File:Oil_Lamp_(4752005479).jpg": ["File:Oil Lamp (4752005479).jpg", "carrotmadman6 from Mauritius", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Oil_Lamp_(4752005479).jpg"], "https://commons.wikimedia.org/wiki/File:Oil_menorahs,_eighth_night_of_Hanukkah.jpg": ["File:Oil menorahs, eighth night of Hanukkah.jpg", "סול במול", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Oil_menorahs,_eighth_night_of_Hanukkah.jpg"], "https://commons.wikimedia.org/wiki/File:Clay_jars_Nesebar.jpg": ["File:Clay jars Nesebar.jpg", "Fjmustak", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Clay_jars_Nesebar.jpg"], "https://commons.wikimedia.org/wiki/File:A_musical_instrument._A_harp.jpg": ["File:A musical instrument. A harp.jpg", "Eacquahdennis", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:A_musical_instrument._A_harp.jpg"], "https://commons.wikimedia.org/wiki/File:Red_marble_Ionic_columns._-_Royal_Palace_of_G%C3%B6d%C3%B6ll%C5%91.JPG": ["File:Red marble Ionic columns. - Royal Palace of Gödöllő.JPG", "Globetrotter19", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Red_marble_Ionic_columns._-_Royal_Palace_of_G%C3%B6d%C3%B6ll%C5%91.JPG"], "https://commons.wikimedia.org/wiki/File:Gorai_Beach,_Horse_Chariot_1.jpg": ["File:Gorai Beach, Horse Chariot 1.jpg", "Rangan Datta Wiki", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Gorai_Beach,_Horse_Chariot_1.jpg"], "https://www.flickr.com/photos/91431940@N00/109229251": ["Candle", "Krassy Can Do It", "CC BY-ND 2.0", "https://www.flickr.com/photos/91431940@N00/109229251"], "https://commons.wikimedia.org/wiki/File:DM_-_Starobrn%C4%9Bnsk%C3%A1_bazilika_(05).jpg": ["File:DM - Starobrněnská bazilika (05).jpg", "Dominikmatus", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:DM_-_Starobrn%C4%9Bnsk%C3%A1_bazilika_(05).jpg"], "https://commons.wikimedia.org/wiki/File:Canelle_Cinnamomum_burmanni_Luc_Viatour.jpg": ["File:Canelle Cinnamomum burmanni Luc Viatour.jpg", "Luc Viatour", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Canelle_Cinnamomum_burmanni_Luc_Viatour.jpg"], "https://commons.wikimedia.org/wiki/File:The10Commandments.png": ["File:The10Commandments.png", "Alkivar", "Public domain", "https://commons.wikimedia.org/wiki/File:The10Commandments.png"], "https://commons.wikimedia.org/wiki/File:Gem.pebbles.800pix.jpg": ["File:Gem.pebbles.800pix.jpg", "Arpingstone", "Public domain", "https://commons.wikimedia.org/wiki/File:Gem.pebbles.800pix.jpg"], "https://commons.wikimedia.org/wiki/File:Mount_ebal,_near_nablus_5.jpg": ["File:Mount ebal, near nablus 5.jpg", "Someone35", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Mount_ebal,_near_nablus_5.jpg"], "https://commons.wikimedia.org/wiki/File:Stones_River_McFaddenFord_P8160137_Stones_River_McFaddenFord.JPG": ["File:Stones River McFaddenFord P8160137 Stones River McFaddenFord.JPG", "Chris Light", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Stones_River_McFaddenFord_P8160137_Stones_River_McFaddenFord.JPG"], "https://www.flickr.com/photos/42381661@N04/4189367178": ["Jordan River", "Seetheholyland.net", "CC BY-SA 2.0", "https://www.flickr.com/photos/42381661@N04/4189367178"], "https://commons.wikimedia.org/wiki/File:Cairn_at_Garvera,_Surselva,_Graubuenden,_Switzerland.jpg": ["File:Cairn at Garvera, Surselva, Graubuenden, Switzerland.jpg", "Tinelot Wittermans", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Cairn_at_Garvera,_Surselva,_Graubuenden,_Switzerland.jpg"], "https://commons.wikimedia.org/wiki/File:Western_Wall_at_night_(20063).jpg": ["File:Western Wall at night (20063).jpg", "Rhododendrites", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Western_Wall_at_night_(20063).jpg"], "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Weizengarben_auf_einem_Feld.jpeg": ["File:Van Gogh - Weizengarben auf einem Feld.jpeg", "Vincent van Gogh", "Public domain", "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Weizengarben_auf_einem_Feld.jpeg"], "https://commons.wikimedia.org/wiki/File:Grazing_cows_near_Ales_Stenar.jpg": ["File:Grazing cows near Ales Stenar.jpg", "OleNeitzel", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Grazing_cows_near_Ales_Stenar.jpg"], "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg": ["File:Lion (Panthera leo) male 6y.jpg", "Charles J. Sharp", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg"], "https://commons.wikimedia.org/wiki/File:2023-08-25_-_grapes_on_the_vine_-_3_strands_dangling_side_by_side_-_(HiRes_focus_stack).jpg": ["File:2023-08-25 - grapes on the vine - 3 strands dangling side by side - (HiRes focus stack).jpg", "Franz van Duns", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:2023-08-25_-_grapes_on_the_vine_-_3_strands_dangling_side_by_side_-_(HiRes_focus_stack).jpg"], "https://commons.wikimedia.org/wiki/File:Lorenzo_Bellotto_-_View_of_a_Palace_Courtyard,_1765,_SC_1956.48.jpg": ["File:Lorenzo Bellotto - View of a Palace Courtyard, 1765, SC 1956.48.jpg", "Lorenzo Bellotto", "Public domain", "https://commons.wikimedia.org/wiki/File:Lorenzo_Bellotto_-_View_of_a_Palace_Courtyard,_1765,_SC_1956.48.jpg"], "https://commons.wikimedia.org/wiki/File:Israel-2013-Aerial_00-Negev-Makhtesh_Ramon.jpg": ["File:Israel-2013-Aerial 00-Negev-Makhtesh Ramon.jpg", "Godot13", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Israel-2013-Aerial_00-Negev-Makhtesh_Ramon.jpg"], "https://commons.wikimedia.org/wiki/File:Threshing_place,_Santorini,_Greece.jpg": ["File:Threshing place, Santorini, Greece.jpg", "Stan Zurek", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Threshing_place,_Santorini,_Greece.jpg"], "https://commons.wikimedia.org/wiki/File:Jar_with_lid,_baked_clay_-_Museo_Egizio,_Turin_S_13049_p03.jpg": ["File:Jar with lid, baked clay - Museo Egizio, Turin S 13049 p03.jpg", "", "CC0", "https://commons.wikimedia.org/wiki/File:Jar_with_lid,_baked_clay_-_Museo_Egizio,_Turin_S_13049_p03.jpg"], "https://commons.wikimedia.org/wiki/File:Signet-ring_Black_Prince_Louvre_OA9597.jpg": ["File:Signet-ring Black Prince Louvre OA9597.jpg", "Unknown artistUnknown artist", "Public domain", "https://commons.wikimedia.org/wiki/File:Signet-ring_Black_Prince_Louvre_OA9597.jpg"], "https://commons.wikimedia.org/wiki/File:Uralelectromed_silver_bar_2016_Ag_99_99.jpg": ["File:Uralelectromed silver bar 2016 Ag 99 99.jpg", "Ssr", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Uralelectromed_silver_bar_2016_Ag_99_99.jpg"], "https://commons.wikimedia.org/wiki/File:Purple_starry_sky_(Unsplash).jpg": ["File:Purple starry sky (Unsplash).jpg", "Dawid Zawiła davealmine", "CC0", "https://commons.wikimedia.org/wiki/File:Purple_starry_sky_(Unsplash).jpg"], "https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg": ["File:Plastic-compass.jpg", "Evan-Amos", "Public domain", "https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg"], "https://commons.wikimedia.org/wiki/File:Bedouin_Tent,_Syrian_Desert_(5079932783).jpg": ["File:Bedouin Tent, Syrian Desert (5079932783).jpg", "yeowatzup", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Bedouin_Tent,_Syrian_Desert_(5079932783).jpg"], "https://commons.wikimedia.org/wiki/File:Shofar-16-Zachi-Evenor.jpg": ["File:Shofar-16-Zachi-Evenor.jpg", "Zachi Evenor", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Shofar-16-Zachi-Evenor.jpg"], "https://commons.wikimedia.org/wiki/File:The_child_is_smiling_brightly.jpg": ["File:The child is smiling brightly.jpg", "Hauwasysy", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:The_child_is_smiling_brightly.jpg"], "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_old_male_Chobe.jpg": ["File:Lion (Panthera leo) old male Chobe.jpg", "Charles J. Sharp", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_old_male_Chobe.jpg"], "https://commons.wikimedia.org/wiki/File:Dwellings_and_pirogues_on_the_Mekong_bank_of_Don_Det_Laos_at_sunrise_with_pink_clouds.jpg": ["File:Dwellings and pirogues on the Mekong bank of Don Det Laos at sunrise with pink clouds.jpg", "Basile Morin", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Dwellings_and_pirogues_on_the_Mekong_bank_of_Don_Det_Laos_at_sunrise_with_pink_clouds.jpg"], "https://commons.wikimedia.org/wiki/File:All-Purpose_Flour_(4107895947).jpg": ["File:All-Purpose Flour (4107895947).jpg", "Veganbaking.net from USA", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:All-Purpose_Flour_(4107895947).jpg"], "https://commons.wikimedia.org/wiki/File:Oven_for_baking_bread_at_Jexhof,_Bavaria_01.jpg": ["File:Oven for baking bread at Jexhof, Bavaria 01.jpg", "Kritzolina", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Oven_for_baking_bread_at_Jexhof,_Bavaria_01.jpg"], "https://commons.wikimedia.org/wiki/File:Barley_in_Slovenia.jpg": ["File:Barley in Slovenia.jpg", "Lucash", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Barley_in_Slovenia.jpg"], "https://commons.wikimedia.org/wiki/File:Flatbread_on_counter.jpg": ["File:Flatbread on counter.jpg", "Shisma", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Flatbread_on_counter.jpg"], "https://commons.wikimedia.org/wiki/File:Baguettes_-_stonesoup.jpg": ["File:Baguettes - stonesoup.jpg", "jules / stonesoup", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Baguettes_-_stonesoup.jpg"], "https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg": ["File:Cirrus uncinus clouds in the morning sky.jpg", "ADARSHluck", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg"], "https://commons.wikimedia.org/wiki/File:Barley_field,_Ehrenbach,_detail.jpg": ["File:Barley field, Ehrenbach, detail.jpg", "Gerda Arendt", "CC0", "https://commons.wikimedia.org/wiki/File:Barley_field,_Ehrenbach,_detail.jpg"], "https://commons.wikimedia.org/wiki/File:Challah_bread_on_a_pan.jpg": ["File:Challah bread on a pan.jpg", "Eden Aviv", "CC0", "https://commons.wikimedia.org/wiki/File:Challah_bread_on_a_pan.jpg"], "https://commons.wikimedia.org/wiki/File:Bread_Basket_02.jpg": ["File:Bread Basket 02.jpg", "Gurnoor ghuman", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Bread_Basket_02.jpg"], "https://commons.wikimedia.org/wiki/File:Shmurah_Matzah_01.jpg": ["File:Shmurah Matzah 01.jpg", "Jacek Proszyk", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Shmurah_Matzah_01.jpg"], "https://commons.wikimedia.org/wiki/File:Soft_Br%C3%B6d_stack.jpg": ["File:Soft Bröd stack.jpg", "Shisma", "CC0", "https://commons.wikimedia.org/wiki/File:Soft_Br%C3%B6d_stack.jpg"], "https://commons.wikimedia.org/wiki/File:Brot_001_2016_07_03.jpg": ["File:Brot 001 2016 07 03.jpg", "Friedrich Haag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Brot_001_2016_07_03.jpg"], "https://wordpress.org/photos/photo/3276aff5cc/": ["Two flatbreads (paratha) are stacked on a white plate. The close-up view highlights their toasted spots and texture, making this a simple food photograph with a clear subject. Captured in Nagasandra, Bengaluru, Karnataka.", "Bigul Malayi", "CC CC0 1.0", "https://wordpress.org/photos/photo/3276aff5cc/"], "https://commons.wikimedia.org/wiki/File:Mount_Sinai_BW_4.jpg": ["File:Mount Sinai BW 4.jpg", "Berthold Werner", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Mount_Sinai_BW_4.jpg"], "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Neolithic_Pottery_-_28349010132.jpg": ["File:Ancient Greece Neolithic Pottery - 28349010132.jpg", "Gary Todd", "CC0", "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Neolithic_Pottery_-_28349010132.jpg"], "https://commons.wikimedia.org/wiki/File:Visitors_at_the_2024_Easter_fire_in_Rottorf,_2024_03_30.jpg": ["File:Visitors at the 2024 Easter fire in Rottorf, 2024 03 30.jpg", "Friedrich Haag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Visitors_at_the_2024_Easter_fire_in_Rottorf,_2024_03_30.jpg"], "https://commons.wikimedia.org/wiki/File:Ming_Gold_Crown.jpg": ["File:Ming Gold Crown.jpg", "Gary Todd", "CC0", "https://commons.wikimedia.org/wiki/File:Ming_Gold_Crown.jpg"], "https://commons.wikimedia.org/wiki/File:Newborn_baby_sleeps_in_a_basket.jpg": ["File:Newborn baby sleeps in a basket.jpg", "Elizabeth", "CC0", "https://commons.wikimedia.org/wiki/File:Newborn_baby_sleeps_in_a_basket.jpg"], "https://commons.wikimedia.org/wiki/File:Caiobadner_-_mount_carmel.JPG": ["File:Caiobadner - mount carmel.JPG", "Chadner", "Public domain", "https://commons.wikimedia.org/wiki/File:Caiobadner_-_mount_carmel.JPG"], "https://commons.wikimedia.org/wiki/File:Gold_ore_(Camp_Bird_Vein,_Tertiary;_Camp_Bird_Mine,_San_Juan_Mountains,_Colorado,_USA)_2.jpg": ["File:Gold ore (Camp Bird Vein, Tertiary; Camp Bird Mine, San Juan Mountains, Colorado, USA) 2.jpg", "James St. John", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Gold_ore_(Camp_Bird_Vein,_Tertiary;_Camp_Bird_Mine,_San_Juan_Mountains,_Colorado,_USA)_2.jpg"], "https://commons.wikimedia.org/wiki/File:Wooden_ladder_@_Plaine_des_Tamarins.jpg": ["File:Wooden ladder @ Plaine des Tamarins.jpg", "Rémih", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wooden_ladder_@_Plaine_des_Tamarins.jpg"], "https://www.flickr.com/photos/37873897@N06/5662903919": ["One Tree Hill in Samaria", "Flavio~", "CC BY 2.0", "https://www.flickr.com/photos/37873897@N06/5662903919"], "https://commons.wikimedia.org/wiki/File:A_Portland_ram_at_Shipley,_West_Sussex,_England.JPG": ["File:A Portland ram at Shipley, West Sussex, England.JPG", "Acabashi", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:A_Portland_ram_at_Shipley,_West_Sussex,_England.JPG"], "https://commons.wikimedia.org/wiki/File:Hanukkah_candles_and_latkes.jpg": ["File:Hanukkah candles and latkes.jpg", "Eden Aviv", "CC0", "https://commons.wikimedia.org/wiki/File:Hanukkah_candles_and_latkes.jpg"], "https://commons.wikimedia.org/wiki/File:A_modern,_nickelplate_Hanukkah_menorah_with_5_candles_lit.jpg": ["File:A modern, nickelplate Hanukkah menorah with 5 candles lit.jpg", "Gatorfan252525", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:A_modern,_nickelplate_Hanukkah_menorah_with_5_candles_lit.jpg"], "https://commons.wikimedia.org/wiki/File:Olive_oil_from_Oneglia.jpg": ["File:Olive oil from Oneglia.jpg", "Lemone", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Olive_oil_from_Oneglia.jpg"], "https://commons.wikimedia.org/wiki/File:A_Hanukkah_menorah_(Chanukiah).jpg": ["File:A Hanukkah menorah (Chanukiah).jpg", "Daniel Dimitrov", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:A_Hanukkah_menorah_(Chanukiah).jpg"], "https://commons.wikimedia.org/wiki/File:Germany,_King%27s_Throne_Room,_Munich,_Munich_Residence.jpg": ["File:Germany, King's Throne Room, Munich, Munich Residence.jpg", "Wilfredo Rodríguez (Wilfredor)", "CC0", "https://commons.wikimedia.org/wiki/File:Germany,_King%27s_Throne_Room,_Munich,_Munich_Residence.jpg"], "https://commons.wikimedia.org/wiki/File:Victoria_Cave_entrance_chamber_-_geograph.org.uk_-_3211633.jpg": ["File:Victoria Cave entrance chamber - geograph.org.uk - 3211633.jpg", "Karl and Ali", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Victoria_Cave_entrance_chamber_-_geograph.org.uk_-_3211633.jpg"], "https://commons.wikimedia.org/wiki/File:Morella_cerifera_6zz.jpg": ["File:Morella cerifera 6zz.jpg", "Photo by David J. Stang", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Morella_cerifera_6zz.jpg"], "https://commons.wikimedia.org/wiki/File:Blast_furnace_gas_flame.JPG": ["File:Blast furnace gas flame.JPG", "Borvan53", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Blast_furnace_gas_flame.JPG"], "https://commons.wikimedia.org/wiki/File:Bethlehem._Geboortekerk_Exterieur_Panorama,_GD009767.jpg": ["File:Bethlehem. Geboortekerk Exterieur Panorama, GD009767.jpg", "Unknown", "Public domain", "https://commons.wikimedia.org/wiki/File:Bethlehem._Geboortekerk_Exterieur_Panorama,_GD009767.jpg"], "https://commons.wikimedia.org/wiki/File:El-Jib_Gibeon_(good_typical_native_village)_%27City_build_on_a_hill%27_LOC_matpc.18994.jpg": ["File:El-Jib Gibeon (good typical native village) 'City build on a hill' LOC matpc.18994.jpg", "Matson Collection", "Public domain", "https://commons.wikimedia.org/wiki/File:El-Jib_Gibeon_(good_typical_native_village)_%27City_build_on_a_hill%27_LOC_matpc.18994.jpg"], "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg": ["File:Hebron Cave of the Patriarchs.jpg", "Utilisateur:Djampa - User:Djampa", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg"], "https://commons.wikimedia.org/wiki/File:Jabbok.jpg": ["File:Jabbok.jpg", "", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Jabbok.jpg"], "https://commons.wikimedia.org/wiki/File:Acacia_in_Ein_Khadra_Desert_Oasis_00_(87).jpg": ["File:Acacia in Ein Khadra Desert Oasis 00 (87).jpg", "لا روسا", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Acacia_in_Ein_Khadra_Desert_Oasis_00_(87).jpg"]};
 </script>
 <script>
-const OPEN_DAYS=["oil"];
+const OPEN_DAYS=["oil","bread"];
 const REPO_ISSUES="https://github.com/productmanage45-jpg/jewish-spark/issues/new";
 const OM="https://cdn.jsdelivr.net/npm/openmoji@17.0.0/color/svg/";
 const GAMES=[["This or That","Sort the picture cards into two piles","var(--c3)","⚖️"],["Links","Every card fits one row and one column","var(--c2)","🔗"],["Chrono","Put the events in order","var(--c6)","⏳"],["Knockout","Pick the winner of each matchup","var(--c4)","🥊"],["Where & When","Drop a pin, slide to the year","var(--c0)","🗺️"]];
@@ -2311,7 +2311,7 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 /* picture: OpenMoji SVG, falls back to the system emoji if it can't load */
 const pic=e=>{const f=PICS.F[e];return f?`<img class="pic" src="${OM}${f}.svg" alt="" draggable="false" onerror="this.outerHTML='<span class=&quot;emo&quot;>${e}</span>'">`:`<span class="emo">${e}</span>`};
-const IMG="https://cdn.jsdelivr.net/gh/productmanage45-jpg/jewish-spark@d7a421aca8c7410bcd94e1cdb0f272e55ac197cc/img/";
+const IMG="https://cdn.jsdelivr.net/gh/productmanage45-jpg/jewish-spark@377b98d1c9bc18b957f872ab5ac9fd08259b5929/img/";
 const picw=(e,k,key)=>key&&PHOTOS[key]?`<span class="phw"${k?` style="--k:${k}"`:""}><span class="emo">${e}</span><img class="photo" src="${IMG}${PHOTOS[key]}.jpg" alt="" draggable="false" onerror="this.remove()"></span>`:`<span class="picw"${k?` style="--k:${k}"`:""}>${pic(e)}</span>`;
 const PP=()=>PICS.P[ST.e.id];
 const whoCards=list=>`<details class="who" open><summary>Who's who <small>tap to hide</small></summary><div class="facts">${list.map((c,i)=>factCard(esc(c.n),c.w,c.s,i*30,c.p,c.key)).join("")}</div></details>`;
@@ -2356,7 +2356,7 @@ window.home=function(){
   ST=null; scrollTo(0,0);
   const orb=[["🕎","var(--c1)",8,10,44],["📜","var(--c0)",44,0,36],["🍇","var(--c3)",70,38,40],["🐑","var(--c2)",30,52,34],["🔥","var(--c4)",0,62,30]]
     .map((o,k)=>`<span class="picw" style="--k:${o[1]};--ps:${o[4]}px;left:${o[2]}%;top:${o[3]}%;animation-delay:${k*90}ms,${k*.6}s">${pic(o[0])}</span>`).join("");
-  app.innerHTML=`<section class="hero"><div><h1>Who knows? <em>You</em> might.</h1><p>Seven days, five picture games a day. Each day takes one everyday thing, like oil, stones or bread, and opens it up through Torah. Oil day is open for testing now. The other days are coming soon.</p></div><div class="orbit">${orb}</div></section>
+  app.innerHTML=`<section class="hero"><div><h1>Who knows? <em>You</em> might.</h1><p>Seven days, five picture games a day. Each day takes one everyday thing, like oil, stones or bread, and opens it up through Torah. Oil and Bread are open for testing now. The other days are coming soon.</p></div><div class="orbit">${orb}</div></section>
   <div class="days">${EDITIONS.map((e,i)=>{const r=store.get("res_"+e.id);const open=OPEN_DAYS.includes(e.id);return `<button class="day ${open?"":"locked"}" style="--k:${DAYC[i]};animation-delay:${i*50}ms" ${open?`onclick="openDay(${i})"`:"disabled"}>${picw(DAYP[i],DAYC[i],e.id+"_day_0")}<span class="tx"><small>${e.day}</small><h3>${e.title}</h3><span class="b">${esc(e.blurb)}</span>${(()=>{const g=store.get("g_"+e.id);return open&&g&&g.some(x=>x!=null)?`<span class="minimedals">${g.map(x=>x==null?`<i class="mm-empty"></i>`:medalArt(stepsOf(x),26)).join("")}</span>`:""})()}<span class="st">${!open?"🔒 Coming soon":r?`${medalOf(r.total)[0]} · ${r.total}%`:"Play ›"}</span></span></button>`}).join("")}</div>
   <div class="card fb"><h3 style="margin:0 0 6px">Feedback on the whole app</h3>
    <textarea id="gfb" placeholder="What did you like? What was confusing? Any facts that looked wrong?"></textarea>

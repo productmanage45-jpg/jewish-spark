@@ -305,7 +305,7 @@ details.who:not([open]) summary small::after{content:" (show)"}
 /*PHOTOS*/
 </script>
 <script>
-const OPEN_DAYS=["oil"];
+const OPEN_DAYS=["oil","bread"];
 const REPO_ISSUES="https://github.com/productmanage45-jpg/jewish-spark/issues/new";
 const OM="https://cdn.jsdelivr.net/npm/openmoji@17.0.0/color/svg/";
 const GAMES=[["This or That","Sort the picture cards into two piles","var(--c3)","⚖️"],["Links","Every card fits one row and one column","var(--c2)","🔗"],["Chrono","Put the events in order","var(--c6)","⏳"],["Knockout","Pick the winner of each matchup","var(--c4)","🥊"],["Where & When","Drop a pin, slide to the year","var(--c0)","🗺️"]];
@@ -363,7 +363,7 @@ window.home=function(){
   ST=null; scrollTo(0,0);
   const orb=[["🕎","var(--c1)",8,10,44],["📜","var(--c0)",44,0,36],["🍇","var(--c3)",70,38,40],["🐑","var(--c2)",30,52,34],["🔥","var(--c4)",0,62,30]]
     .map((o,k)=>`<span class="picw" style="--k:${o[1]};--ps:${o[4]}px;left:${o[2]}%;top:${o[3]}%;animation-delay:${k*90}ms,${k*.6}s">${pic(o[0])}</span>`).join("");
-  app.innerHTML=`<section class="hero"><div><h1>Who knows? <em>You</em> might.</h1><p>Seven days, five picture games a day. Each day takes one everyday thing, like oil, stones or bread, and opens it up through Torah. Oil day is open for testing now. The other days are coming soon.</p></div><div class="orbit">${orb}</div></section>
+  app.innerHTML=`<section class="hero"><div><h1>Who knows? <em>You</em> might.</h1><p>Seven days, five picture games a day. Each day takes one everyday thing, like oil, stones or bread, and opens it up through Torah. Oil and Bread are open for testing now. The other days are coming soon.</p></div><div class="orbit">${orb}</div></section>
   <div class="days">${EDITIONS.map((e,i)=>{const r=store.get("res_"+e.id);const open=OPEN_DAYS.includes(e.id);return `<button class="day ${open?"":"locked"}" style="--k:${DAYC[i]};animation-delay:${i*50}ms" ${open?`onclick="openDay(${i})"`:"disabled"}>${picw(DAYP[i],DAYC[i],e.id+"_day_0")}<span class="tx"><small>${e.day}</small><h3>${e.title}</h3><span class="b">${esc(e.blurb)}</span>${(()=>{const g=store.get("g_"+e.id);return open&&g&&g.some(x=>x!=null)?`<span class="minimedals">${g.map(x=>x==null?`<i class="mm-empty"></i>`:medalArt(stepsOf(x),26)).join("")}</span>`:""})()}<span class="st">${!open?"🔒 Coming soon":r?`${medalOf(r.total)[0]} · ${r.total}%`:"Play ›"}</span></span></button>`}).join("")}</div>
   <div class="card fb"><h3 style="margin:0 0 6px">Feedback on the whole app</h3>
    <textarea id="gfb" placeholder="What did you like? What was confusing? Any facts that looked wrong?"></textarea>

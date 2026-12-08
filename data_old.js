@@ -1,7 +1,7 @@
 const EDITIONS = [
 {
  id:"oil", day:"Sunday", title:"Oil", icon:"🫒",
- blurb:"From Yaakov's stone and Dovid HaMelech to the Rambam, the Rema and the first public menorah.",
+ blurb:"Anointed kings, the Menorah, and oil that never ran out.",
  tot:{
   prompt:"Was the oil burned as fuel, or was pouring it the main action?",
   a:"Fuel for a flame", b:"Poured out",
@@ -278,7 +278,7 @@ const EDITIONS = [
 },
 {
  id:"bread", day:"Friday", title:"Bread", icon:"🍞",
- blurb:"Korbanos, grain, the man, and the matzah-machine debate.",
+ blurb:"Malki-tzedek's bread, the man, the Lechem HaPanim, and machine matzah.",
  tot:{
   prompt:"Was this bread chametz or matzah?",
   a:"Chametz", b:"Matzah",

@@ -4,7 +4,7 @@ eval(fs.readFileSync("links2.js","utf8").replace("const LINKS2","global.L2"));
 const D=require("./days.js");
 const imgs=new Set(fs.readdirSync("/home/claude/jewish-spark/img").filter(f=>f.endsWith(".jpg")).map(f=>f.slice(0,-4)));
 const ED=[],P={},MAP={},LINKS={};
-const LR={oil:require("./links_oil.js")};
+const LR={oil:require("./links_oil.js"),bread:require("./links_bread.js")};
 for(const d in LR) LR[d].forEach((r,ri)=>r.cards.forEach((c,i)=>{if(!imgs.has(c.img))throw "missing "+c.img;MAP[`${d}_lk_${ri}_${i}`]=c.img}));
 for(const o of OLD){const d=D[o.id],it=d.items;
  for(const x of it) if(!imgs.has(x.img)) throw "missing img "+x.img;
