@@ -244,6 +244,15 @@ textarea{width:100%;min-height:90px;font:16px "DM Sans";padding:10px;border-radi
 
 <style>
 /* results */
+.web.cmp{gap:5px;padding:2px 0}.web.cmp .wr{gap:5px}
+.web.cmp .bub{aspect-ratio:auto;width:100%;max-width:120px;border-radius:12px;padding:5px 6px;font-size:10.5px;line-height:1.15;min-height:38px}
+.web.cmp .spot{min-height:70px;width:100%;max-width:112px;padding:4px;gap:2px;font-size:16px}
+.web.cmp .spot.full{font-size:10.5px;line-height:1.15}.web.cmp .spot.full .picw,.web.cmp .spot.full .phw{width:32px;height:32px}
+.web.cmp ~ .deck{position:sticky;bottom:6px;height:78px;width:min(310px,92%);margin-top:10px;z-index:30}
+.web.cmp ~ .deck .pc{flex-direction:row;justify-content:flex-start;gap:10px;padding:6px 12px;font-size:14px;text-align:left}
+.web.cmp ~ .deck .pc .phw,.web.cmp ~ .deck .pc .picw{width:62px;height:58px;flex:none}
+.web.cmp ~ .left{margin-top:4px}
+
 .spot.full:not(.locked){touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
 
 .spot.isbad{border-color:var(--bad,#e5484d)!important;box-shadow:0 4px 0 #e5484d}
@@ -467,7 +476,8 @@ function drawLinks(){
     if(i==null) return `<div class="spot zone ${S.roundDone?"":"open"}" id="s_${sp}" ${S.roundDone?"":`data-drop="${sp}" onclick="lkPlace('${sp}')"`}>${S.roundDone?"":"＋"}</div>`;
     const c=R.cards[i],lock=S.locked[sp];
     return `<div class="spot full ${lock?"locked":""} ${S.wrong.includes(sp)?"isbad":""} ${S.flash.includes(sp)?"flash":""}" id="s_${sp}" style="--k:${lock?"var(--ok)":lkCol(i)}" ${!lock?`data-drop="${sp}" data-sp="${sp}"`:""}>${picw(c.p,lkCol(i),lkKey(i))}<b>${esc(c.n)}</b>${lock?'<span class="mark y">✓</span>':S.wrong.includes(sp)?'<span class="mark n">✗</span>':""}</div>`};
-  let g=`<div class="web" id="web"><svg class="wires" id="wires"></svg><div class="wr">${bub("T0")}<div></div>${bub("T1")}</div>`;
+  const cmp=R.cards.length>=4;
+  let g=`<div class="web ${cmp?"cmp":""}" id="web"><svg class="wires" id="wires"></svg><div class="wr">${bub("T0")}<div></div>${bub("T1")}</div>`;
   for(let r=0;r<S.rows;r++){g+=`<div class="wr">${spot("L"+r)}${bub("M"+r)}${spot("R"+r)}</div>`; if(r<S.rows-1||S.odd) g+=`<div class="wr">${bub("VL"+r)}<div></div>${bub("VR"+r)}</div>`;}
   if(S.odd) g+=`<div class="wr"><div></div>${spot("C")}<div></div></div><div class="wr"><div></div>${bub("B")}<div></div></div>`;
   g+=`</div>`;
