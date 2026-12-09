@@ -22,7 +22,7 @@ const EDITIONS = [
   cards:[
    {t:"\"Beaten, not ground\"", r:0,c:0, f:"Menorah oil had to be kasis: the olives were beaten, not ground in a mill, so the oil came out pure with no sediment.", s:"Shemos 27:20; Menachos 86a"},
    {t:"Smeared on the Aron, the Shulchan and the Menorah themselves", r:0,c:1, f:"Moshe anointed people and also the Mishkan's vessels themselves: the Aron, the Shulchan and the Menorah.", s:"Shemos 30:26–27"},
-   {t:"The man tasted like a cake kneaded with it", r:0,c:2, f:"The man tasted like leshad hashemen, a cake rich with oil. Elsewhere the Torah says it tasted like honey wafers.", s:"Bamidbar 11:8"},
+   {t:"The Maan tasted like a cake kneaded with it", r:0,c:2, f:"The Maan tasted like leshad hashemen, a cake rich with oil. Elsewhere the Torah says it tasted like honey wafers.", s:"Bamidbar 11:8"},
    {t:"Two olive trees beside a golden lampstand", r:1,c:0, f:"Zecharia saw a golden menorah fed by two olive trees, one on each side.", s:"Zecharia 4:2–3"},
    {t:"A horn of it for the youngest of Yishai's sons", r:1,c:1, f:"Dovid was the youngest of Yishai's sons. Shmuel anointed him with a horn (keren) of oil, not a flask.", s:"Shmuel I 16:13"},
    {t:"A widow's last handful of flour and a little jar", r:1,c:2, f:"The widow of Tzarfas had only a handful of flour and a little oil. Through Eliyahu's bracha, neither ran out for the whole famine.", s:"Melachim I 17:12–16"},
@@ -278,7 +278,7 @@ const EDITIONS = [
 },
 {
  id:"bread", day:"Friday", title:"Bread", icon:"🍞",
- blurb:"Malki-tzedek's bread, the man, the Lechem HaPanim, and machine matzah.",
+ blurb:"Malki-tzedek's bread, the Maan, the Lechem HaPanim, and machine matzah.",
  tot:{
   prompt:"Was this bread chametz or matzah?",
   a:"Chametz", b:"Matzah",
@@ -295,7 +295,7 @@ const EDITIONS = [
   wrap:"Of all the menachos, only two came as chametz: the todah's loaves and the shtei halechem. (Menachos 5:1)"
  },
  links:{
-  rows:["Wheat","Barley","The man"], cols:["Torah","Nach","Chazal"],
+  rows:["Wheat","Barley","The Maan"], cols:["Torah","Nach","Chazal"],
   cards:[
    {t:"Found in the field during this harvest", r:0,c:0, f:"Reuven found the duda'im 'in the days of the wheat harvest'.", s:"Bereishis 30:14"},
    {t:"A king sends 20,000 kor of it every year", r:0,c:1, f:"Shlomo paid Chiram 20,000 kor of wheat every year for the cedars and cypresses of Levanon.", s:"Melachim I 5:24–25"},

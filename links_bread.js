@@ -10,8 +10,8 @@ module.exports=[
   b:{T0:"Set out on a golden table",T1:"Fell from heaven",M0:"Stayed fresh by a miracle",VL0:"Changed or eaten every Shabbos",VR0:"The Friday double portion",B:"On every Shabbos table today"},
   cards:[
    {n:"Lechem HaPanim",p:"🫓",img:"bread_lk_0",f:"Twelve loaves on the golden Shulchan, replaced every Shabbos. Chazal say they were still warm a week later.",s:"Vayikra 24:5-9; Chagigah 26b"},
-   {n:"The man",p:"☁️",img:"bread_lk_2",f:"Man left overnight rotted, but the double portion that fell on Friday stayed fresh for Shabbos.",s:"Shemos 16:20-24"},
-   {n:"Lechem Mishneh",p:"🍞",img:"bread_lk_4",f:"Two whole loaves at every Shabbos meal, for the double portion of man that fell on Friday.",s:"Shemos 16:22; Shabbos 117b"}]},
+   {n:"The Maan",p:"☁️",img:"bread_lk_2",f:"Maan left overnight rotted, but the double portion that fell on Friday stayed fresh for Shabbos.",s:"Shemos 16:20-24"},
+   {n:"Lechem Mishneh",p:"🍞",img:"bread_lk_4",f:"Two whole loaves at every Shabbos meal, for the double portion of Maan that fell on Friday.",s:"Shemos 16:22; Shabbos 117b"}]},
  {title:"Barley and the harvest",
   b:{T0:"Starts the count to Shavuos",T1:"Brought to the kohen in a basket",M0:"From the first of the harvest",VL0:"Made of barley",VR0:"Linked to Shavuos",M1:"In the days of the Shoftim"},
   cards:[

@@ -161,8 +161,8 @@ names: {
 bread: {
  items: [
   {n:"Malki-tzedek's bread", w:"King of Shalem (later Yerushalayim) and a kohen to Hashem. Chazal say he was Shem, the son of Noach. He came out to bless Avraham after Avraham won the war of the kings.", p:"🍷", img:"dreams_lk_5", ev:"Malki-tzedek brings bread and wine to Avraham", y:"c. 2020s", s:"Bereishis 14:18"},
-  {n:"The man", w:"Food that fell from heaven every morning for 40 years in the midbar. Chazal say it tasted like whatever the person wanted.", p:"☁️", img:"bread_lk_2", ev:"The man starts to fall in the midbar", y:"2448", s:"Shemos 16:14"},
-  {n:"Lechem Mishneh", w:"On Friday a double portion of man fell, and none fell on Shabbos. That's why we make HaMotzi on two whole loaves at every Shabbos meal.", p:"🍞", img:"bread_lk_4", ev:"A double portion of man falls for Shabbos", y:"2448", s:"Shemos 16:22"},
+  {n:"The Maan", w:"Food that fell from heaven every morning for 40 years in the midbar. Chazal say it tasted like whatever the person wanted.", p:"☁️", img:"bread_lk_2", ev:"The Maan starts to fall in the midbar", y:"2448", s:"Shemos 16:14"},
+  {n:"Lechem Mishneh", w:"On Friday a double portion of Maan fell, and none fell on Shabbos. That's why we make HaMotzi on two whole loaves at every Shabbos meal.", p:"🍞", img:"bread_lk_4", ev:"A double portion of Maan falls for Shabbos", y:"2448", s:"Shemos 16:22"},
   {n:"Lechem HaPanim", w:"Twelve loaves set on the golden Shulchan every Shabbos. A week later the kohanim ate the old ones, and Chazal say they were still warm.", p:"🫓", img:"bread_lk_0", ev:"The Lechem HaPanim is set out in the Mishkan", y:"2449", s:"Shemos 40:23"},
   {n:"The Omer", w:"An omer of barley brought on the second day of Pesach. Until it was brought, no one could eat the new grain, and Sefiras HaOmer counts from that day.", p:"🌾", img:"bread_lk_3", ev:"The first Omer is brought in Eretz Yisrael", y:"2488", s:"Yehoshua 5:11"},
   {n:"Shtei HaLechem", w:"Two loaves of wheat bread brought on Shavuos. They are one of the only korbanos made of chametz.", p:"🥖", img:"bread_lk_1", ev:"The first Shtei HaLechem are brought", y:"2488", s:"Vayikra 23:17"},
@@ -173,7 +173,7 @@ bread: {
   fact:"From Malki-tzedek's bread to machine matzah is over 3,500 years.", s:"Seder Olam"},
  tot: {prompt:"Was it eaten in the Mishkan or Beis HaMikdash, or outside?", a:"In the Mikdash", b:"Outside", cards:[
   {i:0, t:"Malki-tzedek greets Avraham with bread and wine", ans:"b", f:"Malki-tzedek came out to meet Avraham after the war.", s:"Bereishis 14:17-18"},
-  {i:1, t:"The man falls from heaven each morning", ans:"b", f:"The man was gathered and eaten in the camp.", s:"Shemos 16:16"},
+  {i:1, t:"The Maan falls from heaven each morning", ans:"b", f:"The Maan was gathered and eaten in the camp.", s:"Shemos 16:16"},
   {i:2, t:"Lechem Mishneh: two loaves at each Shabbos meal", ans:"b", f:"Lechem mishneh is on every Jewish table on Shabbos.", s:"Shabbos 117b"},
   {i:3, t:"Lechem HaPanim: 12 loaves on the golden Shulchan", ans:"a", f:"The kohanim ate it in a holy place.", s:"Vayikra 24:9"},
   {i:4, t:"The Omer: barley brought on the 2nd day of Pesach", ans:"a", f:"After a handful was burned, the kohanim ate the rest in the Mikdash.", s:"Menachos 10:4"},
@@ -184,7 +184,7 @@ bread: {
   {q:"Which has more loaves?", a:3, b:2, ans:"a", v:"Lechem HaPanim 12 · Lechem Mishneh 2", f:"Twelve loaves on the Shulchan, against two at every Shabbos meal.", s:"Vayikra 24:5"},
   {q:"Which had more loaves?", a:6, b:3, ans:"a", v:"Elisha 20 · Lechem HaPanim 12", f:"Elisha had twenty barley loaves.", s:"Melachim II 4:42"},
   {q:"Which is brought later in the year?", a:5, b:4, ans:"a", v:"Shtei HaLechem on Shavuos · the Omer on 16 Nissan", f:"Fifty days separate them: the Omer on the second day of Pesach, the Shtei HaLechem on Shavuos.", s:"Vayikra 23:10-17"},
-  {q:"Which stayed out longer before it was eaten?", a:3, b:1, ans:"a", v:"Lechem HaPanim a full week · the man one day", f:"The Lechem HaPanim stayed on the Shulchan from Shabbos to Shabbos. Leftover man rotted overnight.", s:"Vayikra 24:8; Shemos 16:20"},
+  {q:"Which stayed out longer before it was eaten?", a:3, b:1, ans:"a", v:"Lechem HaPanim a full week · the Maan one day", f:"The Lechem HaPanim stayed on the Shulchan from Shabbos to Shabbos. Leftover Maan rotted overnight.", s:"Vayikra 24:8; Shemos 16:20"},
   {q:"Longer loaf?", a:3, b:5, ans:"a", v:"Lechem HaPanim 10 tefachim · Shtei HaLechem 7 tefachim", f:"The Lechem HaPanim was 10 by 5 tefachim. The Shtei HaLechem were 7 by 4.", s:"Mishnah Menachos 11:4"}],
  where: {q:"Where did Bnei Yisrael bring the first Omer in Eretz Yisrael?", lat:31.85, lng:35.49, full:10, zero:60, label:"Gilgal, near Yericho", f:"They camped at Gilgal, brought the Korban Pesach, and then ate from the grain of the land.", s:"Yehoshua 5:10-11"},
  when: {q:"In what year did Bnei Yisroel bring the first Omer in Eretz Yisroel?", era:"am", ans:2488, lo:2487, hi:2489, min:2000, max:3000, zero:150, f:"They crossed the Yarden in 2488, forty years after leaving Mitzrayim, and brought the Omer that Pesach at Gilgal.", s:"Yehoshua 4:19, 5:10-11; Seder Olam"}
