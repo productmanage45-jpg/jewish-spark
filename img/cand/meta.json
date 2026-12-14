@@ -7195,5 +7195,67 @@
     "via": "Wikimedia Commons"
    }
   ]
+ },
+ "coins_x_0": {
+  "q": "Israeli new shekel coin",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/1_new_shekel.jpg/500px-1_new_shekel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:1_new_shekel.jpg",
+    "title": "File:1 new shekel.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Kalashnov",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Israeli_2_New-Shekel_coins.jpg/500px-Israeli_2_New-Shekel_coins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Israeli_2_New-Shekel_coins.jpg",
+    "title": "File:Israeli 2 New-Shekel coins.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Ortmozkin2",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/10-shekel_coin_standing_on_edge.jpg/500px-10-shekel_coin_standing_on_edge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:10-shekel_coin_standing_on_edge.jpg",
+    "title": "File:10-shekel coin standing on edge.jpg",
+    "license": "Public domain",
+    "author": "Soap",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "coins_x_1": {
+  "q": "United States one-dollar bill",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Series_2021_United_States_One-Dollar_Bill_Registered_by_Where%27s_George.png/500px-Series_2021_United_States_One-Dollar_Bill_Registered_by_Where%27s_George.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Series_2021_United_States_One-Dollar_Bill_Registered_by_Where%27s_George.png",
+    "title": "File:Series 2021 United States One-Dollar Bill Registered by Where's George.png",
+    "license": "Public domain",
+    "author": "Aerra Carnicom",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/United_States_one-hundred-dollar_bill.jpg/500px-United_States_one-hundred-dollar_bill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:United_States_one-hundred-dollar_bill.jpg",
+    "title": "File:United States one-hundred-dollar bill.jpg",
+    "license": "CC BY 4.0",
+    "author": "عکاس: محمدمهدی دورانی",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/United_States_one_dollar_bill%2C_fed_seal_L.jpg/500px-United_States_one_dollar_bill%2C_fed_seal_L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:United_States_one_dollar_bill,_fed_seal_L.jpg",
+    "title": "File:United States one dollar bill, fed seal L.jpg",
+    "license": "Public domain",
+    "author": "The original uploader was ChrisNoe at English Wikipedia.",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "coins_x_2": {
+  "q": "gold wedding ring",
+  "c": []
  }
 }
