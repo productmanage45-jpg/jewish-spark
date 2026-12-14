@@ -63,6 +63,7 @@ Q.update({'oil_tot_1': 'oil lamp burning dark', 'oil_tot_3': 'stone pillar deser
 Q.update({'oil_hs_0': 'Bethlehem panorama', 'stones_hs_0': 'Mount Carmel Muhraka', 'dreams_hs_0': 'Gibeon al-Jib', 'coins_hs_0': 'Cave of the Patriarchs Hebron', 'names_hs_0': 'Jabbok river Zarqa', 'bread_hs_0': 'Jericho oasis', 'fire_hs_0': 'Temple Mount Jerusalem aerial'})
 
 # later-history cards
+Q.update({'coins_x_0': 'Israeli new shekel coin', 'coins_x_1': 'United States one-dollar bill', 'coins_x_2': 'gold wedding ring'})
 Q.update({'oil_x_0': 'Mishneh Torah manuscript Maimonides', 'oil_x_1': 'Remuh Synagogue Krakow', 'oil_x_2': 'Independence Hall Philadelphia', 'oil_x_3': 'Hanukkah menorah public square night'})
 
 if __name__ == "__main__":
