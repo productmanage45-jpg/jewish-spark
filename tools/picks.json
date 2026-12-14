@@ -246,5 +246,17 @@
 "fire_hs_0": "stones_ko_1:2",
 "oil_x_0": 0,
 "oil_x_1": 1,
-"oil_x_2": "oil_x_3:2"
+"oil_x_2": "oil_x_3:2",
+"coins_x_0": 1,
+"coins_x_1": 0,
+"coins_x_2": 2,
+"dreams_x_0": 0,
+"stones_x_0": 0,
+"names_x_0": 0,
+"names_x_1": 0,
+"names_x_3": 1,
+"names_x_4": 1,
+"fire_x_1": 2,
+"fire_x_2": 0,
+"fire_x_3": 1
 }
