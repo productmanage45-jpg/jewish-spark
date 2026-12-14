@@ -7430,7 +7430,16 @@
  },
  "names_x_2": {
   "q": "Rashi script",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Postcard_portrait_of_Rashi_by_Meir_Kunstadt%2C_early_1900s.jpg/500px-Postcard_portrait_of_Rashi_by_Meir_Kunstadt%2C_early_1900s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Postcard_portrait_of_Rashi_by_Meir_Kunstadt,_early_1900s.jpg",
+    "title": "File:Postcard portrait of Rashi by Meir Kunstadt, early 1900s.jpg",
+    "license": "Public domain",
+    "author": "Meir Kunstadt",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "names_x_3": {
   "q": "Medzhybizh synagogue",
