@@ -296,6 +296,10 @@ details.who:not([open]) summary small::after{content:" (show)"}
 #app:has(.web.cmp) .banner{padding:8px 12px;margin-bottom:8px}#app:has(.web.cmp) .banner .q,#app:has(.web.cmp) .banner .picw{display:none}
 #app:has(.web.cmp) .banner h2{font-size:18px}#app:has(.web.cmp) .rtitle{font-size:17px;margin:0 0 2px}
 #app:has(.web.cmp) .lkbar{margin-bottom:4px}
+.skiprow{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:6px}
+.skipbtn{font:800 13px "DM Sans";color:var(--ink);background:#fff;border:2px solid #d9dcec;border-radius:999px;padding:7px 14px;box-shadow:0 3px 0 #d9dcec;cursor:pointer}
+.skipbtn:active{transform:translateY(2px);box-shadow:0 1px 0 #d9dcec}.skiprow small{font:600 11px "DM Sans";color:var(--soft)}
+.web.cmp ~ .skiprow{margin-top:2px}.web.cmp ~ .skiprow small{display:none}
 </style>
 
 <script>
@@ -346,15 +350,19 @@ function dragify(el,onDrop,onTap,onMove){
       if(ev.type==="pointercancel"){el.style.transform="";return}
       if(!moved){onTap&&onTap();return}
       const z=zoneAt(ev.clientX,ev.clientY);
-      if(z){onDrop(z,ev)} else {el.style.transition="transform .25s";el.style.transform="";setTimeout(()=>el.style.transition="",260)}};
+      const dx=ev.clientX-sx,dy=ev.clientY-sy;
+      if(z){onDrop(z,ev)} else if(el.id==="topc"&&Math.abs(dx)>80&&Math.abs(dx)>Math.abs(dy)*1.3){deckSkip(dx>0?1:-1,true)} else {el.style.transition="transform .25s";el.style.transform="";setTimeout(()=>el.style.transition="",260)}};
     el.addEventListener("pointermove",mv);el.addEventListener("pointerup",up);el.addEventListener("pointercancel",up);
   });
 }
+window.deckSkip=(dir=1,swiped)=>{if(!ST)return;const g=ST.g,arr=g===0?ST.tt&&ST.tt.deck:g===1?ST.lk&&ST.lk.deck:g===2?ST.ch&&ST.ch.queue:null;if(!arr||arr.length<2)return;
+  const el=$("#topc"),redraw=()=>{arr.push(arr.shift());[drawTot,drawLinks,drawChrono][g]()};
+  if(el){el.style.transition="transform .22s ease-in, opacity .22s";el.style.transform=`translateX(${dir*420}px) rotate(${dir*18}deg)`;el.style.opacity="0";setTimeout(redraw,200)}else redraw()};
 function deckHTML(items){ /* items: [{t,p,k}] */
   if(!items.length) return "";
   const n=items.length; let h=`<div class="deck zone" data-drop="deck">`;
   for(let j=Math.min(n,3)-1;j>=1;j--) h+=`<div class="pc under" style="--k:${items[j].k};transform:translateY(${j*8}px) scale(${1-j*.04})"></div>`;
-  h+=`<div class="pc topc" id="topc" style="--k:${items[0].k}">${picw(items[0].p,items[0].k,items[0].key)}<span>${esc(items[0].t)}</span></div></div><div class="left">${n} card${n>1?"s":""} left</div>`;
+  h+=`<div class="pc topc" id="topc" style="--k:${items[0].k}">${picw(items[0].p,items[0].k,items[0].key)}<span>${esc(items[0].t)}</span></div></div><div class="left">${n} card${n>1?"s":""} left</div>${n>1?`<div class="skiprow"><button class="skipbtn" onclick="deckSkip(1)">Not sure? Skip this card ›</button><small>or swipe it sideways</small></div>`:""}`;
   return h;
 }
 

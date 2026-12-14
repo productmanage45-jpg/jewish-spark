@@ -296,6 +296,10 @@ details.who:not([open]) summary small::after{content:" (show)"}
 #app:has(.web.cmp) .banner{padding:8px 12px;margin-bottom:8px}#app:has(.web.cmp) .banner .q,#app:has(.web.cmp) .banner .picw{display:none}
 #app:has(.web.cmp) .banner h2{font-size:18px}#app:has(.web.cmp) .rtitle{font-size:17px;margin:0 0 2px}
 #app:has(.web.cmp) .lkbar{margin-bottom:4px}
+.skiprow{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:6px}
+.skipbtn{font:800 13px "DM Sans";color:var(--ink);background:#fff;border:2px solid #d9dcec;border-radius:999px;padding:7px 14px;box-shadow:0 3px 0 #d9dcec;cursor:pointer}
+.skipbtn:active{transform:translateY(2px);box-shadow:0 1px 0 #d9dcec}.skiprow small{font:600 11px "DM Sans";color:var(--soft)}
+.web.cmp ~ .skiprow{margin-top:2px}.web.cmp ~ .skiprow small{display:none}
 </style>
 
 <script>
@@ -529,49 +533,49 @@ const EDITIONS=[
    "b": "Later",
    "cards": [
     {
-     "t": "Yaakov sets up a stone pillar at Beis El",
+     "t": "A stone pillar with oil poured on it at Beis El",
      "ans": "a",
      "f": "Yaakov's pillar is in Parshas Vayeitzei.",
      "s": "Bereishis 28:18"
     },
     {
-     "t": "Moshe brings the Luchos down from Har Sinai",
+     "t": "Two stone tablets with the Aseres HaDibros",
      "ans": "a",
      "f": "The Luchos are given in Sefer Shemos.",
      "s": "Shemos 31:18"
     },
     {
-     "t": "The Choshen is made, with twelve stones",
+     "t": "Twelve precious stones worn by the Kohen Gadol",
      "ans": "a",
      "f": "The Choshen is described in Parshas Tetzaveh.",
      "s": "Shemos 28:15-30"
     },
     {
-     "t": "Yehoshua writes the Torah on stones at Har Eival",
+     "t": "The Torah written on plastered stones",
      "ans": "a",
-     "f": "The Torah commands the stones on Har Eival in Ki Savo. Yehoshua carries it out later.",
+     "f": "The mitzvah to write the Torah on plastered stones is in Chumash, in Ki Savo. Yehoshua carried it out later.",
      "s": "Devarim 27:2-8"
     },
     {
-     "t": "Eliyahu rebuilds the mizbeach with twelve stones on Carmel",
+     "t": "A mizbeach of twelve stones soaked with water",
      "ans": "b",
      "f": "Eliyahu's mizbeach is in Sefer Melachim.",
      "s": "Melachim I 18"
     },
     {
-     "t": "Yehoshua sets up twelve stones at Gilgal",
+     "t": "Twelve stones set up at the first camp in Eretz Yisroel",
      "ans": "b",
      "f": "The Gilgal stones are in Sefer Yehoshua.",
      "s": "Yehoshua 4:20"
     },
     {
-     "t": "Yehoshua sets up twelve stones in the riverbed",
+     "t": "Twelve stones set up in the middle of a riverbed",
      "ans": "b",
      "f": "The stones in the Yarden are in Sefer Yehoshua.",
      "s": "Yehoshua 4:9"
     },
     {
-     "t": "Hordos rebuilds the Beis HaMikdash with giant stones",
+     "t": "Giant stones in the wall around Har HaBayis",
      "ans": "b",
      "f": "Hordos's building is described in the Gemara.",
      "s": "Bava Basra 4a"
@@ -680,56 +684,56 @@ const EDITIONS=[
    "s": "Melachim I 18:19-38"
   },
   "when": {
-   "q": "In what year did Yehoshua set up the stones at Gilgal?",
+   "q": "Around what year did Eliyahu bring fire down on Har HaCarmel?",
    "era": "am",
-   "ans": 2488,
-   "lo": 2486,
-   "hi": 2490,
-   "min": 2000,
+   "ans": 3050,
+   "lo": 3035,
+   "hi": 3065,
+   "min": 2400,
    "max": 3500,
    "zero": 200,
-   "f": "Bnei Yisrael crossed the Yarden on 10 Nissan 2488, forty years after leaving Mitzrayim.",
-   "s": "Yehoshua 4:19; Seder Olam"
+   "f": "It happened in the days of King Achav, around 3050, after three years without rain.",
+   "s": "Melachim I 18:1; Seder Olam"
   },
   "who": [
    {
     "n": "Yaakov's pillar",
-    "w": "Yaakov sets up a stone pillar at Beis El",
+    "w": "On his way to Charan, Yaakov slept on stones at Beis El and dreamed of the ladder. In the morning he stood the stone up as a pillar and poured oil on it.",
     "s": "Bereishis 28:18"
    },
    {
     "n": "The Luchos",
-    "w": "Moshe brings the Luchos down from Har Sinai",
+    "w": "Two stone tablets carved with the Aseres HaDibros. Moshe broke the first Luchos after the Eigel; the second Luchos were given on Yom Kippur.",
     "s": "Shemos 32:15"
    },
    {
     "n": "The Choshen",
-    "w": "The Choshen is made, with twelve stones",
+    "w": "The Kohen Gadol's breastplate, with twelve precious stones, one for each shevet, and the Urim VeTumim inside it.",
     "s": "Shemos 39:8-21"
    },
    {
     "n": "Har Eival",
-    "w": "Yehoshua writes the Torah on stones at Har Eival",
+    "w": "A mountain by Shechem. After crossing the Yarden, Yehoshua built a mizbeach there and wrote the Torah on plastered stones, as Moshe had commanded.",
     "s": "Yehoshua 8:30-32"
    },
    {
     "n": "Har HaCarmel",
-    "w": "Eliyahu rebuilds the mizbeach with twelve stones on Carmel",
+    "w": "Where Eliyahu challenged the prophets of Baal. He rebuilt Hashem's mizbeach with twelve stones, and fire came down from Shamayim.",
     "s": "Melachim I 18:31"
    },
    {
     "n": "The stones at Gilgal",
-    "w": "Yehoshua sets up twelve stones at Gilgal",
+    "w": "Twelve stones carried out of the Yarden and set up at Gilgal, the first camp in Eretz Yisroel, so children would ask what they mean.",
     "s": "Yehoshua 4:20"
    },
    {
     "n": "The stones in the Yarden",
-    "w": "Yehoshua sets up twelve stones in the riverbed",
+    "w": "Yehoshua also set up twelve stones in the middle of the riverbed, where the kohanim stood holding the Aron.",
     "s": "Yehoshua 4:9"
    },
    {
     "n": "The Kosel stones",
-    "w": "Hordos rebuilds the Beis HaMikdash with giant stones",
+    "w": "Hordos rebuilt the Beis HaMikdash with huge stones. The Kosel, part of the wall around Har HaBayis, still stands.",
     "s": "Bava Basra 4a"
    }
   ]
@@ -746,52 +750,52 @@ const EDITIONS=[
    "b": "Another nation",
    "cards": [
     {
-     "t": "Avimelech is warned in a dream about Sarah",
+     "t": "A night warning: give back Avraham's wife",
      "ans": "b",
-     "f": "Avimelech was king of the Pelishtim in Gerar.",
+     "f": "Avimelech, king of the Pelishtim in Gerar, was warned about Sarah.",
      "s": "Bereishis 20:2"
     },
     {
-     "t": "Yaakov dreams of the ladder",
+     "t": "A ladder with malachim going up and down",
      "ans": "a",
-     "f": "Yaakov is Yisrael himself.",
+     "f": "Yaakov's ladder, at Beis El.",
      "s": "Bereishis 28:12"
     },
     {
-     "t": "Yosef dreams of the sheaves",
+     "t": "Sheaves in a field bowing to one sheaf",
      "ans": "a",
-     "f": "Yosef, son of Yaakov.",
+     "f": "Yosef's first dream, about the sheaves.",
      "s": "Bereishis 37:5"
     },
     {
-     "t": "The butler dreams of the vine in prison",
+     "t": "A vine with three branches, squeezed into a cup",
      "ans": "b",
-     "f": "Paroh's butler was a Mitzri officer.",
+     "f": "Paroh's butler, a Mitzri officer, dreamed of the vine.",
      "s": "Bereishis 40:1"
     },
     {
-     "t": "Paroh dreams of the cows and the grain",
+     "t": "Seven fat cows eaten by seven thin cows",
      "ans": "b",
-     "f": "The king of Mitzrayim.",
+     "f": "Paroh, king of Mitzrayim, dreamed of the cows.",
      "s": "Bereishis 41:1"
     },
     {
-     "t": "Shlomo dreams at Givon and asks for wisdom",
+     "t": "Hashem says: ask what I should give you",
      "ans": "a",
-     "f": "Shlomo, son of Dovid.",
+     "f": "Hashem spoke to Shlomo, son of Dovid, in a dream at Givon.",
      "s": "Melachim I 3:5"
     },
     {
-     "t": "Nevuchadnetzar dreams of the great statue",
+     "t": "A huge statue with a gold head and clay feet",
      "ans": "b",
-     "f": "The king of Bavel.",
+     "f": "Nevuchadnetzar, king of Bavel, dreamed of the statue.",
      "s": "Daniel 2:1"
     },
     {
-     "t": "Daniel explains Nevuchadnetzar's dream",
+     "t": "Four great beasts coming up out of the sea",
      "ans": "a",
-     "f": "Daniel was from shevet Yehuda.",
-     "s": "Daniel 1:6"
+     "f": "Daniel himself dreamed of four beasts, in the first year of Belshatzar. Daniel was from shevet Yehuda.",
+     "s": "Daniel 1:6; 7:1-3"
     }
    ]
   },
@@ -897,57 +901,57 @@ const EDITIONS=[
    "s": "Melachim I 3:4-5"
   },
   "when": {
-   "q": "In what year did Paroh dream of the cows?",
+   "q": "In what year did Shlomo have his dream at Givon?",
    "era": "am",
-   "ans": 2229,
-   "lo": 2227,
-   "hi": 2231,
-   "min": 2000,
+   "ans": 2924,
+   "lo": 2923,
+   "hi": 2925,
+   "min": 2400,
    "max": 3500,
-   "zero": 200,
-   "f": "Yosef was born in 2199 and stood before Paroh at 30.",
-   "s": "Bereishis 41:46; Seder Olam"
+   "zero": 150,
+   "f": "Shlomo became king in 2924, and the dream came at the start of his reign.",
+   "s": "Melachim I 3:4-5; Seder Olam"
   },
   "who": [
    {
     "n": "Avimelech",
-    "w": "Avimelech is warned in a dream about Sarah",
+    "w": "King of the Pelishtim in Gerar. He took Sarah, and Hashem warned him in a dream to give her back to Avraham.",
     "s": "Bereishis 20:3"
    },
    {
     "n": "Yaakov",
-    "w": "Yaakov dreams of the ladder",
+    "w": "Running from Esav, he slept at Beis El and dreamed of a ladder with malachim. Hashem promised to protect him and give him the land.",
     "s": "Bereishis 28:12"
    },
    {
     "n": "Yosef",
-    "w": "Yosef dreams of the sheaves",
+    "w": "As a boy he dreamed his brothers' sheaves bowed to his, and the sun, moon and stars bowed to him. Both came true in Mitzrayim.",
     "s": "Bereishis 37:7"
    },
    {
     "n": "Paroh's butler",
-    "w": "The butler dreams of the vine in prison",
+    "w": "Jailed with Yosef, he dreamed of a vine. Yosef said he'd be freed in three days. He was, but he only told Paroh about Yosef two years later.",
     "s": "Bereishis 40:9"
    },
    {
     "n": "Paroh",
-    "w": "Paroh dreams of the cows and the grain",
+    "w": "King of Mitzrayim. He dreamed of seven fat and seven thin cows; Yosef explained: seven years of plenty, then seven years of famine.",
     "s": "Bereishis 41:1"
    },
    {
     "n": "Shlomo",
-    "w": "Shlomo dreams at Givon and asks for wisdom",
+    "w": "At the start of his reign, Hashem appeared to him in a dream at Givon. He asked for wisdom, and got wealth and honor too.",
     "s": "Melachim I 3:5"
    },
    {
     "n": "Nevuchadnetzar",
-    "w": "Nevuchadnetzar dreams of the great statue",
+    "w": "King of Bavel, who destroyed the first Beis HaMikdash. He dreamed of a great statue made of four metals, and Daniel explained it.",
     "s": "Daniel 2:1"
    },
    {
     "n": "Daniel",
-    "w": "Daniel explains Nevuchadnetzar's dream",
-    "s": "Daniel 2:19"
+    "w": "A young captive from Yehuda in Bavel who explained the kings' dreams. Later he had his own dream of four beasts, standing for four kingdoms.",
+    "s": "Daniel 7:1-3"
    }
   ]
  },
@@ -958,57 +962,57 @@ const EDITIONS=[
   "icon": "🪙",
   "blurb": "Silver weighed out, coins minted, and the Rebbe's Sunday dollars.",
   "tot": {
-   "prompt": "Did he buy land?",
-   "a": "Bought land",
-   "b": "Didn't buy land",
+   "prompt": "Was the price more than 100 shekels of silver?",
+   "a": "Over 100 shekels",
+   "b": "100 or less",
    "cards": [
     {
-     "t": "Avraham pays 400 shekel for Me'aras HaMachpelah",
+     "t": "Avraham buys Me'aras HaMachpelah from Efron",
      "ans": "a",
-     "f": "Avraham bought the field and cave of Machpelah from Efron.",
-     "s": "Bereishis 23:16-20"
+     "f": "Avraham weighed out 400 shekels of silver.",
+     "s": "Bereishis 23:16"
     },
     {
-     "t": "Yosef is sold for 20 pieces of silver",
+     "t": "Yosef's brothers sell him to the Yishmaelim",
      "ans": "b",
-     "f": "Yosef was the one sold, not a buyer of land.",
+     "f": "They sold him for 20 pieces of silver.",
      "s": "Bereishis 37:28"
     },
     {
-     "t": "Moshe counts the people with the half-shekel",
+     "t": "Each person gives his part for the Mishkan count",
      "ans": "b",
-     "f": "Moshe collected half-shekels for the Mishkan. He never bought land, and never entered Eretz Yisrael.",
-     "s": "Shemos 38:25; Devarim 34:4"
+     "f": "Each person gave just half a shekel, rich or poor.",
+     "s": "Shemos 30:13-15"
     },
     {
      "t": "Dovid buys Aravna's threshing floor",
-     "ans": "a",
-     "f": "Dovid bought Aravna's threshing floor.",
-     "s": "Shmuel II 24:24"
+     "ans": "b",
+     "f": "Sefer Shmuel says 50 shekels of silver. Divrei HaYamim says 600 shekels of gold for the whole place; Chazal explain it was 50 from each shevet.",
+     "s": "Shmuel II 24:24; Divrei HaYamim I 21:25; Zevachim 116b"
     },
     {
-     "t": "Omri buys the hill of Shomron",
+     "t": "King Omri buys the hill of Shomron",
      "ans": "a",
-     "f": "Omri bought the hill of Shomron from Shemer.",
+     "f": "He paid two kikar of silver, about 6,000 shekels.",
      "s": "Melachim I 16:24"
     },
     {
-     "t": "Yirmiyahu buys a field in Anasos during the siege",
-     "ans": "a",
-     "f": "Yirmiyahu bought his cousin Chanamel's field.",
+     "t": "Yirmiyahu buys his cousin's field during the siege",
+     "ans": "b",
+     "f": "He weighed out 17 shekels of silver.",
      "s": "Yirmiyahu 32:9"
     },
     {
-     "t": "Haman offers 10,000 kikar of silver",
-     "ans": "b",
-     "f": "Haman offered silver to the king to destroy the Jews.",
+     "t": "Haman's offer to Achashverosh to destroy the Jews",
+     "ans": "a",
+     "f": "Haman offered 10,000 kikar of silver, millions of shekels.",
      "s": "Esther 3:9"
     },
     {
-     "t": "Bar Kochba strikes his own coins over Roman coins",
+     "t": "One of Bar Kochba's large silver coins",
      "ans": "b",
-     "f": "Bar Kochba minted coins. Tanach and Chazal don't tell of him buying land.",
-     "s": "Bar Kochba coins"
+     "f": "His big silver coin was a sela, worth one shekel.",
+     "s": "Bar Kochba coins; Bava Kamma 97b"
     }
    ]
   },
@@ -1128,42 +1132,42 @@ const EDITIONS=[
   "who": [
    {
     "n": "Avraham",
-    "w": "Avraham pays 400 shekel for Me'aras HaMachpelah",
+    "w": "The first of the Avos. After Sarah died, he insisted on paying full price for Me'aras HaMachpelah to bury her there.",
     "s": "Bereishis 23:16"
    },
    {
     "n": "Yosef",
-    "w": "Yosef is sold for 20 pieces of silver",
+    "w": "Yaakov's favorite son. His jealous brothers sold him; years later he became viceroy of Mitzrayim and fed the world during the famine.",
     "s": "Bereishis 37:28"
    },
    {
     "n": "Moshe",
-    "w": "Moshe counts the people with the half-shekel",
+    "w": "He led Bnei Yisroel out of Mitzrayim. Hashem told him to count the people with a half-shekel each, and the silver became the sockets of the Mishkan.",
     "s": "Shemos 38:25-26"
    },
    {
     "n": "Dovid",
-    "w": "Dovid buys Aravna's threshing floor",
+    "w": "King of Yisroel. To stop a plague he bought Aravna's threshing floor and built a mizbeach there, on the spot where the Beis HaMikdash would stand.",
     "s": "Shmuel II 24:24"
    },
    {
     "n": "Omri",
-    "w": "Omri buys the hill of Shomron",
+    "w": "A king of the northern kingdom of Yisroel and the father of Achav. He bought a hill from Shemer and built Shomron there as his capital.",
     "s": "Melachim I 16:24"
    },
    {
     "n": "Yirmiyahu",
-    "w": "Yirmiyahu buys a field in Anasos during the siege",
+    "w": "The navi who warned about the Churban. During the siege, Hashem told him to buy a field, to show that Jews would one day buy land there again.",
     "s": "Yirmiyahu 32:9"
    },
    {
     "n": "Haman",
-    "w": "Haman offers 10,000 kikar of silver",
+    "w": "Achashverosh's top minister, from Amalek. He offered the king 10,000 kikar of silver to destroy the Jews, and was hanged instead.",
     "s": "Esther 3:9"
    },
    {
     "n": "Bar Kochba",
-    "w": "Bar Kochba strikes his own coins over Roman coins",
+    "w": "Shimon bar Kosiva led the revolt against Rome about 60 years after the Churban. He struck his own coins over Roman ones, until Beitar fell.",
     "s": "Bar Kochba coins"
    }
   ]
@@ -1192,37 +1196,37 @@ const EDITIONS=[
      "s": "Bereishis 17:15"
     },
     {
-     "t": "Yitzchak is born and named",
+     "t": "Yitzchak gets his name before he is born",
      "ans": "a",
      "f": "Hashem named him before he was born: 'You shall call his name Yitzchak.'",
      "s": "Bereishis 17:19"
     },
     {
-     "t": "Yaakov is named Yisrael",
+     "t": "Yaakov becomes Yisrael",
      "ans": "a",
      "f": "The malach told Yaakov his name would be Yisrael, and Hashem confirmed it.",
      "s": "Bereishis 32:29; 35:10"
     },
     {
-     "t": "Paroh names Yosef 'Tzafnas Pane'ach'",
+     "t": "Yosef is called Tzafnas Pane'ach",
      "ans": "b",
      "f": "Paroh named him Tzafnas Pane'ach.",
      "s": "Bereishis 41:45"
     },
     {
-     "t": "Moshe renames Hoshea 'Yehoshua'",
+     "t": "Hoshea becomes Yehoshua",
      "ans": "b",
      "f": "Moshe called Hoshea 'Yehoshua'.",
      "s": "Bamidbar 13:16"
     },
     {
-     "t": "Gidon is called 'Yerubaal'",
+     "t": "Gidon is called Yerubaal",
      "ans": "b",
      "f": "His father Yoash called him Yerubaal.",
      "s": "Shoftim 6:32"
     },
     {
-     "t": "Daniel is given the name 'Beltshatzar'",
+     "t": "Daniel is called Beltshatzar",
      "ans": "b",
      "f": "Nevuchadnetzar's chief officer named him Beltshatzar.",
      "s": "Daniel 1:7"
@@ -1331,56 +1335,56 @@ const EDITIONS=[
    "s": "Bereishis 32:23-31"
   },
   "when": {
-   "q": "In what year did Moshe rename Hoshea 'Yehoshua'?",
+   "q": "In what year did Yaakov get the name Yisrael?",
    "era": "am",
-   "ans": 2449,
-   "lo": 2448,
-   "hi": 2450,
+   "ans": 2205,
+   "lo": 2204,
+   "hi": 2206,
    "min": 2000,
    "max": 3200,
    "zero": 150,
-   "f": "Moshe sent the meraglim in the second year after leaving Mitzrayim, 2449.",
-   "s": "Bamidbar 13; Seder Olam"
+   "f": "Yaakov was born in 2108. He was 97 when he left Lavan and wrestled the malach by the Yabok.",
+   "s": "Bereishis 32:25-29; Seder Olam"
   },
   "who": [
    {
     "n": "Avraham",
-    "w": "Avram becomes Avraham",
+    "w": "Hashem added a hei to Avram's name: Av hamon goyim, father of many nations.",
     "s": "Bereishis 17:5"
    },
    {
     "n": "Sarah",
-    "w": "Sarai becomes Sarah",
+    "w": "Hashem told Avraham to call Sarai 'Sarah', a princess for the whole world.",
     "s": "Bereishis 17:15"
    },
    {
     "n": "Yitzchak",
-    "w": "Yitzchak is born and named",
+    "w": "Named for laughter, because Avraham and Sarah laughed when told they would have a son in their old age.",
     "s": "Bereishis 21:3"
    },
    {
     "n": "Yaakov",
-    "w": "Yaakov is named Yisrael",
+    "w": "After wrestling the malach, he was told his name would be Yisrael, because he struggled and won.",
     "s": "Bereishis 32:29"
    },
    {
     "n": "Yosef",
-    "w": "Paroh names Yosef 'Tzafnas Pane'ach'",
+    "w": "Paroh called him Tzafnas Pane'ach, 'revealer of hidden things', after he explained Paroh's dreams.",
     "s": "Bereishis 41:45"
    },
    {
     "n": "Yehoshua",
-    "w": "Moshe renames Hoshea 'Yehoshua'",
+    "w": "Moshe's student. Before the meraglim left, Moshe added a yud to Hoshea's name: 'May Hashem save you from their plan.'",
     "s": "Bamidbar 13:16"
    },
    {
     "n": "Gidon",
-    "w": "Gidon is called 'Yerubaal'",
+    "w": "A shofet who tore down his father's mizbeach of Baal. His father said, 'Let Baal fight him,' so he was called Yerubaal.",
     "s": "Shoftim 6:32"
    },
    {
     "n": "Daniel",
-    "w": "Daniel is given the name 'Beltshatzar'",
+    "w": "Taken captive to Bavel as a boy, he was given the name Beltshatzar, after Nevuchadnetzar's idol Bel.",
     "s": "Daniel 1:7"
    }
   ]
@@ -1614,7 +1618,7 @@ const EDITIONS=[
    "b": "Outside",
    "cards": [
     {
-     "t": "Avraham comes out of Nimrod's furnace",
+     "t": "Avraham is saved from Nimrod's furnace",
      "ans": "b",
      "f": "Ur Kasdim was in Bavel.",
      "s": "Bereishis 11:31"
@@ -1626,37 +1630,37 @@ const EDITIONS=[
      "s": "Bereishis 22:2; Divrei HaYamim II 3:1"
     },
     {
-     "t": "Hashem appears to Moshe in the burning bush",
+     "t": "A bush burns but doesn't burn up",
      "ans": "b",
      "f": "At Chorev, in the midbar.",
      "s": "Shemos 3:1"
     },
     {
-     "t": "The pillar of fire begins to lead the way",
+     "t": "A pillar of fire leads the way at night",
      "ans": "b",
      "f": "It led Bnei Yisrael through the midbar.",
      "s": "Shemos 13:21"
     },
     {
-     "t": "Har Sinai burns with fire at Matan Torah",
+     "t": "The mountain burns at Matan Torah",
      "ans": "b",
      "f": "Har Sinai is in the midbar.",
      "s": "Shemos 19:1"
     },
     {
-     "t": "Fire comes down on Eliyahu's mizbeach",
+     "t": "Fire comes down on Eliyahu's soaked mizbeach",
      "ans": "a",
      "f": "On Har HaCarmel.",
      "s": "Melachim I 18:20"
     },
     {
-     "t": "Chananya, Mishael and Azarya walk out of the furnace",
+     "t": "Three men walk out of a fiery furnace",
      "ans": "b",
      "f": "In the plain of Dura, in Bavel.",
      "s": "Daniel 3:1"
     },
     {
-     "t": "The Chanukah lights burn for eight nights",
+     "t": "The first Chanukah lights",
      "ans": "a",
      "f": "In the Beis HaMikdash in Yerushalayim.",
      "s": "Shabbos 21b"
@@ -1745,12 +1749,12 @@ const EDITIONS=[
     "s": "Seder Olam; Shemos 7:7"
    },
    {
-    "q": "Which used more containers?",
+    "q": "Which used more jugs or flasks?",
     "a": "Eliyahu on Carmel",
     "b": "The Chanukah lights",
     "ans": "a",
-    "v": "Carmel 12 jugs of water · Chanukah 1 flask",
-    "f": "Eliyahu had four jugs poured three times.",
+    "v": "Carmel 4 jugs · Chanukah 1 flask",
+    "f": "Eliyahu had four jugs of water poured on the mizbeach, three times over. The Chashmonaim found one flask.",
     "s": "Melachim I 18:34"
    }
   ],
@@ -1765,63 +1769,63 @@ const EDITIONS=[
    "s": "Bereishis 22:2; Divrei HaYamim II 3:1"
   },
   "when": {
-   "q": "In what year were the Chanukah lights first lit?",
+   "q": "In what year was the Akeidah?",
    "era": "am",
-   "ans": 3622,
-   "lo": 3618,
-   "hi": 3626,
-   "min": 3000,
-   "max": 4200,
-   "zero": 200,
-   "f": "The Chashmonaim rededicated the Beis HaMikdash in 3622, about 164 BCE.",
-   "s": "Seder Olam; Shabbos 21b"
+   "ans": 2085,
+   "lo": 2084,
+   "hi": 2086,
+   "min": 1900,
+   "max": 3000,
+   "zero": 150,
+   "f": "Yitzchak was 37 at the Akeidah, in 2085, and Avraham was 137.",
+   "s": "Bereishis 22; Seder Olam"
   },
   "who": [
    {
     "n": "Avraham in Ur Kasdim",
-    "w": "Avraham comes out of Nimrod's furnace",
+    "w": "Chazal tell that Nimrod threw Avraham into a furnace for breaking idols, and Hashem saved him.",
     "s": "Bereishis Rabbah 38:13"
    },
    {
     "n": "The Akeidah",
-    "w": "Avraham carries the fire up to the Akeidah",
+    "w": "Avraham took the fire and the knife and brought Yitzchak up Har HaMoriah. A malach stopped him, and a ram was brought instead.",
     "s": "Bereishis 22:6"
    },
    {
     "n": "The burning bush",
-    "w": "Hashem appears to Moshe in the burning bush",
+    "w": "At Chorev, Moshe saw a bush burning but not burning up. There Hashem sent him to take Bnei Yisroel out of Mitzrayim.",
     "s": "Shemos 3:2"
    },
    {
     "n": "The pillar of fire",
-    "w": "The pillar of fire begins to lead the way",
+    "w": "A pillar of fire lit the way for Bnei Yisroel every night in the midbar, and a pillar of cloud led them by day.",
     "s": "Shemos 13:21"
    },
    {
     "n": "Har Sinai",
-    "w": "Har Sinai burns with fire at Matan Torah",
+    "w": "At Matan Torah the mountain was wrapped in smoke and burned with fire up to the heart of the heavens.",
     "s": "Devarim 4:11"
    },
    {
     "n": "Eliyahu on Carmel",
-    "w": "Fire comes down on Eliyahu's mizbeach",
+    "w": "Eliyahu soaked his mizbeach with water and davened. Fire came down and burned even the stones, and the people called out 'Hashem Hu HaElokim.'",
     "s": "Melachim I 18:38"
    },
    {
     "n": "The furnace in Bavel",
-    "w": "Chananya, Mishael and Azarya walk out of the furnace",
+    "w": "Chananya, Mishael and Azarya refused to bow to Nevuchadnetzar's statue. They were thrown into a fiery furnace and came out unharmed.",
     "s": "Daniel 3:26"
    },
    {
     "n": "The Chanukah lights",
-    "w": "The Chanukah lights burn for eight nights",
+    "w": "The Chashmonaim relit the Menorah with one flask of pure oil that lasted eight days. We light Chanukah lights to remember it.",
     "s": "Shabbos 21b"
    }
   ]
  }
 ];
 
-const PICS={"P":{"oil":{"tot":["🪨","🕯️","👑","🪕","🏛️","🐎","👶","🕎"],"links":["🪕","👑","🏛️","🐎","👶","🕯️","🕎","🪨"],"chrono":["🕯️","🪨","👑","🏛️","🐎","🕎"],"ko":["🪕","👑","👶","🏛️","🕯️","🪕","🪕","🐎","🕎","🕯️"],"who":["🪨","🕯️","👑","🪕","🏛️","🐎","👶","🕎"]},"stones":{"tot":["🪨","🔟","💎","⛰️","🔥","🪨","🌊","🧱"],"links":["🔟","💎","⛰️","🔥","🪨","🌊","🪨","🧱"],"chrono":["🔟","🪨","💎","🪨","🔥","🧱"],"ko":["🌊","🔟","🔟","💎","⛰️","🔥","🔥","🪨","🧱","🔟"],"who":["🪨","🔟","💎","⛰️","🔥","🪨","🌊","🧱"]},"dreams":{"tot":["🤴","🪜","🌾","🍇","🐄","👑","🗿","🦁"],"links":["🌾","🐄","🦁","🗿","🪜","🍇","👑","🤴"],"chrono":["🌾","🤴","🪜","🍇","👑","🗿"],"ko":["🪜","🌾","🌾","🍇","🐄","🍇","🗿","👑","🦁","🌾"],"who":["🤴","🪜","🌾","🍇","🐄","👑","🗿","🦁"]},"coins":{"tot":["🏜️","🕳️","🪙","🌾","🏰","🏺","💍","🛡️"],"links":["🏜️","🌾","🏺","🏰","🕳️","💍","🪙","🛡️"],"chrono":["🕳️","🏜️","🌾","🏺","💍","🛡️"],"ko":["🏜️","🏺","💍","🏰","🌾","🕳️","🪙","🕳️","🌾","🏰"],"who":["🏜️","🕳️","🪙","🌾","🏰","🏺","💍","🛡️"]},"names":{"tot":["⭐","⛺","😄","🤼","🏺","🧭","🎺","🦁"],"links":["⭐","🧭","⛺","🎺","😄","🦁","🤼","🏺"],"chrono":["🧭","⭐","🤼","🏺","🎺","🦁"],"ko":["⭐","🤼","😄","⭐","😄","⛺","🧭","🎺","🏺","🧭"],"who":["⭐","⛺","😄","🤼","🏺","🧭","🎺","🦁"]},"bread":{"tot":["🍷","☁️","🍞","🫓","🌾","🥖","🧺","⬜"],"links":["🫓","🥖","☁️","🌾","🍞","🧺","⬜","🍷"],"chrono":["☁️","🍷","🫓","🌾","🧺","⬜"],"ko":["🫓","🍞","🧺","🫓","🥖","🌾","🫓","☁️","🫓","🥖"],"who":["🍷","☁️","🍞","🫓","🌾","🥖","🧺","⬜"]},"fire":{"tot":["🏺","🐏","🌳","🌙","⛰️","⚡","🧱","🕎"],"links":["🌳","🧱","⛰️","🏺","🌙","🕎","⚡","🐏"],"chrono":["⛰️","🐏","🌳","⚡","🧱","🕎"],"ko":["🌙","🕎","⛰️","🌳","🧱","🏺","🐏","🌳","⚡","🕎"],"who":["🏺","🐏","🌳","🌙","⛰️","⚡","🧱","🕎"]}},"F":{"🕯️":"1F56F","🔥":"1F525","🕎":"1F54E","🪨":"1FAA8","👑":"1F451","🫗":"1FAD7","🤲":"1F932","🏺":"1F3FA","🫒":"1FAD2","🖌️":"1F58C","🥞":"1F95E","🌳":"1F333","📯":"1F4EF","🫙":"1FAD9","⚖️":"2696","🤒":"1F912","🔨":"1F528","🧺":"1F9FA","💧":"1F4A7","🪵":"1FAB5","⚙️":"2699","📐":"1F4D0","🐑":"1F411","🐂":"1F402","🎋":"1F38B","🌿":"1F33F","🫓":"1FAD3","🔟":"1F51F","💎":"1F48E","💠":"1F4A0","🪣":"1FAA3","🎯":"1F3AF","😠":"1F620","🪑":"1FA91","⛰️":"26F0","🤝":"1F91D","⛏️":"26CF","🧱":"1F9F1","🙏":"1F64F","🔄":"1F504","🏔️":"1F3D4","📢":"1F4E2","🤍":"1F90D","🐛":"1F41B","🌊":"1F30A","🏞️":"1F3DE","👣":"1F463","💦":"1F4A6","🚪":"1F6AA","🔤":"1F524","📏":"1F4CF","🏰":"1F3F0","🧍":"1F9CD","🟩":"1F7E9","🤴":"1F934","🏃":"1F3C3","🐪":"1F42A","🐐":"1F410","🌙":"1F319","🌾":"1F33E","🐄":"1F404","⛓️":"26D3","🍂":"1F342","🗿":"1F5FF","⛺":"26FA","👂":"1F442","⚔️":"2694","🍇":"1F347","🎁":"1F381","🪓":"1FA93","🐻":"1F43B","🐎":"1F40E","⏳":"23F3","🎶":"1F3B6","🔮":"1F52E","🧒":"1F9D2","📅":"1F4C5","🐏":"1F40F","👶":"1F476","🕳️":"1F573","🦹":"1F9B9","🔪":"1F52A","🪙":"1FA99","💰":"1F4B0","📆":"1F4C6","📖":"1F4D6","🏛️":"1F3DB","👫":"1F46B","🥉":"1F949","🛡️":"1F6E1","👴":"1F474","✂️":"2702","🫘":"1FAD8","😄":"1F604","📜":"1F4DC","✋":"270B","🙌":"1F64C","⛵":"26F5","💫":"1F4AB","🌀":"1F300","✨":"2728","🏨":"1F3E8","🏙️":"1F3D9","🛁":"1F6C1","⭐":"2B50","🤼":"1F93C","🧭":"1F9ED","🏕️":"1F3D5","🧔":"1F9D4","📗":"1F4D7","📘":"1F4D8","🪧":"1FAA7","🍞":"1F35E","🥖":"1F956","🥣":"1F963","👼":"1F47C","🧈":"1F9C8","🏜️":"1F3DC","🚢":"1F6A2","🌱":"1F331","🍯":"1F36F","☁️":"2601","😋":"1F60B","🏠":"1F3E0","👨‍🍳":"1F468-200D-1F373","🥚":"1F95A","😤":"1F624","🦊":"1F98A","🏚️":"1F3DA","🌫️":"1F32B","👃":"1F443","🌋":"1F30B","📣":"1F4E3","💃":"1F483","⚡":"26A1","🗣️":"1F5E3","🍷":"1F377","🍶":"1F376","✍️":"270D","🔗":"1F517","🥊":"1F94A","🗺️":"1F5FA","📍":"1F4CD","🏅":"1F3C5","❓":"2753","🪜":"1FA9C","💍":"1F48D","🦁":"1F981","🎺":"1F3BA","🪕":"1FA95","🐦‍⬛":"1F426-200D-2B1B","🗑️":"1F5D1","💡":"1F4A1","🥯":"1F96F","⬜":"2B1C","🪔":"1FA94"}};
+const PICS={"P":{"oil":{"tot":["🪨","🕯️","👑","🪕","🏛️","🐎","👶","🕎"],"links":["🪕","👑","🏛️","🐎","👶","🕯️","🕎","🪨"],"chrono":["🕯️","🪨","👑","🏛️","🐎","🕎"],"ko":["🪕","👑","👶","🏛️","🕯️","🪕","🪕","🐎","🕎","🕯️"],"who":["🪨","🕯️","👑","🪕","🏛️","🐎","👶","🕎"]},"stones":{"tot":["🪨","🔟","💎","⛰️","🔥","🪨","🌊","🧱"],"links":["🔟","💎","⛰️","🔥","🪨","🌊","🪨","🧱"],"chrono":["🔟","🪨","💎","🪨","🔥","🧱"],"ko":["🌊","🔟","🔟","💎","⛰️","🔥","🔥","🪨","🧱","🔟"],"who":["🪨","🔟","💎","⛰️","🔥","🪨","🌊","🧱"]},"dreams":{"tot":["🤴","🪜","🌾","🍇","🐄","👑","🗿","🦁"],"links":["🌾","🐄","🦁","🗿","🪜","🍇","👑","🤴"],"chrono":["🌾","🤴","🪜","🍇","👑","🗿"],"ko":["🪜","🌾","🌾","🍇","🐄","🍇","🗿","👑","🦁","🌾"],"who":["🤴","🪜","🌾","🍇","🐄","👑","🗿","🦁"]},"coins":{"tot":["🏜️","🕳️","🪙","🌾","🏰","🏺","💍","🛡️"],"links":["🏜️","🌾","🏺","🏰","🕳️","💍","🪙","🛡️"],"chrono":["🕳️","🏜️","🌾","🏺","💍","🛡️"],"ko":["🏜️","🏺","💍","🏰","🌾","🕳️","🪙","🕳️","🌾","🏰"],"who":["🏜️","🕳️","🪙","🌾","🏰","🏺","💍","🛡️"]},"names":{"tot":["⭐","⛺","😄","🤼","🏺","🧭","🎺","🦁"],"links":["⭐","🧭","⛺","🎺","😄","🦁","🤼","🏺"],"chrono":["🧭","⭐","🤼","🏺","🎺","🦁"],"ko":["⭐","🤼","😄","⭐","😄","⛺","🧭","🎺","🏺","🧭"],"who":["⭐","⛺","😄","🤼","🏺","🧭","🎺","🦁"]},"bread":{"tot":["🍷","☁️","🍞","🫓","🌾","🥖","🧺","⬜"],"links":["🫓","🥖","☁️","🌾","🍞","🧺","⬜","🍷"],"chrono":["☁️","🍷","🫓","🌾","🧺","⬜"],"ko":["🫓","🍞","🧺","🫓","🥖","🌾","🫓","☁️","🫓","🥖"],"who":["🍷","☁️","🍞","🫓","🌾","🥖","🧺","⬜"]},"fire":{"tot":["🏺","🐏","🌳","🌙","⛰️","⚡","🧱","🕎"],"links":["🌳","🧱","⛰️","🏺","🌙","🕎","⚡","🐏"],"chrono":["⛰️","🐏","🌳","⚡","🧱","🕎"],"ko":["🌙","🕎","⛰️","🌳","🧱","🏺","🐏","🌳","⚡","🕎"],"who":["🏺","🐏","🌳","🌙","⛰️","⚡","🧱","🕎"]}},"F":{"🕯️":"1F56F","🔥":"1F525","🕎":"1F54E","🪨":"1FAA8","👑":"1F451","🫗":"1FAD7","🤲":"1F932","🏺":"1F3FA","🫒":"1FAD2","🖌️":"1F58C","🥞":"1F95E","🌳":"1F333","📯":"1F4EF","🫙":"1FAD9","⚖️":"2696","🤒":"1F912","🔨":"1F528","🧺":"1F9FA","💧":"1F4A7","🪵":"1FAB5","⚙️":"2699","📐":"1F4D0","🐑":"1F411","🐂":"1F402","🎋":"1F38B","🌿":"1F33F","🫓":"1FAD3","🔟":"1F51F","💎":"1F48E","💠":"1F4A0","🪣":"1FAA3","🎯":"1F3AF","😠":"1F620","🪑":"1FA91","⛰️":"26F0","🤝":"1F91D","⛏️":"26CF","🧱":"1F9F1","🙏":"1F64F","🔄":"1F504","🏔️":"1F3D4","📢":"1F4E2","🤍":"1F90D","🐛":"1F41B","🌊":"1F30A","🏞️":"1F3DE","👣":"1F463","💦":"1F4A6","🚪":"1F6AA","🔤":"1F524","📏":"1F4CF","🏰":"1F3F0","🧍":"1F9CD","🟩":"1F7E9","🤴":"1F934","🏃":"1F3C3","🐪":"1F42A","🐐":"1F410","🌙":"1F319","🌾":"1F33E","🐄":"1F404","⛓️":"26D3","🍂":"1F342","🗿":"1F5FF","⛺":"26FA","👂":"1F442","⚔️":"2694","🍇":"1F347","🎁":"1F381","🪓":"1FA93","🐻":"1F43B","🐎":"1F40E","⏳":"23F3","🎶":"1F3B6","🔮":"1F52E","🧒":"1F9D2","📅":"1F4C5","🐏":"1F40F","👶":"1F476","🕳️":"1F573","🦹":"1F9B9","🔪":"1F52A","🪙":"1FA99","💰":"1F4B0","📆":"1F4C6","📖":"1F4D6","🏛️":"1F3DB","👫":"1F46B","🥉":"1F949","🛡️":"1F6E1","👴":"1F474","✂️":"2702","🫘":"1FAD8","😄":"1F604","📜":"1F4DC","✋":"270B","🙌":"1F64C","⛵":"26F5","💫":"1F4AB","🌀":"1F300","✨":"2728","🏨":"1F3E8","🏙️":"1F3D9","🛁":"1F6C1","⭐":"2B50","🤼":"1F93C","🧭":"1F9ED","🏕️":"1F3D5","🧔":"1F9D4","📗":"1F4D7","📘":"1F4D8","🪧":"1FAA7","🍞":"1F35E","🥖":"1F956","🥣":"1F963","👼":"1F47C","🧈":"1F9C8","🏜️":"1F3DC","🚢":"1F6A2","🌱":"1F331","🍯":"1F36F","☁️":"2601","😋":"1F60B","🏠":"1F3E0","👨‍🍳":"1F468-200D-1F373","🥚":"1F95A","😤":"1F624","🦊":"1F98A","🏚️":"1F3DA","🌫️":"1F32B","👃":"1F443","🌋":"1F30B","📣":"1F4E3","💃":"1F483","⚡":"26A1","🗣️":"1F5E3","🍷":"1F377","🍶":"1F376","✍️":"270D","🔗":"1F517","🥊":"1F94A","🗺️":"1F5FA","📍":"1F4CD","🏅":"1F3C5","❓":"2753","🕍":"1F54D","⚫":"26AB","⛲":"26F2","🥐":"1F950","🗑️":"1F5D1","💍":"1F48D","💡":"1F4A1","🦁":"1F981","🐺":"1F43A","🏆":"1F3C6","🇮🇱":"1F1EE-1F1F1","🐦‍⬛":"1F426-200D-2B1B","📦":"1F4E6","🥯":"1F96F","🪕":"1FA95","🪜":"1FA9C","🎺":"1F3BA","⬜":"2B1C","💨":"1F4A8","🪔":"1FA94","🔦":"1F526","💵":"1F4B5"}};
 const LINKS2={
  "oil": {
   "title": "Anointed with oil",
@@ -2293,9 +2297,9 @@ const LINKS2={
   ]
  }
 };
-const LINKSR={"oil":[{"title":"Two menorahs","b":{"T0":"Seven lamps","T1":"Eight lights","M0":"Lit in the evening"},"cards":[{"n":"The Menorah in the Mishkan","p":"🕯️","img":"oil_ko_2","f":"Seven lamps, lit by Aharon every evening to burn until morning.","s":"Shemos 25:37; 27:21"},{"n":"The Chanukah menorah","p":"🕎","img":"oil_tot_2","f":"Eight lights, lit after nightfall for the eight days of Chanukah.","s":"Shabbos 21b"}]},{"title":"Oil in the Mishkan","b":{"T0":"Mixed with spices","T1":"Only the first drop from crushed olives","M0":"Commanded in Sefer Shemos","VL0":"Put on a person's head","VR0":"The number seven","B":"Part of becoming tahor"},"cards":[{"n":"Shemen HaMishchah","p":"🫗","img":"oil_ko_7","f":"The anointing oil, made with myrrh, cinnamon, cane and cassia, and poured on Aharon's head.","s":"Shemos 30:23-30; Vayikra 8:12"},{"n":"Oil for the Menorah","p":"💧","img":"oil_ko_1","f":"Pure olive oil, 'kasis': the first drop from olives crushed in a mortar, for the Menorah's seven lamps.","s":"Shemos 27:20; Rashi"},{"n":"The metzora's oil","p":"🤲","img":"oil_tot_5","f":"When a metzora became tahor, the kohen sprinkled the oil seven times, put it on his ear, thumb and toe, and the rest on his head.","s":"Vayikra 14:15-18"}]},{"title":"Anointed kings","b":{"T0":"Youngest of eight brothers","T1":"From shevet Binyamin","M0":"Anointed by Shmuel","VL0":"Anointed from a horn (keren)","VR0":"Anointed from a flask (pach)","M1":"Anointed while another king still reigned"},"cards":[{"n":"Dovid","p":"🪕","img":"oil_lk_0","f":"Shmuel took the horn of oil and anointed him among his brothers. He was the youngest of Yishai's eight sons.","s":"Shmuel I 16:10-13; 17:12-14"},{"n":"Shaul","p":"👑","img":"oil_lk_1","f":"Shmuel poured a flask of oil on Shaul's head. Chazal: Dovid and Shlomo, whose kingdoms lasted, were anointed from a horn; Shaul and Yehu from a flask.","s":"Shmuel I 9:21, 10:1; Megillah 14a"},{"n":"Shlomo","p":"🏛️","img":"oil_lk_2","f":"Tzadok anointed Shlomo with the horn of oil at the Gichon, while Dovid was still alive.","s":"Melachim I 1:38-39"},{"n":"Yehu","p":"🐎","img":"oil_lk_3","f":"Elisha's student poured a flask of oil on his head in an inner room, while Yehoram still sat on the throne.","s":"Melachim II 9:1-6"}]},{"title":"Oil stories","b":{"T0":"Lasted eight days","T1":"Vinegar burned instead of oil","M0":"A miracle told in the Gemara","VL0":"Linked to the Menorah of the Beis HaMikdash","VR0":"Happened to a woman at home","M1":"Oil that never ran out","VL1":"Oil kept flowing into vessels","VR1":"A navi helped a widow","B":"Sold the oil to pay a debt"},"cards":[{"n":"The Chanukah flask","p":"🕎","img":"fire_ko_7","f":"One sealed flask lit the Menorah of the Beis HaMikdash for eight days.","s":"Shabbos 21b"},{"n":"Rabbi Chanina's vinegar","p":"🪔","img":"oil_tot_0","f":"His daughter filled the Shabbos lamp with vinegar by mistake. He said: the One who told oil to burn will tell vinegar to burn. It burned until Havdalah.","s":"Taanis 25a"},{"n":"Zecharya's menorah","p":"✨","img":"oil_ko_8","f":"A vision of a golden menorah with two olive trees pouring oil into its bowl without end. It is read on Shabbos Chanukah.","s":"Zecharya 4:2-3, 12"},{"n":"The widow of Tzarfas","p":"🏺","img":"oil_tot_7","f":"She gave Eliyahu bread made from her last oil. Her jug of oil never ran out until the rain came.","s":"Melachim I 17:12-16"},{"n":"Elisha's widow","p":"🫙","img":"coins_lk_2","f":"Her one jug filled every jar she borrowed and stopped only when the jars ran out. Elisha told her to sell the oil and pay her debt.","s":"Melachim II 4:1-7"}]}],"bread":[{"title":"Matzah and chametz","b":{"T0":"Must not rise","T1":"Must be chametz","M0":"Part of a Yom Tov"},"cards":[{"n":"Matzah at the Seder","p":"🫓","img":"bread_lkd_0","f":"Eaten on the first night of Pesach, to remember the dough that had no time to rise when we left Mitzrayim.","s":"Shemos 12:18, 39"},{"n":"Shtei HaLechem","p":"🥖","img":"bread_lk_1","f":"Two loaves of chametz wheat bread, brought in the Beis HaMikdash on Shavuos.","s":"Vayikra 23:17"}]},{"title":"Shabbos breads","b":{"T0":"Set out on a golden table","T1":"Fell from heaven","M0":"Stayed fresh by a miracle","VL0":"Changed or eaten every Shabbos","VR0":"The Friday double portion","B":"On every Shabbos table today"},"cards":[{"n":"Lechem HaPanim","p":"🫓","img":"bread_lk_0","f":"Twelve loaves on the golden Shulchan, replaced every Shabbos. Chazal say they were still warm a week later.","s":"Vayikra 24:5-9; Chagigah 26b"},{"n":"The Maan","p":"☁️","img":"bread_lk_2","f":"Maan left overnight rotted, but the double portion that fell on Friday stayed fresh for Shabbos.","s":"Shemos 16:20-24"},{"n":"Lechem Mishneh","p":"🍞","img":"bread_lk_4","f":"Two whole loaves at every Shabbos meal, for the double portion of Maan that fell on Friday.","s":"Shemos 16:22; Shabbos 117b"}]},{"title":"Barley and the harvest","b":{"T0":"Starts the count to Shavuos","T1":"Brought to the kohen in a basket","M0":"From the first of the harvest","VL0":"Made of barley","VR0":"Linked to Shavuos","M1":"In the days of the Shoftim"},"cards":[{"n":"The Omer","p":"🌾","img":"bread_lk_3","f":"An omer of the first barley, brought on the second day of Pesach. Sefiras HaOmer counts from that day.","s":"Vayikra 23:10-16"},{"n":"Bikkurim","p":"🍇","img":"bread_ch_1","f":"The first fruits of the seven species, brought in a basket to the Beis HaMikdash starting from Shavuos.","s":"Devarim 26:1-4; Bikkurim 1:3"},{"n":"Gidon's barley loaf","p":"🥯","img":"bread_ch_2","f":"A Midyani soldier dreamed that a loaf of barley bread rolled into the camp and knocked over a tent. Gidon heard it and knew he would win.","s":"Shoftim 7:13-15"},{"n":"Rus in Boaz's field","p":"🌱","img":"bread_tot_6","f":"Rus gleaned barley in Boaz's field, and he shared his bread with her. Megillas Rus is read on Shavuos.","s":"Rus 1:1, 2:14-17"}]},{"title":"Bread from Hashem","b":{"T0":"Brought by a malach","T1":"Her flour never ran out","M0":"Fed Eliyahu HaNavi","VL0":"Bread that appeared by a miracle","VR0":"During the drought in Achav's time","M1":"Hashem sent food in a surprising way","VL1":"Bread in a time of hunger","VR1":"Food brought to a navi","B":"Twenty loaves fed a hundred men"},"cards":[{"n":"Eliyahu's cake","p":"🔥","img":"bread_ko_3","f":"Eliyahu fell asleep under a broom tree. A malach woke him with a cake baked on hot stones, and he walked forty days on its strength.","s":"Melachim I 19:5-8"},{"n":"The widow of Tzarfas","p":"🥣","img":"bread_tot_0","f":"She baked her last flour into bread for Eliyahu. Her jar of flour and jug of oil did not run out until the rain came.","s":"Melachim I 17:10-16"},{"n":"Rabbi Chanina's oven","p":"🧱","img":"bread_tot_4","f":"Rabbi Chanina ben Dosa's wife was so poor she heated an empty oven on Erev Shabbos. A neighbor peeked in, and it was full of bread.","s":"Taanis 24b-25a"},{"n":"Eliyahu's ravens","p":"🐦‍⬛","img":"bread_ko_1","f":"During the drought, Eliyahu hid by Nachal Kris, and ravens brought him bread and meat every morning and evening.","s":"Melachim I 17:3-6"},{"n":"Elisha's twenty loaves","p":"🧺","img":"bread_lk_5","f":"In a famine, a man brought Elisha twenty barley loaves. A hundred men ate, and there was food left over.","s":"Melachim II 4:38, 42-44"}]}],"stones":[{"title":"Stones with a story","b":{"T0":"Its broken pieces were kept in the Aron","T1":"Worn over the heart","M0":"Engraved with writing","VL0":"The Torah was written on it","VR0":"Hashem answered through it","M1":"A mountain where a mizbeach was built","VL1":"Set up after crossing the Yarden","VR1":"Covered with water","M2":"Set up by Yehoshua","VL2":"Set up as a monument or a sign","VR2":"Set up by a ruler of the people","M3":"Tied to the place of the Beis HaMikdash"},"cards":[{"n":"The Luchos","p":"🔟","f":"The broken first luchos were placed in the Aron together with the second ones.","s":"Bava Basra 14b","img":"stones_lk_0"},{"n":"The Choshen","p":"💎","f":"Twelve stones engraved with the shevatim's names, worn on Aharon's heart. The Urim v'Tumim inside gave Hashem's answers.","s":"Shemos 28:15-30","img":"stones_lk_1"},{"n":"Har Eival","p":"⛰️","f":"Yehoshua built a mizbeach of whole stones on Har Eival and wrote the Torah on the stones.","s":"Devarim 27:2-8; Yehoshua 8:30-32","img":"stones_lk_2"},{"n":"Har HaCarmel","p":"🔥","f":"Eliyahu rebuilt the mizbeach with 12 stones, had it drenched with water, and davened 'Aneini'. Fire came down.","s":"Melachim I 18:30-38","img":"stones_lk_3"},{"n":"The stones at Gilgal","p":"🪨","f":"Twelve stones carried out of the Yarden and set up by Yehoshua at Gilgal.","s":"Yehoshua 4:19-20","img":"stones_lk_4"},{"n":"The stones in the Yarden","p":"🌊","f":"Yehoshua also set up twelve stones in the middle of the river, where the kohanim had stood. The water flowed back over them.","s":"Yehoshua 4:9, 18","img":"stones_lk_5"},{"f":"Yaakov set up the stone as a matzeivah. Chazal teach the place he slept was Har HaMoriah.","s":"Bereishis 28:18; Rashi 28:17","n":"Yaakov's pillar","p":"🪨","img":"stones_ch_5"},{"f":"Hordos, king of Yehuda, rebuilt the Beis HaMikdash and its walls. The Kosel is part of that wall.","s":"Bava Basra 4a","n":"The Kosel stones","p":"🧱","img":"stones_ko_1"}]}],"dreams":[{"title":"Dreamers and interpreters","b":{"T0":"Saw his brothers bow down","T1":"Dreamed by the Nile","M0":"Had two dreams","VL0":"Interpreted a foreign king's dream","VR0":"His wise men couldn't explain his dream","M1":"Lived in Bavel","VL1":"Saw malachim in a night vision","VR1":"Dreamed about a tree or a vine","M2":"His dream brought good news","VL2":"Hashem promised him something in the dream","VR2":"Not from Bnei Yisrael","M3":"A king"},"cards":[{"n":"Yosef","p":"🌾","f":"Two dreams: sheaves bowing to his sheaf, and the sun, moon and eleven stars bowing to him.","s":"Bereishis 37:5-10","img":"dreams_lk_0"},{"n":"Paroh","p":"🐄","f":"Two dreams by the Nile, cows and ears of grain. None of his chartumim could explain them.","s":"Bereishis 41:1-8","img":"dreams_lk_1"},{"n":"Daniel","p":"🦁","f":"He told Nevuchadnetzar his dream and its meaning. Later, in his own night visions, he spoke with malachim.","s":"Daniel 2; 7:16; 8:16","img":"dreams_lk_2"},{"n":"Nevuchadnetzar","p":"🗿","f":"His wise men couldn't tell him his dream of the statue. Later he dreamed of a great tree cut down.","s":"Daniel 2:10-11; 4:7-11","img":"dreams_lk_3"},{"n":"Yaakov","p":"🪜","f":"Malachim went up and down the ladder, and Hashem promised him the land and His protection.","s":"Bereishis 28:12-15","img":"dreams_lk_4"},{"n":"Paroh's butler","p":"🍇","f":"A vine with three branches. Yosef told him he'd be back at his post in three days.","s":"Bereishis 40:9-13","img":"dreams_lk_5"},{"f":"Hashem told Shlomo to ask for anything, and promised him wisdom, riches and honor.","s":"Melachim I 3:5-13","n":"Shlomo","p":"👑","img":"dreams_tot_3"},{"f":"The king of Gerar. Hashem warned him in a dream to return Sarah.","s":"Bereishis 20:2-7","n":"Avimelech","p":"🤴","img":"dreams_lkd_0"}]}],"coins":[{"title":"Paid in silver","b":{"T0":"Bought a burial cave","T1":"Bought a threshing floor","M0":"Paid full price for land offered as a gift","VL0":"Weighed out the silver before witnesses","VR0":"A king who bought land","M1":"Bought land in the days of the kings","VL1":"Thrown into a pit","VR1":"Silver counted in kikar (talents)","M2":"Was given the king's signet ring","VL2":"Lived in Paroh's palace","VR2":"Lived after the first Beis HaMikdash was destroyed","M3":"Tied to a shekel coin"},"cards":[{"n":"Avraham","p":"🏜️","f":"Efron offered the cave free. Avraham weighed out 400 shekel of silver in front of the Bnei Ches.","s":"Bereishis 23:11-16","img":"coins_lk_0"},{"n":"Dovid","p":"🌾","f":"Aravna offered his threshing floor free. Dovid insisted on paying. It became the site of the Beis HaMikdash.","s":"Shmuel II 24:21-24; Divrei HaYamim I 21:25","img":"coins_lk_1"},{"n":"Yirmiyahu","p":"🏺","f":"During the siege he bought his cousin's field for 17 shekel, weighed before witnesses, and sealed the deed in a clay jar.","s":"Yirmiyahu 32:9-14","img":"coins_lk_2"},{"n":"Omri","p":"🏰","f":"He bought the hill of Shomron from Shemer for two kikar of silver and built his capital there.","s":"Melachim I 16:24","img":"coins_lk_3"},{"n":"Yosef","p":"🕳️","f":"His brothers threw him into a pit and sold him. Later Paroh took off his own ring and put it on Yosef's hand.","s":"Bereishis 37:24-28; 41:42","img":"coins_lk_4"},{"n":"Haman","p":"💍","f":"He offered Achashverosh 10,000 kikar of silver, and the king handed him his signet ring.","s":"Esther 3:9-10","img":"coins_lk_5"},{"f":"Raised in Paroh's palace. Rashi: Hashem showed Moshe a coin of fire to explain the half-shekel.","s":"Shemos 2:10; Rashi, Shemos 30:13","n":"Moshe","p":"🪙","img":"coins_ch_3"},{"f":"He led the revolt against Rome about 60 years after the second churban, and struck his own shekel coins.","s":"Bar Kochba coins","n":"Bar Kochba","p":"🛡️","img":"coins_ch_4"}]}],"names":[{"title":"What's in a name","b":{"T0":"Renamed by Hashem","T1":"Renamed by Moshe","M0":"A letter was added to the name","VL0":"Received the letter hei","VR0":"Led Bnei Yisrael in war","M1":"Known by two names","VL1":"Linked to laughter","VR1":"Given a name tied to an idol","M2":"Nearly killed, then saved by a malach","VL2":"One of the three Avos","VR2":"Explained a foreign king's dream","M3":"Spent his last years in Mitzrayim"},"cards":[{"n":"Avraham","p":"⭐","f":"Hashem added a hei: 'No longer will your name be Avram.'","s":"Bereishis 17:5","img":"names_lk_0"},{"n":"Yehoshua","p":"🧭","f":"Moshe added a yud and called Hoshea bin Nun 'Yehoshua'. He led the war against Amalek and the conquest of the land.","s":"Bamidbar 13:16; Shemos 17:9","img":"names_lk_1"},{"n":"Sarah","p":"⛺","f":"Sarai became Sarah with a hei. Chazal: the yud that left her name went to Yehoshua.","s":"Bereishis 17:15; Yerushalmi Sanhedrin 2:6","img":"names_lk_2"},{"n":"Gidon","p":"🎺","f":"After he tore down the Baal mizbeach, his father called him Yerubaal: 'Let the Baal fight him.' He led the war against Midyan.","s":"Shoftim 6:32; 7","img":"names_lk_3"},{"n":"Yitzchak","p":"😄","f":"Named for laughter ('tzchok'). At the Akeidah, a malach called out and stopped Avraham's hand.","s":"Bereishis 21:6; 22:11-12","img":"names_lk_4"},{"n":"Daniel","p":"🦁","f":"Nevuchadnetzar named him Beltshatzar, after his god. In the lions' den, a malach shut the lions' mouths.","s":"Daniel 4:5; 6:23","img":"names_lk_5"},{"f":"Yaakov, the third of the Avos, went down to Mitzrayim and lived there 17 years.","s":"Bereishis 47:28","n":"Yaakov","p":"🤼","img":"names_ch_1"},{"f":"Yosef explained Paroh's dreams and lived out his life in Mitzrayim.","s":"Bereishis 41; 50:22","n":"Yosef","p":"🏺","img":"names_ch_2"}]}],"fire":[{"title":"Fire in Tanach","b":{"T0":"Hashem spoke to Moshe from it","T1":"Built at Nevuchadnetzar's order","M0":"Fire that didn't burn up what was inside","VL0":"At Har Chorev, the mountain of Hashem","VR0":"Someone was thrown in and came out alive","M1":"Paired with the words 'asher hotzeisicha'","VL1":"Fire seen by all Bnei Yisrael in the midbar","VR1":"Told by Chazal, not written in Tanach","M2":"Gave light at night","VL2":"Fire sent by Hashem","VR2":"On Har HaMoriah, the site of the Beis HaMikdash","M3":"A korban on a mizbeach"},"cards":[{"n":"The burning bush","p":"🌳","f":"The bush burned but wasn't consumed. Hashem called to Moshe from it at Chorev.","s":"Shemos 3:1-4","img":"fire_lk_0"},{"n":"The furnace in Bavel","p":"🧱","f":"Chananya, Mishael and Azarya came out without even the smell of fire on them.","s":"Daniel 3:19-27","img":"fire_lk_1"},{"n":"Har Sinai","p":"⛰️","f":"The mountain burned with fire, and Hashem said: 'Anochi Hashem Elokecha asher hotzeisicha.'","s":"Devarim 4:11; Shemos 20:2","img":"fire_lk_2"},{"n":"Avraham in Ur Kasdim","p":"🏺","f":"Chazal: Nimrod threw Avraham into a furnace and he came out. 'Ani Hashem asher hotzeisicha me'Ur Kasdim.'","s":"Bereishis Rabbah 38:13; Bereishis 15:7","img":"fire_lk_3"},{"n":"The pillar of fire","p":"🌙","f":"It lit the way at night, in front of the whole nation.","s":"Shemos 13:21-22","img":"fire_lk_4"},{"n":"The Chanukah lights","p":"🕎","f":"One flask of oil burned for eight nights. The story is in the Gemara, not in Tanach.","s":"Shabbos 21b","img":"fire_lk_5"},{"f":"Fire from Hashem came down and consumed Eliyahu's korban.","s":"Melachim I 18:38","n":"Eliyahu on Carmel","p":"⚡","img":"fire_ch_0"},{"f":"The Akeidah was on Har HaMoriah. Avraham offered the ram on the mizbeach.","s":"Bereishis 22:2,13; Divrei HaYamim II 3:1","n":"The Akeidah","p":"🐏","img":"fire_tot_4"}]}]};
+const LINKSR={"oil":[{"title":"Two menorahs","b":{"T0":"Seven lamps","T1":"Eight lights","M0":"Lit in the evening"},"cards":[{"n":"The Menorah in the Mishkan","p":"🕯️","img":"oil_ko_2","f":"Seven lamps, lit by Aharon every evening to burn until morning.","s":"Shemos 25:37; 27:21"},{"n":"The Chanukah menorah","p":"🕎","img":"oil_tot_2","f":"Eight lights, lit after nightfall for the eight days of Chanukah.","s":"Shabbos 21b"}]},{"title":"Oil in the Mishkan","b":{"T0":"Mixed with spices","T1":"Only the first drop from crushed olives","M0":"Commanded in Sefer Shemos","VL0":"Put on a person's head","VR0":"The number seven","B":"Part of becoming tahor"},"cards":[{"n":"Shemen HaMishchah","p":"🫗","img":"oil_ko_7","f":"The anointing oil, made with myrrh, cinnamon, cane and cassia, and poured on Aharon's head.","s":"Shemos 30:23-30; Vayikra 8:12"},{"n":"Oil for the Menorah","p":"💧","img":"oil_ko_1","f":"Pure olive oil, 'kasis': the first drop from olives crushed in a mortar, for the Menorah's seven lamps.","s":"Shemos 27:20; Rashi"},{"n":"The metzora's oil","p":"🤲","img":"oil_tot_5","f":"When a metzora became tahor, the kohen sprinkled the oil seven times, put it on his ear, thumb and toe, and the rest on his head.","s":"Vayikra 14:15-18"}]},{"title":"Anointed kings","b":{"T0":"Youngest of eight brothers","T1":"From shevet Binyamin","M0":"Anointed by Shmuel","VL0":"Anointed from a horn (keren)","VR0":"Anointed from a flask (pach)","M1":"Anointed while another king still reigned"},"cards":[{"n":"Dovid","p":"🪕","img":"oil_lk_0","f":"Shmuel took the horn of oil and anointed him among his brothers. He was the youngest of Yishai's eight sons.","s":"Shmuel I 16:10-13; 17:12-14"},{"n":"Shaul","p":"👑","img":"oil_lk_1","f":"Shmuel poured a flask of oil on Shaul's head. Chazal: Dovid and Shlomo, whose kingdoms lasted, were anointed from a horn; Shaul and Yehu from a flask.","s":"Shmuel I 9:21, 10:1; Megillah 14a"},{"n":"Shlomo","p":"🏛️","img":"oil_lk_2","f":"Tzadok anointed Shlomo with the horn of oil at the Gichon, while Dovid was still alive.","s":"Melachim I 1:38-39"},{"n":"Yehu","p":"🐎","img":"oil_lk_3","f":"Elisha's student poured a flask of oil on his head in an inner room, while Yehoram still sat on the throne.","s":"Melachim II 9:1-6"}]},{"title":"Oil stories","b":{"T0":"Lasted eight days","T1":"Vinegar burned instead of oil","M0":"A miracle told in the Gemara","VL0":"Linked to the Menorah of the Beis HaMikdash","VR0":"Happened to a woman at home","M1":"Oil that never ran out","VL1":"Oil kept flowing into vessels","VR1":"A navi helped a widow","B":"Sold the oil to pay a debt"},"cards":[{"n":"The Chanukah flask","p":"🕎","img":"fire_ko_7","f":"One sealed flask lit the Menorah of the Beis HaMikdash for eight days.","s":"Shabbos 21b"},{"n":"Rabbi Chanina's vinegar","p":"🪔","img":"oil_tot_0","f":"His daughter filled the Shabbos lamp with vinegar by mistake. He said: the One who told oil to burn will tell vinegar to burn. It burned until Havdalah.","s":"Taanis 25a"},{"n":"Zecharya's menorah","p":"✨","img":"oil_ko_8","f":"A vision of a golden menorah with two olive trees pouring oil into its bowl without end. It is read on Shabbos Chanukah.","s":"Zecharya 4:2-3, 12"},{"n":"The widow of Tzarfas","p":"🏺","img":"oil_tot_7","f":"She gave Eliyahu bread made from her last oil. Her jug of oil never ran out until the rain came.","s":"Melachim I 17:12-16"},{"n":"Elisha's widow","p":"🫙","img":"coins_lk_2","f":"Her one jug filled every jar she borrowed and stopped only when the jars ran out. Elisha told her to sell the oil and pay her debt.","s":"Melachim II 4:1-7"}]}],"stones":[{"title":"Stones with writing","b":{"T0":"The Aseres HaDibros","T1":"On the Kohen Gadol's shoulders","M0":"Words carved into stone"},"cards":[{"n":"The Luchos","p":"🔟","img":"stones_lk_0","f":"Two stone tablets with the Aseres HaDibros, kept in the Aron.","s":"Shemos 31:18; Devarim 10:1-5"},{"n":"The Avnei Shoham","p":"⚫","img":"stones_lkd_0","f":"Two shoham stones on the Kohen Gadol's shoulders, each engraved with the names of six shevatim.","s":"Shemos 28:9-12"}]},{"title":"Twelve stones","b":{"T0":"Set up at the first camp in Eretz Yisroel","T1":"Fire came down on them","M0":"Twelve stones for twelve shevatim","VL0":"Set up by Yehoshua","VR0":"Covered with water","B":"Set up in the middle of the riverbed"},"cards":[{"n":"The stones at Gilgal","p":"🪨","img":"stones_ch_1","f":"Twelve stones carried out of the Yarden and set up at Gilgal, one for each shevet.","s":"Yehoshua 4:3-8, 20"},{"n":"Eliyahu's mizbeach","p":"🔥","img":"stones_lk_3","f":"Eliyahu built a mizbeach of twelve stones, one for each shevet, and had it soaked with water. Fire came down and burned it all.","s":"Melachim I 18:31-38"},{"n":"The stones in the Yarden","p":"🌊","img":"stones_lk_5","f":"Twelve stones set up in the riverbed where the kohanim stood with the Aron. The water came back over them.","s":"Yehoshua 4:9, 18"}]},{"title":"Yaakov's stones","b":{"T0":"He slept on it","T1":"Rolled off a well by one man","M0":"On Yaakov's way to Charan","VL0":"Set up as a matzeivah (monument)","VR0":"Tied to Rachel","M1":"On Yaakov's way back home"},"cards":[{"n":"Yaakov's pillar","p":"🪨","img":"stones_lkd_2","f":"He slept on the stones at Beis El, then stood one up as a pillar and poured oil on it.","s":"Bereishis 28:11, 18"},{"n":"The stone on the well","p":"⛲","img":"stones_tot_3","f":"When Yaakov saw Rachel, he rolled the heavy stone off the well by himself.","s":"Bereishis 29:2-10"},{"n":"Gal-Ed","p":"🪨","img":"stones_tot_6","f":"Yaakov and Lavan piled up a heap of stones, and Yaakov set up a pillar, as a sign of their treaty.","s":"Bereishis 31:45-52"},{"n":"Kever Rachel","p":"🕍","img":"stones_x_0","f":"Rachel died on the way to Beis Lechem, and Yaakov set up a pillar on her grave.","s":"Bereishis 35:19-20"}]},{"title":"Stones of Yerushalayim","b":{"T0":"Built by Hordos","T1":"The world was founded from it","M0":"On Har HaBayis","VL0":"Stones for the Beis HaMikdash","VR0":"A famous stone in Yerushalayim","M1":"Told about in the Gemara","VL1":"Cut without iron tools","VR1":"A place to find answers","B":"Twelve precious stones"},"cards":[{"n":"The Kosel stones","p":"🧱","img":"stones_ko_1","f":"Huge stones from Hordos's rebuilding of the Beis HaMikdash. The Kosel still stands.","s":"Bava Basra 4a"},{"n":"The Even HaShesiyah","p":"⛰️","img":"stones_ko_2","f":"The foundation stone in the Kodesh HaKodashim. Chazal say the world was founded from it.","s":"Yoma 54b; Mishnah Yoma 5:2"},{"n":"The Shamir","p":"🐛","img":"stones_ko_0","f":"Shlomo used the Shamir, a tiny creature, to cut the stones of the Beis HaMikdash, since no iron tool was used.","s":"Gittin 68a; Melachim I 6:7"},{"n":"The Even HaToen","p":"🪨","img":"stones_ch_4","f":"A stone in Yerushalayim where people announced lost items and their owners came to claim them.","s":"Bava Metzia 28b"},{"n":"The stones of the Choshen","p":"💎","img":"stones_lk_1","f":"Twelve precious stones engraved by the Shamir. Through the Urim VeTumim the Kohen Gadol got answers.","s":"Sotah 48b; Shemos 28:17-30"}]}],"dreams":[{"title":"Yosef's two dreams","b":{"T0":"Sheaves in a field","T1":"The sun, the moon and eleven stars","M0":"Something bowed down to Yosef"},"cards":[{"n":"Yosef's sheaves","p":"🌾","img":"dreams_lk_0","f":"His brothers' sheaves stood around his sheaf and bowed to it.","s":"Bereishis 37:7"},{"n":"Sun, moon and stars","p":"🌙","img":"dreams_tot_5","f":"The sun, the moon and eleven stars bowed to him. Even Yaakov wondered at it.","s":"Bereishis 37:9-10"}]},{"title":"Dreams in Mitzrayim","b":{"T0":"Three branches of grapes","T1":"Three baskets on his head","M0":"Dreamed in prison on the same night","VL0":"Led to Yosef getting out of prison","VR0":"Something gets eaten up","B":"Seven fat cows and seven thin cows"},"cards":[{"n":"The butler's dream","p":"🍇","img":"dreams_lk_5","f":"He squeezed the grapes into Paroh's cup. Two years later he told Paroh about Yosef.","s":"Bereishis 40:9-13; 41:9-13"},{"n":"The baker's dream","p":"🥐","img":"dreams_tot_6","f":"Birds ate the baked goods out of the top basket on his head.","s":"Bereishis 40:16-17"},{"n":"Paroh's cows","p":"🐄","img":"dreams_lk_1","f":"The thin cows ate the fat ones. Yosef was rushed out of prison to explain it.","s":"Bereishis 41:1-4, 14"}]},{"title":"Hashem speaks at night","b":{"T0":"Malachim going up and down","T1":"Asked for wisdom","M0":"Hashem promised him something","VL0":"Linked to Yaakov's trip to and from Charan","VR0":"A king","M1":"A non-Jew warned in a dream"},"cards":[{"n":"Yaakov's ladder","p":"🪜","img":"dreams_ch_2","f":"On the way to Charan, Hashem promised Yaakov the land and to watch over him.","s":"Bereishis 28:12-15"},{"n":"Shlomo at Givon","p":"👑","img":"dreams_tot_3","f":"Hashem said 'Ask what I should give you.' Shlomo asked for wisdom, and was promised wealth and honor too.","s":"Melachim I 3:5-13"},{"n":"Lavan's warning","p":"🐑","img":"dreams_ko_1","f":"When Lavan chased Yaakov home from Charan, Hashem warned him in a dream not to harm him.","s":"Bereishis 31:24"},{"n":"Avimelech's warning","p":"🏛️","img":"dreams_lkd_0","f":"Hashem came to the king of Gerar in a dream and warned him to give Sarah back.","s":"Bereishis 20:3-7"}]},{"title":"Dreams of kings and kingdoms","b":{"T0":"Overheard at night by Gidon","T1":"A great tree is chopped down","M0":"Bad news for the dreamer","VL0":"Something rolls in and knocks it down","VR0":"Animals in the dream","M1":"Shows four kingdoms","VL1":"Explained by Daniel","VR1":"In the days of Belshatzar","B":"Mene, mene, tekel ufarsin"},"cards":[{"n":"The Midyani's dream","p":"🥖","img":"dreams_lkd_2","f":"A Midyani soldier dreamed a barley loaf rolled into the camp and knocked over a tent. His friend said it meant Gidon would win.","s":"Shoftim 7:13-15"},{"n":"Nevuchadnetzar's tree","p":"🌳","img":"dreams_x_0","f":"A huge tree, with animals in its shade, was chopped down. It meant the king would live like an animal for seven years.","s":"Daniel 4:7-30"},{"n":"Nevuchadnetzar's statue","p":"🗿","img":"dreams_ch_5","f":"A stone rolled down and smashed the statue of gold, silver, copper and iron: four kingdoms.","s":"Daniel 2:31-45"},{"n":"Daniel's four beasts","p":"🦁","img":"dreams_lk_2","f":"In the first year of Belshatzar, Daniel dreamed of four beasts from the sea, also four kingdoms.","s":"Daniel 7:1-17"},{"n":"The writing on the wall","p":"✋","img":"dreams_lkd_1","f":"At Belshatzar's feast a hand wrote on the wall. Daniel read it: the kingdom would be taken that night.","s":"Daniel 5:5-28"}]}],"coins":[{"title":"Mitzvos paid in shekels","b":{"T0":"Everyone gives the same amount","T1":"Five shekels for a firstborn son","M0":"A mitzvah in the Torah paid in shekels"},"cards":[{"n":"Machatzis HaShekel","p":"🪙","img":"coins_ko_7","f":"Every man from twenty and up gave half a shekel, rich or poor, for the Mishkan and later for the korbanos.","s":"Shemos 30:13-15"},{"n":"Pidyon HaBen","p":"👶","img":"coins_tot_0","f":"A firstborn son is redeemed from a kohen for five shekels of silver.","s":"Bamidbar 18:15-16"}]},{"title":"Land bought for silver","b":{"T0":"Bought from Efron the Chiti","T1":"The deed was kept in a clay jar","M0":"The silver was weighed out","VL0":"Wouldn't take it as a gift","VR0":"Land in or near Yerushalayim","B":"Later the place of the Beis HaMikdash"},"cards":[{"n":"Me'aras HaMachpelah","p":"🏜️","img":"coins_ch_1","f":"Efron offered the cave for free, but Avraham weighed out 400 shekels.","s":"Bereishis 23:11-16"},{"n":"Yirmiyahu's field","p":"🏺","img":"coins_lk_2","f":"He weighed out 17 shekels for his cousin's field in Anasos, near Yerushalayim, and put the deed in a clay jar.","s":"Yirmiyahu 32:7-14"},{"n":"Aravna's threshing floor","p":"🌾","img":"coins_lk_1","f":"Aravna offered it as a gift, but Dovid said he would not bring korbanos that cost him nothing.","s":"Shmuel II 24:22-24"}]},{"title":"Silver that caused trouble","b":{"T0":"Sold for 20 pieces of silver","T1":"Hidden in Binyamin's sack","M0":"Part of Yosef and his brothers' story","VL0":"Silver to get rid of someone","VR0":"Hidden, then found","M1":"Brought trouble on all of Bnei Yisroel"},"cards":[{"n":"Yosef is sold","p":"🐪","img":"coins_ko_9","f":"His brothers sold him to a caravan of Yishmaelim for twenty pieces of silver.","s":"Bereishis 37:28"},{"n":"Yosef's silver goblet","p":"🏆","img":"coins_ko_8","f":"Yosef hid his silver goblet in Binyamin's sack, then sent men to find it.","s":"Bereishis 44:2-12"},{"n":"Haman's silver","p":"💰","img":"coins_ch_0","f":"Haman offered the king 10,000 kikar of silver to destroy the Jews.","s":"Esther 3:9"},{"n":"Achan's stolen silver","p":"🪨","img":"coins_ch_4","f":"Achan took silver and gold from Yericho and buried it in his tent. Bnei Yisroel lost the battle at Ai until it was found.","s":"Yehoshua 7:1-22"}]},{"title":"Coins in later times","b":{"T0":"Struck over Roman coins","T1":"Israel's money since 1980","M0":"Money of a Jewish government","VL0":"From the time of the Tannaim","VR0":"From the 1980s","M1":"Given straight into someone's hand","VL1":"Halacha sets the amount","VR1":"Given to tzedakah","B":"Given before Purim, to remember the half-shekel"},"cards":[{"n":"Bar Kochba's coins","p":"🛡️","img":"coins_ch_5","f":"During the revolt against Rome, in the time of Rabbi Akiva, Bar Kochba struck Jewish coins over Roman ones.","s":"Bava Kamma 97b"},{"n":"The Israeli shekel","p":"🇮🇱","img":"coins_x_0","f":"In 1980 Israel named its money the shekel, after the coin of the Torah.","s":"Bank of Israel"},{"n":"Kiddushin with a coin","p":"💍","img":"coins_x_2","f":"The Mishnah teaches that a marriage can be made with money, even a perutah, the smallest coin.","s":"Kiddushin 1:1"},{"n":"The Rebbe's dollars","p":"💵","img":"coins_x_1","f":"From 1986 the Lubavitcher Rebbe stood for hours on Sundays, handing each person a dollar to give to tzedakah.","s":"Chabad.org"},{"n":"Machatzis HaShekel before Purim","p":"🪙","img":"coins_day_0","f":"Before Purim we give three half-coins to tzedakah, to remember the half-shekel.","s":"Rema, Orach Chaim 694:1"}]}],"names":[{"title":"A hei from Hashem","b":{"T0":"Father of many nations","T1":"A princess for the whole world","M0":"Hashem added a hei"},"cards":[{"n":"Avram becomes Avraham","p":"⭐","img":"names_lk_0","f":"'Your name will be Avraham, for I have made you the father of many nations.'","s":"Bereishis 17:5"},{"n":"Sarai becomes Sarah","p":"⛺","img":"names_lk_2","f":"Sarai meant 'my princess'. Sarah means a princess for everyone.","s":"Bereishis 17:15; Rashi"}]},{"title":"Named by their mothers","b":{"T0":"'Hashem has seen my suffering'","T1":"'This time I will thank Hashem'","M0":"Named by Leah","VL0":"Named for his mother's pain","VR0":"His shevet's land touches Yerushalayim","B":"His father changed the name his mother gave"},"cards":[{"n":"Reuven","p":"🌿","img":"names_x_0","f":"Leah's firstborn: 'Hashem has seen my suffering; now my husband will love me.'","s":"Bereishis 29:32"},{"n":"Yehuda","p":"🦁","img":"names_lk_5","f":"Leah's fourth son: 'This time I will thank Hashem.' Yerushalayim was on the border of Yehuda and Binyamin.","s":"Bereishis 29:35; Yehoshua 15:8"},{"n":"Binyamin","p":"🐺","img":"names_x_1","f":"Rachel, dying, named him Ben-Oni, 'son of my pain'. Yaakov called him Binyamin.","s":"Bereishis 35:18; Yehoshua 18:28"}]},{"title":"Names given by people","b":{"T0":"Changed by Moshe","T1":"Given by Paroh","M0":"From the house of Yosef","VL0":"Named by the man in charge of him","VR0":"The new name told what he did","M1":"The name mentions an idol (Bel or Baal)"},"cards":[{"n":"Hoshea becomes Yehoshua","p":"🧭","img":"names_lk_1","f":"Moshe, his rebbe, added a yud before the meraglim left. Yehoshua was from shevet Ephraim, Yosef's son.","s":"Bamidbar 13:8, 16"},{"n":"Tzafnas Pane'ach","p":"🏺","img":"names_ch_2","f":"Paroh named Yosef 'revealer of hidden things', after he explained the dreams.","s":"Bereishis 41:45"},{"n":"Daniel becomes Beltshatzar","p":"🏰","img":"names_ch_5","f":"Nevuchadnetzar's chief officer, in charge of the young captives, named him after the idol Bel.","s":"Daniel 1:7; 4:5"},{"n":"Gidon becomes Yerubaal","p":"🎺","img":"names_lk_3","f":"He tore down Baal's mizbeach, and his father said, 'Let Baal fight him.'","s":"Shoftim 6:28-32"}]},{"title":"Names of great Jews","b":{"T0":"Rabbi Shlomo Yitzchaki","T1":"Rabbi Moshe ben Maimon","M0":"A name made from initials","VL0":"Lived in Europe","VR0":"A Rishon","M1":"A title, not his given name","VL1":"Called Yisroel","VR1":"'Tam', a wholehearted man","B":"Wrestled a malach and got a new name"},"cards":[{"n":"Rashi","p":"📖","img":"names_tot_7","f":"Rashi is short for Rabbi Shlomo Yitzchaki, of Troyes, France. His commentary is printed with almost every Chumash and Gemara.","s":"Rashi"},{"n":"The Rambam","p":"📜","img":"oil_x_0","f":"Rambam is short for Rabbi Moshe ben Maimon. Born in Spain, he lived in Egypt and wrote the Mishneh Torah.","s":"Mishneh Torah"},{"n":"The Baal Shem Tov","p":"🕯️","img":"names_x_3","f":"'Master of the Good Name' was the title of Rabbi Yisroel ben Eliezer of Mezhibuzh, who founded Chassidus.","s":"Shivchei HaBesht"},{"n":"Rabbeinu Tam","p":"📦","img":"names_x_4","f":"Rashi's grandson, Rabbi Yaakov. He was called 'Tam' after the pasuk about Yaakov, 'ish tam'. Some wear Rabbeinu Tam tefillin.","s":"Bereishis 25:27"},{"n":"Yaakov Avinu","p":"🤼","img":"names_ch_1","f":"Yaakov was called 'ish tam', and after wrestling the malach he got the name Yisrael.","s":"Bereishis 25:27; 32:29"}]}],"bread":[{"title":"Matzah and chametz","b":{"T0":"Must not rise","T1":"Must be chametz","M0":"Part of a Yom Tov"},"cards":[{"n":"Matzah at the Seder","p":"🫓","img":"bread_lkd_0","f":"Eaten on the first night of Pesach, to remember the dough that had no time to rise when we left Mitzrayim.","s":"Shemos 12:18, 39"},{"n":"Shtei HaLechem","p":"🥖","img":"bread_lk_1","f":"Two loaves of chametz wheat bread, brought in the Beis HaMikdash on Shavuos.","s":"Vayikra 23:17"}]},{"title":"Shabbos breads","b":{"T0":"Set out on a golden table","T1":"Fell from heaven","M0":"Stayed fresh by a miracle","VL0":"Changed or eaten every Shabbos","VR0":"The Friday double portion","B":"On every Shabbos table today"},"cards":[{"n":"Lechem HaPanim","p":"🫓","img":"bread_lk_0","f":"Twelve loaves on the golden Shulchan, replaced every Shabbos. Chazal say they were still warm a week later.","s":"Vayikra 24:5-9; Chagigah 26b"},{"n":"The Maan","p":"☁️","img":"bread_lk_2","f":"Maan left overnight rotted, but the double portion that fell on Friday stayed fresh for Shabbos.","s":"Shemos 16:20-24"},{"n":"Lechem Mishneh","p":"🍞","img":"bread_lk_4","f":"Two whole loaves at every Shabbos meal, for the double portion of Maan that fell on Friday.","s":"Shemos 16:22; Shabbos 117b"}]},{"title":"Barley and the harvest","b":{"T0":"Starts the count to Shavuos","T1":"Brought to the kohen in a basket","M0":"From the first of the harvest","VL0":"Made of barley","VR0":"Linked to Shavuos","M1":"In the days of the Shoftim"},"cards":[{"n":"The Omer","p":"🌾","img":"bread_lk_3","f":"An omer of the first barley, brought on the second day of Pesach. Sefiras HaOmer counts from that day.","s":"Vayikra 23:10-16"},{"n":"Bikkurim","p":"🍇","img":"bread_ch_1","f":"The first fruits of the seven species, brought in a basket to the Beis HaMikdash starting from Shavuos.","s":"Devarim 26:1-4; Bikkurim 1:3"},{"n":"Gidon's barley loaf","p":"🥯","img":"bread_ch_2","f":"A Midyani soldier dreamed that a loaf of barley bread rolled into the camp and knocked over a tent. Gidon heard it and knew he would win.","s":"Shoftim 7:13-15"},{"n":"Rus in Boaz's field","p":"🌱","img":"bread_tot_6","f":"Rus gleaned barley in Boaz's field, and he shared his bread with her. Megillas Rus is read on Shavuos.","s":"Rus 1:1, 2:14-17"}]},{"title":"Bread from Hashem","b":{"T0":"Brought by a malach","T1":"Her flour never ran out","M0":"Fed Eliyahu HaNavi","VL0":"Bread that appeared by a miracle","VR0":"During the drought in Achav's time","M1":"Hashem sent food in a surprising way","VL1":"Bread in a time of hunger","VR1":"Food brought to a navi","B":"Twenty loaves fed a hundred men"},"cards":[{"n":"Eliyahu's cake","p":"🔥","img":"bread_ko_3","f":"Eliyahu fell asleep under a broom tree. A malach woke him with a cake baked on hot stones, and he walked forty days on its strength.","s":"Melachim I 19:5-8"},{"n":"The widow of Tzarfas","p":"🥣","img":"bread_tot_0","f":"She baked her last flour into bread for Eliyahu. Her jar of flour and jug of oil did not run out until the rain came.","s":"Melachim I 17:10-16"},{"n":"Rabbi Chanina's oven","p":"🧱","img":"bread_tot_4","f":"Rabbi Chanina ben Dosa's wife was so poor she heated an empty oven on Erev Shabbos. A neighbor peeked in, and it was full of bread.","s":"Taanis 24b-25a"},{"n":"Eliyahu's ravens","p":"🐦‍⬛","img":"bread_ko_1","f":"During the drought, Eliyahu hid by Nachal Kris, and ravens brought him bread and meat every morning and evening.","s":"Melachim I 17:3-6"},{"n":"Elisha's twenty loaves","p":"🧺","img":"bread_lk_5","f":"In a famine, a man brought Elisha twenty barley loaves. A hundred men ate, and there was food left over.","s":"Melachim II 4:38, 42-44"}]}],"fire":[{"title":"Fire at Har Sinai","b":{"T0":"Burned but didn't burn up","T1":"Where the Torah was given","M0":"At Har Sinai (Chorev)"},"cards":[{"n":"The burning bush","p":"🌳","img":"fire_lk_0","f":"At Chorev, the mountain of Hashem, the bush burned but was not burned up.","s":"Shemos 3:1-2"},{"n":"Matan Torah","p":"⛰️","img":"fire_lk_2","f":"Har Sinai was covered with smoke, because Hashem came down on it in fire.","s":"Shemos 19:18"}]},{"title":"Fire in the midbar","b":{"T0":"Led the way at night","T1":"Must never go out","M0":"Constant, day after day","VL0":"Fire sent from Hashem","VR0":"On the mizbeach","B":"Came down when Aharon finished his first korbanos"},"cards":[{"n":"The pillar of fire","p":"🔥","img":"fire_lk_4","f":"Every night for forty years, a pillar of fire lit the way.","s":"Shemos 13:21-22"},{"n":"The Eish Tamid","p":"🪵","img":"fire_ko_6","f":"The kohanim added wood every morning so the fire on the mizbeach would never go out.","s":"Vayikra 6:5-6"},{"n":"Fire at the Mishkan's first day","p":"⚡","img":"fire_lkd_0","f":"On the eighth day, fire came out from before Hashem and burned the korbanos. The people sang and bowed.","s":"Vayikra 9:23-24"}]},{"title":"Fire from Shamayim","b":{"T0":"Brought a fire Hashem didn't command","T1":"Offered ketores to fight Moshe","M0":"Burned while offering ketores","VL0":"Fire came down from Hashem","VR0":"Left this world in fire","M1":"Eliyahu HaNavi"},"cards":[{"n":"Nadav and Avihu","p":"🔥","img":"fire_ch_4","f":"Aharon's sons brought a strange fire with their ketores, and fire from Hashem burned them.","s":"Vayikra 10:1-2"},{"n":"Korach's 250 men","p":"💨","img":"fire_lkd_1","f":"The 250 men who offered ketores with Korach were burned by fire from Hashem.","s":"Bamidbar 16:35"},{"n":"Eliyahu on Carmel","p":"⛰️","img":"fire_ch_3","f":"Fire fell from Hashem and burned Eliyahu's korban, the wood, the stones and the water.","s":"Melachim I 18:38"},{"n":"Eliyahu's chariot of fire","p":"🐎","img":"fire_ko_4","f":"A chariot of fire and horses of fire came, and Eliyahu went up to Shamayim in a storm.","s":"Melachim II 2:11"}]},{"title":"Lights we light","b":{"T0":"A torch with more than one wick","T1":"Eight nights","M0":"We make a bracha on the light","VL0":"Done right after nightfall","VR0":"Lit for a special day of the year","M1":"Once a year, at night","VL1":"A single candle","VR1":"For someone's yahrzeit","B":"'The soul of a person is Hashem's candle'"},"cards":[{"n":"The Havdalah candle","p":"🕯️","img":"fire_ko_8","f":"On Motzei Shabbos we make a bracha on fire, best with a torch of several wicks.","s":"Pesachim 54a; Shulchan Aruch OC 298:2"},{"n":"The Chanukah lights","p":"🕎","img":"fire_lk_5","f":"Lit for eight nights with brachos, to remember the miracle of the oil.","s":"Shabbos 21b"},{"n":"Bedikas chametz","p":"🔦","img":"fire_x_3","f":"On the night of the 14th of Nissan we search for chametz by the light of a single candle, not a torch.","s":"Pesachim 2a, 7b-8a"},{"n":"Lag BaOmer bonfires","p":"🔥","img":"fire_x_2","f":"Bonfires are lit on Lag BaOmer, the yahrzeit of Rabbi Shimon bar Yochai.","s":"Minhag Yisroel"},{"n":"A yahrzeit candle","p":"🕯️","img":"fire_x_1","f":"A candle is lit on a yahrzeit: 'The soul of a person is Hashem's candle.'","s":"Mishlei 20:27"}]}]};
 
-const PHOTOS={"oil_lk_0_0": "oil_ko_2", "oil_lk_0_1": "oil_tot_2", "oil_lk_1_0": "oil_ko_7", "oil_lk_1_1": "oil_ko_1", "oil_lk_1_2": "oil_tot_5", "oil_lk_2_0": "oil_lk_0", "oil_lk_2_1": "oil_lk_1", "oil_lk_2_2": "oil_lk_2", "oil_lk_2_3": "oil_lk_3", "oil_lk_3_0": "fire_ko_7", "oil_lk_3_1": "oil_tot_0", "oil_lk_3_2": "oil_ko_8", "oil_lk_3_3": "oil_tot_7", "oil_lk_3_4": "coins_lk_2", "bread_lk_0_0": "bread_lkd_0", "bread_lk_0_1": "bread_lk_1", "bread_lk_1_0": "bread_lk_0", "bread_lk_1_1": "bread_lk_2", "bread_lk_1_2": "bread_lk_4", "bread_lk_2_0": "bread_lk_3", "bread_lk_2_1": "bread_ch_1", "bread_lk_2_2": "bread_ch_2", "bread_lk_2_3": "bread_tot_6", "bread_lk_3_0": "bread_ko_3", "bread_lk_3_1": "bread_tot_0", "bread_lk_3_2": "bread_tot_4", "bread_lk_3_3": "bread_ko_1", "bread_lk_3_4": "bread_lk_5", "oil_tot_0": "stones_lkd_2", "oil_tot_1": "oil_lk_5", "oil_tot_2": "oil_lk_1", "oil_tot_3": "oil_lk_0", "oil_tot_4": "oil_lk_2", "oil_tot_5": "oil_lk_3", "oil_tot_6": "oil_lk_4", "oil_tot_7": "oil_tot_2", "oil_who_0": "stones_lkd_2", "oil_who_1": "oil_lk_5", "oil_who_2": "oil_lk_1", "oil_who_3": "oil_lk_0", "oil_who_4": "oil_lk_2", "oil_who_5": "oil_lk_3", "oil_who_6": "oil_lk_4", "oil_who_7": "oil_tot_2", "oil_lk_0": "oil_lk_0", "oil_lk_1": "oil_lk_1", "oil_lk_2": "oil_lk_2", "oil_lk_3": "oil_lk_3", "oil_lk_4": "oil_lk_4", "oil_lk_5": "oil_lk_5", "oil_lk_6": "oil_tot_2", "oil_lk_7": "stones_lkd_2", "oil_ch_0": "oil_lk_5", "oil_ch_1": "stones_lkd_2", "oil_ch_2": "oil_lk_1", "oil_ch_3": "oil_lk_2", "oil_ch_4": "oil_lk_3", "oil_ch_5": "oil_tot_2", "oil_ko_0": "oil_lk_0", "oil_ko_1": "oil_lk_1", "oil_ko_2": "oil_lk_4", "oil_ko_3": "oil_lk_2", "oil_ko_4": "oil_lk_5", "oil_ko_5": "oil_lk_0", "oil_ko_6": "oil_lk_0", "oil_ko_7": "oil_lk_3", "oil_ko_8": "oil_tot_2", "oil_ko_9": "oil_lk_5", "oil_day_0": "oil_day_0", "oil_hs_0": "oil_hs_0", "stones_lk_0_0": "stones_lk_0", "stones_lk_0_1": "stones_lk_1", "stones_lk_0_2": "stones_lk_2", "stones_lk_0_3": "stones_lk_3", "stones_lk_0_4": "stones_lk_4", "stones_lk_0_5": "stones_lk_5", "stones_lk_0_6": "stones_ch_5", "stones_lk_0_7": "stones_ko_1", "stones_tot_0": "stones_ch_5", "stones_tot_1": "stones_lk_0", "stones_tot_2": "stones_lk_1", "stones_tot_3": "stones_lk_2", "stones_tot_4": "stones_lk_3", "stones_tot_5": "stones_lk_4", "stones_tot_6": "stones_lk_5", "stones_tot_7": "stones_ko_1", "stones_who_0": "stones_ch_5", "stones_who_1": "stones_lk_0", "stones_who_2": "stones_lk_1", "stones_who_3": "stones_lk_2", "stones_who_4": "stones_lk_3", "stones_who_5": "stones_lk_4", "stones_who_6": "stones_lk_5", "stones_who_7": "stones_ko_1", "stones_lk_0": "stones_lk_0", "stones_lk_1": "stones_lk_1", "stones_lk_2": "stones_lk_2", "stones_lk_3": "stones_lk_3", "stones_lk_4": "stones_lk_4", "stones_lk_5": "stones_lk_5", "stones_lk_6": "stones_ch_5", "stones_lk_7": "stones_ko_1", "stones_ch_0": "stones_lk_0", "stones_ch_1": "stones_ch_5", "stones_ch_2": "stones_lk_1", "stones_ch_3": "stones_lk_4", "stones_ch_4": "stones_lk_3", "stones_ch_5": "stones_ko_1", "stones_ko_0": "stones_lk_5", "stones_ko_1": "stones_lk_0", "stones_ko_2": "stones_lk_0", "stones_ko_3": "stones_lk_1", "stones_ko_4": "stones_lk_2", "stones_ko_5": "stones_lk_3", "stones_ko_6": "stones_lk_3", "stones_ko_7": "stones_lk_4", "stones_ko_8": "stones_ko_1", "stones_ko_9": "stones_lk_0", "stones_day_0": "stones_day_0", "stones_hs_0": "stones_hs_0", "dreams_lk_0_0": "dreams_lk_0", "dreams_lk_0_1": "dreams_lk_1", "dreams_lk_0_2": "dreams_lk_2", "dreams_lk_0_3": "dreams_lk_3", "dreams_lk_0_4": "dreams_lk_4", "dreams_lk_0_5": "dreams_lk_5", "dreams_lk_0_6": "dreams_tot_3", "dreams_lk_0_7": "dreams_lkd_0", "dreams_tot_0": "dreams_lkd_0", "dreams_tot_1": "dreams_lk_4", "dreams_tot_2": "dreams_lk_0", "dreams_tot_3": "dreams_lk_5", "dreams_tot_4": "dreams_lk_1", "dreams_tot_5": "dreams_tot_3", "dreams_tot_6": "dreams_lk_3", "dreams_tot_7": "dreams_lk_2", "dreams_who_0": "dreams_lkd_0", "dreams_who_1": "dreams_lk_4", "dreams_who_2": "dreams_lk_0", "dreams_who_3": "dreams_lk_5", "dreams_who_4": "dreams_lk_1", "dreams_who_5": "dreams_tot_3", "dreams_who_6": "dreams_lk_3", "dreams_who_7": "dreams_lk_2", "dreams_lk_0": "dreams_lk_0", "dreams_lk_1": "dreams_lk_1", "dreams_lk_2": "dreams_lk_2", "dreams_lk_3": "dreams_lk_3", "dreams_lk_4": "dreams_lk_4", "dreams_lk_5": "dreams_lk_5", "dreams_lk_6": "dreams_tot_3", "dreams_lk_7": "dreams_lkd_0", "dreams_ch_0": "dreams_lk_0", "dreams_ch_1": "dreams_lkd_0", "dreams_ch_2": "dreams_lk_4", "dreams_ch_3": "dreams_lk_5", "dreams_ch_4": "dreams_tot_3", "dreams_ch_5": "dreams_lk_3", "dreams_ko_0": "dreams_lk_4", "dreams_ko_1": "dreams_lk_0", "dreams_ko_2": "dreams_lk_0", "dreams_ko_3": "dreams_lk_5", "dreams_ko_4": "dreams_lk_1", "dreams_ko_5": "dreams_lk_5", "dreams_ko_6": "dreams_lk_3", "dreams_ko_7": "dreams_tot_3", "dreams_ko_8": "dreams_lk_2", "dreams_ko_9": "dreams_lk_0", "dreams_day_0": "dreams_day_0", "dreams_hs_0": "dreams_hs_0", "coins_lk_0_0": "coins_lk_0", "coins_lk_0_1": "coins_lk_1", "coins_lk_0_2": "coins_lk_2", "coins_lk_0_3": "coins_lk_3", "coins_lk_0_4": "coins_lk_4", "coins_lk_0_5": "coins_lk_5", "coins_lk_0_6": "coins_ch_3", "coins_lk_0_7": "coins_ch_4", "coins_tot_0": "coins_lk_0", "coins_tot_1": "coins_lk_4", "coins_tot_2": "coins_ch_3", "coins_tot_3": "coins_lk_1", "coins_tot_4": "coins_lk_3", "coins_tot_5": "coins_lk_2", "coins_tot_6": "coins_lk_5", "coins_tot_7": "coins_ch_4", "coins_who_0": "coins_lk_0", "coins_who_1": "coins_lk_4", "coins_who_2": "coins_ch_3", "coins_who_3": "coins_lk_1", "coins_who_4": "coins_lk_3", "coins_who_5": "coins_lk_2", "coins_who_6": "coins_lk_5", "coins_who_7": "coins_ch_4", "coins_lk_0": "coins_lk_0", "coins_lk_1": "coins_lk_1", "coins_lk_2": "coins_lk_2", "coins_lk_3": "coins_lk_3", "coins_lk_4": "coins_lk_4", "coins_lk_5": "coins_lk_5", "coins_lk_6": "coins_ch_3", "coins_lk_7": "coins_ch_4", "coins_ch_0": "coins_lk_4", "coins_ch_1": "coins_lk_0", "coins_ch_2": "coins_lk_1", "coins_ch_3": "coins_lk_2", "coins_ch_4": "coins_lk_5", "coins_ch_5": "coins_ch_4", "coins_ko_0": "coins_lk_0", "coins_ko_1": "coins_lk_2", "coins_ko_2": "coins_lk_5", "coins_ko_3": "coins_lk_3", "coins_ko_4": "coins_lk_1", "coins_ko_5": "coins_lk_4", "coins_ko_6": "coins_ch_3", "coins_ko_7": "coins_lk_4", "coins_ko_8": "coins_lk_1", "coins_ko_9": "coins_lk_3", "coins_day_0": "coins_day_0", "coins_hs_0": "coins_hs_0", "names_lk_0_0": "names_lk_0", "names_lk_0_1": "names_lk_1", "names_lk_0_2": "names_lk_2", "names_lk_0_3": "names_lk_3", "names_lk_0_4": "names_lk_4", "names_lk_0_5": "names_lk_5", "names_lk_0_6": "names_ch_1", "names_lk_0_7": "names_ch_2", "names_tot_0": "names_lk_0", "names_tot_1": "names_lk_2", "names_tot_2": "names_lk_4", "names_tot_3": "names_ch_1", "names_tot_4": "names_ch_2", "names_tot_5": "names_lk_1", "names_tot_6": "names_lk_3", "names_tot_7": "names_lk_5", "names_who_0": "names_lk_0", "names_who_1": "names_lk_2", "names_who_2": "names_lk_4", "names_who_3": "names_ch_1", "names_who_4": "names_ch_2", "names_who_5": "names_lk_1", "names_who_6": "names_lk_3", "names_who_7": "names_lk_5", "names_lk_0": "names_lk_0", "names_lk_1": "names_lk_1", "names_lk_2": "names_lk_2", "names_lk_3": "names_lk_3", "names_lk_4": "names_lk_4", "names_lk_5": "names_lk_5", "names_lk_6": "names_ch_1", "names_lk_7": "names_ch_2", "names_ch_0": "names_lk_1", "names_ch_1": "names_lk_0", "names_ch_2": "names_ch_1", "names_ch_3": "names_ch_2", "names_ch_4": "names_lk_3", "names_ch_5": "names_lk_5", "names_ko_0": "names_lk_0", "names_ko_1": "names_ch_1", "names_ko_2": "names_lk_4", "names_ko_3": "names_lk_0", "names_ko_4": "names_lk_4", "names_ko_5": "names_lk_2", "names_ko_6": "names_lk_1", "names_ko_7": "names_lk_3", "names_ko_8": "names_ch_2", "names_ko_9": "names_lk_1", "names_day_0": "names_day_0", "names_hs_0": "names_hs_0", "bread_tot_0": "dreams_lk_5", "bread_tot_1": "bread_lk_2", "bread_tot_2": "bread_lk_4", "bread_tot_3": "bread_lk_0", "bread_tot_4": "bread_lk_3", "bread_tot_5": "bread_lk_1", "bread_tot_6": "bread_lk_5", "bread_tot_7": "bread_ko_0", "bread_who_0": "dreams_lk_5", "bread_who_1": "bread_lk_2", "bread_who_2": "bread_lk_4", "bread_who_3": "bread_lk_0", "bread_who_4": "bread_lk_3", "bread_who_5": "bread_lk_1", "bread_who_6": "bread_lk_5", "bread_who_7": "bread_ko_0", "bread_lk_0": "bread_lk_0", "bread_lk_1": "bread_lk_1", "bread_lk_2": "bread_lk_2", "bread_lk_3": "bread_lk_3", "bread_lk_4": "bread_lk_4", "bread_lk_5": "bread_lk_5", "bread_lk_6": "bread_ko_0", "bread_lk_7": "dreams_lk_5", "bread_ch_0": "bread_lk_2", "bread_ch_1": "dreams_lk_5", "bread_ch_2": "bread_lk_0", "bread_ch_3": "bread_lk_3", "bread_ch_4": "bread_lk_5", "bread_ch_5": "bread_ko_0", "bread_ko_0": "bread_lk_0", "bread_ko_1": "bread_lk_4", "bread_ko_2": "bread_lk_5", "bread_ko_3": "bread_lk_0", "bread_ko_4": "bread_lk_1", "bread_ko_5": "bread_lk_3", "bread_ko_6": "bread_lk_0", "bread_ko_7": "bread_lk_2", "bread_ko_8": "bread_lk_0", "bread_ko_9": "bread_lk_1", "bread_day_0": "bread_day_0", "bread_hs_0": "bread_hs_0", "fire_lk_0_0": "fire_lk_0", "fire_lk_0_1": "fire_lk_1", "fire_lk_0_2": "fire_lk_2", "fire_lk_0_3": "fire_lk_3", "fire_lk_0_4": "fire_lk_4", "fire_lk_0_5": "fire_lk_5", "fire_lk_0_6": "fire_ch_0", "fire_lk_0_7": "fire_tot_4", "fire_tot_0": "fire_lk_3", "fire_tot_1": "fire_tot_4", "fire_tot_2": "fire_lk_0", "fire_tot_3": "fire_lk_4", "fire_tot_4": "fire_lk_2", "fire_tot_5": "fire_ch_0", "fire_tot_6": "fire_lk_1", "fire_tot_7": "fire_lk_5", "fire_who_0": "fire_lk_3", "fire_who_1": "fire_tot_4", "fire_who_2": "fire_lk_0", "fire_who_3": "fire_lk_4", "fire_who_4": "fire_lk_2", "fire_who_5": "fire_ch_0", "fire_who_6": "fire_lk_1", "fire_who_7": "fire_lk_5", "fire_lk_0": "fire_lk_0", "fire_lk_1": "fire_lk_1", "fire_lk_2": "fire_lk_2", "fire_lk_3": "fire_lk_3", "fire_lk_4": "fire_lk_4", "fire_lk_5": "fire_lk_5", "fire_lk_6": "fire_ch_0", "fire_lk_7": "fire_tot_4", "fire_ch_0": "fire_lk_2", "fire_ch_1": "fire_tot_4", "fire_ch_2": "fire_lk_0", "fire_ch_3": "fire_ch_0", "fire_ch_4": "fire_lk_1", "fire_ch_5": "fire_lk_5", "fire_ko_0": "fire_lk_4", "fire_ko_1": "fire_lk_5", "fire_ko_2": "fire_lk_2", "fire_ko_3": "fire_lk_0", "fire_ko_4": "fire_lk_1", "fire_ko_5": "fire_lk_3", "fire_ko_6": "fire_tot_4", "fire_ko_7": "fire_lk_0", "fire_ko_8": "fire_ch_0", "fire_ko_9": "fire_lk_5", "fire_day_0": "fire_day_0", "fire_hs_0": "fire_hs_0"};const CREDITS={"https://commons.wikimedia.org/wiki/File:Bottle_of_olive_oil.jpg": ["File:Bottle of olive oil.jpg", "margenauer from Pixabay", "CC0", "https://commons.wikimedia.org/wiki/File:Bottle_of_olive_oil.jpg"], "https://commons.wikimedia.org/wiki/File:Pile_of_field_stones_-_geograph.org.uk_-_4530038.jpg": ["File:Pile of field stones - geograph.org.uk - 4530038.jpg", "Russel Wills", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Pile_of_field_stones_-_geograph.org.uk_-_4530038.jpg"], "https://commons.wikimedia.org/wiki/File:Night_Sky_Stars_Trees_02.jpg": ["File:Night Sky Stars Trees 02.jpg", "Michael J. Bennett", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Night_Sky_Stars_Trees_02.jpg"], "https://commons.wikimedia.org/wiki/File:Ancient_silver_coins_(27070650645).jpg": ["File:Ancient silver coins (27070650645).jpg", "Thomas Quine", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Ancient_silver_coins_(27070650645).jpg"], "https://commons.wikimedia.org/wiki/File:Book_of_Esther,_Hebrew,_c._1700-1800_AD_-_Royal_Ontario_Museum_-_DSC09614.JPG": ["File:Book of Esther, Hebrew, c. 1700-1800 AD - Royal Ontario Museum - DSC09614.JPG", "Daderot", "CC0", "https://commons.wikimedia.org/wiki/File:Book_of_Esther,_Hebrew,_c._1700-1800_AD_-_Royal_Ontario_Museum_-_DSC09614.JPG"], "https://commons.wikimedia.org/wiki/File:Challah_Bread_Six_Braid_1.JPG": ["File:Challah Bread Six Braid 1.JPG", "Aviv Hod", "CC BY 3.0", "https://commons.wikimedia.org/wiki/File:Challah_Bread_Six_Braid_1.JPG"], "https://commons.wikimedia.org/wiki/File:Campfire_flames_at_night.jpg": ["File:Campfire flames at night.jpg", "Marc-Lautenbacher", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Campfire_flames_at_night.jpg"], "https://commons.wikimedia.org/wiki/File:Oil_Lamp_(4752005479).jpg": ["File:Oil Lamp (4752005479).jpg", "carrotmadman6 from Mauritius", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Oil_Lamp_(4752005479).jpg"], "https://commons.wikimedia.org/wiki/File:Oil_menorahs,_eighth_night_of_Hanukkah.jpg": ["File:Oil menorahs, eighth night of Hanukkah.jpg", "סול במול", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Oil_menorahs,_eighth_night_of_Hanukkah.jpg"], "https://commons.wikimedia.org/wiki/File:Clay_jars_Nesebar.jpg": ["File:Clay jars Nesebar.jpg", "Fjmustak", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Clay_jars_Nesebar.jpg"], "https://commons.wikimedia.org/wiki/File:A_musical_instrument._A_harp.jpg": ["File:A musical instrument. A harp.jpg", "Eacquahdennis", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:A_musical_instrument._A_harp.jpg"], "https://commons.wikimedia.org/wiki/File:Red_marble_Ionic_columns._-_Royal_Palace_of_G%C3%B6d%C3%B6ll%C5%91.JPG": ["File:Red marble Ionic columns. - Royal Palace of Gödöllő.JPG", "Globetrotter19", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Red_marble_Ionic_columns._-_Royal_Palace_of_G%C3%B6d%C3%B6ll%C5%91.JPG"], "https://commons.wikimedia.org/wiki/File:Gorai_Beach,_Horse_Chariot_1.jpg": ["File:Gorai Beach, Horse Chariot 1.jpg", "Rangan Datta Wiki", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Gorai_Beach,_Horse_Chariot_1.jpg"], "https://www.flickr.com/photos/91431940@N00/109229251": ["Candle", "Krassy Can Do It", "CC BY-ND 2.0", "https://www.flickr.com/photos/91431940@N00/109229251"], "https://commons.wikimedia.org/wiki/File:DM_-_Starobrn%C4%9Bnsk%C3%A1_bazilika_(05).jpg": ["File:DM - Starobrněnská bazilika (05).jpg", "Dominikmatus", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:DM_-_Starobrn%C4%9Bnsk%C3%A1_bazilika_(05).jpg"], "https://commons.wikimedia.org/wiki/File:Canelle_Cinnamomum_burmanni_Luc_Viatour.jpg": ["File:Canelle Cinnamomum burmanni Luc Viatour.jpg", "Luc Viatour", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Canelle_Cinnamomum_burmanni_Luc_Viatour.jpg"], "https://commons.wikimedia.org/wiki/File:The10Commandments.png": ["File:The10Commandments.png", "Alkivar", "Public domain", "https://commons.wikimedia.org/wiki/File:The10Commandments.png"], "https://commons.wikimedia.org/wiki/File:Gem.pebbles.800pix.jpg": ["File:Gem.pebbles.800pix.jpg", "Arpingstone", "Public domain", "https://commons.wikimedia.org/wiki/File:Gem.pebbles.800pix.jpg"], "https://commons.wikimedia.org/wiki/File:Mount_ebal,_near_nablus_5.jpg": ["File:Mount ebal, near nablus 5.jpg", "Someone35", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Mount_ebal,_near_nablus_5.jpg"], "https://commons.wikimedia.org/wiki/File:Stones_River_McFaddenFord_P8160137_Stones_River_McFaddenFord.JPG": ["File:Stones River McFaddenFord P8160137 Stones River McFaddenFord.JPG", "Chris Light", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Stones_River_McFaddenFord_P8160137_Stones_River_McFaddenFord.JPG"], "https://www.flickr.com/photos/42381661@N04/4189367178": ["Jordan River", "Seetheholyland.net", "CC BY-SA 2.0", "https://www.flickr.com/photos/42381661@N04/4189367178"], "https://commons.wikimedia.org/wiki/File:Cairn_at_Garvera,_Surselva,_Graubuenden,_Switzerland.jpg": ["File:Cairn at Garvera, Surselva, Graubuenden, Switzerland.jpg", "Tinelot Wittermans", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Cairn_at_Garvera,_Surselva,_Graubuenden,_Switzerland.jpg"], "https://commons.wikimedia.org/wiki/File:Western_Wall_at_night_(20063).jpg": ["File:Western Wall at night (20063).jpg", "Rhododendrites", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Western_Wall_at_night_(20063).jpg"], "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Weizengarben_auf_einem_Feld.jpeg": ["File:Van Gogh - Weizengarben auf einem Feld.jpeg", "Vincent van Gogh", "Public domain", "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Weizengarben_auf_einem_Feld.jpeg"], "https://commons.wikimedia.org/wiki/File:Grazing_cows_near_Ales_Stenar.jpg": ["File:Grazing cows near Ales Stenar.jpg", "OleNeitzel", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Grazing_cows_near_Ales_Stenar.jpg"], "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg": ["File:Lion (Panthera leo) male 6y.jpg", "Charles J. Sharp", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg"], "https://commons.wikimedia.org/wiki/File:2023-08-25_-_grapes_on_the_vine_-_3_strands_dangling_side_by_side_-_(HiRes_focus_stack).jpg": ["File:2023-08-25 - grapes on the vine - 3 strands dangling side by side - (HiRes focus stack).jpg", "Franz van Duns", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:2023-08-25_-_grapes_on_the_vine_-_3_strands_dangling_side_by_side_-_(HiRes_focus_stack).jpg"], "https://commons.wikimedia.org/wiki/File:Lorenzo_Bellotto_-_View_of_a_Palace_Courtyard,_1765,_SC_1956.48.jpg": ["File:Lorenzo Bellotto - View of a Palace Courtyard, 1765, SC 1956.48.jpg", "Lorenzo Bellotto", "Public domain", "https://commons.wikimedia.org/wiki/File:Lorenzo_Bellotto_-_View_of_a_Palace_Courtyard,_1765,_SC_1956.48.jpg"], "https://commons.wikimedia.org/wiki/File:Israel-2013-Aerial_00-Negev-Makhtesh_Ramon.jpg": ["File:Israel-2013-Aerial 00-Negev-Makhtesh Ramon.jpg", "Godot13", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Israel-2013-Aerial_00-Negev-Makhtesh_Ramon.jpg"], "https://commons.wikimedia.org/wiki/File:Threshing_place,_Santorini,_Greece.jpg": ["File:Threshing place, Santorini, Greece.jpg", "Stan Zurek", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Threshing_place,_Santorini,_Greece.jpg"], "https://commons.wikimedia.org/wiki/File:Jar_with_lid,_baked_clay_-_Museo_Egizio,_Turin_S_13049_p03.jpg": ["File:Jar with lid, baked clay - Museo Egizio, Turin S 13049 p03.jpg", "", "CC0", "https://commons.wikimedia.org/wiki/File:Jar_with_lid,_baked_clay_-_Museo_Egizio,_Turin_S_13049_p03.jpg"], "https://commons.wikimedia.org/wiki/File:Signet-ring_Black_Prince_Louvre_OA9597.jpg": ["File:Signet-ring Black Prince Louvre OA9597.jpg", "Unknown artistUnknown artist", "Public domain", "https://commons.wikimedia.org/wiki/File:Signet-ring_Black_Prince_Louvre_OA9597.jpg"], "https://commons.wikimedia.org/wiki/File:Uralelectromed_silver_bar_2016_Ag_99_99.jpg": ["File:Uralelectromed silver bar 2016 Ag 99 99.jpg", "Ssr", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Uralelectromed_silver_bar_2016_Ag_99_99.jpg"], "https://commons.wikimedia.org/wiki/File:Purple_starry_sky_(Unsplash).jpg": ["File:Purple starry sky (Unsplash).jpg", "Dawid Zawiła davealmine", "CC0", "https://commons.wikimedia.org/wiki/File:Purple_starry_sky_(Unsplash).jpg"], "https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg": ["File:Plastic-compass.jpg", "Evan-Amos", "Public domain", "https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg"], "https://commons.wikimedia.org/wiki/File:Bedouin_Tent,_Syrian_Desert_(5079932783).jpg": ["File:Bedouin Tent, Syrian Desert (5079932783).jpg", "yeowatzup", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Bedouin_Tent,_Syrian_Desert_(5079932783).jpg"], "https://commons.wikimedia.org/wiki/File:Shofar-16-Zachi-Evenor.jpg": ["File:Shofar-16-Zachi-Evenor.jpg", "Zachi Evenor", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Shofar-16-Zachi-Evenor.jpg"], "https://commons.wikimedia.org/wiki/File:The_child_is_smiling_brightly.jpg": ["File:The child is smiling brightly.jpg", "Hauwasysy", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:The_child_is_smiling_brightly.jpg"], "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_old_male_Chobe.jpg": ["File:Lion (Panthera leo) old male Chobe.jpg", "Charles J. Sharp", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_old_male_Chobe.jpg"], "https://commons.wikimedia.org/wiki/File:Dwellings_and_pirogues_on_the_Mekong_bank_of_Don_Det_Laos_at_sunrise_with_pink_clouds.jpg": ["File:Dwellings and pirogues on the Mekong bank of Don Det Laos at sunrise with pink clouds.jpg", "Basile Morin", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Dwellings_and_pirogues_on_the_Mekong_bank_of_Don_Det_Laos_at_sunrise_with_pink_clouds.jpg"], "https://commons.wikimedia.org/wiki/File:All-Purpose_Flour_(4107895947).jpg": ["File:All-Purpose Flour (4107895947).jpg", "Veganbaking.net from USA", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:All-Purpose_Flour_(4107895947).jpg"], "https://commons.wikimedia.org/wiki/File:Oven_for_baking_bread_at_Jexhof,_Bavaria_01.jpg": ["File:Oven for baking bread at Jexhof, Bavaria 01.jpg", "Kritzolina", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Oven_for_baking_bread_at_Jexhof,_Bavaria_01.jpg"], "https://commons.wikimedia.org/wiki/File:Barley_in_Slovenia.jpg": ["File:Barley in Slovenia.jpg", "Lucash", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Barley_in_Slovenia.jpg"], "https://commons.wikimedia.org/wiki/File:Flatbread_on_counter.jpg": ["File:Flatbread on counter.jpg", "Shisma", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Flatbread_on_counter.jpg"], "https://commons.wikimedia.org/wiki/File:Baguettes_-_stonesoup.jpg": ["File:Baguettes - stonesoup.jpg", "jules / stonesoup", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Baguettes_-_stonesoup.jpg"], "https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg": ["File:Cirrus uncinus clouds in the morning sky.jpg", "ADARSHluck", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg"], "https://commons.wikimedia.org/wiki/File:Barley_field,_Ehrenbach,_detail.jpg": ["File:Barley field, Ehrenbach, detail.jpg", "Gerda Arendt", "CC0", "https://commons.wikimedia.org/wiki/File:Barley_field,_Ehrenbach,_detail.jpg"], "https://commons.wikimedia.org/wiki/File:Challah_bread_on_a_pan.jpg": ["File:Challah bread on a pan.jpg", "Eden Aviv", "CC0", "https://commons.wikimedia.org/wiki/File:Challah_bread_on_a_pan.jpg"], "https://commons.wikimedia.org/wiki/File:Bread_Basket_02.jpg": ["File:Bread Basket 02.jpg", "Gurnoor ghuman", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Bread_Basket_02.jpg"], "https://commons.wikimedia.org/wiki/File:Shmurah_Matzah_01.jpg": ["File:Shmurah Matzah 01.jpg", "Jacek Proszyk", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Shmurah_Matzah_01.jpg"], "https://commons.wikimedia.org/wiki/File:Soft_Br%C3%B6d_stack.jpg": ["File:Soft Bröd stack.jpg", "Shisma", "CC0", "https://commons.wikimedia.org/wiki/File:Soft_Br%C3%B6d_stack.jpg"], "https://commons.wikimedia.org/wiki/File:Brot_001_2016_07_03.jpg": ["File:Brot 001 2016 07 03.jpg", "Friedrich Haag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Brot_001_2016_07_03.jpg"], "https://wordpress.org/photos/photo/3276aff5cc/": ["Two flatbreads (paratha) are stacked on a white plate. The close-up view highlights their toasted spots and texture, making this a simple food photograph with a clear subject. Captured in Nagasandra, Bengaluru, Karnataka.", "Bigul Malayi", "CC CC0 1.0", "https://wordpress.org/photos/photo/3276aff5cc/"], "https://commons.wikimedia.org/wiki/File:Mount_Sinai_BW_4.jpg": ["File:Mount Sinai BW 4.jpg", "Berthold Werner", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Mount_Sinai_BW_4.jpg"], "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Neolithic_Pottery_-_28349010132.jpg": ["File:Ancient Greece Neolithic Pottery - 28349010132.jpg", "Gary Todd", "CC0", "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Neolithic_Pottery_-_28349010132.jpg"], "https://commons.wikimedia.org/wiki/File:Visitors_at_the_2024_Easter_fire_in_Rottorf,_2024_03_30.jpg": ["File:Visitors at the 2024 Easter fire in Rottorf, 2024 03 30.jpg", "Friedrich Haag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Visitors_at_the_2024_Easter_fire_in_Rottorf,_2024_03_30.jpg"], "https://commons.wikimedia.org/wiki/File:Ming_Gold_Crown.jpg": ["File:Ming Gold Crown.jpg", "Gary Todd", "CC0", "https://commons.wikimedia.org/wiki/File:Ming_Gold_Crown.jpg"], "https://commons.wikimedia.org/wiki/File:Newborn_baby_sleeps_in_a_basket.jpg": ["File:Newborn baby sleeps in a basket.jpg", "Elizabeth", "CC0", "https://commons.wikimedia.org/wiki/File:Newborn_baby_sleeps_in_a_basket.jpg"], "https://commons.wikimedia.org/wiki/File:Caiobadner_-_mount_carmel.JPG": ["File:Caiobadner - mount carmel.JPG", "Chadner", "Public domain", "https://commons.wikimedia.org/wiki/File:Caiobadner_-_mount_carmel.JPG"], "https://commons.wikimedia.org/wiki/File:Gold_ore_(Camp_Bird_Vein,_Tertiary;_Camp_Bird_Mine,_San_Juan_Mountains,_Colorado,_USA)_2.jpg": ["File:Gold ore (Camp Bird Vein, Tertiary; Camp Bird Mine, San Juan Mountains, Colorado, USA) 2.jpg", "James St. John", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Gold_ore_(Camp_Bird_Vein,_Tertiary;_Camp_Bird_Mine,_San_Juan_Mountains,_Colorado,_USA)_2.jpg"], "https://commons.wikimedia.org/wiki/File:Wooden_ladder_@_Plaine_des_Tamarins.jpg": ["File:Wooden ladder @ Plaine des Tamarins.jpg", "Rémih", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wooden_ladder_@_Plaine_des_Tamarins.jpg"], "https://www.flickr.com/photos/37873897@N06/5662903919": ["One Tree Hill in Samaria", "Flavio~", "CC BY 2.0", "https://www.flickr.com/photos/37873897@N06/5662903919"], "https://commons.wikimedia.org/wiki/File:A_Portland_ram_at_Shipley,_West_Sussex,_England.JPG": ["File:A Portland ram at Shipley, West Sussex, England.JPG", "Acabashi", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:A_Portland_ram_at_Shipley,_West_Sussex,_England.JPG"], "https://commons.wikimedia.org/wiki/File:Hanukkah_candles_and_latkes.jpg": ["File:Hanukkah candles and latkes.jpg", "Eden Aviv", "CC0", "https://commons.wikimedia.org/wiki/File:Hanukkah_candles_and_latkes.jpg"], "https://commons.wikimedia.org/wiki/File:A_modern,_nickelplate_Hanukkah_menorah_with_5_candles_lit.jpg": ["File:A modern, nickelplate Hanukkah menorah with 5 candles lit.jpg", "Gatorfan252525", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:A_modern,_nickelplate_Hanukkah_menorah_with_5_candles_lit.jpg"], "https://commons.wikimedia.org/wiki/File:Olive_oil_from_Oneglia.jpg": ["File:Olive oil from Oneglia.jpg", "Lemone", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Olive_oil_from_Oneglia.jpg"], "https://commons.wikimedia.org/wiki/File:A_Hanukkah_menorah_(Chanukiah).jpg": ["File:A Hanukkah menorah (Chanukiah).jpg", "Daniel Dimitrov", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:A_Hanukkah_menorah_(Chanukiah).jpg"], "https://commons.wikimedia.org/wiki/File:Germany,_King%27s_Throne_Room,_Munich,_Munich_Residence.jpg": ["File:Germany, King's Throne Room, Munich, Munich Residence.jpg", "Wilfredo Rodríguez (Wilfredor)", "CC0", "https://commons.wikimedia.org/wiki/File:Germany,_King%27s_Throne_Room,_Munich,_Munich_Residence.jpg"], "https://commons.wikimedia.org/wiki/File:Victoria_Cave_entrance_chamber_-_geograph.org.uk_-_3211633.jpg": ["File:Victoria Cave entrance chamber - geograph.org.uk - 3211633.jpg", "Karl and Ali", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Victoria_Cave_entrance_chamber_-_geograph.org.uk_-_3211633.jpg"], "https://commons.wikimedia.org/wiki/File:Morella_cerifera_6zz.jpg": ["File:Morella cerifera 6zz.jpg", "Photo by David J. Stang", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Morella_cerifera_6zz.jpg"], "https://commons.wikimedia.org/wiki/File:Blast_furnace_gas_flame.JPG": ["File:Blast furnace gas flame.JPG", "Borvan53", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Blast_furnace_gas_flame.JPG"], "https://commons.wikimedia.org/wiki/File:Bethlehem._Geboortekerk_Exterieur_Panorama,_GD009767.jpg": ["File:Bethlehem. Geboortekerk Exterieur Panorama, GD009767.jpg", "Unknown", "Public domain", "https://commons.wikimedia.org/wiki/File:Bethlehem._Geboortekerk_Exterieur_Panorama,_GD009767.jpg"], "https://commons.wikimedia.org/wiki/File:El-Jib_Gibeon_(good_typical_native_village)_%27City_build_on_a_hill%27_LOC_matpc.18994.jpg": ["File:El-Jib Gibeon (good typical native village) 'City build on a hill' LOC matpc.18994.jpg", "Matson Collection", "Public domain", "https://commons.wikimedia.org/wiki/File:El-Jib_Gibeon_(good_typical_native_village)_%27City_build_on_a_hill%27_LOC_matpc.18994.jpg"], "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg": ["File:Hebron Cave of the Patriarchs.jpg", "Utilisateur:Djampa - User:Djampa", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg"], "https://commons.wikimedia.org/wiki/File:Jabbok.jpg": ["File:Jabbok.jpg", "", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Jabbok.jpg"], "https://commons.wikimedia.org/wiki/File:Acacia_in_Ein_Khadra_Desert_Oasis_00_(87).jpg": ["File:Acacia in Ein Khadra Desert Oasis 00 (87).jpg", "لا روسا", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Acacia_in_Ein_Khadra_Desert_Oasis_00_(87).jpg"]};
+const PHOTOS={"oil_lk_0_0": "oil_ko_2", "oil_lk_0_1": "oil_tot_2", "oil_lk_1_0": "oil_ko_7", "oil_lk_1_1": "oil_ko_1", "oil_lk_1_2": "oil_tot_5", "oil_lk_2_0": "oil_lk_0", "oil_lk_2_1": "oil_lk_1", "oil_lk_2_2": "oil_lk_2", "oil_lk_2_3": "oil_lk_3", "oil_lk_3_0": "fire_ko_7", "oil_lk_3_1": "oil_tot_0", "oil_lk_3_2": "oil_ko_8", "oil_lk_3_3": "oil_tot_7", "oil_lk_3_4": "coins_lk_2", "stones_lk_0_0": "stones_lk_0", "stones_lk_0_1": "stones_lkd_0", "stones_lk_1_0": "stones_ch_1", "stones_lk_1_1": "stones_lk_3", "stones_lk_1_2": "stones_lk_5", "stones_lk_2_0": "stones_lkd_2", "stones_lk_2_1": "stones_tot_3", "stones_lk_2_2": "stones_tot_6", "stones_lk_2_3": "stones_x_0", "stones_lk_3_0": "stones_ko_1", "stones_lk_3_1": "stones_ko_2", "stones_lk_3_2": "stones_ko_0", "stones_lk_3_3": "stones_ch_4", "stones_lk_3_4": "stones_lk_1", "dreams_lk_0_0": "dreams_lk_0", "dreams_lk_0_1": "dreams_tot_5", "dreams_lk_1_0": "dreams_lk_5", "dreams_lk_1_1": "dreams_tot_6", "dreams_lk_1_2": "dreams_lk_1", "dreams_lk_2_0": "dreams_ch_2", "dreams_lk_2_1": "dreams_tot_3", "dreams_lk_2_2": "dreams_ko_1", "dreams_lk_2_3": "dreams_lkd_0", "dreams_lk_3_0": "dreams_lkd_2", "dreams_lk_3_1": "dreams_x_0", "dreams_lk_3_2": "dreams_ch_5", "dreams_lk_3_3": "dreams_lk_2", "dreams_lk_3_4": "dreams_lkd_1", "coins_lk_0_0": "coins_ko_7", "coins_lk_0_1": "coins_tot_0", "coins_lk_1_0": "coins_ch_1", "coins_lk_1_1": "coins_lk_2", "coins_lk_1_2": "coins_lk_1", "coins_lk_2_0": "coins_ko_9", "coins_lk_2_1": "coins_ko_8", "coins_lk_2_2": "coins_ch_0", "coins_lk_2_3": "coins_ch_4", "coins_lk_3_0": "coins_ch_5", "coins_lk_3_1": "coins_x_0", "coins_lk_3_2": "coins_x_2", "coins_lk_3_3": "coins_x_1", "coins_lk_3_4": "coins_day_0", "names_lk_0_0": "names_lk_0", "names_lk_0_1": "names_lk_2", "names_lk_1_0": "names_x_0", "names_lk_1_1": "names_lk_5", "names_lk_1_2": "names_x_1", "names_lk_2_0": "names_lk_1", "names_lk_2_1": "names_ch_2", "names_lk_2_2": "names_ch_5", "names_lk_2_3": "names_lk_3", "names_lk_3_0": "names_tot_7", "names_lk_3_1": "oil_x_0", "names_lk_3_2": "names_x_3", "names_lk_3_3": "names_x_4", "names_lk_3_4": "names_ch_1", "bread_lk_0_0": "bread_lkd_0", "bread_lk_0_1": "bread_lk_1", "bread_lk_1_0": "bread_lk_0", "bread_lk_1_1": "bread_lk_2", "bread_lk_1_2": "bread_lk_4", "bread_lk_2_0": "bread_lk_3", "bread_lk_2_1": "bread_ch_1", "bread_lk_2_2": "bread_ch_2", "bread_lk_2_3": "bread_tot_6", "bread_lk_3_0": "bread_ko_3", "bread_lk_3_1": "bread_tot_0", "bread_lk_3_2": "bread_tot_4", "bread_lk_3_3": "bread_ko_1", "bread_lk_3_4": "bread_lk_5", "fire_lk_0_0": "fire_lk_0", "fire_lk_0_1": "fire_lk_2", "fire_lk_1_0": "fire_lk_4", "fire_lk_1_1": "fire_ko_6", "fire_lk_1_2": "fire_lkd_0", "fire_lk_2_0": "fire_ch_4", "fire_lk_2_1": "fire_lkd_1", "fire_lk_2_2": "fire_ch_3", "fire_lk_2_3": "fire_ko_4", "fire_lk_3_0": "fire_ko_8", "fire_lk_3_1": "fire_lk_5", "fire_lk_3_2": "fire_x_3", "fire_lk_3_3": "fire_x_2", "fire_lk_3_4": "fire_x_1", "oil_tot_0": "stones_lkd_2", "oil_tot_1": "oil_lk_5", "oil_tot_2": "oil_lk_1", "oil_tot_3": "oil_lk_0", "oil_tot_4": "oil_lk_2", "oil_tot_5": "oil_lk_3", "oil_tot_6": "oil_lk_4", "oil_tot_7": "oil_tot_2", "oil_who_0": "stones_lkd_2", "oil_who_1": "oil_lk_5", "oil_who_2": "oil_lk_1", "oil_who_3": "oil_lk_0", "oil_who_4": "oil_lk_2", "oil_who_5": "oil_lk_3", "oil_who_6": "oil_lk_4", "oil_who_7": "oil_tot_2", "oil_lk_0": "oil_lk_0", "oil_lk_1": "oil_lk_1", "oil_lk_2": "oil_lk_2", "oil_lk_3": "oil_lk_3", "oil_lk_4": "oil_lk_4", "oil_lk_5": "oil_lk_5", "oil_lk_6": "oil_tot_2", "oil_lk_7": "stones_lkd_2", "oil_ch_0": "oil_lk_5", "oil_ch_1": "stones_lkd_2", "oil_ch_2": "oil_lk_1", "oil_ch_3": "oil_lk_2", "oil_ch_4": "oil_lk_3", "oil_ch_5": "oil_tot_2", "oil_ko_0": "oil_lk_0", "oil_ko_1": "oil_lk_1", "oil_ko_2": "oil_lk_4", "oil_ko_3": "oil_lk_2", "oil_ko_4": "oil_lk_5", "oil_ko_5": "oil_lk_0", "oil_ko_6": "oil_lk_0", "oil_ko_7": "oil_lk_3", "oil_ko_8": "oil_tot_2", "oil_ko_9": "oil_lk_5", "oil_day_0": "oil_day_0", "oil_hs_0": "oil_hs_0", "stones_tot_0": "stones_lkd_2", "stones_tot_1": "stones_lk_0", "stones_tot_2": "stones_lk_1", "stones_tot_3": "stones_lk_2", "stones_tot_4": "stones_lk_3", "stones_tot_5": "stones_lk_4", "stones_tot_6": "stones_lk_5", "stones_tot_7": "stones_ko_1", "stones_who_0": "stones_lkd_2", "stones_who_1": "stones_lk_0", "stones_who_2": "stones_lk_1", "stones_who_3": "stones_lk_2", "stones_who_4": "stones_lk_3", "stones_who_5": "stones_lk_4", "stones_who_6": "stones_lk_5", "stones_who_7": "stones_ko_1", "stones_lk_0": "stones_lk_0", "stones_lk_1": "stones_lk_1", "stones_lk_2": "stones_lk_2", "stones_lk_3": "stones_lk_3", "stones_lk_4": "stones_lk_4", "stones_lk_5": "stones_lk_5", "stones_lk_6": "stones_lkd_2", "stones_lk_7": "stones_ko_1", "stones_ch_0": "stones_lk_0", "stones_ch_1": "stones_lkd_2", "stones_ch_2": "stones_lk_1", "stones_ch_3": "stones_lk_4", "stones_ch_4": "stones_lk_3", "stones_ch_5": "stones_ko_1", "stones_ko_0": "stones_lk_5", "stones_ko_1": "stones_lk_0", "stones_ko_2": "stones_lk_0", "stones_ko_3": "stones_lk_1", "stones_ko_4": "stones_lk_2", "stones_ko_5": "stones_lk_3", "stones_ko_6": "stones_lk_3", "stones_ko_7": "stones_lk_4", "stones_ko_8": "stones_ko_1", "stones_ko_9": "stones_lk_0", "stones_day_0": "stones_day_0", "stones_hs_0": "stones_hs_0", "dreams_tot_0": "dreams_lkd_0", "dreams_tot_1": "dreams_lk_4", "dreams_tot_2": "dreams_lk_0", "dreams_tot_3": "dreams_lk_5", "dreams_tot_4": "dreams_lk_1", "dreams_tot_5": "dreams_tot_3", "dreams_tot_6": "dreams_lk_3", "dreams_tot_7": "dreams_lk_2", "dreams_who_0": "dreams_lkd_0", "dreams_who_1": "dreams_lk_4", "dreams_who_2": "dreams_lk_0", "dreams_who_3": "dreams_lk_5", "dreams_who_4": "dreams_lk_1", "dreams_who_5": "dreams_tot_3", "dreams_who_6": "dreams_lk_3", "dreams_who_7": "dreams_lk_2", "dreams_lk_0": "dreams_lk_0", "dreams_lk_1": "dreams_lk_1", "dreams_lk_2": "dreams_lk_2", "dreams_lk_3": "dreams_lk_3", "dreams_lk_4": "dreams_lk_4", "dreams_lk_5": "dreams_lk_5", "dreams_lk_6": "dreams_tot_3", "dreams_lk_7": "dreams_lkd_0", "dreams_ch_0": "dreams_lk_0", "dreams_ch_1": "dreams_lkd_0", "dreams_ch_2": "dreams_lk_4", "dreams_ch_3": "dreams_lk_5", "dreams_ch_4": "dreams_tot_3", "dreams_ch_5": "dreams_lk_3", "dreams_ko_0": "dreams_lk_4", "dreams_ko_1": "dreams_lk_0", "dreams_ko_2": "dreams_lk_0", "dreams_ko_3": "dreams_lk_5", "dreams_ko_4": "dreams_lk_1", "dreams_ko_5": "dreams_lk_5", "dreams_ko_6": "dreams_lk_3", "dreams_ko_7": "dreams_tot_3", "dreams_ko_8": "dreams_lk_2", "dreams_ko_9": "dreams_lk_0", "dreams_day_0": "dreams_day_0", "dreams_hs_0": "dreams_hs_0", "coins_tot_0": "coins_ch_1", "coins_tot_1": "coins_lk_4", "coins_tot_2": "coins_ko_7", "coins_tot_3": "coins_lk_1", "coins_tot_4": "coins_lk_3", "coins_tot_5": "coins_lk_2", "coins_tot_6": "coins_lk_5", "coins_tot_7": "coins_ch_5", "coins_who_0": "coins_ch_1", "coins_who_1": "coins_lk_4", "coins_who_2": "coins_ko_7", "coins_who_3": "coins_lk_1", "coins_who_4": "coins_lk_3", "coins_who_5": "coins_lk_2", "coins_who_6": "coins_lk_5", "coins_who_7": "coins_ch_5", "coins_lk_0": "coins_ch_1", "coins_lk_1": "coins_lk_1", "coins_lk_2": "coins_lk_2", "coins_lk_3": "coins_lk_3", "coins_lk_4": "coins_lk_4", "coins_lk_5": "coins_lk_5", "coins_lk_6": "coins_ko_7", "coins_lk_7": "coins_ch_5", "coins_ch_0": "coins_lk_4", "coins_ch_1": "coins_ch_1", "coins_ch_2": "coins_lk_1", "coins_ch_3": "coins_lk_2", "coins_ch_4": "coins_lk_5", "coins_ch_5": "coins_ch_5", "coins_ko_0": "coins_ch_1", "coins_ko_1": "coins_lk_2", "coins_ko_2": "coins_lk_5", "coins_ko_3": "coins_lk_3", "coins_ko_4": "coins_lk_1", "coins_ko_5": "coins_lk_4", "coins_ko_6": "coins_ko_7", "coins_ko_7": "coins_lk_4", "coins_ko_8": "coins_lk_1", "coins_ko_9": "coins_lk_3", "coins_day_0": "coins_day_0", "coins_hs_0": "coins_hs_0", "names_tot_0": "names_lk_0", "names_tot_1": "names_lk_2", "names_tot_2": "names_lk_4", "names_tot_3": "names_ch_1", "names_tot_4": "names_ch_2", "names_tot_5": "names_lk_1", "names_tot_6": "names_lk_3", "names_tot_7": "names_lk_5", "names_who_0": "names_lk_0", "names_who_1": "names_lk_2", "names_who_2": "names_lk_4", "names_who_3": "names_ch_1", "names_who_4": "names_ch_2", "names_who_5": "names_lk_1", "names_who_6": "names_lk_3", "names_who_7": "names_lk_5", "names_lk_0": "names_lk_0", "names_lk_1": "names_lk_1", "names_lk_2": "names_lk_2", "names_lk_3": "names_lk_3", "names_lk_4": "names_lk_4", "names_lk_5": "names_lk_5", "names_lk_6": "names_ch_1", "names_lk_7": "names_ch_2", "names_ch_0": "names_lk_1", "names_ch_1": "names_lk_0", "names_ch_2": "names_ch_1", "names_ch_3": "names_ch_2", "names_ch_4": "names_lk_3", "names_ch_5": "names_lk_5", "names_ko_0": "names_lk_0", "names_ko_1": "names_ch_1", "names_ko_2": "names_lk_4", "names_ko_3": "names_lk_0", "names_ko_4": "names_lk_4", "names_ko_5": "names_lk_2", "names_ko_6": "names_lk_1", "names_ko_7": "names_lk_3", "names_ko_8": "names_ch_2", "names_ko_9": "names_lk_1", "names_day_0": "names_day_0", "names_hs_0": "names_hs_0", "bread_tot_0": "dreams_lk_5", "bread_tot_1": "bread_lk_2", "bread_tot_2": "bread_lk_4", "bread_tot_3": "bread_lk_0", "bread_tot_4": "bread_lk_3", "bread_tot_5": "bread_lk_1", "bread_tot_6": "bread_lk_5", "bread_tot_7": "bread_ko_0", "bread_who_0": "dreams_lk_5", "bread_who_1": "bread_lk_2", "bread_who_2": "bread_lk_4", "bread_who_3": "bread_lk_0", "bread_who_4": "bread_lk_3", "bread_who_5": "bread_lk_1", "bread_who_6": "bread_lk_5", "bread_who_7": "bread_ko_0", "bread_lk_0": "bread_lk_0", "bread_lk_1": "bread_lk_1", "bread_lk_2": "bread_lk_2", "bread_lk_3": "bread_lk_3", "bread_lk_4": "bread_lk_4", "bread_lk_5": "bread_lk_5", "bread_lk_6": "bread_ko_0", "bread_lk_7": "dreams_lk_5", "bread_ch_0": "bread_lk_2", "bread_ch_1": "dreams_lk_5", "bread_ch_2": "bread_lk_0", "bread_ch_3": "bread_lk_3", "bread_ch_4": "bread_lk_5", "bread_ch_5": "bread_ko_0", "bread_ko_0": "bread_lk_0", "bread_ko_1": "bread_lk_4", "bread_ko_2": "bread_lk_5", "bread_ko_3": "bread_lk_0", "bread_ko_4": "bread_lk_1", "bread_ko_5": "bread_lk_3", "bread_ko_6": "bread_lk_0", "bread_ko_7": "bread_lk_2", "bread_ko_8": "bread_lk_0", "bread_ko_9": "bread_lk_1", "bread_day_0": "bread_day_0", "bread_hs_0": "bread_hs_0", "fire_tot_0": "fire_lk_3", "fire_tot_1": "fire_tot_4", "fire_tot_2": "fire_lk_0", "fire_tot_3": "fire_lk_4", "fire_tot_4": "fire_lk_2", "fire_tot_5": "fire_ch_3", "fire_tot_6": "fire_lk_1", "fire_tot_7": "fire_lk_5", "fire_who_0": "fire_lk_3", "fire_who_1": "fire_tot_4", "fire_who_2": "fire_lk_0", "fire_who_3": "fire_lk_4", "fire_who_4": "fire_lk_2", "fire_who_5": "fire_ch_3", "fire_who_6": "fire_lk_1", "fire_who_7": "fire_lk_5", "fire_lk_0": "fire_lk_0", "fire_lk_1": "fire_lk_1", "fire_lk_2": "fire_lk_2", "fire_lk_3": "fire_lk_3", "fire_lk_4": "fire_lk_4", "fire_lk_5": "fire_lk_5", "fire_lk_6": "fire_ch_3", "fire_lk_7": "fire_tot_4", "fire_ch_0": "fire_lk_2", "fire_ch_1": "fire_tot_4", "fire_ch_2": "fire_lk_0", "fire_ch_3": "fire_ch_3", "fire_ch_4": "fire_lk_1", "fire_ch_5": "fire_lk_5", "fire_ko_0": "fire_lk_4", "fire_ko_1": "fire_lk_5", "fire_ko_2": "fire_lk_2", "fire_ko_3": "fire_lk_0", "fire_ko_4": "fire_lk_1", "fire_ko_5": "fire_lk_3", "fire_ko_6": "fire_tot_4", "fire_ko_7": "fire_lk_0", "fire_ko_8": "fire_ch_3", "fire_ko_9": "fire_lk_5", "fire_day_0": "fire_day_0", "fire_hs_0": "fire_hs_0"};const CREDITS={"https://commons.wikimedia.org/wiki/File:Bottle_of_olive_oil.jpg": ["File:Bottle of olive oil.jpg", "margenauer from Pixabay", "CC0", "https://commons.wikimedia.org/wiki/File:Bottle_of_olive_oil.jpg"], "https://commons.wikimedia.org/wiki/File:Pile_of_field_stones_-_geograph.org.uk_-_4530038.jpg": ["File:Pile of field stones - geograph.org.uk - 4530038.jpg", "Russel Wills", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Pile_of_field_stones_-_geograph.org.uk_-_4530038.jpg"], "https://commons.wikimedia.org/wiki/File:Night_Sky_Stars_Trees_02.jpg": ["File:Night Sky Stars Trees 02.jpg", "Michael J. Bennett", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Night_Sky_Stars_Trees_02.jpg"], "https://commons.wikimedia.org/wiki/File:Ancient_silver_coins_(27070650645).jpg": ["File:Ancient silver coins (27070650645).jpg", "Thomas Quine", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Ancient_silver_coins_(27070650645).jpg"], "https://commons.wikimedia.org/wiki/File:Book_of_Esther,_Hebrew,_c._1700-1800_AD_-_Royal_Ontario_Museum_-_DSC09614.JPG": ["File:Book of Esther, Hebrew, c. 1700-1800 AD - Royal Ontario Museum - DSC09614.JPG", "Daderot", "CC0", "https://commons.wikimedia.org/wiki/File:Book_of_Esther,_Hebrew,_c._1700-1800_AD_-_Royal_Ontario_Museum_-_DSC09614.JPG"], "https://commons.wikimedia.org/wiki/File:Challah_Bread_Six_Braid_1.JPG": ["File:Challah Bread Six Braid 1.JPG", "Aviv Hod", "CC BY 3.0", "https://commons.wikimedia.org/wiki/File:Challah_Bread_Six_Braid_1.JPG"], "https://commons.wikimedia.org/wiki/File:Campfire_flames_at_night.jpg": ["File:Campfire flames at night.jpg", "Marc-Lautenbacher", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Campfire_flames_at_night.jpg"], "https://commons.wikimedia.org/wiki/File:Oil_Lamp_(4752005479).jpg": ["File:Oil Lamp (4752005479).jpg", "carrotmadman6 from Mauritius", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Oil_Lamp_(4752005479).jpg"], "https://commons.wikimedia.org/wiki/File:Oil_menorahs,_eighth_night_of_Hanukkah.jpg": ["File:Oil menorahs, eighth night of Hanukkah.jpg", "סול במול", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Oil_menorahs,_eighth_night_of_Hanukkah.jpg"], "https://commons.wikimedia.org/wiki/File:Clay_jars_Nesebar.jpg": ["File:Clay jars Nesebar.jpg", "Fjmustak", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Clay_jars_Nesebar.jpg"], "https://commons.wikimedia.org/wiki/File:A_musical_instrument._A_harp.jpg": ["File:A musical instrument. A harp.jpg", "Eacquahdennis", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:A_musical_instrument._A_harp.jpg"], "https://commons.wikimedia.org/wiki/File:Red_marble_Ionic_columns._-_Royal_Palace_of_G%C3%B6d%C3%B6ll%C5%91.JPG": ["File:Red marble Ionic columns. - Royal Palace of Gödöllő.JPG", "Globetrotter19", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Red_marble_Ionic_columns._-_Royal_Palace_of_G%C3%B6d%C3%B6ll%C5%91.JPG"], "https://commons.wikimedia.org/wiki/File:Gorai_Beach,_Horse_Chariot_1.jpg": ["File:Gorai Beach, Horse Chariot 1.jpg", "Rangan Datta Wiki", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Gorai_Beach,_Horse_Chariot_1.jpg"], "https://www.flickr.com/photos/91431940@N00/109229251": ["Candle", "Krassy Can Do It", "CC BY-ND 2.0", "https://www.flickr.com/photos/91431940@N00/109229251"], "https://commons.wikimedia.org/wiki/File:DM_-_Starobrn%C4%9Bnsk%C3%A1_bazilika_(05).jpg": ["File:DM - Starobrněnská bazilika (05).jpg", "Dominikmatus", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:DM_-_Starobrn%C4%9Bnsk%C3%A1_bazilika_(05).jpg"], "https://commons.wikimedia.org/wiki/File:Canelle_Cinnamomum_burmanni_Luc_Viatour.jpg": ["File:Canelle Cinnamomum burmanni Luc Viatour.jpg", "Luc Viatour", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Canelle_Cinnamomum_burmanni_Luc_Viatour.jpg"], "https://commons.wikimedia.org/wiki/File:Stone_Well_on_the_F%C5%91_square._West_side._-_Gy%C3%B6ngy%C3%B6s,_HungaryStone_Well_on_the_F%C5%91_square_(Gy%C3%B6ngy%C3%B6s).JPG": ["File:Stone Well on the Fő square. West side. - Gyöngyös, HungaryStone Well on the Fő square (Gyöngyös).JPG", "Globetrotter19", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Stone_Well_on_the_F%C5%91_square._West_side._-_Gy%C3%B6ngy%C3%B6s,_HungaryStone_Well_on_the_F%C5%91_square_(Gy%C3%B6ngy%C3%B6s).JPG"], "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Rocky_landscape_of_Hampi,_Granite_rocks_of_Matanga_Hill.jpg": ["File:Hampi, India, Rocky landscape of Hampi, Granite rocks of Matanga Hill.jpg", "Vyacheslav Argenberg", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Hampi,_India,_Rocky_landscape_of_Hampi,_Granite_rocks_of_Matanga_Hill.jpg"], "https://commons.wikimedia.org/wiki/File:The10Commandments.png": ["File:The10Commandments.png", "Alkivar", "Public domain", "https://commons.wikimedia.org/wiki/File:The10Commandments.png"], "https://commons.wikimedia.org/wiki/File:Gem.pebbles.800pix.jpg": ["File:Gem.pebbles.800pix.jpg", "Arpingstone", "Public domain", "https://commons.wikimedia.org/wiki/File:Gem.pebbles.800pix.jpg"], "https://commons.wikimedia.org/wiki/File:Mount_ebal,_near_nablus_5.jpg": ["File:Mount ebal, near nablus 5.jpg", "Someone35", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Mount_ebal,_near_nablus_5.jpg"], "https://commons.wikimedia.org/wiki/File:Stones_River_McFaddenFord_P8160137_Stones_River_McFaddenFord.JPG": ["File:Stones River McFaddenFord P8160137 Stones River McFaddenFord.JPG", "Chris Light", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Stones_River_McFaddenFord_P8160137_Stones_River_McFaddenFord.JPG"], "https://www.flickr.com/photos/42381661@N04/4189367178": ["Jordan River", "Seetheholyland.net", "CC BY-SA 2.0", "https://www.flickr.com/photos/42381661@N04/4189367178"], "https://commons.wikimedia.org/wiki/File:Cairn_at_Garvera,_Surselva,_Graubuenden,_Switzerland.jpg": ["File:Cairn at Garvera, Surselva, Graubuenden, Switzerland.jpg", "Tinelot Wittermans", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Cairn_at_Garvera,_Surselva,_Graubuenden,_Switzerland.jpg"], "https://commons.wikimedia.org/wiki/File:Drombeg_Stone_Circle_West.jpg": ["File:Drombeg Stone Circle West.jpg", "Ingo Mehling", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Drombeg_Stone_Circle_West.jpg"], "https://commons.wikimedia.org/wiki/File:Ancient_stone_wall_-_geograph.org.uk_-_8200657.jpg": ["File:Ancient stone wall - geograph.org.uk - 8200657.jpg", "Russel Wills", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Ancient_stone_wall_-_geograph.org.uk_-_8200657.jpg"], "https://commons.wikimedia.org/wiki/File:Western_Wall_at_night_(20063).jpg": ["File:Western Wall at night (20063).jpg", "Rhododendrites", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Western_Wall_at_night_(20063).jpg"], "https://commons.wikimedia.org/wiki/File:Crescent_moon_and_stars_art_detail,_from-_%22A_Merry_Halloween.%22_(cropped).jpg": ["File:Crescent moon and stars art detail, from- \"A Merry Halloween.\" (cropped).jpg", "Unknown authorUnknown author", "Public domain", "https://commons.wikimedia.org/wiki/File:Crescent_moon_and_stars_art_detail,_from-_%22A_Merry_Halloween.%22_(cropped).jpg"], "https://commons.wikimedia.org/wiki/File:Empanada_de_Vigan.jpg": ["File:Empanada de Vigan.jpg", "Jessartcam", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Empanada_de_Vigan.jpg"], "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Weizengarben_auf_einem_Feld.jpeg": ["File:Van Gogh - Weizengarben auf einem Feld.jpeg", "Vincent van Gogh", "Public domain", "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Weizengarben_auf_einem_Feld.jpeg"], "https://commons.wikimedia.org/wiki/File:Grazing_cows_near_Ales_Stenar.jpg": ["File:Grazing cows near Ales Stenar.jpg", "OleNeitzel", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Grazing_cows_near_Ales_Stenar.jpg"], "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg": ["File:Lion (Panthera leo) male 6y.jpg", "Charles J. Sharp", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_male_6y.jpg"], "https://commons.wikimedia.org/wiki/File:2023-08-25_-_grapes_on_the_vine_-_3_strands_dangling_side_by_side_-_(HiRes_focus_stack).jpg": ["File:2023-08-25 - grapes on the vine - 3 strands dangling side by side - (HiRes focus stack).jpg", "Franz van Duns", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:2023-08-25_-_grapes_on_the_vine_-_3_strands_dangling_side_by_side_-_(HiRes_focus_stack).jpg"], "https://commons.wikimedia.org/wiki/File:Lorenzo_Bellotto_-_View_of_a_Palace_Courtyard,_1765,_SC_1956.48.jpg": ["File:Lorenzo Bellotto - View of a Palace Courtyard, 1765, SC 1956.48.jpg", "Lorenzo Bellotto", "Public domain", "https://commons.wikimedia.org/wiki/File:Lorenzo_Bellotto_-_View_of_a_Palace_Courtyard,_1765,_SC_1956.48.jpg"], "https://commons.wikimedia.org/wiki/File:Inscription_on_an_ancient_party_wall_-_geograph.org.uk_-_4868493.jpg": ["File:Inscription on an ancient party wall - geograph.org.uk - 4868493.jpg", "Rose and Trev Clough", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Inscription_on_an_ancient_party_wall_-_geograph.org.uk_-_4868493.jpg"], "https://commons.wikimedia.org/wiki/File:Fastenbrezel.JPG": ["File:Fastenbrezel.JPG", "Manuela Paki-Costa", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Fastenbrezel.JPG"], "https://commons.wikimedia.org/wiki/File:Wooden_ladder_@_Plaine_des_Tamarins.jpg": ["File:Wooden ladder @ Plaine des Tamarins.jpg", "Rémih", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Wooden_ladder_@_Plaine_des_Tamarins.jpg"], "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg": ["File:Flock of sheep.jpg", "Keith Weller", "Public domain", "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg"], "https://commons.wikimedia.org/wiki/File:Baby-baby-feet-bed-325690.jpg": ["File:Baby-baby-feet-bed-325690.jpg", "Rene Asmussen", "CC0", "https://commons.wikimedia.org/wiki/File:Baby-baby-feet-bed-325690.jpg"], "https://commons.wikimedia.org/wiki/File:Threshing_place,_Santorini,_Greece.jpg": ["File:Threshing place, Santorini, Greece.jpg", "Stan Zurek", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Threshing_place,_Santorini,_Greece.jpg"], "https://commons.wikimedia.org/wiki/File:Jar_with_lid,_baked_clay_-_Museo_Egizio,_Turin_S_13049_p03.jpg": ["File:Jar with lid, baked clay - Museo Egizio, Turin S 13049 p03.jpg", "", "CC0", "https://commons.wikimedia.org/wiki/File:Jar_with_lid,_baked_clay_-_Museo_Egizio,_Turin_S_13049_p03.jpg"], "https://commons.wikimedia.org/wiki/File:Signet-ring_Black_Prince_Louvre_OA9597.jpg": ["File:Signet-ring Black Prince Louvre OA9597.jpg", "Unknown artistUnknown artist", "Public domain", "https://commons.wikimedia.org/wiki/File:Signet-ring_Black_Prince_Louvre_OA9597.jpg"], "https://commons.wikimedia.org/wiki/File:Berdorf_(LU),_Hohllay_--_2015_--_6097-101.jpg": ["File:Berdorf (LU), Hohllay -- 2015 -- 6097-101.jpg", "Dietmar Rabich", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Berdorf_(LU),_Hohllay_--_2015_--_6097-101.jpg"], "https://commons.wikimedia.org/wiki/File:Uralelectromed_silver_bar_2016_Ag_99_99.jpg": ["File:Uralelectromed silver bar 2016 Ag 99 99.jpg", "Ssr", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Uralelectromed_silver_bar_2016_Ag_99_99.jpg"], "https://commons.wikimedia.org/wiki/File:Partially_damaged_ancient_Roman_coin_depicting_unclear_figure.jpg": ["File:Partially damaged ancient Roman coin depicting unclear figure.jpg", "Graearms", "CC0", "https://commons.wikimedia.org/wiki/File:Partially_damaged_ancient_Roman_coin_depicting_unclear_figure.jpg"], "https://commons.wikimedia.org/wiki/File:Silver_ewer,_Royal_Treasure_Museum,_Lisbon,_Portugal_julesvernex2.jpg": ["File:Silver ewer, Royal Treasure Museum, Lisbon, Portugal julesvernex2.jpg", "Jules Verne Times Two", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Silver_ewer,_Royal_Treasure_Museum,_Lisbon,_Portugal_julesvernex2.jpg"], "https://commons.wikimedia.org/wiki/File:Caravan_in_the_desert.jpg": ["File:Caravan in the desert.jpg", "Sergey Pesterev", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Caravan_in_the_desert.jpg"], "https://commons.wikimedia.org/wiki/File:Furth_Siddur_p09.jpg": ["File:Furth Siddur p09.jpg", "Owned by Rizle Bat Yitzhak", "Public domain", "https://commons.wikimedia.org/wiki/File:Furth_Siddur_p09.jpg"], "https://commons.wikimedia.org/wiki/File:Purple_starry_sky_(Unsplash).jpg": ["File:Purple starry sky (Unsplash).jpg", "Dawid Zawiła davealmine", "CC0", "https://commons.wikimedia.org/wiki/File:Purple_starry_sky_(Unsplash).jpg"], "https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg": ["File:Plastic-compass.jpg", "Evan-Amos", "Public domain", "https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg"], "https://commons.wikimedia.org/wiki/File:Bedouin_Tent,_Syrian_Desert_(5079932783).jpg": ["File:Bedouin Tent, Syrian Desert (5079932783).jpg", "yeowatzup", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Bedouin_Tent,_Syrian_Desert_(5079932783).jpg"], "https://commons.wikimedia.org/wiki/File:Shofar-16-Zachi-Evenor.jpg": ["File:Shofar-16-Zachi-Evenor.jpg", "Zachi Evenor", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Shofar-16-Zachi-Evenor.jpg"], "https://commons.wikimedia.org/wiki/File:The_child_is_smiling_brightly.jpg": ["File:The child is smiling brightly.jpg", "Hauwasysy", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:The_child_is_smiling_brightly.jpg"], "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_old_male_Chobe.jpg": ["File:Lion (Panthera leo) old male Chobe.jpg", "Charles J. Sharp", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Lion_(Panthera_leo)_old_male_Chobe.jpg"], "https://commons.wikimedia.org/wiki/File:Dwellings_and_pirogues_on_the_Mekong_bank_of_Don_Det_Laos_at_sunrise_with_pink_clouds.jpg": ["File:Dwellings and pirogues on the Mekong bank of Don Det Laos at sunrise with pink clouds.jpg", "Basile Morin", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Dwellings_and_pirogues_on_the_Mekong_bank_of_Don_Det_Laos_at_sunrise_with_pink_clouds.jpg"], "https://commons.wikimedia.org/wiki/File:Street_in_Babylon.jpg": ["File:Street in Babylon.jpg", "Osama Sarm", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Street_in_Babylon.jpg"], "https://commons.wikimedia.org/wiki/File:All-Purpose_Flour_(4107895947).jpg": ["File:All-Purpose Flour (4107895947).jpg", "Veganbaking.net from USA", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:All-Purpose_Flour_(4107895947).jpg"], "https://commons.wikimedia.org/wiki/File:Oven_for_baking_bread_at_Jexhof,_Bavaria_01.jpg": ["File:Oven for baking bread at Jexhof, Bavaria 01.jpg", "Kritzolina", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Oven_for_baking_bread_at_Jexhof,_Bavaria_01.jpg"], "https://commons.wikimedia.org/wiki/File:Barley_in_Slovenia.jpg": ["File:Barley in Slovenia.jpg", "Lucash", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Barley_in_Slovenia.jpg"], "https://commons.wikimedia.org/wiki/File:Flatbread_on_counter.jpg": ["File:Flatbread on counter.jpg", "Shisma", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Flatbread_on_counter.jpg"], "https://commons.wikimedia.org/wiki/File:Baguettes_-_stonesoup.jpg": ["File:Baguettes - stonesoup.jpg", "jules / stonesoup", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Baguettes_-_stonesoup.jpg"], "https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg": ["File:Cirrus uncinus clouds in the morning sky.jpg", "ADARSHluck", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg"], "https://commons.wikimedia.org/wiki/File:Barley_field,_Ehrenbach,_detail.jpg": ["File:Barley field, Ehrenbach, detail.jpg", "Gerda Arendt", "CC0", "https://commons.wikimedia.org/wiki/File:Barley_field,_Ehrenbach,_detail.jpg"], "https://commons.wikimedia.org/wiki/File:Challah_bread_on_a_pan.jpg": ["File:Challah bread on a pan.jpg", "Eden Aviv", "CC0", "https://commons.wikimedia.org/wiki/File:Challah_bread_on_a_pan.jpg"], "https://commons.wikimedia.org/wiki/File:Bread_Basket_02.jpg": ["File:Bread Basket 02.jpg", "Gurnoor ghuman", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Bread_Basket_02.jpg"], "https://commons.wikimedia.org/wiki/File:Shmurah_Matzah_01.jpg": ["File:Shmurah Matzah 01.jpg", "Jacek Proszyk", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Shmurah_Matzah_01.jpg"], "https://commons.wikimedia.org/wiki/File:Soft_Br%C3%B6d_stack.jpg": ["File:Soft Bröd stack.jpg", "Shisma", "CC0", "https://commons.wikimedia.org/wiki/File:Soft_Br%C3%B6d_stack.jpg"], "https://commons.wikimedia.org/wiki/File:Brot_001_2016_07_03.jpg": ["File:Brot 001 2016 07 03.jpg", "Friedrich Haag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Brot_001_2016_07_03.jpg"], "https://wordpress.org/photos/photo/3276aff5cc/": ["Two flatbreads (paratha) are stacked on a white plate. The close-up view highlights their toasted spots and texture, making this a simple food photograph with a clear subject. Captured in Nagasandra, Bengaluru, Karnataka.", "Bigul Malayi", "CC CC0 1.0", "https://wordpress.org/photos/photo/3276aff5cc/"], "https://commons.wikimedia.org/wiki/File:Mount_Sinai_BW_4.jpg": ["File:Mount Sinai BW 4.jpg", "Berthold Werner", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Mount_Sinai_BW_4.jpg"], "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Neolithic_Pottery_-_28349010132.jpg": ["File:Ancient Greece Neolithic Pottery - 28349010132.jpg", "Gary Todd", "CC0", "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Neolithic_Pottery_-_28349010132.jpg"], "https://commons.wikimedia.org/wiki/File:Visitors_at_the_2024_Easter_fire_in_Rottorf,_2024_03_30.jpg": ["File:Visitors at the 2024 Easter fire in Rottorf, 2024 03 30.jpg", "Friedrich Haag", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Visitors_at_the_2024_Easter_fire_in_Rottorf,_2024_03_30.jpg"], "https://commons.wikimedia.org/wiki/File:Lightning_Pritzerbe_01_(MK).jpg": ["File:Lightning Pritzerbe 01 (MK).jpg", "Mathias Krumbholz", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Lightning_Pritzerbe_01_(MK).jpg"], "https://commons.wikimedia.org/wiki/File:Starting_the_charcoal.jpg": ["File:Starting the charcoal.jpg", "Tomascastelazo", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Starting_the_charcoal.jpg"], "https://commons.wikimedia.org/wiki/File:Caiobadner_-_mount_carmel.JPG": ["File:Caiobadner - mount carmel.JPG", "Chadner", "Public domain", "https://commons.wikimedia.org/wiki/File:Caiobadner_-_mount_carmel.JPG"], "https://commons.wikimedia.org/wiki/File:Blast_furnace_gas_flame.JPG": ["File:Blast furnace gas flame.JPG", "Borvan53", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Blast_furnace_gas_flame.JPG"], "https://commons.wikimedia.org/wiki/File:FIRE_01.JPG": ["File:FIRE 01.JPG", "MarcusObal", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:FIRE_01.JPG"], "https://commons.wikimedia.org/wiki/File:Firewood_supply_in_Zell_01.jpg": ["File:Firewood supply in Zell 01.jpg", "Kritzolina", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Firewood_supply_in_Zell_01.jpg"], "https://collections.museumsvictoria.com.au/items/2529677": ["Candle - Blue & White Twist, Havdalah Set, Ede Horton, Melbourne, 2010", "Photographer: Benjamin Healley", "CC BY 4.0", "https://collections.museumsvictoria.com.au/items/2529677"], "https://commons.wikimedia.org/wiki/File:Ming_Gold_Crown.jpg": ["File:Ming Gold Crown.jpg", "Gary Todd", "CC0", "https://commons.wikimedia.org/wiki/File:Ming_Gold_Crown.jpg"], "https://commons.wikimedia.org/wiki/File:Newborn_baby_sleeps_in_a_basket.jpg": ["File:Newborn baby sleeps in a basket.jpg", "Elizabeth", "CC0", "https://commons.wikimedia.org/wiki/File:Newborn_baby_sleeps_in_a_basket.jpg"], "https://commons.wikimedia.org/wiki/File:Engraved_stone_Phaistos.jpg": ["File:Engraved stone Phaistos.jpg", "Jebulon", "CC0", "https://commons.wikimedia.org/wiki/File:Engraved_stone_Phaistos.jpg"], "https://commons.wikimedia.org/wiki/File:Gold_ore_(Camp_Bird_Vein,_Tertiary;_Camp_Bird_Mine,_San_Juan_Mountains,_Colorado,_USA)_2.jpg": ["File:Gold ore (Camp Bird Vein, Tertiary; Camp Bird Mine, San Juan Mountains, Colorado, USA) 2.jpg", "James St. John", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Gold_ore_(Camp_Bird_Vein,_Tertiary;_Camp_Bird_Mine,_San_Juan_Mountains,_Colorado,_USA)_2.jpg"], "https://www.flickr.com/photos/37873897@N06/5662903919": ["One Tree Hill in Samaria", "Flavio~", "CC BY 2.0", "https://www.flickr.com/photos/37873897@N06/5662903919"], "https://commons.wikimedia.org/wiki/File:A_Portland_ram_at_Shipley,_West_Sussex,_England.JPG": ["File:A Portland ram at Shipley, West Sussex, England.JPG", "Acabashi", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:A_Portland_ram_at_Shipley,_West_Sussex,_England.JPG"], "https://commons.wikimedia.org/wiki/File:Hanukkah_candles_and_latkes.jpg": ["File:Hanukkah candles and latkes.jpg", "Eden Aviv", "CC0", "https://commons.wikimedia.org/wiki/File:Hanukkah_candles_and_latkes.jpg"], "https://commons.wikimedia.org/wiki/File:A_modern,_nickelplate_Hanukkah_menorah_with_5_candles_lit.jpg": ["File:A modern, nickelplate Hanukkah menorah with 5 candles lit.jpg", "Gatorfan252525", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:A_modern,_nickelplate_Hanukkah_menorah_with_5_candles_lit.jpg"], "https://commons.wikimedia.org/wiki/File:Olive_oil_from_Oneglia.jpg": ["File:Olive oil from Oneglia.jpg", "Lemone", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Olive_oil_from_Oneglia.jpg"], "https://commons.wikimedia.org/wiki/File:A_Hanukkah_menorah_(Chanukiah).jpg": ["File:A Hanukkah menorah (Chanukiah).jpg", "Daniel Dimitrov", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:A_Hanukkah_menorah_(Chanukiah).jpg"], "https://commons.wikimedia.org/wiki/File:Black_oval_onyx_cabochons_1.jpg": ["File:Black oval onyx cabochons 1.jpg", "W.carter", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Black_oval_onyx_cabochons_1.jpg"], "https://commons.wikimedia.org/wiki/File:Ruins_of_Jerash_(Gerasa)._Jerash_museum._Showing_stone_altars_and_mosaics._LOC_matpc.02757.jpg": ["File:Ruins of Jerash (Gerasa). Jerash museum. Showing stone altars and mosaics. LOC matpc.02757.jpg", "Matson Collection", "Public domain", "https://commons.wikimedia.org/wiki/File:Ruins_of_Jerash_(Gerasa)._Jerash_museum._Showing_stone_altars_and_mosaics._LOC_matpc.02757.jpg"], "https://commons.wikimedia.org/wiki/File:Germany,_King%27s_Throne_Room,_Munich,_Munich_Residence.jpg": ["File:Germany, King's Throne Room, Munich, Munich Residence.jpg", "Wilfredo Rodríguez (Wilfredor)", "CC0", "https://commons.wikimedia.org/wiki/File:Germany,_King%27s_Throne_Room,_Munich,_Munich_Residence.jpg"], "https://commons.wikimedia.org/wiki/File:Victoria_Cave_entrance_chamber_-_geograph.org.uk_-_3211633.jpg": ["File:Victoria Cave entrance chamber - geograph.org.uk - 3211633.jpg", "Karl and Ali", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Victoria_Cave_entrance_chamber_-_geograph.org.uk_-_3211633.jpg"], "https://commons.wikimedia.org/wiki/File:Bronze_coin_of_Antiochus_VII,_Jerusalem_(Knesset_exhibition).jpg": ["File:Bronze coin of Antiochus VII, Jerusalem (Knesset exhibition).jpg", "מקף־עברי", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Bronze_coin_of_Antiochus_VII,_Jerusalem_(Knesset_exhibition).jpg"], "https://commons.wikimedia.org/wiki/File:Morella_cerifera_6zz.jpg": ["File:Morella cerifera 6zz.jpg", "Photo by David J. Stang", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Morella_cerifera_6zz.jpg"], "https://commons.wikimedia.org/wiki/File:Bethlehem._Geboortekerk_Exterieur_Panorama,_GD009767.jpg": ["File:Bethlehem. Geboortekerk Exterieur Panorama, GD009767.jpg", "Unknown", "Public domain", "https://commons.wikimedia.org/wiki/File:Bethlehem._Geboortekerk_Exterieur_Panorama,_GD009767.jpg"], "https://commons.wikimedia.org/wiki/File:El-Jib_Gibeon_(good_typical_native_village)_%27City_build_on_a_hill%27_LOC_matpc.18994.jpg": ["File:El-Jib Gibeon (good typical native village) 'City build on a hill' LOC matpc.18994.jpg", "Matson Collection", "Public domain", "https://commons.wikimedia.org/wiki/File:El-Jib_Gibeon_(good_typical_native_village)_%27City_build_on_a_hill%27_LOC_matpc.18994.jpg"], "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg": ["File:Hebron Cave of the Patriarchs.jpg", "Utilisateur:Djampa - User:Djampa", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg"], "https://commons.wikimedia.org/wiki/File:Jabbok.jpg": ["File:Jabbok.jpg", "", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Jabbok.jpg"], "https://commons.wikimedia.org/wiki/File:Acacia_in_Ein_Khadra_Desert_Oasis_00_(87).jpg": ["File:Acacia in Ein Khadra Desert Oasis 00 (87).jpg", "لا روسا", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Acacia_in_Ein_Khadra_Desert_Oasis_00_(87).jpg"], "https://commons.wikimedia.org/wiki/File:Mishneh_Torah_by_Maimonides.jpg": ["File:Mishneh Torah by Maimonides.jpg", "Maimonides (text); Mateo da Cambio (illumination)", "Public domain", "https://commons.wikimedia.org/wiki/File:Mishneh_Torah_by_Maimonides.jpg"], "https://commons.wikimedia.org/wiki/File:Israeli_2_New-Shekel_coins.jpg": ["File:Israeli 2 New-Shekel coins.jpg", "Ortmozkin2", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Israeli_2_New-Shekel_coins.jpg"], "https://commons.wikimedia.org/wiki/File:Series_2021_United_States_One-Dollar_Bill_Registered_by_Where%27s_George.png": ["File:Series 2021 United States One-Dollar Bill Registered by Where's George.png", "Aerra Carnicom", "Public domain", "https://commons.wikimedia.org/wiki/File:Series_2021_United_States_One-Dollar_Bill_Registered_by_Where%27s_George.png"], "https://www.flickr.com/photos/25636851@N03/51914930993": ["Pair of Old Gold Wedding Rings", "ShebleyCL", "CC BY 2.0", "https://www.flickr.com/photos/25636851@N03/51914930993"], "https://www.flickr.com/photos/31821378@N00/6916991000": ["Bluebonnet Sunrise", "ejmc", "CC BY 2.0", "https://www.flickr.com/photos/31821378@N00/6916991000"], "https://commons.wikimedia.org/wiki/File:2132_Bethlehem_-_Rachel%27s_Tomb.jpg": ["File:2132 Bethlehem - Rachel's Tomb.jpg", "Lehnert &amp; Landrock", "Public domain", "https://commons.wikimedia.org/wiki/File:2132_Bethlehem_-_Rachel%27s_Tomb.jpg"], "https://commons.wikimedia.org/wiki/File:Mandragora_officinarum_001.JPG": ["File:Mandragora officinarum 001.JPG", "H. Zell", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Mandragora_officinarum_001.JPG"], "https://commons.wikimedia.org/wiki/File:Front_view_of_a_resting_Canis_lupus_ssp.jpg": ["File:Front view of a resting Canis lupus ssp.jpg", "Gary Kramer", "Public domain", "https://commons.wikimedia.org/wiki/File:Front_view_of_a_resting_Canis_lupus_ssp.jpg"], "https://commons.wikimedia.org/wiki/File:Medzhybizh,_Baal_Shem_Tov%27s_Synagogue.jpg": ["File:Medzhybizh, Baal Shem Tov's Synagogue.jpg", "Hranom", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Medzhybizh,_Baal_Shem_Tov%27s_Synagogue.jpg"], "https://commons.wikimedia.org/wiki/File:Head_Tefillin_-_Phylactery.jpg": ["File:Head Tefillin - Phylactery.jpg", "Davidbena", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Head_Tefillin_-_Phylactery.jpg"], "https://commons.wikimedia.org/wiki/File:Jewish_grave_candle.JPG": ["File:Jewish grave candle.JPG", "Utilisateur:Djampa - User:Djampa", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Jewish_grave_candle.JPG"], "https://commons.wikimedia.org/wiki/File:Lag_BaOmer_bonfire.jpg": ["File:Lag BaOmer bonfire.jpg", "Yoninah", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Lag_BaOmer_bonfire.jpg"], "https://commons.wikimedia.org/wiki/File:Searching_for_chametz.jpg": ["File:Searching for chametz.jpg", "joe goldberg", "CC BY-SA 2.0", "https://commons.wikimedia.org/wiki/File:Searching_for_chametz.jpg"]};
 </script>
 <script>
 const OPEN_DAYS=["oil","stones","dreams","coins","names","bread","fire"];
@@ -2311,7 +2315,7 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 /* picture: OpenMoji SVG, falls back to the system emoji if it can't load */
 const pic=e=>{const f=PICS.F[e];return f?`<img class="pic" src="${OM}${f}.svg" alt="" draggable="false" onerror="this.outerHTML='<span class=&quot;emo&quot;>${e}</span>'">`:`<span class="emo">${e}</span>`};
-const IMG="https://cdn.jsdelivr.net/gh/productmanage45-jpg/jewish-spark@2f1452c883c41cb1bbe3f24ab869a8d9c93913f5/img/";
+const IMG="https://cdn.jsdelivr.net/gh/productmanage45-jpg/jewish-spark@bac79e93623339379db6cb1fc3f54f56922f3f07/img/";
 const picw=(e,k,key)=>key&&PHOTOS[key]?`<span class="phw"${k?` style="--k:${k}"`:""}><span class="emo">${e}</span><img class="photo" src="${IMG}${PHOTOS[key]}.jpg" alt="" draggable="false" onerror="this.remove()"></span>`:`<span class="picw"${k?` style="--k:${k}"`:""}>${pic(e)}</span>`;
 const PP=()=>PICS.P[ST.e.id];
 const whoCards=list=>`<details class="who" open><summary>Who's who <small>tap to hide</small></summary><div class="facts">${list.map((c,i)=>factCard(esc(c.n),c.w,c.s,i*30,c.p,c.key)).join("")}</div></details>`;
@@ -2339,15 +2343,19 @@ function dragify(el,onDrop,onTap,onMove){
       if(ev.type==="pointercancel"){el.style.transform="";return}
       if(!moved){onTap&&onTap();return}
       const z=zoneAt(ev.clientX,ev.clientY);
-      if(z){onDrop(z,ev)} else {el.style.transition="transform .25s";el.style.transform="";setTimeout(()=>el.style.transition="",260)}};
+      const dx=ev.clientX-sx,dy=ev.clientY-sy;
+      if(z){onDrop(z,ev)} else if(el.id==="topc"&&Math.abs(dx)>80&&Math.abs(dx)>Math.abs(dy)*1.3){deckSkip(dx>0?1:-1,true)} else {el.style.transition="transform .25s";el.style.transform="";setTimeout(()=>el.style.transition="",260)}};
     el.addEventListener("pointermove",mv);el.addEventListener("pointerup",up);el.addEventListener("pointercancel",up);
   });
 }
+window.deckSkip=(dir=1,swiped)=>{if(!ST)return;const g=ST.g,arr=g===0?ST.tt&&ST.tt.deck:g===1?ST.lk&&ST.lk.deck:g===2?ST.ch&&ST.ch.queue:null;if(!arr||arr.length<2)return;
+  const el=$("#topc"),redraw=()=>{arr.push(arr.shift());[drawTot,drawLinks,drawChrono][g]()};
+  if(el){el.style.transition="transform .22s ease-in, opacity .22s";el.style.transform=`translateX(${dir*420}px) rotate(${dir*18}deg)`;el.style.opacity="0";setTimeout(redraw,200)}else redraw()};
 function deckHTML(items){ /* items: [{t,p,k}] */
   if(!items.length) return "";
   const n=items.length; let h=`<div class="deck zone" data-drop="deck">`;
   for(let j=Math.min(n,3)-1;j>=1;j--) h+=`<div class="pc under" style="--k:${items[j].k};transform:translateY(${j*8}px) scale(${1-j*.04})"></div>`;
-  h+=`<div class="pc topc" id="topc" style="--k:${items[0].k}">${picw(items[0].p,items[0].k,items[0].key)}<span>${esc(items[0].t)}</span></div></div><div class="left">${n} card${n>1?"s":""} left</div>`;
+  h+=`<div class="pc topc" id="topc" style="--k:${items[0].k}">${picw(items[0].p,items[0].k,items[0].key)}<span>${esc(items[0].t)}</span></div></div><div class="left">${n} card${n>1?"s":""} left</div>${n>1?`<div class="skiprow"><button class="skipbtn" onclick="deckSkip(1)">Not sure? Skip this card ›</button><small>or swipe it sideways</small></div>`:""}`;
   return h;
 }
 
