@@ -63,6 +63,7 @@ Q.update({'oil_tot_1': 'oil lamp burning dark', 'oil_tot_3': 'stone pillar deser
 Q.update({'oil_hs_0': 'Bethlehem panorama', 'stones_hs_0': 'Mount Carmel Muhraka', 'dreams_hs_0': 'Gibeon al-Jib', 'coins_hs_0': 'Cave of the Patriarchs Hebron', 'names_hs_0': 'Jabbok river Zarqa', 'bread_hs_0': 'Jericho oasis', 'fire_hs_0': 'Temple Mount Jerusalem aerial'})
 
 # later-history cards
+Q.update({'dreams_x_0': 'large oak tree field', 'dreams_x_1': 'colossal ancient statue', 'stones_x_0': "Rachel's Tomb Bethlehem", 'names_x_0': 'Mandragora officinarum mandrake', 'names_x_1': 'gray wolf', 'names_x_2': 'Rashi script', 'names_x_3': 'Medzhybizh synagogue', 'names_x_4': 'tefillin', 'fire_x_0': 'ancient chariot relief', 'fire_x_1': 'yahrzeit candle', 'fire_x_2': 'Lag BaOmer bonfire', 'fire_x_3': 'Bedikat chametz'})
 Q.update({'coins_x_0': 'Israeli new shekel coin', 'coins_x_1': 'United States one-dollar bill', 'coins_x_2': 'gold wedding ring'})
 Q.update({'oil_x_0': 'Mishneh Torah manuscript Maimonides', 'oil_x_1': 'Remuh Synagogue Krakow', 'oil_x_2': 'Independence Hall Philadelphia', 'oil_x_3': 'Hanukkah menorah public square night'})
 
