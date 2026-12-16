@@ -300,6 +300,20 @@ details.who:not([open]) summary small::after{content:" (show)"}
 .skipbtn{font:800 13px "DM Sans";color:var(--ink);background:#fff;border:2px solid #d9dcec;border-radius:999px;padding:7px 14px;box-shadow:0 3px 0 #d9dcec;cursor:pointer}
 .skipbtn:active{transform:translateY(2px);box-shadow:0 1px 0 #d9dcec}.skiprow small{font:600 11px "DM Sans";color:var(--soft)}
 .web.cmp ~ .skiprow{margin-top:2px}.web.cmp ~ .skiprow small{display:none}
+.wtbanner{display:flex;align-items:center;gap:14px;width:100%;text-align:left;margin:18px 0 6px;background:#fff;border:2px solid var(--c0);border-radius:22px;box-shadow:0 5px 0 var(--c0);padding:14px 16px;cursor:pointer;font:inherit;color:var(--ink)}
+.wtbanner .wtico{font-size:38px}.wtbanner small{display:block;font:800 11px "DM Sans";color:var(--c0);text-transform:uppercase;letter-spacing:.06em}
+.wtbanner b{display:block;font:800 22px "Bricolage Grotesque",sans-serif}.wtbanner span span{display:block;font:500 13px "DM Sans";color:var(--soft)}.wtbanner .go{margin-left:auto;font:800 14px "DM Sans";color:var(--c0);white-space:nowrap}
+.toprow{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}.toprow .back{border:0;background:#fff;border-radius:12px;width:38px;height:38px;font-size:18px;box-shadow:0 2px 0 #d9dcec;cursor:pointer}
+.wthero h2{margin:0 0 6px;font:800 26px "Bricolage Grotesque",sans-serif}.wthero p{margin:0 0 6px}
+.wtgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:12px}
+.wtg{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;aspect-ratio:1;background:#fff;border:2px solid #e3e5f1;border-radius:14px;box-shadow:0 3px 0 #e3e5f1;cursor:pointer;font:inherit;color:var(--ink);padding:2px}
+.wtg b{font:800 20px "Bricolage Grotesque",sans-serif}.wtg small{font:700 10px "DM Sans";color:var(--soft)}
+.wtq small{font:800 11px "DM Sans";color:var(--c0);text-transform:uppercase;letter-spacing:.06em}.wtq h2{margin:4px 0 0;font:800 21px/1.2 "Bricolage Grotesque",sans-serif}
+.wmap{height:340px;border-radius:18px;overflow:hidden;border:2px solid #e3e5f1;margin-top:12px;background:#dfe6ea}
+.wtscore{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.wtscore div{background:#fff;border-radius:16px;padding:10px 12px;box-shadow:0 3px 0 #e3e5f1;text-align:center}
+.wtscore b{display:block;font:800 26px "Bricolage Grotesque",sans-serif;color:var(--c0)}.wtscore span{font:600 12px "DM Sans";color:var(--soft)}
+.wtlist{margin:14px 0;display:flex;flex-direction:column;gap:6px}.wtrow{display:grid;grid-template-columns:1fr auto;gap:2px 10px;background:#fff;border-radius:14px;padding:9px 12px;box-shadow:0 2px 0 #e3e5f1}
+.wtrow span{font:700 13px "DM Sans"}.wtrow small{grid-column:1;font:500 12px "DM Sans";color:var(--soft)}.wtrow b{grid-row:1/3;grid-column:2;align-self:center;font:800 18px "Bricolage Grotesque",sans-serif;color:var(--c0)}
 </style>
 
 <script>
@@ -1825,7 +1839,7 @@ const EDITIONS=[
  }
 ];
 
-const PICS={"P":{"oil":{"tot":["🪨","🕯️","👑","🪕","🏛️","🐎","👶","🕎"],"links":["🪕","👑","🏛️","🐎","👶","🕯️","🕎","🪨"],"chrono":["🕯️","🪨","👑","🏛️","🐎","🕎"],"ko":["🪕","👑","👶","🏛️","🕯️","🪕","🪕","🐎","🕎","🕯️"],"who":["🪨","🕯️","👑","🪕","🏛️","🐎","👶","🕎"]},"stones":{"tot":["🪨","🔟","💎","⛰️","🔥","🪨","🌊","🧱"],"links":["🔟","💎","⛰️","🔥","🪨","🌊","🪨","🧱"],"chrono":["🔟","🪨","💎","🪨","🔥","🧱"],"ko":["🌊","🔟","🔟","💎","⛰️","🔥","🔥","🪨","🧱","🔟"],"who":["🪨","🔟","💎","⛰️","🔥","🪨","🌊","🧱"]},"dreams":{"tot":["🤴","🪜","🌾","🍇","🐄","👑","🗿","🦁"],"links":["🌾","🐄","🦁","🗿","🪜","🍇","👑","🤴"],"chrono":["🌾","🤴","🪜","🍇","👑","🗿"],"ko":["🪜","🌾","🌾","🍇","🐄","🍇","🗿","👑","🦁","🌾"],"who":["🤴","🪜","🌾","🍇","🐄","👑","🗿","🦁"]},"coins":{"tot":["🏜️","🕳️","🪙","🌾","🏰","🏺","💍","🛡️"],"links":["🏜️","🌾","🏺","🏰","🕳️","💍","🪙","🛡️"],"chrono":["🕳️","🏜️","🌾","🏺","💍","🛡️"],"ko":["🏜️","🏺","💍","🏰","🌾","🕳️","🪙","🕳️","🌾","🏰"],"who":["🏜️","🕳️","🪙","🌾","🏰","🏺","💍","🛡️"]},"names":{"tot":["⭐","⛺","😄","🤼","🏺","🧭","🎺","🦁"],"links":["⭐","🧭","⛺","🎺","😄","🦁","🤼","🏺"],"chrono":["🧭","⭐","🤼","🏺","🎺","🦁"],"ko":["⭐","🤼","😄","⭐","😄","⛺","🧭","🎺","🏺","🧭"],"who":["⭐","⛺","😄","🤼","🏺","🧭","🎺","🦁"]},"bread":{"tot":["🍷","☁️","🍞","🫓","🌾","🥖","🧺","⬜"],"links":["🫓","🥖","☁️","🌾","🍞","🧺","⬜","🍷"],"chrono":["☁️","🍷","🫓","🌾","🧺","⬜"],"ko":["🫓","🍞","🧺","🫓","🥖","🌾","🫓","☁️","🫓","🥖"],"who":["🍷","☁️","🍞","🫓","🌾","🥖","🧺","⬜"]},"fire":{"tot":["🏺","🐏","🌳","🌙","⛰️","⚡","🧱","🕎"],"links":["🌳","🧱","⛰️","🏺","🌙","🕎","⚡","🐏"],"chrono":["⛰️","🐏","🌳","⚡","🧱","🕎"],"ko":["🌙","🕎","⛰️","🌳","🧱","🏺","🐏","🌳","⚡","🕎"],"who":["🏺","🐏","🌳","🌙","⛰️","⚡","🧱","🕎"]}},"F":{"🕯️":"1F56F","🔥":"1F525","🕎":"1F54E","🪨":"1FAA8","👑":"1F451","🫗":"1FAD7","🤲":"1F932","🏺":"1F3FA","🫒":"1FAD2","🖌️":"1F58C","🥞":"1F95E","🌳":"1F333","📯":"1F4EF","🫙":"1FAD9","⚖️":"2696","🤒":"1F912","🔨":"1F528","🧺":"1F9FA","💧":"1F4A7","🪵":"1FAB5","⚙️":"2699","📐":"1F4D0","🐑":"1F411","🐂":"1F402","🎋":"1F38B","🌿":"1F33F","🫓":"1FAD3","🔟":"1F51F","💎":"1F48E","💠":"1F4A0","🪣":"1FAA3","🎯":"1F3AF","😠":"1F620","🪑":"1FA91","⛰️":"26F0","🤝":"1F91D","⛏️":"26CF","🧱":"1F9F1","🙏":"1F64F","🔄":"1F504","🏔️":"1F3D4","📢":"1F4E2","🤍":"1F90D","🐛":"1F41B","🌊":"1F30A","🏞️":"1F3DE","👣":"1F463","💦":"1F4A6","🚪":"1F6AA","🔤":"1F524","📏":"1F4CF","🏰":"1F3F0","🧍":"1F9CD","🟩":"1F7E9","🤴":"1F934","🏃":"1F3C3","🐪":"1F42A","🐐":"1F410","🌙":"1F319","🌾":"1F33E","🐄":"1F404","⛓️":"26D3","🍂":"1F342","🗿":"1F5FF","⛺":"26FA","👂":"1F442","⚔️":"2694","🍇":"1F347","🎁":"1F381","🪓":"1FA93","🐻":"1F43B","🐎":"1F40E","⏳":"23F3","🎶":"1F3B6","🔮":"1F52E","🧒":"1F9D2","📅":"1F4C5","🐏":"1F40F","👶":"1F476","🕳️":"1F573","🦹":"1F9B9","🔪":"1F52A","🪙":"1FA99","💰":"1F4B0","📆":"1F4C6","📖":"1F4D6","🏛️":"1F3DB","👫":"1F46B","🥉":"1F949","🛡️":"1F6E1","👴":"1F474","✂️":"2702","🫘":"1FAD8","😄":"1F604","📜":"1F4DC","✋":"270B","🙌":"1F64C","⛵":"26F5","💫":"1F4AB","🌀":"1F300","✨":"2728","🏨":"1F3E8","🏙️":"1F3D9","🛁":"1F6C1","⭐":"2B50","🤼":"1F93C","🧭":"1F9ED","🏕️":"1F3D5","🧔":"1F9D4","📗":"1F4D7","📘":"1F4D8","🪧":"1FAA7","🍞":"1F35E","🥖":"1F956","🥣":"1F963","👼":"1F47C","🧈":"1F9C8","🏜️":"1F3DC","🚢":"1F6A2","🌱":"1F331","🍯":"1F36F","☁️":"2601","😋":"1F60B","🏠":"1F3E0","👨‍🍳":"1F468-200D-1F373","🥚":"1F95A","😤":"1F624","🦊":"1F98A","🏚️":"1F3DA","🌫️":"1F32B","👃":"1F443","🌋":"1F30B","📣":"1F4E3","💃":"1F483","⚡":"26A1","🗣️":"1F5E3","🍷":"1F377","🍶":"1F376","✍️":"270D","🔗":"1F517","🥊":"1F94A","🗺️":"1F5FA","📍":"1F4CD","🏅":"1F3C5","❓":"2753","🕍":"1F54D","⚫":"26AB","⛲":"26F2","🥐":"1F950","🗑️":"1F5D1","💍":"1F48D","💡":"1F4A1","🦁":"1F981","🐺":"1F43A","🏆":"1F3C6","🇮🇱":"1F1EE-1F1F1","🐦‍⬛":"1F426-200D-2B1B","📦":"1F4E6","🥯":"1F96F","🪕":"1FA95","🪜":"1FA9C","🎺":"1F3BA","⬜":"2B1C","💨":"1F4A8","🪔":"1FA94","🔦":"1F526","💵":"1F4B5"}};
+const PICS={"P":{"oil":{"tot":["🪨","🕯️","👑","🪕","🏛️","🐎","👶","🕎"],"links":["🪕","👑","🏛️","🐎","👶","🕯️","🕎","🪨"],"chrono":["🕯️","🪨","👑","🏛️","🐎","🕎"],"ko":["🪕","👑","👶","🏛️","🕯️","🪕","🪕","🐎","🕎","🕯️"],"who":["🪨","🕯️","👑","🪕","🏛️","🐎","👶","🕎"]},"stones":{"tot":["🪨","🔟","💎","⛰️","🔥","🪨","🌊","🧱"],"links":["🔟","💎","⛰️","🔥","🪨","🌊","🪨","🧱"],"chrono":["🔟","🪨","💎","🪨","🔥","🧱"],"ko":["🌊","🔟","🔟","💎","⛰️","🔥","🔥","🪨","🧱","🔟"],"who":["🪨","🔟","💎","⛰️","🔥","🪨","🌊","🧱"]},"dreams":{"tot":["🤴","🪜","🌾","🍇","🐄","👑","🗿","🦁"],"links":["🌾","🐄","🦁","🗿","🪜","🍇","👑","🤴"],"chrono":["🌾","🤴","🪜","🍇","👑","🗿"],"ko":["🪜","🌾","🌾","🍇","🐄","🍇","🗿","👑","🦁","🌾"],"who":["🤴","🪜","🌾","🍇","🐄","👑","🗿","🦁"]},"coins":{"tot":["🏜️","🕳️","🪙","🌾","🏰","🏺","💍","🛡️"],"links":["🏜️","🌾","🏺","🏰","🕳️","💍","🪙","🛡️"],"chrono":["🕳️","🏜️","🌾","🏺","💍","🛡️"],"ko":["🏜️","🏺","💍","🏰","🌾","🕳️","🪙","🕳️","🌾","🏰"],"who":["🏜️","🕳️","🪙","🌾","🏰","🏺","💍","🛡️"]},"names":{"tot":["⭐","⛺","😄","🤼","🏺","🧭","🎺","🦁"],"links":["⭐","🧭","⛺","🎺","😄","🦁","🤼","🏺"],"chrono":["🧭","⭐","🤼","🏺","🎺","🦁"],"ko":["⭐","🤼","😄","⭐","😄","⛺","🧭","🎺","🏺","🧭"],"who":["⭐","⛺","😄","🤼","🏺","🧭","🎺","🦁"]},"bread":{"tot":["🍷","☁️","🍞","🫓","🌾","🥖","🧺","⬜"],"links":["🫓","🥖","☁️","🌾","🍞","🧺","⬜","🍷"],"chrono":["☁️","🍷","🫓","🌾","🧺","⬜"],"ko":["🫓","🍞","🧺","🫓","🥖","🌾","🫓","☁️","🫓","🥖"],"who":["🍷","☁️","🍞","🫓","🌾","🥖","🧺","⬜"]},"fire":{"tot":["🏺","🐏","🌳","🌙","⛰️","⚡","🧱","🕎"],"links":["🌳","🧱","⛰️","🏺","🌙","🕎","⚡","🐏"],"chrono":["⛰️","🐏","🌳","⚡","🧱","🕎"],"ko":["🌙","🕎","⛰️","🌳","🧱","🏺","🐏","🌳","⚡","🕎"],"who":["🏺","🐏","🌳","🌙","⛰️","⚡","🧱","🕎"]}},"F":{"🕯️":"1F56F","🔥":"1F525","🕎":"1F54E","🪨":"1FAA8","👑":"1F451","🫗":"1FAD7","🤲":"1F932","🏺":"1F3FA","🫒":"1FAD2","🖌️":"1F58C","🥞":"1F95E","🌳":"1F333","📯":"1F4EF","🫙":"1FAD9","⚖️":"2696","🤒":"1F912","🔨":"1F528","🧺":"1F9FA","💧":"1F4A7","🪵":"1FAB5","⚙️":"2699","📐":"1F4D0","🐑":"1F411","🐂":"1F402","🎋":"1F38B","🌿":"1F33F","🫓":"1FAD3","🔟":"1F51F","💎":"1F48E","💠":"1F4A0","🪣":"1FAA3","🎯":"1F3AF","😠":"1F620","🪑":"1FA91","⛰️":"26F0","🤝":"1F91D","⛏️":"26CF","🧱":"1F9F1","🙏":"1F64F","🔄":"1F504","🏔️":"1F3D4","📢":"1F4E2","🤍":"1F90D","🐛":"1F41B","🌊":"1F30A","🏞️":"1F3DE","👣":"1F463","💦":"1F4A6","🚪":"1F6AA","🔤":"1F524","📏":"1F4CF","🏰":"1F3F0","🧍":"1F9CD","🟩":"1F7E9","🤴":"1F934","🏃":"1F3C3","🐪":"1F42A","🐐":"1F410","🌙":"1F319","🌾":"1F33E","🐄":"1F404","⛓️":"26D3","🍂":"1F342","🗿":"1F5FF","⛺":"26FA","👂":"1F442","⚔️":"2694","🍇":"1F347","🎁":"1F381","🪓":"1FA93","🐻":"1F43B","🐎":"1F40E","⏳":"23F3","🎶":"1F3B6","🔮":"1F52E","🧒":"1F9D2","📅":"1F4C5","🐏":"1F40F","👶":"1F476","🕳️":"1F573","🦹":"1F9B9","🔪":"1F52A","🪙":"1FA99","💰":"1F4B0","📆":"1F4C6","📖":"1F4D6","🏛️":"1F3DB","👫":"1F46B","🥉":"1F949","🛡️":"1F6E1","👴":"1F474","✂️":"2702","🫘":"1FAD8","😄":"1F604","📜":"1F4DC","✋":"270B","🙌":"1F64C","⛵":"26F5","💫":"1F4AB","🌀":"1F300","✨":"2728","🏨":"1F3E8","🏙️":"1F3D9","🛁":"1F6C1","⭐":"2B50","🤼":"1F93C","🧭":"1F9ED","🏕️":"1F3D5","🧔":"1F9D4","📗":"1F4D7","📘":"1F4D8","🪧":"1FAA7","🍞":"1F35E","🥖":"1F956","🥣":"1F963","👼":"1F47C","🧈":"1F9C8","🏜️":"1F3DC","🚢":"1F6A2","🌱":"1F331","🍯":"1F36F","☁️":"2601","😋":"1F60B","🏠":"1F3E0","👨‍🍳":"1F468-200D-1F373","🥚":"1F95A","😤":"1F624","🦊":"1F98A","🏚️":"1F3DA","🌫️":"1F32B","👃":"1F443","🌋":"1F30B","📣":"1F4E3","💃":"1F483","⚡":"26A1","🗣️":"1F5E3","🍷":"1F377","🍶":"1F376","✍️":"270D","🔗":"1F517","🥊":"1F94A","🗺️":"1F5FA","📍":"1F4CD","🏅":"1F3C5","❓":"2753","⬜":"2B1C","💨":"1F4A8","⚫":"26AB","💵":"1F4B5","💍":"1F48D","🥯":"1F96F","⛲":"26F2","🪕":"1FA95","🪜":"1FA9C","💡":"1F4A1","🕍":"1F54D","🎺":"1F3BA","🪔":"1FA94","🗑️":"1F5D1","📦":"1F4E6","🐦‍⬛":"1F426-200D-2B1B","🇮🇱":"1F1EE-1F1F1","🔦":"1F526","🐺":"1F43A","🏆":"1F3C6","🥐":"1F950","🦁":"1F981"}};
 const LINKS2={
  "oil": {
   "title": "Anointed with oil",
@@ -2315,7 +2329,7 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 /* picture: OpenMoji SVG, falls back to the system emoji if it can't load */
 const pic=e=>{const f=PICS.F[e];return f?`<img class="pic" src="${OM}${f}.svg" alt="" draggable="false" onerror="this.outerHTML='<span class=&quot;emo&quot;>${e}</span>'">`:`<span class="emo">${e}</span>`};
-const IMG="https://cdn.jsdelivr.net/gh/productmanage45-jpg/jewish-spark@bac79e93623339379db6cb1fc3f54f56922f3f07/img/";
+const IMG="https://cdn.jsdelivr.net/gh/productmanage45-jpg/jewish-spark@08057cd5db634057cec7738fbabb42f9680b7523/img/";
 const picw=(e,k,key)=>key&&PHOTOS[key]?`<span class="phw"${k?` style="--k:${k}"`:""}><span class="emo">${e}</span><img class="photo" src="${IMG}${PHOTOS[key]}.jpg" alt="" draggable="false" onerror="this.remove()"></span>`:`<span class="picw"${k?` style="--k:${k}"`:""}>${pic(e)}</span>`;
 const PP=()=>PICS.P[ST.e.id];
 const whoCards=list=>`<details class="who" open><summary>Who's who <small>tap to hide</small></summary><div class="facts">${list.map((c,i)=>factCard(esc(c.n),c.w,c.s,i*30,c.p,c.key)).join("")}</div></details>`;
@@ -2366,6 +2380,7 @@ window.home=function(){
     .map((o,k)=>`<span class="picw" style="--k:${o[1]};--ps:${o[4]}px;left:${o[2]}%;top:${o[3]}%;animation-delay:${k*90}ms,${k*.6}s">${pic(o[0])}</span>`).join("");
   app.innerHTML=`<section class="hero"><div><h1>Who knows? <em>You</em> might.</h1><p>Seven days, five picture games a day. Each day takes one everyday thing, like oil, stones or bread, and opens it up through Torah. All seven days are open for testing.</p></div><div class="orbit">${orb}</div></section>
   <div class="days">${EDITIONS.map((e,i)=>{const r=store.get("res_"+e.id);const open=OPEN_DAYS.includes(e.id);return `<button class="day ${open?"":"locked"}" style="--k:${DAYC[i]};animation-delay:${i*50}ms" ${open?`onclick="openDay(${i})"`:"disabled"}>${picw(DAYP[i],DAYC[i],e.id+"_day_0")}<span class="tx"><small>${e.day}</small><h3>${e.title}</h3><span class="b">${esc(e.blurb)}</span>${(()=>{const g=store.get("g_"+e.id);return open&&g&&g.some(x=>x!=null)?`<span class="minimedals">${g.map(x=>x==null?`<i class="mm-empty"></i>`:medalArt(stepsOf(x),26)).join("")}</span>`:""})()}<span class="st">${!open?"🔒 Coming soon":r?`${medalOf(r.total)[0]} · ${r.total}%`:"Play ›"}</span></span></button>`}).join("")}</div>
+  <button class="wtbanner" onclick="wtHome()"><span class="wtico">🌍</span><span><small>New · 100 games</small><b>Where &amp; When</b><span>Rishonim, Acharonim and Jewish history around the world. Pin the place, slide to the year.</span></span><span class="go">Play ›</span></button>
   <div class="card fb"><h3 style="margin:0 0 6px">Feedback on the whole app</h3>
    <textarea id="gfb" placeholder="What did you like? What was confusing? Any facts that looked wrong?"></textarea>
    <div class="row" style="margin-top:10px"><button class="btn" onclick="sendFb('General','',$('#gfb').value)">Send feedback</button><button class="btn ghost" onclick="copyFb('General','',$('#gfb').value)">Copy feedback</button></div>
@@ -2377,6 +2392,251 @@ window.credits=function(){scrollTo(0,0);
   app.innerHTML=`<div class="card fb"><h2 style="margin:0 0 6px">Photo credits</h2><p class="small">Photos from Wikimedia Commons and Openverse, used under their free licenses.</p>
   <ol class="small" style="padding-left:18px">${Object.values(CREDITS).map(c=>`<li><a href="${esc(c[3])}" target="_blank" rel="noopener">${esc(String(c[0]).replace(/^File:/,"").replace(/\.[a-z]+$/i,""))}</a>${c[1]?` · ${esc(c[1])}`:""} · ${esc(c[2])}</li>`).join("")}</ol>
   <button class="btn" onclick="home()">Back</button></div>`;};
+
+
+/* ---- Where & When (world) ---- */
+// Where & When: [question, place, lat, lng, year CE, approx(1=about), fact, source]
+const WT=[
+["The Romans destroy the second Beis HaMikdash","Yerushalayim",31.778,35.235,70,0,"Titus's army burned the Beis HaMikdash on Tisha B'Av.","Taanis 29a; Josephus"],
+["Rabban Yochanan ben Zakkai asks for 'Yavneh and its sages'","Yavneh",31.877,34.739,70,0,"Smuggled out of besieged Yerushalayim in a coffin, he asked Vespasian to spare Yavneh, which became the new center of Torah.","Gittin 56b"],
+["Masada falls to the Romans","Masada",31.315,35.354,73,1,"The last fortress of the revolt fell about three years after the Churban.","Josephus"],
+["The Arch of Titus is put up, showing the Menorah carried away","Rome",41.891,12.488,81,1,"The arch shows Roman soldiers carrying the Menorah from the Beis HaMikdash.","Arch of Titus"],
+["Beitar falls and Bar Kochba's revolt ends","Beitar",31.731,35.136,135,0,"Beitar fell on Tisha B'Av, and a huge number of Jews were killed.","Taanis 26b; Gittin 57a"],
+["Rebbi finishes writing down the Mishnah","Tzippori",32.753,35.279,200,1,"Rabbi Yehuda HaNasi arranged the Mishnah in the Galil around the year 200.","Iggeres Rav Sherira Gaon"],
+["Rav arrives in Bavel and opens the yeshiva of Sura","Sura",32.27,44.39,219,0,"Rav's arrival is counted as the start of the great Babylonian yeshivos.","Iggeres Rav Sherira Gaon"],
+["Hillel II publishes the fixed Jewish calendar","Tiveria",32.794,35.531,359,0,"Since then the calendar has been fixed by calculation instead of witnesses seeing the new moon.","Rav Hai Gaon, quoted by the Ramban"],
+["The Talmud Yerushalmi is completed","Tiveria",32.794,35.531,400,1,"The Yerushalmi was finished in the Galil, mostly in Tiveria, around 400.","Rambam, Introduction to Mishneh Torah"],
+["Ravina dies, closing the era of the Amoraim","Sura",32.27,44.39,500,1,"With Ravina's death the Talmud Bavli was sealed.","Iggeres Rav Sherira Gaon"],
+["Rav Saadia Gaon is born","Fayyum, Egypt",29.31,30.84,882,0,"He was born in the Fayyum in Egypt, and later translated Tanach into Arabic.","Seder HaDoros"],
+["Rav Saadia Gaon becomes head of the yeshiva of Sura","Sura",32.27,44.39,928,0,"He was the first non-Babylonian to head the great yeshiva.","Iggeres Rav Sherira Gaon"],
+["Rabbeinu Gershom, 'Meor HaGolah', dies","Mainz",49.992,8.247,1028,0,"His takkanos banned marrying two wives and reading someone else's letters.","Shulchan Aruch EH 1:10"],
+["The first synagogue of Worms is built, where Rashi later learned","Worms",49.632,8.359,1034,0,"The Rashi Shul in Worms was first built in 1034.","Worms inscription"],
+["Rav Hai Gaon, the last great Gaon, dies","Pumbedisa",33.35,43.78,1038,0,"After him the Babylonian yeshivos declined and Torah moved west.","Sefer HaKabbalah"],
+["Rashi is born","Troyes",48.297,4.074,1040,0,"Rabbi Shlomo Yitzchaki later learned in the yeshivos of Mainz and Worms.","Seder HaDoros"],
+["Rabbeinu Chananel dies","Kairouan",35.678,10.096,1055,1,"His commentary on the Gemara is printed in the margin of many masechtos.","Seder HaDoros"],
+["Shlomo ibn Gabirol, author of Kesser Malchus, is born","Málaga",36.721,-4.421,1021,1,"His poem Kesser Malchus is said in many shuls on Yom Kippur night.","Seder HaDoros"],
+["Rabbeinu Bachya ibn Pakuda writes Chovos HaLevavos","Zaragoza",41.649,-0.889,1080,1,"Chovos HaLevavos, 'Duties of the Heart', was written in Arabic.","Chovos HaLevavos"],
+["Avraham ibn Ezra is born","Tudela",42.065,-1.606,1089,0,"He later wandered as far as Italy, France and England.","Seder HaDoros"],
+["Crusaders destroy the Jewish community of Mainz","Mainz",49.992,8.247,1096,0,"In the First Crusade, the communities of Speyer, Worms and Mainz were attacked; many died al kiddush Hashem.","Kinnos for Tisha B'Av"],
+["The Rif, Rabbi Yitzchak Alfasi, dies","Lucena",37.409,-4.485,1103,0,"His Sefer HaHalachos is printed at the back of every Gemara.","Sefer HaKabbalah"],
+["Rashi dies","Troyes",48.297,4.074,1105,0,"He finished his commentary on most of Shas; his students finished the rest.","Seder HaDoros"],
+["Rambam is born","Córdoba",37.879,-4.78,1138,0,"Rabbi Moshe ben Maimon was born on Erev Pesach.","Seder HaDoros"],
+["Rabbi Yehuda HaLevi leaves Alexandria for Eretz Yisroel","Alexandria",31.2,29.919,1141,0,"The author of the Kuzari set out for Eretz Yisroel near the end of his life.","Cairo Geniza letters"],
+["Kaifeng's synagogue is built in China","Kaifeng",34.797,114.307,1163,0,"Jews lived in Kaifeng for hundreds of years.","Kaifeng stone inscription"],
+["The Rambam's family arrives in Akko","Akko",32.927,35.069,1165,0,"After fleeing Morocco by sea, they landed in Akko and later moved to Egypt.","Rambam's letter"],
+["Rabbeinu Tam declares 20 Sivan a fast after the Blois blood libel","Blois",47.586,1.335,1171,0,"Over thirty Jews of Blois were burned after a false accusation.","Ephraim of Bonn"],
+["The Rambam finishes the Mishneh Torah","Fustat, Egypt",30.006,31.23,1178,1,"His code covers all of halacha, including the laws of the Beis HaMikdash.","Mishneh Torah"],
+["The Raavad dies","Posquières",43.69,4.28,1198,0,"His comments on the Rambam are printed beside the Mishneh Torah.","Seder HaDoros"],
+["The Ramban is born","Girona",41.983,2.824,1194,0,"Rabbi Moshe ben Nachman later became the leader of Spanish Jewry.","Seder HaDoros"],
+["The Rambam dies","Fustat, Egypt",30.006,31.23,1204,0,"He was buried in Tiveria.","Seder HaDoros"],
+["Shmuel ibn Tibbon finishes translating the Moreh Nevuchim into Hebrew","Lunel",43.676,4.135,1204,0,"The Rambam wrote it in Arabic; ibn Tibbon's translation spread it to all Jews.","Moreh Nevuchim, ibn Tibbon"],
+["The Radak, Rabbi Dovid Kimchi, dies","Narbonne",43.184,3.004,1235,1,"His commentary on Nach is in every Mikraos Gedolos.","Seder HaDoros"],
+["Twenty-four wagonloads of Gemaras are burned","Paris",48.853,2.349,1242,0,"The Maharam of Rothenburg wrote the kinah 'Sha'ali Serufah BaEish' about it.","Kinnos for Tisha B'Av"],
+["The Ramban debates Pablo Christiani before the king","Barcelona",41.385,2.173,1263,0,"He won so clearly that he had to flee Spain afterwards.","Vikuach HaRamban"],
+["The Ramban arrives in Yerushalayim and rebuilds a shul","Yerushalayim",31.775,35.23,1267,0,"He found very few Jews there and set up a shul in a ruined house.","Ramban's letter to his son"],
+["The Altneuschul is built","Prague",50.09,14.419,1270,1,"It is one of the oldest shuls in Europe still in use.","Altneuschul"],
+["The Maharam of Rothenburg is imprisoned","Ensisheim",47.865,7.352,1286,0,"He refused to let the community pay a huge ransom for him and died in prison.","Seder HaDoros"],
+["King Edward I expels the Jews from England","London",51.507,-0.128,1290,0,"Jews were not allowed back in England for over 350 years.","Edict of Expulsion"],
+["King Philip IV expels the Jews from France","Paris",48.853,2.349,1306,0,"About 100,000 Jews were expelled; many went to Provence and Spain.","Seder HaDoros"],
+["The Rosh, Rabbeinu Asher, arrives to lead the Jews of Toledo","Toledo",39.857,-4.024,1305,0,"He fled Germany and became Rav of Toledo.","Seder HaDoros"],
+["The Rashba dies","Barcelona",41.385,2.173,1310,1,"Rabbi Shlomo ben Aderes answered thousands of shailos from all over the world.","Seder HaDoros"],
+["Rabbi Yaakov ben Asher writes the Arba'ah Turim","Toledo",39.857,-4.024,1340,1,"The Tur's four sections became the layout of the Shulchan Aruch.","Tur"],
+["Jews of Strasbourg are killed, blamed for the Black Death","Strasbourg",48.584,7.746,1349,0,"Jews were falsely accused of poisoning wells during the plague.","Chronicles of Strasbourg"],
+["Riots against the Jews break out across Spain","Seville",37.389,-5.984,1391,0,"The riots began in Seville and spread; thousands were killed or forced to convert.","Seder HaDoros"],
+["The Rashbatz flees Spain to North Africa","Algiers",36.753,3.059,1391,0,"Rabbi Shimon ben Tzemach Duran became a leading Rav in Algiers.","Shu\"t Tashbatz"],
+["The disputation of Tortosa begins","Tortosa",40.812,0.521,1413,0,"Jewish leaders were forced to debate for almost two years.","Seder HaDoros"],
+["The first mellah (Jewish quarter) is set up","Fez",34.062,-4.973,1438,0,"The Jews of Fez were moved into a walled quarter next to the palace.","History of Fez"],
+["The first dated printed Hebrew book: Rashi on Chumash","Reggio di Calabria",38.111,15.648,1475,0,"Rashi's commentary was the first Hebrew book with a printed date.","Incunabula"],
+["Rabbi Ovadiah of Bartenura arrives in Yerushalayim","Yerushalayim",31.775,35.23,1488,0,"Author of the classic commentary on the Mishnah.","Letters of the Bartenura"],
+["The Alhambra Decree expels the Jews from Spain","Granada",37.177,-3.588,1492,0,"Signed in Granada; the Jews had to leave by the summer, around Tisha B'Av.","Alhambra Decree"],
+["Spanish exiles arrive and settle","Thessaloniki",40.64,22.944,1492,0,"Salonika became a mostly Jewish city for centuries.","Seder HaDoros"],
+["King Manuel forces the Jews of Portugal to convert","Lisbon",38.722,-9.139,1497,0,"Many kept Torah in secret for generations.","Seder HaDoros"],
+["Don Yitzchak Abarbanel dies","Venice",45.438,12.335,1508,0,"The great commentator and statesman had led the exiles out of Spain.","Seder HaDoros"],
+["The first ghetto is set up","Venice",45.445,12.326,1516,0,"The word 'ghetto' comes from this Venice neighborhood.","History of Venice"],
+["The Radbaz becomes chief rabbi of Egypt","Cairo",30.044,31.236,1517,1,"Rabbi Dovid ibn Zimra led Egyptian Jewry for about forty years.","Seder HaDoros"],
+["Daniel Bomberg begins printing the whole Talmud","Venice",45.438,12.335,1520,0,"His page layout is still used in every Gemara today.","Bomberg Talmud"],
+["The Arizal is born","Yerushalayim",31.775,35.23,1534,0,"Rabbi Yitzchak Luria later taught Kabbalah in Tzfas.","Shivchei HaArizal"],
+["Rabbi Shlomo Alkabetz writes Lecha Dodi","Tzfas",32.965,35.496,1540,1,"His name is hidden in the first letters of the verses.","Lecha Dodi"],
+["Doña Gracia Nasi arrives","Constantinople",41.008,28.978,1553,0,"She used her wealth to rescue Anusim and support Torah.","Seder HaDoros"],
+["Rabbi Yosef Karo finishes the Shulchan Aruch","Tzfas",32.965,35.496,1563,0,"It was first printed in Venice two years later.","Shulchan Aruch"],
+["The Paradesi Synagogue is built","Kochi, India",9.957,76.259,1568,0,"The shul of the Jews of Cochin, in southern India.","Paradesi Synagogue"],
+["The Arizal arrives in Tzfas","Tzfas",32.965,35.496,1570,0,"He taught there for only about two years.","Shivchei HaArizal"],
+["The Rema dies","Kraków",50.052,19.946,1572,0,"His notes on the Shulchan Aruch give Ashkenazi practice.","Remuh cemetery"],
+["The Council of Four Lands first meets","Lublin",51.246,22.568,1580,1,"Jewish self-government for Poland, meeting at the Lublin fair.","Pinkas Va'ad Arba Aratzos"],
+["The Maharal of Prague dies","Prague",50.087,14.421,1609,0,"Famous for his seforim and the legend of the Golem.","Seder HaDoros"],
+["Rabbi Chaim Vital dies","Damascus",33.511,36.306,1620,0,"He wrote down the teachings of the Arizal.","Seder HaDoros"],
+["The Tosfos Yom Tov is imprisoned","Vienna",48.208,16.373,1629,0,"Rabbi Yom Tov Lipman Heller was jailed on false charges and later freed.","Megillas Eivah"],
+["The Shelah HaKadosh dies","Tiveria",32.794,35.531,1630,0,"Rabbi Yeshaya Horowitz moved from Prague to Eretz Yisroel.","Seder HaDoros"],
+["The Maharsha dies","Ostroh",50.329,26.513,1631,0,"His commentary is printed at the back of every Gemara.","Seder HaDoros"],
+["The Bach, Rabbi Yoel Sirkis, dies","Kraków",50.052,19.946,1640,0,"Author of the Bayis Chadash on the Tur.","Seder HaDoros"],
+["The Chmielnicki massacre of Nemirov","Nemirov",48.971,28.838,1648,0,"The Cossack uprising destroyed hundreds of Jewish communities. 20 Sivan was set as a fast.","Yeven Metzulah"],
+["Twenty-three Jews arrive from Brazil","New Amsterdam (New York)",40.703,-74.011,1654,0,"The first Jewish community in North America.","Peter Stuyvesant's letters"],
+["Menashe ben Yisrael asks Cromwell to let Jews back in","London",51.507,-0.128,1655,0,"Jews began living openly in England again soon after.","Vindiciae Judaeorum"],
+["The Shach dies","Holešov",49.333,17.578,1663,0,"Rabbi Shabsai HaKohen wrote the Sifsei Kohen on the Shulchan Aruch.","Seder HaDoros"],
+["Shabsai Tzvi, the false messiah, converts to Islam","Edirne",41.677,26.556,1666,0,"Thousands who believed in him were shattered.","Seder HaDoros"],
+["The Taz dies","Lviv (Lemberg)",49.842,24.031,1667,0,"Rabbi Dovid HaLevi wrote the Turei Zahav on the Shulchan Aruch.","Seder HaDoros"],
+["The Jews are expelled from Vienna","Vienna",48.208,16.373,1670,0,"The Jewish quarter became a Christian neighborhood.","History of Vienna"],
+["The great Portuguese synagogue (Esnoga) opens","Amsterdam",52.367,4.909,1675,0,"Built by Jews whose families had fled the Inquisition.","Esnoga"],
+["Yemenite Jews are exiled to the desert of Mawza","Mawza, Yemen",13.27,43.52,1679,0,"Many died; Rabbi Shalom Shabazi wrote poems about it.","Diwan of Shabazi"],
+["The Ohr HaChaim is born","Salé, Morocco",34.04,-6.8,1696,0,"Rabbi Chaim ibn Attar later moved to Yerushalayim.","Seder HaDoros"],
+["The Baal Shem Tov is born","Okopy",48.54,26.43,1698,0,"Rabbi Yisroel ben Eliezer later founded Chassidus.","Shivchei HaBesht"],
+["The Vilna Gaon is born","Seltz",52.574,24.97,1720,0,"Rabbi Eliyahu was a genius from early childhood.","Seder HaDoros"],
+["The Ramchal's Mesilas Yesharim is printed","Amsterdam",52.367,4.909,1740,0,"Rabbi Moshe Chaim Luzzatto wrote it while living in Amsterdam.","Mesilas Yesharim"],
+["The Ohr HaChaim arrives in Yerushalayim","Yerushalayim",31.775,35.23,1742,0,"He opened a yeshiva and died the next year.","Seder HaDoros"],
+["The Alter Rebbe is born","Liozna",55.021,30.796,1745,0,"Rabbi Shneur Zalman later founded Chabad.","Beis Rebbi"],
+["The Noda BiYehuda becomes Rav of Prague","Prague",50.087,14.421,1755,0,"Rabbi Yechezkel Landau answered shailos from all over Europe.","Seder HaDoros"],
+["The Baal Shem Tov dies","Mezhibuzh",49.44,27.41,1760,0,"He passed away on Shavuos.","Shivchei HaBesht"],
+["The Touro Synagogue is dedicated","Newport, Rhode Island",41.489,-71.312,1763,0,"The oldest shul building still standing in America.","Touro Synagogue"],
+["The Maggid of Mezritch dies","Annopol",50.09,27.15,1772,0,"He led Chassidus after the Baal Shem Tov.","Beis Rebbi"],
+["Rabbi Elimelech of Lizhensk dies","Lizhensk",50.122,22.416,1787,0,"Author of the Noam Elimelech.","Seder HaDoros"],
+["The Tanya is first printed","Slavuta",50.3,26.868,1796,0,"The Alter Rebbe's basic sefer of Chabad Chassidus.","Tanya, title page"],
+["The Vilna Gaon dies","Vilna",54.687,25.28,1797,0,"He passed away on Sukkos.","Seder HaDoros"],
+["The Alter Rebbe is freed from prison on 19 Kislev","St. Petersburg",59.931,30.36,1798,0,"Chassidim celebrate the day as the Rosh Hashanah of Chassidus.","Beis Rebbi"],
+["Rabbi Chaim of Volozhin opens his yeshiva","Volozhin",54.091,26.533,1803,0,"The 'mother of yeshivos' trained thousands.","Seder HaDoros"],
+["The Chasam Sofer becomes Rav of Pressburg","Pressburg (Bratislava)",48.144,17.107,1806,0,"His yeshiva was the largest since the Babylonian yeshivos.","Chut HaMeshulash"],
+["The Chida dies","Livorno",43.551,10.308,1806,0,"Rabbi Chaim Yosef Dovid Azulai traveled the world collecting money for Eretz Yisroel.","Seder HaDoros"],
+["Napoleon's 'Sanhedrin' meets","Paris",48.853,2.349,1807,0,"Napoleon gathered rabbis to answer his questions about Jews and France.","Records of the Sanhedrin"],
+["Rabbi Levi Yitzchak of Berditchev dies","Berditchev",49.9,28.6,1809,0,"Known as the great defender of the Jewish people.","Beis Rebbi"],
+["Rabbi Nachman of Breslov dies","Uman",48.749,30.221,1810,0,"Thousands visit his kever every Rosh Hashanah.","Chayei Moharan"],
+["Rabbi Akiva Eiger becomes Rav of Posen","Posen (Poznań)",52.406,16.925,1815,0,"His notes are printed on the side of every Gemara page.","Seder HaDoros"],
+["The yeshiva of Mir is founded","Mir",53.453,26.473,1815,0,"Later it escaped the Holocaust to Shanghai.","History of Mir"],
+["Rabbi Yaakov Abuchatzeira dies","Damanhur, Egypt",31.034,30.468,1880,0,"He died on his way from Morocco to Eretz Yisroel.","Abuchatzeira family"],
+["The Ben Ish Chai is born","Baghdad",33.312,44.361,1835,0,"Rabbi Yosef Chaim became the great Rav of Baghdad.","Ben Ish Chai"],
+["The Damascus blood libel","Damascus",33.511,36.306,1840,0,"Moshe Montefiore traveled there to free the accused Jews.","Montefiore diaries"],
+["The Ruzhiner Rebbe settles in Sadigura","Sadigura",48.33,25.97,1842,1,"He escaped from Russian prison into Austria.","Beis Rebbi"],
+["Rabbi Shimshon Raphael Hirsch becomes Rav in Frankfurt","Frankfurt",50.11,8.682,1851,0,"He rebuilt a Torah community in Frankfurt.","Seder HaDoros"],
+["The Kotzker Rebbe dies","Kotzk",51.64,22.45,1859,0,"Known for his sharp demand for truth.","Beis Rebbi"],
+["Mishkenos Sha'ananim, the first neighborhood outside the Old City walls, is built","Yerushalayim",31.771,35.226,1860,0,"Built by Moshe Montefiore.","Montefiore diaries"],
+["The Chofetz Chaim publishes his first sefer, on lashon hara","Vilna",54.687,25.28,1873,0,"He printed it without his name.","Sefer Chofetz Chaim"],
+["The Telz yeshiva is founded","Telz (Telšiai)",55.981,22.247,1875,0,"Later re-founded in Cleveland, Ohio.","History of Telz"],
+["Petach Tikva is founded","Petach Tikva",32.087,34.887,1878,0,"Called the 'mother of the moshavos'.","History of Petach Tikva"],
+["Rishon LeTzion is founded","Rishon LeTzion",31.964,34.804,1882,0,"Founded by immigrants from Russia.","History of Rishon LeTzion"],
+["Rabbi Yisroel Salanter dies","Königsberg",54.71,20.51,1883,0,"The founder of the Mussar movement.","Seder HaDoros"],
+["The first volume of the Mishnah Berurah is printed","Warsaw",52.23,21.012,1884,0,"The Chofetz Chaim finished all six volumes in 1907.","Mishnah Berurah"],
+["The Romm Vilna Shas is completed","Vilna",54.687,25.28,1886,0,"Its page layout became the standard Gemara.","Vilna Shas"],
+["Rabbi Chaim Soloveitchik becomes Rav of Brisk","Brisk",52.093,23.685,1892,0,"His 'Brisker' method changed how Gemara is learned.","Seder HaDoros"],
+["Captain Dreyfus is publicly stripped of his rank","Paris",48.853,2.349,1895,0,"The false accusation shocked Jews around the world.","Dreyfus Affair"],
+["Solomon Schechter finds the Cairo Geniza","Cairo",30.006,31.23,1896,0,"Hundreds of thousands of old papers, including letters of the Rambam.","Cairo Geniza"],
+["The Rebbe Rashab founds the yeshiva Tomchei Temimim","Lubavitch",54.86,31.03,1897,0,"The first Chabad yeshiva.","Beis Rebbi"],
+["The First Zionist Congress","Basel",47.56,7.59,1897,0,"Organized by Theodor Herzl.","Zionist Congress records"],
+["The Kishinev pogrom","Kishinev",47.01,28.86,1903,0,"The pogrom killed 49 Jews and shocked the world.","Kishinev pogrom"],
+["The Beilis blood-libel trial","Kiev",50.45,30.52,1913,0,"Menachem Mendel Beilis was found not guilty.","Beilis trial"],
+["Sarah Schenirer opens the first Bais Yaakov school","Kraków",50.052,19.946,1917,0,"She started with 25 girls in one room.","Bais Yaakov history"],
+["Rabbi Meir Shapiro proposes Daf Yomi","Vienna",48.208,16.373,1923,0,"At the first Knessia Gedolah of Agudas Yisroel.","Knessia Gedolah records"],
+["Rabbi Ovadia Yosef is born","Baghdad",33.312,44.361,1920,0,"His family moved to Yerushalayim when he was four.","Biography"],
+["The Hebrew University opens","Yerushalayim",31.794,35.244,1925,0,"Opened on Har HaTzofim.","Hebrew University"],
+["The Frierdiker Rebbe is freed from Soviet prison on 12 Tammuz","Leningrad (St. Petersburg)",59.931,30.36,1927,0,"He had been sentenced to death for spreading Yiddishkeit.","Sefer HaToldos"],
+["Yeshivas Chachmei Lublin opens","Lublin",51.246,22.568,1930,0,"Rabbi Meir Shapiro's great yeshiva building.","Chachmei Lublin"],
+["The Chazon Ish moves to Bnei Brak","Bnei Brak",32.084,34.834,1933,0,"He made Bnei Brak a great Torah center.","Pe'er HaDor"],
+["Ner Israel yeshiva is founded","Baltimore",39.29,-76.612,1933,0,"Founded by Rabbi Yaakov Yitzchak Ruderman.","Ner Israel"],
+["Rabbi Moshe Feinstein arrives in America","New York",40.714,-73.99,1937,0,"He led Mesivta Tiferes Yerushalayim on the Lower East Side.","Igros Moshe"],
+["Kristallnacht","Berlin",52.52,13.405,1938,0,"Shuls across Germany and Austria were burned on one night.","History"],
+["The Frierdiker Rebbe arrives in New York","Brooklyn (770 Eastern Parkway)",40.669,-73.943,1940,0,"He announced: America is no different.","Sefer HaToldos"],
+["The Mir yeshiva arrives in Shanghai","Shanghai",31.23,121.474,1941,0,"The whole yeshiva survived the war learning in Shanghai.","History of Mir"],
+["The Telz yeshiva re-opens in America","Cleveland",41.499,-81.694,1941,0,"Founded by Rabbi Eliyahu Meir Bloch and Rabbi Chaim Mordechai Katz.","History of Telz"],
+["Rabbi Aharon Kotler founds Beth Medrash Govoha","Lakewood, New Jersey",40.082,-74.209,1943,0,"It started with about a dozen students.","BMG history"],
+["The Warsaw Ghetto Uprising","Warsaw",52.23,21.012,1943,0,"It began on Erev Pesach.","History"],
+["The Ponevezh yeshiva re-opens","Bnei Brak",32.091,34.826,1944,0,"Rabbi Yosef Kahaneman rebuilt it after the war destroyed the original.","History of Ponevezh"],
+["Soviet soldiers liberate Auschwitz","Oświęcim",50.026,19.204,1945,0,"Over a million Jews were murdered there.","History"],
+["The Dead Sea Scrolls are found","Qumran",31.741,35.459,1947,0,"Including a complete scroll of Yeshayahu.","Dead Sea Scrolls"],
+["The State of Israel is declared","Tel Aviv",32.074,34.774,1948,0,"Declared on 5 Iyar.","Declaration of Independence"],
+["Operation Magic Carpet flies the Jews of Yemen to Israel","Aden",12.8,45.03,1949,0,"About 49,000 Yemenite Jews were flown to Israel.","History"],
+["The Lubavitcher Rebbe accepts the leadership","Brooklyn (770 Eastern Parkway)",40.669,-73.943,1951,0,"On 10 Shevat, a year after the Frierdiker Rebbe passed away.","Yemei Melech"],
+["The Eichmann trial","Yerushalayim",31.775,35.217,1961,0,"The organizer of the Holocaust was tried and executed.","History"],
+["The Kosel is back in Jewish hands","Yerushalayim",31.776,35.234,1967,0,"In the Six-Day War, on 28 Iyar.","History"],
+["Israeli athletes are murdered at the Olympics","Munich",48.173,11.546,1972,0,"Eleven Israelis were killed.","History"],
+["The Entebbe rescue","Entebbe, Uganda",0.042,32.443,1976,0,"Israeli soldiers flew 4,000 km to free hostages.","History"],
+["The Baba Sali dies","Netivot",31.42,34.59,1984,0,"Rabbi Yisroel Abuchatzeira, the great Moroccan tzaddik.","Biography"],
+["Operation Solomon flies 14,000 Ethiopian Jews to Israel in one weekend","Addis Ababa",9.005,38.763,1991,0,"Planes flew nonstop for about 36 hours.","History"],
+["The Ramban's student Rabbeinu Bachya writes his Chumash commentary","Zaragoza",41.649,-0.889,1291,0,"Rabbeinu Bachya ben Asher combined pshat, drash and Kabbalah.","Rabbeinu Bachya"],
+["Rabbeinu Yonah, author of Shaarei Teshuvah, dies","Toledo",39.857,-4.024,1263,0,"He wrote Shaarei Teshuvah after regretting his part in the dispute over the Rambam's seforim.","Seder HaDoros"],
+["The Ran, Rabbeinu Nissim, dies","Barcelona",41.385,2.173,1376,1,"His commentary on the Rif is studied in every yeshiva.","Seder HaDoros"],
+["Shmuel HaNagid becomes vizier of Granada","Granada",37.177,-3.588,1027,1,"A Jew who commanded the army of a Muslim kingdom.","Sefer HaKabbalah"],
+["Binyamin of Tudela sets out on his travels","Tudela",42.065,-1.606,1165,1,"He visited Jewish communities from Spain to Baghdad and wrote about them.","Masaos Binyamin"],
+["The Mishneh Torah is printed for the first time","Rome",41.902,12.496,1480,1,"One of the first big Hebrew books printed.","Incunabula"],
+["Rabbi Shalom Shabazi, Yemen's great poet, dies","Ta'izz",13.579,44.02,1720,1,"His poems are still sung by Yemenite Jews.","Diwan of Shabazi"],
+["The Hurva synagogue is burned by creditors","Yerushalayim",31.775,35.231,1720,0,"It stayed a ruin for over 140 years, so it was called 'the Ruin'.","History of the Hurva"],
+["The Chasam Sofer dies","Pressburg (Bratislava)",48.144,17.107,1839,0,"His kever is still visited today.","Chut HaMeshulash"],
+["The Volozhin yeshiva is closed by the Russian government","Volozhin",54.091,26.533,1892,0,"The Netziv refused the government's demands.","History of Volozhin"],
+["The Novardok yeshiva is founded","Novardok",53.6,25.83,1896,0,"Founded by the Alter of Novardok, Rabbi Yosef Yoizel Horowitz.","History of Novardok"],
+["The Gerrer Rebbe, the Imrei Emes, escapes to Eretz Yisroel","Yerushalayim",31.785,35.21,1940,0,"He escaped Warsaw early in the war.","Biography"],
+["The Satmar Rebbe arrives in Williamsburg","Williamsburg, Brooklyn",40.708,-73.957,1946,0,"He rebuilt his community from survivors.","Biography"],
+["The Lubavitcher Rebbe starts Mivtza Tefillin","Brooklyn (770 Eastern Parkway)",40.669,-73.943,1967,0,"Announced just before the Six-Day War.","Yemei Melech"],
+["The first Siyum HaShas of Daf Yomi","Lublin",51.246,22.568,1931,0,"Celebrated about seven and a half years after Daf Yomi began.","Daf Yomi history"],
+["The Arizal dies","Tzfas",32.965,35.496,1572,0,"He was 38.","Shivchei HaArizal"],
+["Rabbi Moshe Cordovero (the Ramak) dies","Tzfas",32.965,35.496,1570,0,"Author of Pardes Rimonim.","Seder HaDoros"],
+["Rabbi Yehuda HaChassid dies","Regensburg",49.013,12.101,1217,0,"Author of Sefer Chassidim.","Seder HaDoros"],
+["The Ri HaZaken, Rabbeinu Tam's nephew, leads the Tosafists' yeshiva","Dampierre",48.565,4.355,1180,1,"The Ri HaZaken's yeshiva produced many Tosafos.","Seder HaDoros"],
+["The Rokeach, Rabbi Elazar of Worms, writes his halacha sefer","Worms",49.632,8.359,1200,1,"His wife and daughters were killed by Crusaders.","Seder HaDoros"],
+["Don Yosef Nasi rebuilds Tiveria","Tiveria",32.794,35.531,1564,1,"With permission from the Ottoman Sultan.","Seder HaDoros"],
+["The Kuzari's king: the Khazar kingdom converts to Judaism","Khazaria (Itil)",46.35,48.05,740,1,"Rabbi Yehuda HaLevi built the Kuzari around this story.","Kuzari 1:1"]
+];
+
+const WT_N=100, WT_K=5, WT_MIN=0, WT_MAX=2025;
+const WT_GAMES=(()=>{let a=987654321;const rnd=()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+  const pool=[];const games=[];
+  const refill=()=>{const p=WT.map((_,i)=>i);for(let i=p.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[p[i],p[j]]=[p[j],p[i]]}pool.push(...p)};
+  while(games.length<WT_N){const g=[];while(g.length<WT_K){if(pool.length<WT_K*3)refill();const j=pool.findIndex(x=>!g.includes(x)&&!g.some(y=>WT[y][1]===WT[x][1]));if(j<0){refill();continue}g.push(pool.splice(j,1)[0])}games.push(g)}
+  return games})();
+const wtPts=(d,dy,approx)=>{const w=d<=25?500:Math.round(500*Math.exp(-(d-25)/900));const t=dy<=(approx?5:1)?500:Math.round(500*Math.exp(-(dy-(approx?5:1))/40));return [w,t]};
+const wtSteps=pct=>pct>=95?0:pct>=85?1:pct>=70?2:pct>=50?3:4;
+let WTS=null, WMAP=null, WMARK=null;
+window.wtHome=function(){scrollTo(0,0);WTS=null;
+  const done=WT_GAMES.map((_,n)=>store.get("wt_"+n)).filter(Boolean),best=done.length?Math.round(done.reduce((a,b)=>a+b.pct,0)/done.length):0;
+  app.innerHTML=`<div class="toprow"><button class="back" onclick="home()" aria-label="Back">←</button><span class="small" style="font-weight:800">Where &amp; When</span><span></span></div>
+  <section class="card wthero"><h2>Where &amp; When</h2><p>Rishonim, Acharonim, Chassidus and Jewish history all over the world. Each game has ${WT_K} cards: tap the map for <b>where</b>, slide to the year for <b>when</b>. The closer you are, the more points, up to 1,000 a card.</p>
+   <p class="small">${done.length} of ${WT_N} games played${done.length?` · average ${best}%`:""}</p></section>
+  <div class="wtgrid">${WT_GAMES.map((g,n)=>{const r=store.get("wt_"+n);return `<button class="wtg" onclick="wtPlay(${n})">${r?medalArt(wtSteps(r.pct),30):`<b>${n+1}</b>`}<small>${r?r.pct+"%":"Game "+(n+1)}</small></button>`}).join("")}</div>
+  <p class="small" style="text-align:center;margin-top:14px"><a href="#" onclick="wtClear();return false" style="color:var(--soft)">Clear my Where &amp; When scores</a></p>`;
+};
+window.wtClear=()=>{for(let n=0;n<WT_N;n++)try{localStorage.removeItem("jspark_wt_"+n)}catch(x){};toast("Cleared.");wtHome()};
+window.wtPlay=n=>{WTS={n,cards:WT_GAMES[n],i:0,res:[]};wtCard()};
+function wtCard(){scrollTo(0,0);if(WMAP){try{WMAP.remove()}catch(x){}WMAP=null}const S=WTS,c=WT[S.cards[S.i]];S.pin=null;S.year=1500;S.locked=false;
+  app.innerHTML=`<div class="toprow"><button class="back" onclick="wtHome()" aria-label="Back">←</button><span class="small" style="font-weight:800">Game ${S.n+1} · card ${S.i+1} of ${WT_K}</span><span class="small">${S.res.reduce((a,b)=>a+b.w+b.t,0)} pts</span></div>
+  <section class="card wtq"><small>Where and when?</small><h2>${esc(c[0])}</h2></section>
+  <div id="wmap" class="wmap"></div><p class="hint" id="wnote" style="margin-top:8px">Tap the map to drop your pin. You can zoom in.</p>
+  <div class="yearbox" style="--k:var(--c0);margin-top:46px"><div class="ruler"><div class="ticks"></div><div class="ans" id="wans"></div><div class="knob" id="wknob"></div><div class="ybub" id="wbub"></div><input type="range" id="wyr" min="${WT_MIN}" max="${WT_MAX}" value="${S.year}" aria-label="Year"></div>
+   <div class="ends"><span>${WT_MIN} CE</span><span>${WT_MAX}</span></div>
+   <div class="nudge"><button onclick="wtNudge(-100)">−100</button><button onclick="wtNudge(-10)">−10</button><button onclick="wtNudge(-1)">−1</button><input id="wtype" type="number" inputmode="numeric" aria-label="Type a year" value="${S.year}"><button onclick="wtNudge(1)">+1</button><button onclick="wtNudge(10)">+10</button><button onclick="wtNudge(100)">+100</button></div>
+   <p class="small" style="text-align:center;margin:6px 0 0">Drag the slider, type a year, or tap the buttons. Years are CE (secular).</p></div>
+  <div class="next"><button class="btn" id="wgo" disabled onclick="wtLock()">Lock in</button></div><div id="wout"></div>`;
+  $("#wyr").oninput=e=>{S.year=+e.target.value;wtKnob()};wtKnob();
+  $("#wtype").onchange=e=>{const v=parseInt(e.target.value,10);if(isNaN(v)||S.locked)return wtKnob();S.year=Math.max(WT_MIN,Math.min(WT_MAX,v));wtKnob()};
+  setTimeout(()=>{
+    if(WTS!==S||!$("#wmap"))return;
+    if(typeof L==="undefined"){$("#wnote").textContent="The map couldn't load here, so only the year counts. Open the GitHub version for the map.";S.noMap=1;$("#wgo").disabled=false;return}
+    WMAP=L.map("wmap",{worldCopyJump:true,minZoom:2}).setView([38,20],2);WMARK=null;let te=0;
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Terrain_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:12,maxNativeZoom:13,attribution:"Tiles © Esri"}).on("tileerror",()=>{if(++te===6&&!S.pin){$("#wnote").textContent="The map didn't load in this viewer, so only the year counts. Open the GitHub version for the map.";S.noMap=1;$("#wgo").disabled=false}}).addTo(WMAP);
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{maxZoom:12,maxNativeZoom:13}).addTo(WMAP);
+    WMAP.on("click",ev=>{if(S.locked)return;S.noMap=0;S.pin=[ev.latlng.lat,ev.latlng.lng];
+      if(WMARK)WMARK.setLatLng(ev.latlng);else WMARK=L.circleMarker(ev.latlng,{radius:9,color:"#fff",weight:3,fillColor:"#8f6cf0",fillOpacity:1}).addTo(WMAP);
+      $("#wgo").disabled=false});
+  },30);
+}
+const wtPct=y=>(y-WT_MIN)/(WT_MAX-WT_MIN)*100;
+function wtKnob(){const S=WTS,t=$("#wtype");if(t&&document.activeElement!==t)t.value=S.year;const p=wtPct(S.year)+"%";$("#wknob").style.left=p;$("#wbub").style.left=p;$("#wbub").textContent=S.year;$("#wyr").value=S.year}
+window.wtNudge=n=>{const S=WTS;if(S.locked)return;S.year=Math.max(WT_MIN,Math.min(WT_MAX,S.year+n));wtKnob()};
+window.wtLock=()=>{const S=WTS,c=WT[S.cards[S.i]];S.locked=true;$("#wyr").disabled=true;$("#wtype").disabled=true;$("#wgo").parentNode.remove();
+  const ans=[c[2],c[3]],d=(!S.noMap&&S.pin)?distKm(S.pin[0],S.pin[1],c[2],c[3]):null,dy=Math.abs(S.year-c[4]);
+  let [w,t]=wtPts(d==null?99999:d,dy,c[5]); if(d==null)w=0;
+  if(WMAP){L.circleMarker(ans,{radius:10,color:"#fff",weight:3,fillColor:"#22a06b",fillOpacity:1}).addTo(WMAP).bindTooltip(c[1],{permanent:true});
+    if(S.pin){L.polyline([S.pin,ans],{color:"#23214a",dashArray:"5 6"}).addTo(WMAP);WMAP.fitBounds([S.pin,ans],{padding:[40,40],maxZoom:7})}else WMAP.setView(ans,5)}
+  const a=$("#wans");a.style.left=wtPct(c[4])+"%";a.style.display="block";
+  S.res.push({w,t,d,dy});
+  const last=S.i===WT_K-1;
+  $("#wout").innerHTML=`<div class="wtscore"><div><b>${w}</b><span>where${d!=null?` · ${Math.round(d).toLocaleString()} km off`:""}</span></div><div><b>${t}</b><span>when · ${dy===0?"exact!":`${dy} year${dy===1?"":"s"} off`}</span></div></div>
+   <div class="facts">${factCard(`${esc(c[1])} · ${c[5]?"about ":""}${c[4]}`,c[6],c[7],0,"📍")}</div>
+   <div class="next"><button class="btn" onclick="${last?"wtEnd()":"WTS.i++;wtCard()"}">${last?"See my medal →":"Next card →"}</button></div>`;
+  setTimeout(()=>$("#wout")&&$("#wout").scrollIntoView({behavior:"smooth",block:"start"}),250);
+};
+window.wtEnd=()=>{scrollTo(0,0);const S=WTS,tot=S.res.reduce((a,b)=>a+b.w+b.t,0),pct=Math.round(tot/(WT_K*10)),st=wtSteps(pct);
+  const prev=store.get("wt_"+S.n);if(!prev||pct>=prev.pct)store.set("wt_"+S.n,{pct,tot,at:Date.now()});
+  app.innerHTML=`<div class="toprow"><button class="back" onclick="wtHome()" aria-label="Back">←</button><span class="small" style="font-weight:800">Game ${S.n+1}</span><span></span></div>
+  ${medalBadge(st,`${tot.toLocaleString()} of ${(WT_K*1000).toLocaleString()} points · ${pct}%`)}
+  <div class="wtlist">${S.cards.map((k,i)=>{const c=WT[k],r=S.res[i];return `<div class="wtrow"><span>${esc(c[0])}</span><small>${esc(c[1])}, ${c[5]?"about ":""}${c[4]}</small><b>${r.w+r.t}</b></div>`}).join("")}</div>
+  <p class="small" style="text-align:center">Perfect 95%+ · Gold 85%+ · Silver 70%+ · Bronze 50%+ · your best score is saved on this device</p>
+  <div class="row" style="justify-content:space-between;margin-top:14px"><button class="btn ghost" onclick="wtPlay(${S.n})">Play again</button>${S.n<WT_N-1?`<button class="btn" onclick="wtPlay(${S.n+1})">Next: Game ${S.n+2} →</button>`:`<button class="btn" onclick="wtHome()">All games</button>`}</div>`;
+};
 
 /* ---- day screen ---- */
 window.openDay=function(i){
