@@ -436,9 +436,9 @@ function wtCard(){scrollTo(0,0);if(WMAP){try{WMAP.remove()}catch(x){}WMAP=null}c
   $("#wtype").onchange=e=>{const v=parseInt(e.target.value,10);if(isNaN(v)||S.locked)return wtKnob();S.year=Math.max(WT_MIN,Math.min(WT_MAX,v));wtKnob()};
   setTimeout(()=>{
     if(WTS!==S||!$("#wmap"))return;
-    if(typeof L==="undefined"){$("#wnote").textContent="The map couldn't load here, so only the year counts. Open the GitHub version for the map.";S.noMap=1;$("#wgo").disabled=false;return}
+    if(typeof L==="undefined"){$("#wnote").textContent="The map couldn't load here, so only the year counts. Open the GitHub version for the map.";S.noMap=1;if($("#wgo"))$("#wgo").disabled=false;return}
     WMAP=L.map("wmap",{worldCopyJump:true,minZoom:2}).setView([42,18],3);WMARK=null;let te=0;
-    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Terrain_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:12,maxNativeZoom:13,attribution:"Tiles © Esri"}).on("tileerror",()=>{if(++te===6&&!S.pin){$("#wnote").textContent="The map didn't load in this viewer, so only the year counts. Open the GitHub version for the map.";S.noMap=1;$("#wgo").disabled=false}}).addTo(WMAP);
+    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Terrain_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:12,maxNativeZoom:13,attribution:"Tiles © Esri"}).on("tileerror",()=>{if(++te===6&&!S.pin){$("#wnote").textContent="The map didn't load in this viewer, so only the year counts. Open the GitHub version for the map.";S.noMap=1;if($("#wgo"))$("#wgo").disabled=false}}).addTo(WMAP);
     L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{maxZoom:12,maxNativeZoom:13}).addTo(WMAP);
     WMAP.on("click",ev=>{if(S.locked)return;S.noMap=0;S.pin=[ev.latlng.lat,ev.latlng.lng];
       if(WMARK)WMARK.setLatLng(ev.latlng);else WMARK=L.circleMarker(ev.latlng,{radius:9,color:"#fff",weight:3,fillColor:"#8f6cf0",fillOpacity:1}).addTo(WMAP);
