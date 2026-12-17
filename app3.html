@@ -409,13 +409,14 @@ const WT_GAMES=(()=>{let a=987654321;const rnd=()=>{a|=0;a=a+0x6D2B79F5|0;let t=
   const refill=()=>{const p=WT.map((_,i)=>i);for(let i=p.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[p[i],p[j]]=[p[j],p[i]]}pool.push(...p)};
   while(games.length<WT_N){const g=[];while(g.length<WT_K){if(pool.length<WT_K*3)refill();const j=pool.findIndex(x=>!g.includes(x)&&!g.some(y=>WT[y][1]===WT[x][1]));if(j<0){refill();continue}g.push(pool.splice(j,1)[0])}games.push(g)}
   return games})();
-const wtPts=(d,dy,approx)=>{const w=d<=25?500:Math.round(500*Math.exp(-(d-25)/900));const t=dy<=(approx?5:1)?500:Math.round(500*Math.exp(-(dy-(approx?5:1))/40));return [w,t]};
+const WT_D=5000; /* GeoGuessr-style: score = 500 * e^(-10 * distance / map size); map size ~5,000 km (Europe, N. Africa, Middle East) */
+const wtPts=(d,dy,approx)=>{const w=d<=10?500:Math.round(500*Math.exp(-10*d/WT_D));const t=dy<=(approx?5:1)?500:Math.round(500*Math.exp(-(dy-(approx?5:1))/40));return [w,t]};
 const wtSteps=pct=>pct>=95?0:pct>=85?1:pct>=70?2:pct>=50?3:4;
 let WTS=null, WMAP=null, WMARK=null;
 window.wtHome=function(){scrollTo(0,0);WTS=null;
   const done=WT_GAMES.map((_,n)=>store.get("wt_"+n)).filter(Boolean),best=done.length?Math.round(done.reduce((a,b)=>a+b.pct,0)/done.length):0;
   app.innerHTML=`<div class="toprow"><button class="back" onclick="home()" aria-label="Back">←</button><span class="small" style="font-weight:800">Where &amp; When</span><span></span></div>
-  <section class="card wthero"><h2>Where &amp; When</h2><p>Rishonim, Acharonim, Chassidus and Jewish history all over the world. Each game has ${WT_K} cards: tap the map for <b>where</b>, slide to the year for <b>when</b>. The closer you are, the more points, up to 1,000 a card.</p>
+  <section class="card wthero"><h2>Where &amp; When</h2><p>Rishonim, Acharonim, Chassidus and Jewish history all over the world. Each game has ${WT_K} cards: tap the map for <b>where</b>, slide to the year for <b>when</b>. Points drop fast with distance, like GeoGuessr: within 10 km is full marks, 100 km off is about 400, 500 km off is under 200. Up to 1,000 a card.</p>
    <p class="small">${done.length} of ${WT_N} games played${done.length?` · average ${best}%`:""}</p></section>
   <div class="wtgrid">${WT_GAMES.map((g,n)=>{const r=store.get("wt_"+n);return `<button class="wtg" onclick="wtPlay(${n})">${r?medalArt(wtSteps(r.pct),30):`<b>${n+1}</b>`}<small>${r?r.pct+"%":"Game "+(n+1)}</small></button>`}).join("")}</div>
   <p class="small" style="text-align:center;margin-top:14px"><a href="#" onclick="wtClear();return false" style="color:var(--soft)">Clear my Where &amp; When scores</a></p>`;
@@ -436,7 +437,7 @@ function wtCard(){scrollTo(0,0);if(WMAP){try{WMAP.remove()}catch(x){}WMAP=null}c
   setTimeout(()=>{
     if(WTS!==S||!$("#wmap"))return;
     if(typeof L==="undefined"){$("#wnote").textContent="The map couldn't load here, so only the year counts. Open the GitHub version for the map.";S.noMap=1;$("#wgo").disabled=false;return}
-    WMAP=L.map("wmap",{worldCopyJump:true,minZoom:2}).setView([38,20],2);WMARK=null;let te=0;
+    WMAP=L.map("wmap",{worldCopyJump:true,minZoom:2}).setView([42,18],3);WMARK=null;let te=0;
     L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Terrain_Base/MapServer/tile/{z}/{y}/{x}",{maxZoom:12,maxNativeZoom:13,attribution:"Tiles © Esri"}).on("tileerror",()=>{if(++te===6&&!S.pin){$("#wnote").textContent="The map didn't load in this viewer, so only the year counts. Open the GitHub version for the map.";S.noMap=1;$("#wgo").disabled=false}}).addTo(WMAP);
     L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{maxZoom:12,maxNativeZoom:13}).addTo(WMAP);
     WMAP.on("click",ev=>{if(S.locked)return;S.noMap=0;S.pin=[ev.latlng.lat,ev.latlng.lng];
