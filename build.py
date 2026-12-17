@@ -13,7 +13,7 @@ for e in allE:
     if e not in p["F"]: p["F"][e]=fn(e)
 miss=[k for k,v in p["F"].items() if not v]; print("missing",miss)
 s=open('app3.html').read()
-s=s.replace('/*WT*/',open('wt_data.js').read()).replace('/*DATA*/',open('data.js').read()).replace('/*PICS*/','const PICS='+json.dumps(p,ensure_ascii=False,separators=(',',':'))+';').replace('/*LINKS2*/',l2)
+s=s.replace('/*WT*/',open('wt_data.js').read()+'\n'+open('wt_more.js').read()).replace('/*DATA*/',open('data.js').read()).replace('/*PICS*/','const PICS='+json.dumps(p,ensure_ascii=False,separators=(',',':'))+';').replace('/*LINKS2*/',l2)
 ph={}
 cp='/home/claude/jewish-spark/img/credits.json'
 ph=g['MAP']
