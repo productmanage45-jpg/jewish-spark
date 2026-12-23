@@ -8007,15 +8007,90 @@
  },
  "fb_shluchim_1": {
   "q": "Melbourne skyline",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/49564291-8773-415f-b7f6-6be7dd235c46/thumb/",
+    "page": "https://www.flickr.com/photos/24236874@N00/16783500",
+    "title": "Melbourne Skyline",
+    "license": "CC BY-SA 2.0",
+    "author": "Craig Anderson",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/abd79b43-8d83-41c8-81eb-78eb51eb3aed/thumb/",
+    "page": "https://www.flickr.com/photos/24395823@N03/5045718691",
+    "title": "Melbourne skyline",
+    "license": "CC BY-SA 2.0",
+    "author": "Klomiz",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/351a1120-b72f-474f-97f6-1c5f322c5b14/thumb/",
+    "page": "https://www.flickr.com/photos/15805954@N00/3588338987",
+    "title": "Melbourne skyline over Yarra near dusk",
+    "license": "CC BY 2.0",
+    "author": "Wiki.will",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_shluchim_2": {
   "q": "Melbourne 1960s",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/9a7a7d44-a7af-42ee-9473-37a259671dec/thumb/",
+    "page": "https://collections.museumsvictoria.com.au/items/730077",
+    "title": "Copy Negative - Strontium Display in Queen's Hall, Institute of Applied Science (Science Museum), Melbourne, 1960s",
+    "license": "CC BY 4.0",
+    "author": "Unknown photographer",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/593bb24b-a64c-4fed-a032-48e5e955623d/thumb/",
+    "page": "https://collections.museumsvictoria.com.au/items/727007",
+    "title": "Copy Negative - Magnesium Display, Institute of Applied Science (Science Museum), Melbourne, 1960s",
+    "license": "CC BY 4.0",
+    "author": "Unknown photographer",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/5fe853ec-50d5-4ea2-b18f-80dfce299d69/thumb/",
+    "page": "https://collections.museumsvictoria.com.au/items/2339917",
+    "title": "Booklet - 'Immigration Control or Colour Bar?', Immigration Reform Group, Melbourne 1960",
+    "license": "CC BY 4.0",
+    "author": "",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_shluchim_3": {
   "q": "Kfar Chabad",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/8a50d79a-0570-46f4-9f45-b2b29d455010/thumb/",
+    "page": "https://www.flickr.com/photos/46886434@N04/40922649101",
+    "title": "Ambassador visit Kfar Chabad 2018",
+    "license": "CC BY 2.0",
+    "author": "U.S. Embassy Jerusalem",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/da52e632-16c2-4f26-b90a-99dbae99903c/thumb/",
+    "page": "https://www.flickr.com/photos/46886434@N04/39112925320",
+    "title": "Ambassador visit Kfar Chabad 2018",
+    "license": "CC BY 2.0",
+    "author": "U.S. Embassy Jerusalem",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/53b202b7-1660-4ac7-ba55-b98bf71afd16/thumb/",
+    "page": "https://www.flickr.com/photos/46886434@N04/27051172618",
+    "title": "Ambassador visit Kfar Chabad 2018",
+    "license": "CC BY 2.0",
+    "author": "U.S. Embassy Jerusalem",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_shluchim_4": {
   "q": "Nidhe Israel Synagogue Barbados",
@@ -8048,15 +8123,90 @@
  },
  "fb_shluchim_5": {
   "q": "770 Eastern Parkway",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Eastern_Parkway_770_-_front_door.jpg/500px-Eastern_Parkway_770_-_front_door.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Eastern_Parkway_770_-_front_door.jpg",
+    "title": "File:Eastern Parkway 770 - front door.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Danny-w",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NYPD_Bomb_Squad_inspect_car_that_rammed_into_770_Eastern_Parkway.jpg/500px-NYPD_Bomb_Squad_inspect_car_that_rammed_into_770_Eastern_Parkway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:NYPD_Bomb_Squad_inspect_car_that_rammed_into_770_Eastern_Parkway.jpg",
+    "title": "File:NYPD Bomb Squad inspect car that rammed into 770 Eastern Parkway.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "BruceSchaff",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/770_Eastern_Parkway_entrance.jpg/500px-770_Eastern_Parkway_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:770_Eastern_Parkway_entrance.jpg",
+    "title": "File:770 Eastern Parkway entrance.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "ArnoldReinhold",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_shluchim_6": {
   "q": "Minneapolis skyline",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Minneapolis_skyline_51.JPG/500px-Minneapolis_skyline_51.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Minneapolis_skyline_51.JPG",
+    "title": "File:Minneapolis skyline 51.JPG",
+    "license": "CC BY-SA 3.0",
+    "author": "AlexiusHoratius",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Downtown_Minneapolis_skyline_across_the_Mississippi_River.jpg/500px-Downtown_Minneapolis_skyline_across_the_Mississippi_River.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Downtown_Minneapolis_skyline_across_the_Mississippi_River.jpg",
+    "title": "File:Downtown Minneapolis skyline across the Mississippi River.jpg",
+    "license": "CC BY 4.0",
+    "author": "Guywelch2000",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Minneapolis_April_2025_19_%28skyline_and_The_Commons%29.jpg/500px-Minneapolis_April_2025_19_%28skyline_and_The_Commons%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Minneapolis_April_2025_19_(skyline_and_The_Commons).jpg",
+    "title": "File:Minneapolis April 2025 19 (skyline and The Commons).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Michael Barera",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_shluchim_7": {
   "q": "Los Angeles 1960s",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/8120752e-f25b-4386-b835-435a3612f22b/thumb/",
+    "page": "https://www.flickr.com/photos/29528454@N04/9875458624",
+    "title": "LANKERSHEIM HOTEL DOWNTOWN LOS ANGELES 1960",
+    "license": "CC BY 2.0",
+    "author": "roberthuffstutter",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/b2bae133-8381-4b3d-9f7a-58090ecb5640/thumb/",
+    "page": "https://www.flickr.com/photos/29528454@N04/8172116079",
+    "title": "LANKERSHEIM HOTEL DOWNTOWN LOS ANGELES 1960",
+    "license": "CC BY 2.0",
+    "author": "roberthuffstutter",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/b90008c6-fc01-4017-9bed-4c16e1131f7c/thumb/",
+    "page": "https://www.flickr.com/photos/73229862@N00/264080752",
+    "title": "1960 Thunderbird",
+    "license": "CC BY-SA 2.0",
+    "author": "_salguod",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_shluchim_8": {
   "q": "Maracaibo",
@@ -8089,7 +8239,32 @@
  },
  "fb_shluchim_9": {
   "q": "Alaska pipeline",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/0e78fb61-3881-4ae5-be7a-f84b9f6cc4fc/thumb/",
+    "page": "https://www.flickr.com/photos/91545449@N00/4208723645",
+    "title": "Alaska pipeline",
+    "license": "CC BY-SA 2.0",
+    "author": "toffehoff",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/b2b52519-ba49-4d44-981f-1419024d690a/thumb/",
+    "page": "https://www.flickr.com/photos/23642145@N00/15244013885",
+    "title": "Alaska Pipeline",
+    "license": "CC BY 2.0",
+    "author": "Accretion Disc",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/d19f7730-5ec4-408b-b3ec-0d0cc6627250/thumb/",
+    "page": "https://www.flickr.com/photos/24736216@N07/3824994628",
+    "title": "Fairbanks - Trans-Alaska Pipeline",
+    "license": "CC BY-SA 2.0",
+    "author": "roger4336",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_shluchim_10": {
   "q": "Havana Capitolio",
@@ -8122,7 +8297,32 @@
  },
  "fb_shluchim_11": {
   "q": "Shepparton",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/7f555aa3-5fbd-4811-bfae-77bca22c1dc7/thumb/",
+    "page": "https://www.flickr.com/photos/82134796@N03/51910467613",
+    "title": "Shepparton. The Agricultural High School opened in 1909. Re opeend as Shepparton High School 1929.",
+    "license": "CC BY-ND 2.0",
+    "author": "denisbin",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/3b547ee4-f826-4db8-8bf9-e1c2a8d14ec0/thumb/",
+    "page": "https://www.flickr.com/photos/82134796@N03/51994091461",
+    "title": "Shepparton. The SPC cannery. The cooperative was formed in 1918. This Art Deco style factory and lettering would have been built around 1930. The largest cannery in Australia.",
+    "license": "CC BY-ND 2.0",
+    "author": "denisbin",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/d438c9f0-933c-4a28-9d77-c16a39ebe68e/thumb/",
+    "page": "https://www.flickr.com/photos/82134796@N03/51993090457",
+    "title": "Shepparton. The railway station. Built in 1910. First station built in 1880 but burnt down.",
+    "license": "CC BY-ND 2.0",
+    "author": "denisbin",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_shluchim_12": {
   "q": "Boeing 707",
@@ -8213,11 +8413,61 @@
  },
  "fb_tanya_0": {
   "q": "Slavuta",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/8a95160c-288e-4f91-a889-4df1939e57b5/thumb/",
+    "page": "https://www.flickr.com/photos/33240822@N07/5825243092",
+    "title": "Slavuta",
+    "license": "CC BY 2.0",
+    "author": "Sergiy Tkachenko / 4th february",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/dcf13341-0a1e-4c5d-8bd8-b17c48c70e35/thumb/",
+    "page": "https://www.flickr.com/photos/33240822@N07/5824667241",
+    "title": "Slavuta",
+    "license": "CC BY 2.0",
+    "author": "Sergiy Tkachenko / 4th february",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/493096eb-6300-44ba-b5a3-29476f9ec12d/thumb/",
+    "page": "https://www.flickr.com/photos/33240822@N07/5825233508",
+    "title": "Slavuta",
+    "license": "CC BY 2.0",
+    "author": "Sergiy Tkachenko / 4th february",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_tanya_1": {
   "q": "vintage radio",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/2068cd99-2c0c-485f-b564-7ba93bed13cb/thumb/",
+    "page": "https://www.flickr.com/photos/33143446@N03/3987389970",
+    "title": "Vintage Radio",
+    "license": "CC BY 2.0",
+    "author": "Digital Glover",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/734bff93-8ac9-4f06-ab8e-0b1b0fad442d/thumb/",
+    "page": "https://www.flickr.com/photos/22293491@N07/3395483300",
+    "title": "Vintage Radio 50's",
+    "license": "CC BY 2.0",
+    "author": "PoloGoomba",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/aab6f256-25c1-4d56-bd83-a91fd1218014/thumb/",
+    "page": "https://www.flickr.com/photos/51764518@N02/7500461186",
+    "title": "Vintage Radio-Lite Table Cigarette Lighter, Looks Like A Transistor Radio, When Released The Lighter Plays Beethoven's Fur Elise, Made In Japan, Circa 1957",
+    "license": "CC BY 2.0",
+    "author": "France1978",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_tanya_2": {
   "q": "Tanya book",
@@ -8526,7 +8776,32 @@
  },
  "fb_farbrengens_7": {
   "q": "vintage television",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Vintage_television_%28Unsplash%29.jpg/500px-Vintage_television_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Vintage_television_(Unsplash).jpg",
+    "title": "File:Vintage television (Unsplash).jpg",
+    "license": "CC0",
+    "author": "Sven Scheuermeier sveninho",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Vintage_Television_Collection-_Motorola_Porthole_%22Suitcase%22_7-Inch_Television_Set%2C_Uses_Electrostatic_Deflection%2C_Missing_Antenna_Housed_in_Cover_%28Typical_of_These_Sets%29%2C_Very_Good_Condition%2C_Circa_1949_%288607935946%29.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Vintage_Television_Collection-_Motorola_Porthole_%22Suitcase%22_7-Inch_Television_Set,_Uses_Electrostatic_Deflection,_Missing_Antenna_Housed_in_Cover_(Typical_of_These_Sets),_Very_Good_Condition,_Circa_1949_(8607935946).jpg",
+    "title": "File:Vintage Television Collection- Motorola Porthole \"Suitcase\" 7-Inch Television Set, Uses Electrostatic Deflection, Missing Antenna Housed in Cover (Typical of These Sets), Very Good Condition, Circa 1949 (8607935946).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Joe Haupt from USA",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/A_Vintage_Television_Set.jpg/500px-A_Vintage_Television_Set.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Vintage_Television_Set.jpg",
+    "title": "File:A Vintage Television Set.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Naula Ayisabun Aningore",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_farbrengens_8": {
   "q": "kiddush cup",
@@ -8559,7 +8834,32 @@
  },
  "fb_farbrengens_9": {
   "q": "shot glass vodka",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/MvpIMG_9911.jpg/500px-MvpIMG_9911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:MvpIMG_9911.jpg",
+    "title": "File:MvpIMG 9911.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Johnson82UT",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Caesar_cocktail.jpg/500px-Caesar_cocktail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Caesar_cocktail.jpg",
+    "title": "File:Caesar cocktail.jpg",
+    "license": "CC BY 2.0",
+    "author": "R. Love",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Basil_lemonade_%283609257528%29.jpg/500px-Basil_lemonade_%283609257528%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Basil_lemonade_(3609257528).jpg",
+    "title": "File:Basil lemonade (3609257528).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "dana robinson from los angeles, ca, usa",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_farbrengens_10": {
   "q": "Crown Heights Brooklyn",
@@ -8592,7 +8892,32 @@
  },
  "fb_farbrengens_11": {
   "q": "Purim megillah",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Megillah.png/500px-Megillah.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Megillah.png",
+    "title": "File:Megillah.png",
+    "license": "CC BY-SA 4.0",
+    "author": "Jewish Theological Seminary",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Purim_by_Arthur_Szyk.jpg/500px-Purim_by_Arthur_Szyk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Purim_by_Arthur_Szyk.jpg",
+    "title": "File:Purim by Arthur Szyk.jpg",
+    "license": "Public domain",
+    "author": "Arthur Szyk",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/106197_kibbutz_shlouch_-_reading_a_scroll_on_purim_PikiWiki_Israel.jpg/500px-106197_kibbutz_shlouch_-_reading_a_scroll_on_purim_PikiWiki_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:106197_kibbutz_shlouch_-_reading_a_scroll_on_purim_PikiWiki_Israel.jpg",
+    "title": "File:106197 kibbutz shlouch - reading a scroll on purim PikiWiki Israel.jpg",
+    "license": "Public domain",
+    "author": "מנחם לוטן",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_farbrengens_12": {
   "q": "niggun singing hasidic",
@@ -8604,11 +8929,61 @@
  },
  "fb_farbrengens_hs": {
   "q": "Riga panorama",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Vistas_desde_la_iglesia_de_San_Pedro%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_12.JPG/500px-Vistas_desde_la_iglesia_de_San_Pedro%2C_Riga%2C_Letonia%2C_2012-08-07%2C_DD_12.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Vistas_desde_la_iglesia_de_San_Pedro,_Riga,_Letonia,_2012-08-07,_DD_12.JPG",
+    "title": "File:Vistas desde la iglesia de San Pedro, Riga, Letonia, 2012-08-07, DD 12.JPG",
+    "license": "CC BY-SA 3.0",
+    "author": "Diego Delso",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Panor%C4%81mas_rats_%22Riga_Rise%22.jpg/500px-Panor%C4%81mas_rats_%22Riga_Rise%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Panor%C4%81mas_rats_%22Riga_Rise%22.jpg",
+    "title": "File:Panorāmas rats \"Riga Rise\".jpg",
+    "license": "CC0",
+    "author": "Cirkulis11",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Riga_-_50308290462.jpg/500px-Riga_-_50308290462.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Riga_-_50308290462.jpg",
+    "title": "File:Riga - 50308290462.jpg",
+    "license": "CC BY 2.0",
+    "author": "Jorge Franganillo",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_seven70_0": {
   "q": "770 Eastern Parkway",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Eastern_Parkway_770_-_front_door.jpg/500px-Eastern_Parkway_770_-_front_door.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Eastern_Parkway_770_-_front_door.jpg",
+    "title": "File:Eastern Parkway 770 - front door.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Danny-w",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/NYPD_Bomb_Squad_inspect_car_that_rammed_into_770_Eastern_Parkway.jpg/500px-NYPD_Bomb_Squad_inspect_car_that_rammed_into_770_Eastern_Parkway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:NYPD_Bomb_Squad_inspect_car_that_rammed_into_770_Eastern_Parkway.jpg",
+    "title": "File:NYPD Bomb Squad inspect car that rammed into 770 Eastern Parkway.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "BruceSchaff",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/770_Eastern_Parkway_entrance.jpg/500px-770_Eastern_Parkway_entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:770_Eastern_Parkway_entrance.jpg",
+    "title": "File:770 Eastern Parkway entrance.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "ArnoldReinhold",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_seven70_1": {
   "q": "Brooklyn 1940s street",
@@ -8616,11 +8991,61 @@
  },
  "fb_seven70_2": {
   "q": "Eastern Parkway",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Eastern_Pkwy_Bedford_Av_td_%282019-09-20%29_02_-_Eastern_Parkway_Malls.jpg/500px-Eastern_Pkwy_Bedford_Av_td_%282019-09-20%29_02_-_Eastern_Parkway_Malls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Eastern_Pkwy_Bedford_Av_td_(2019-09-20)_02_-_Eastern_Parkway_Malls.jpg",
+    "title": "File:Eastern Pkwy Bedford Av td (2019-09-20) 02 - Eastern Parkway Malls.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Tdorante10",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Eastern_Pkwy_%26_Kingston_Ave_6.JPG/500px-Eastern_Pkwy_%26_Kingston_Ave_6.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Eastern_Pkwy_%26_Kingston_Ave_6.JPG",
+    "title": "File:Eastern Pkwy & Kingston Ave 6.JPG",
+    "license": "Public domain",
+    "author": "Nutmegger at English Wikipedia",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Eastern_Pkwy_Bedford_Av_td_%282019-09-30%29_02_-_Eastern_Parkway_Malls.jpg/500px-Eastern_Pkwy_Bedford_Av_td_%282019-09-30%29_02_-_Eastern_Parkway_Malls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Eastern_Pkwy_Bedford_Av_td_(2019-09-30)_02_-_Eastern_Parkway_Malls.jpg",
+    "title": "File:Eastern Pkwy Bedford Av td (2019-09-30) 02 - Eastern Parkway Malls.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Tdorante10",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_seven70_3": {
   "q": "crowded synagogue",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/New_York_City%2C_crowded_entrance_to_East_Side_Synagogue_on_Jewish_New_Year_LCCN2016648989.jpg/500px-New_York_City%2C_crowded_entrance_to_East_Side_Synagogue_on_Jewish_New_Year_LCCN2016648989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:New_York_City,_crowded_entrance_to_East_Side_Synagogue_on_Jewish_New_Year_LCCN2016648989.jpg",
+    "title": "File:New York City, crowded entrance to East Side Synagogue on Jewish New Year LCCN2016648989.jpg",
+    "license": "Public domain",
+    "author": "George Grantham Bain Collection",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/The_southern_slopes_of_Olives_and_the_mountains_of_Moab_from_the_same_spot%2C_overlooking_David_Street%2C_crowded_with_people%3B_the_large_domed_quadrangle_on_the_right_is_the_Synagogue_of_the_%28NYPL_b10607452-80260%29.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:The_southern_slopes_of_Olives_and_the_mountains_of_Moab_from_the_same_spot,_overlooking_David_Street,_crowded_with_people;_the_large_domed_quadrangle_on_the_right_is_the_Synagogue_of_the_(NYPL_b10607452-80260).jpg",
+    "title": "File:The southern slopes of Olives and the mountains of Moab from the same spot, overlooking David Street, crowded with people; the large domed quadrangle on the right is the Synagogue of the (NYPL b10607452-80260).jpg",
+    "license": "Public domain",
+    "author": "Scan by NYPL",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Jerusalem_c._1878.png/500px-Jerusalem_c._1878.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_c._1878.png",
+    "title": "File:Jerusalem c. 1878.png",
+    "license": "Public domain",
+    "author": "An anonymous engraving from a sketch or watercolor by J.D. Woodward (left) and an engraving by \"J. Johnstone\" from a ske",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_seven70_4": {
   "q": "library bookshelves old",
@@ -8834,11 +9259,61 @@
  },
  "fb_igros_4": {
   "q": "fountain pen writing",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Fountain_pen_writing_%28literacy%29.jpg/500px-Fountain_pen_writing_%28literacy%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Fountain_pen_writing_(literacy).jpg",
+    "title": "File:Fountain pen writing (literacy).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Petar Milošević",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Noodler%27s_Black_fountain_pen_ink_writing_samples.jpg/500px-Noodler%27s_Black_fountain_pen_ink_writing_samples.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Noodler%27s_Black_fountain_pen_ink_writing_samples.jpg",
+    "title": "File:Noodler's Black fountain pen ink writing samples.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Francis Flinch",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/The_Swan_Pen.png/500px-The_Swan_Pen.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Swan_Pen.png",
+    "title": "File:The Swan Pen.png",
+    "license": "Public domain",
+    "author": "AnonymousUnknown author",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_igros_5": {
   "q": "book binding",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Sewing_book_binding_1891_SLNSW_FL8982482.jpg/500px-Sewing_book_binding_1891_SLNSW_FL8982482.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Sewing_book_binding_1891_SLNSW_FL8982482.jpg",
+    "title": "File:Sewing book binding 1891 SLNSW FL8982482.jpg",
+    "license": "Public domain",
+    "author": "New South Wales Government Printing Office",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Islamic_-_Book_Binding_-_1938.476_-_Art_Institute_of_Chicago.jpg/500px-Islamic_-_Book_Binding_-_1938.476_-_Art_Institute_of_Chicago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Islamic_-_Book_Binding_-_1938.476_-_Art_Institute_of_Chicago.jpg",
+    "title": "File:Islamic - Book Binding - 1938.476 - Art Institute of Chicago.jpg",
+    "license": "Public domain",
+    "author": "anonymous",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Old_book_bindings.jpg/500px-Old_book_bindings.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_book_bindings.jpg",
+    "title": "File:Old book bindings.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Tom Murphy VII",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_igros_6": {
   "q": "Hebrew books shelf",
@@ -8850,7 +9325,32 @@
  },
  "fb_igros_8": {
   "q": "carbon paper",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Backlit_carbon_paper.jpg/500px-Backlit_carbon_paper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Backlit_carbon_paper.jpg",
+    "title": "File:Backlit carbon paper.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Brent Gilliard",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Hectographic_Carbon_Paper.jpg/500px-Hectographic_Carbon_Paper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Hectographic_Carbon_Paper.jpg",
+    "title": "File:Hectographic Carbon Paper.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "CatalinaDurhan",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Kolok_CarbonPaper.jpg/500px-Kolok_CarbonPaper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Kolok_CarbonPaper.jpg",
+    "title": "File:Kolok CarbonPaper.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Motacilla",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_igros_9": {
   "q": "rubber stamp",
@@ -9143,11 +9643,61 @@
  },
  "fb_russia_10": {
   "q": "glass jars",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Illuminated_wooden_shelf_with_many_glass_jars_containing_cookies_for_sale_in_Tokyo.jpg/500px-Illuminated_wooden_shelf_with_many_glass_jars_containing_cookies_for_sale_in_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Illuminated_wooden_shelf_with_many_glass_jars_containing_cookies_for_sale_in_Tokyo.jpg",
+    "title": "File:Illuminated wooden shelf with many glass jars containing cookies for sale in Tokyo.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Basile Morin",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/ARS-habanero.jpg/500px-ARS-habanero.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:ARS-habanero.jpg",
+    "title": "File:ARS-habanero.jpg",
+    "license": "Public domain",
+    "author": "Stephen Ausmus",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Glass_jars%2C_glass_bottles_in_the_kitchen%2C_Rostov-on-Don%2C_Russia.jpg/500px-Glass_jars%2C_glass_bottles_in_the_kitchen%2C_Rostov-on-Don%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Glass_jars,_glass_bottles_in_the_kitchen,_Rostov-on-Don,_Russia.jpg",
+    "title": "File:Glass jars, glass bottles in the kitchen, Rostov-on-Don, Russia.jpg",
+    "license": "CC BY 4.0",
+    "author": "Vyacheslav Argenberg",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_russia_11": {
   "q": "Kremlin",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Moscow_05-2012_Kremlin_22.jpg/500px-Moscow_05-2012_Kremlin_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Moscow_05-2012_Kremlin_22.jpg",
+    "title": "File:Moscow 05-2012 Kremlin 22.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "A.Savin",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Grand_Kremlin_Palace_in_summer_sunset_light_2025-8.jpg/500px-Grand_Kremlin_Palace_in_summer_sunset_light_2025-8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Grand_Kremlin_Palace_in_summer_sunset_light_2025-8.jpg",
+    "title": "File:Grand Kremlin Palace in summer sunset light 2025-8.jpg",
+    "license": "CC BY 4.0",
+    "author": "Юрий Д.К.",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Kremlin_Luftbild_0511_Torsten_Baetge.jpg/500px-Kremlin_Luftbild_0511_Torsten_Baetge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Kremlin_Luftbild_0511_Torsten_Baetge.jpg",
+    "title": "File:Kremlin Luftbild 0511 Torsten Baetge.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Torsten Bätge, Hamburg",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_russia_12": {
   "q": "Iron Curtain border fence",
