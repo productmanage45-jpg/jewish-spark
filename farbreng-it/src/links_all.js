@@ -37,13 +37,13 @@ shluchim:[
   c("Rabbi Serebryanski","🏫","fb_shluchim_11","He opened a small yeshiva in Shepparton, then in Melbourne.",AUS),
   c("The six bochurim","👥","fb_shluchim_2","Avrohom Altein, Leibel Kaplan, Hirshel Lipsker, Shlomo Majesky, Hirshel Marozov and Yosef Minkowitz.",AUS),
   c("The nine families","🦘","fb_shluchim_1","Refugee families the Frierdiker Rebbe sent to Australia in 5709.",AUS),
-  c("The afikoman of 5729","🫓","fb_shluchim_13","Before Pesach 5729 the Rebbe gave each shliach a full matzah and shared his afikoman, saying, 'They are the members of my family.'",AUS)]},
+  c("The afikoman of 5729","🫓","none","Before Pesach 5729 the Rebbe gave each shliach a full matzah and shared his afikoman, saying, 'They are the members of my family.'",AUS)]},
  {title:"Shluchim everywhere",b:{T0:"About 400 bochurim each summer",T1:"Began with about 65 shluchim",M0:"Happens every year",VL0:"Started by meeting Merkos bochurim",VR0:"Shluchim in America",M1:"A shliach to a U.S. state far from New York",VL1:"Sent on shlichus by the Rebbe",VR1:"Rabbi Cunin wanted him in California",B:"Led the first bochurim to Australia"},cards:[
   c("Merkos Shlichus today","🌎","fb_shluchim_12","About 400 bochurim go each summer, compared with ten in the early years.",MERK),
   c("The Kinus HaShluchim","🤝","fb_shluchim_5","The first conference had about 65 shluchim from the US and Canada.","Chabad.org: History of the Kinus HaShluchim"),
   c("Rabbi Moshe Feller","❄️","fb_shluchim_6","He met two Merkos bochurim as a teen and later became shliach to Minnesota.",MERK),
   c("Rabbi Shlomo Cunin","🌴","fb_shluchim_7","The Rebbe's shliach to California.","Derher, Menachem Av 5780"),
-  c("Rabbi Leibel Kaplan","🕯️","fb_shluchim_10","He led the first Talmidim Hashluchim to Australia. When Rabbi Cunin asked for him, the Rebbe said, 'I am holding him for myself.'","Derher, Menachem Av 5780")]}],
+  c("Rabbi Leibel Kaplan","🕯️","none","He led the first Talmidim Hashluchim to Australia. When Rabbi Cunin asked for him, the Rebbe said, 'I am holding him for myself.'","Derher, Menachem Av 5780")]}],
 tanya:[
  {title:"Names of the Tanya",b:{T0:"'Collected sayings'",T1:"A book for the in-between person",M0:"A name of the Tanya"},cards:[
   c("Likkutei Amarim","📘","fb_tanya_7","The title on the Tanya's title page.","Tanya, title page"),
@@ -59,9 +59,9 @@ tanya:[
   c("China","🏯","fb_tanya_9","Censors had to review an English translation first, and then printing was approved.",TAN)]},
  {title:"Thousands of editions",b:{T0:"Its number matches the year 5744",T1:"Seventeen new editions in one Shabbos",M0:"In 5744",VL0:"Asked for or praised by the Rebbe",VR0:"Lots of people took part",M1:"Involved giving dollars",VL1:"Far from 770",VR1:"Printed in a home of Chabad",B:"Edition 3,899, in 5752"},cards:[
   c("Edition 744","🔢","fb_tanya_7","With the title pages of all earlier editions, for Yud-Aleph Nissan 5744.",TAN),
-  c("Parshas Bo 5744","🎊","fb_tanya_12","Seventeen new editions from Eretz Yisroel arrived in 770 that Shabbos, and the Rebbe held a special farbrengen.",TAN),
+  c("Parshas Bo 5744","🎊","none","Seventeen new editions from Eretz Yisroel arrived in 770 that Shabbos, and the Rebbe held a special farbrengen.",TAN),
   c("Brazil","🇧🇷","fb_tanya_10","Rabbi Shabse Alpern brought 100 editions; the Rebbe gave each of them $50 for tzedakah.",TAN),
-  c("The Crown Heights Tanya","🏙️","fb_tanya_12","Each resident gave a dollar to print a Tanya in the upper floors of 770.",TAN),
+  c("The Crown Heights Tanya","🏙️","fb_seven70_0","Each resident gave a dollar to print a Tanya in the upper floors of 770.",TAN),
   c("The former Soviet Union","🪆","fb_tanya_11","The 3,899th edition was printed there in 5752, and the Rebbe asked for about 100 more before Chanukah ended.",TAN)]}],
 farbrengens:[
  {title:"At the farbrengen",b:{T0:"A talk, often on the parsha or the day",T1:"Everyone stands",M0:"Said by the Rebbe at a farbrengen"},cards:[
@@ -122,21 +122,21 @@ igros:[
   c("Private letters","🔒","fb_igros_0","The Rebbe insisted that private letters not be published.",IG)]}],
 russia:[
  {title:"Helping Soviet Jews",b:{T0:"Sent packages to Russian Jews",T1:"Left on trains with Polish papers",M0:"Helped Jews of the Soviet Union"},cards:[
-  c("Ezras Achim","📦","fb_russia_4","From 5724 until Communism fell it sent packages, shluchim and money.",EZ),
+  c("Ezras Achim","📦","fb_russia_3","From 5724 until Communism fell it sent packages, shluchim and money.",EZ),
   c("The Eshalonen","🚂","fb_russia_1","The great escape of Chassidim after the war.","Derher, Adar 5781")]},
  {title:"Smuggling for a sofer",b:{T0:"Hidden in a shoe-polish tin",T1:"Wrapped around glass jars",M0:"Smuggled into the Soviet Union",VL0:"Disguised by Rabbi Gutnick",VR0:"Brought for a sofer or shochet",B:"A shochet's knife called a cheese cutter"},cards:[
-  c("Safrus ink","🖤","fb_russia_5","Ink for a sofer, described at the airport as shoe polish.",EZ),
-  c("Parchment","📜","fb_russia_11","Wrapped around glass jars so it wouldn't be found.",EZ),
-  c("A chalaf","🔪","fb_russia_6","A shechita knife, passed off as a cheese cutter.",EZ)]},
+  c("Safrus ink","🖤","fb_russia_4","Ink for a sofer, described at the airport as shoe polish.",EZ),
+  c("Parchment","📜","fb_russia_10","Wrapped around glass jars so it wouldn't be found.",EZ),
+  c("A chalaf","🔪","none","A shechita knife, passed off as a cheese cutter.",EZ)]},
  {title:"Binyomin Katz's trip",b:{T0:"Greeted by an informer at the main shul",T1:"Jews blocked trucks from taking their shul",M0:"On Binyomin Katz's 5726 trip",VL0:"Linked to the Moscow Chassidim",VR0:"In the Caucasus or Central Asia",M1:"Not on his official tour"},cards:[
-  c("Moscow","🏛️","fb_russia_3","An informer greeted him at the main shul; he learned to avoid that man.",CR),
-  c("Tbilisi","⛪","fb_russia_8","Georgian Jews told him how they had blocked trucks from seizing their shul under Stalin.",CR),
-  c("Rostov","🕯️","fb_russia_10","He visited the Ohel of the Rebbe Rashab on behalf of the Moscow Chassidim.",CR),
-  c("Tashkent","🕌","fb_russia_9","An unofficial stop, where he gave the community his own copy of the Rebbe's maamarim.",CR)]},
+  c("Moscow","🏛️","fb_russia_2","An informer greeted him at the main shul; he learned to avoid that man.",CR),
+  c("Tbilisi","⛪","fb_russia_7","Georgian Jews told him how they had blocked trucks from seizing their shul under Stalin.",CR),
+  c("Rostov","🕯️","fb_russia_9","He visited the Ohel of the Rebbe Rashab on behalf of the Moscow Chassidim.",CR),
+  c("Tashkent","🕌","fb_russia_8","An unofficial stop, where he gave the community his own copy of the Rebbe's maamarim.",CR)]},
  {title:"People of the underground",b:{T0:"Got out in 5724 and urged sending packages",T1:"Ran a secret minyan in a fifth-floor apartment",M0:"Lived in the Soviet underground",VL0:"Crossed the Iron Curtain",VR0:"Became frum under the Soviets",M1:"Helped by Ezras Achim",VL1:"In Moscow",VR1:"Kept Yiddishkeit under the Communists",B:"Warned shluchim not to talk in shul"},cards:[
-  c("Reb Mendel Futerfas","🧔","fb_russia_2","He received an exit visa in 5724 and urged New York anash to send packages.",EZ),
+  c("Reb Mendel Futerfas","🧔","fb_russia_12","He received an exit visa in 5724 and urged New York anash to send packages.",EZ),
   c("Reb Yitzchok Kogan","🏢","fb_russia_13","He ran a secret Friday-night minyan in his fifth-floor apartment in Leningrad.",EZ),
-  c("Rabbi Berel Lazar","🕍","fb_russia_7","Among the first shluchim couples to move to Russia, sent with Ezras Achim's support.",EZ),
-  c("Prof. Yirmiyahu Branover","🔬","fb_russia_12","Ezras Achim paid the huge fee the Soviets charged him to emigrate.",EZ),
-  c("Reb Mottel der Shochet","🔪","fb_russia_6","A member of the Moscow underground who warned shluchim not to talk in shul.",EZ)]}]
+  c("Rabbi Berel Lazar","🕍","fb_russia_6","Among the first shluchim couples to move to Russia, sent with Ezras Achim's support.",EZ),
+  c("Prof. Yirmiyahu Branover","🔬","none","Ezras Achim paid the huge fee the Soviets charged him to emigrate.",EZ),
+  c("Reb Mottel der Shochet","🔪","none","A member of the Moscow underground who warned shluchim not to talk in shul.",EZ)]}]
 };
