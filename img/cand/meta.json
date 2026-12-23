@@ -8471,7 +8471,32 @@
  },
  "fb_tanya_2": {
   "q": "Tanya book",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Faid1.jpg/500px-Faid1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Faid1.jpg",
+    "title": "File:Faid1.jpg",
+    "license": "Public domain",
+    "author": "Shneur Zalman of Liadi",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Tanya_olson_1060089.jpg/500px-Tanya_olson_1060089.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanya_olson_1060089.jpg",
+    "title": "File:Tanya olson 1060089.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Yanmega2",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Tanya_Chan_at_HK_book_fair_2008.jpg/500px-Tanya_Chan_at_HK_book_fair_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Tanya_Chan_at_HK_book_fair_2008.jpg",
+    "title": "File:Tanya Chan at HK book fair 2008.jpg",
+    "license": "CC BY-SA 2.5",
+    "author": "Sl",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_tanya_3": {
   "q": "letterpress printing press",
@@ -8562,7 +8587,32 @@
  },
  "fb_tanya_6": {
   "q": "Tehran",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/c70cb618-be7e-4b61-92a8-3fe4b9ed1a57/thumb/",
+    "page": "https://www.flickr.com/photos/87874260@N00/1497210282",
+    "title": "The former US embassy in Tehran",
+    "license": "CC BY 2.0",
+    "author": "Orly Orlyson",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/4605d2a6-cb1a-40ac-ab49-1b93e9369750/thumb/",
+    "page": "https://www.flickr.com/photos/97185651@N08/16399353516",
+    "title": "The Art of HAIR • Morteza Mottaghi • Tehran • IRAN-9",
+    "license": "CC BY 2.0",
+    "author": "OXLAEY.com",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/c9fbbf92-ee98-42d6-9e00-8ade6cd6b222/thumb/",
+    "page": "https://www.flickr.com/photos/97875088@N00/231056654",
+    "title": "1120. Central Bank of Iran, Tehran",
+    "license": "CC BY-SA 2.0",
+    "author": "Ensie & Matthias",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_tanya_7": {
   "q": "Hebrew book title page",
@@ -8595,7 +8645,32 @@
  },
  "fb_tanya_8": {
   "q": "Cairo",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/0791c3fe-9ecf-4594-9c69-9342d0b4587b/thumb/",
+    "page": "https://www.flickr.com/photos/50852241@N00/487068478",
+    "title": "Woman in Cairo Bazaar",
+    "license": "CC BY-SA 2.0",
+    "author": "DavidDennisPhotos.com",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/b9f5bccc-70e8-4d4c-abb7-cdce768bdca5/thumb/",
+    "page": "https://www.flickr.com/photos/43714545@N06/52088964565",
+    "title": "Bayt al-Kritiliyya (Gayer-Anderson Museum), 16th-17th cents., Cairo (9)",
+    "license": "CC BY 2.0",
+    "author": "Prof. Mortel",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/dc9c306e-5caa-4a40-b38c-c50121432bad/thumb/",
+    "page": "https://www.flickr.com/photos/50852241@N00/487107905",
+    "title": "Woman in Alabaster Mosque of Mohamed Ali in Cairo",
+    "license": "CC BY-SA 2.0",
+    "author": "DavidDennisPhotos.com",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_tanya_9": {
   "q": "Great Wall of China",
@@ -8628,11 +8703,61 @@
  },
  "fb_tanya_10": {
   "q": "Sao Paulo",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/9052d274-5d0c-4aa4-ac2e-80d6222b0402/thumb/",
+    "page": "https://www.flickr.com/photos/22185138@N00/96375769",
+    "title": "Smog over Sao Paulo",
+    "license": "CC BY-SA 2.0",
+    "author": "Thomas Locke Hobbs",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/d367e07a-f109-4db5-b781-b85652cec70b/thumb/",
+    "page": "https://www.flickr.com/photos/22185138@N00/94336622",
+    "title": "Sao Paulo Skyline",
+    "license": "CC BY-SA 2.0",
+    "author": "Thomas Locke Hobbs",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/f54cde3a-9d34-4d8d-b3a4-62a36f81278a/thumb/",
+    "page": "https://www.flickr.com/photos/22185138@N00/94336626",
+    "title": "Downtown Sao Paulo",
+    "license": "CC BY-SA 2.0",
+    "author": "Thomas Locke Hobbs",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_tanya_11": {
   "q": "Moscow Red Square",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/5d46cdce-7e5d-4149-9414-a851f229854e/thumb/",
+    "page": "https://www.flickr.com/photos/29059230@N00/3795503874",
+    "title": "Plaza roja de Moscú, Moscow red square.",
+    "license": "CC BY-SA 2.0",
+    "author": "Vvillamon",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/68fae5d6-4d5d-42e5-a716-3518bb286fb0/thumb/",
+    "page": "https://www.flickr.com/photos/67769030@N07/6220707347",
+    "title": "Moscow, Red Square by night",
+    "license": "CC BY 2.0",
+    "author": "Arian Zwegers",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/6b2be412-9f31-458d-a6ef-3e1d23a653c6/thumb/",
+    "page": "https://www.flickr.com/photos/48899830@N00/281606040",
+    "title": "Moscow/Red Square & GUM",
+    "license": "CC BY-SA 2.0",
+    "author": "macchi",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_tanya_12": {
   "q": "photocopier",
@@ -8665,15 +8790,90 @@
  },
  "fb_tanya_13": {
   "q": "Lebanon mountains",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/70fef734-22cd-46e8-ad30-3a08481f11e4/thumb/",
+    "page": "https://www.flickr.com/photos/97719890@N00/4226935297",
+    "title": "jupiter temple, lebanon mountain range",
+    "license": "CC BY 2.0",
+    "author": "stevendamron",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/5d6ce6ef-1261-4cde-87c2-8babffb5dc69/thumb/",
+    "page": "https://www.flickr.com/photos/97719890@N00/4227710298",
+    "title": "anjar and anit-lebanon mountain range",
+    "license": "CC BY 2.0",
+    "author": "stevendamron",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/6afdcafb-997d-42b0-96dc-d884dedadc60/thumb/",
+    "page": "https://www.flickr.com/photos/97719890@N00/4226931773",
+    "title": "snow on lebanon mountain range",
+    "license": "CC BY 2.0",
+    "author": "stevendamron",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_tanya_hs": {
   "q": "Beirut skyline",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/55dd63f9-59f1-46df-ac98-aa33cc1ada99/thumb/",
+    "page": "https://www.flickr.com/photos/19762676@N00/77932658",
+    "title": "beirut skyline",
+    "license": "CC BY 2.0",
+    "author": "austinevan",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/6b6c2e6c-592d-4485-a85b-ef63a83ec93f/thumb/",
+    "page": "https://www.flickr.com/photos/28490141@N03/8683480858",
+    "title": "Looking South",
+    "license": "CC BY 2.0",
+    "author": "rabiem22",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/a0d791f9-5a81-40c7-a498-955113f3fbe6/thumb/",
+    "page": "https://www.flickr.com/photos/28490141@N03/14394150509",
+    "title": "Beirut in July",
+    "license": "CC BY 2.0",
+    "author": "rabiem22",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_farbrengens_0": {
   "q": "Riga old town",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Old_Riga_Vecr%C4%ABga_Town_Hall.jpg/500px-Old_Riga_Vecr%C4%ABga_Town_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Riga_Vecr%C4%ABga_Town_Hall.jpg",
+    "title": "File:Old Riga Vecrīga Town Hall.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "PIERRE ANDRE LECLERCQ",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Riga_Old_Town_Square.jpg/500px-Riga_Old_Town_Square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Riga_Old_Town_Square.jpg",
+    "title": "File:Riga Old Town Square.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Steven1991",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Dome_Square_in_Riga_Old_Town%2C_Latvia%2C_May_2024.jpg/500px-Dome_Square_in_Riga_Old_Town%2C_Latvia%2C_May_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Dome_Square_in_Riga_Old_Town,_Latvia,_May_2024.jpg",
+    "title": "File:Dome Square in Riga Old Town, Latvia, May 2024.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Steven1991",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_farbrengens_1": {
   "q": "770 Eastern Parkway night",
@@ -8768,11 +8968,61 @@
  },
  "fb_farbrengens_5": {
   "q": "rotary telephone",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/44009a70-c0cc-4993-93e0-f1e57aa06000/thumb/",
+    "page": "https://www.flickr.com/photos/10710442@N08/5368522743",
+    "title": "Blue Rotary Telephone",
+    "license": "CC BY 2.0",
+    "author": "Steve Snodgrass",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/e533c0dc-7140-4205-ac83-3d750f1413b6/thumb/",
+    "page": "https://www.flickr.com/photos/51764518@N02/8340945319",
+    "title": "Vintage Ericofon One-Piece Rotary Telephone by North Electric Company",
+    "license": "CC BY-SA 2.0",
+    "author": "France1978",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/4338aafb-063b-4b6b-b538-dcc29063801d/thumb/",
+    "page": "https://www.flickr.com/photos/37996580417@N01/5575772967",
+    "title": "Carved relief rotary telephone doorway, Claremont McKenna College, Claremont, CA, USA.jpg.JPG",
+    "license": "CC BY-SA 2.0",
+    "author": "gruntzooki",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_farbrengens_6": {
   "q": "headphones vintage",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Apple_headphones_600-1190.jpg/500px-Apple_headphones_600-1190.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Apple_headphones_600-1190.jpg",
+    "title": "File:Apple headphones 600-1190.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "AlfredCellier",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Vintage_Camco_Cannon-Ball_Headphones%2C_Made_In_USA_%2836314002151%29.jpg/500px-Vintage_Camco_Cannon-Ball_Headphones%2C_Made_In_USA_%2836314002151%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Vintage_Camco_Cannon-Ball_Headphones,_Made_In_USA_(36314002151).jpg",
+    "title": "File:Vintage Camco Cannon-Ball Headphones, Made In USA (36314002151).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Joe Haupt from USA",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Vintage_Western_Electric_Headphones%2C_Model_CW-834%2C_Made_In_USA%2C_Circa_1920s_%2836309563731%29.jpg/500px-Vintage_Western_Electric_Headphones%2C_Model_CW-834%2C_Made_In_USA%2C_Circa_1920s_%2836309563731%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Vintage_Western_Electric_Headphones,_Model_CW-834,_Made_In_USA,_Circa_1920s_(36309563731).jpg",
+    "title": "File:Vintage Western Electric Headphones, Model CW-834, Made In USA, Circa 1920s (36309563731).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Joe Haupt from USA",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_farbrengens_7": {
   "q": "vintage television",
@@ -9057,7 +9307,32 @@
  },
  "fb_seven70_6": {
   "q": "cornerstone laying ceremony",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/%D7%94%D7%A0%D7%97%D7%AA_%D7%90%D7%91%D7%9F_%D7%A4%D7%99%D7%A0%D7%94_%D7%9C%D7%A7%D7%A8%D7%99%D7%94_%D7%94%D7%90%D7%A7%D7%93%D7%9E%D7%99%D7%AA_%D7%91%D7%90%D7%A9%D7%93%D7%95%D7%93%2C_7.6.2018.jpg/500px-%D7%94%D7%A0%D7%97%D7%AA_%D7%90%D7%91%D7%9F_%D7%A4%D7%99%D7%A0%D7%94_%D7%9C%D7%A7%D7%A8%D7%99%D7%94_%D7%94%D7%90%D7%A7%D7%93%D7%9E%D7%99%D7%AA_%D7%91%D7%90%D7%A9%D7%93%D7%95%D7%93%2C_7.6.2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%A0%D7%97%D7%AA_%D7%90%D7%91%D7%9F_%D7%A4%D7%99%D7%A0%D7%94_%D7%9C%D7%A7%D7%A8%D7%99%D7%94_%D7%94%D7%90%D7%A7%D7%93%D7%9E%D7%99%D7%AA_%D7%91%D7%90%D7%A9%D7%93%D7%95%D7%93,_7.6.2018.jpg",
+    "title": "File:הנחת אבן פינה לקריה האקדמית באשדוד, 7.6.2018.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Municipality of Ashdod Photographer",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Held_and_Ovenshire_at_Hospital_Cornerstone_Laying_-_DPLA_-_d7ab83aa8dea9ecb8392cd401a7b2e39.jpg/500px-Held_and_Ovenshire_at_Hospital_Cornerstone_Laying_-_DPLA_-_d7ab83aa8dea9ecb8392cd401a7b2e39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Held_and_Ovenshire_at_Hospital_Cornerstone_Laying_-_DPLA_-_d7ab83aa8dea9ecb8392cd401a7b2e39.jpg",
+    "title": "File:Held and Ovenshire at Hospital Cornerstone Laying - DPLA - d7ab83aa8dea9ecb8392cd401a7b2e39.jpg",
+    "license": "Public domain",
+    "author": "",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Denny_Hall_cornerstone_laying_ceremony%2C_University_of_Washington%2C_Seattle%2C_July_4%2C_1894_%28WARNER_130%29.jpg/500px-Denny_Hall_cornerstone_laying_ceremony%2C_University_of_Washington%2C_Seattle%2C_July_4%2C_1894_%28WARNER_130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Denny_Hall_cornerstone_laying_ceremony,_University_of_Washington,_Seattle,_July_4,_1894_(WARNER_130).jpg",
+    "title": "File:Denny Hall cornerstone laying ceremony, University of Washington, Seattle, July 4, 1894 (WARNER 130).jpg",
+    "license": "Public domain",
+    "author": "Unknown photographerUnknown photographer",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_seven70_7": {
   "q": "Hebrew booklet",
@@ -9069,7 +9344,32 @@
  },
  "fb_seven70_9": {
   "q": "long corridor",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Long_corridor_with_someone_sitting_on_the_floor_in_the_distance_at_Marina_Bay_MRT_Station_Singapore.jpg/500px-Long_corridor_with_someone_sitting_on_the_floor_in_the_distance_at_Marina_Bay_MRT_Station_Singapore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Long_corridor_with_someone_sitting_on_the_floor_in_the_distance_at_Marina_Bay_MRT_Station_Singapore.jpg",
+    "title": "File:Long corridor with someone sitting on the floor in the distance at Marina Bay MRT Station Singapore.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Basile Morin",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Summer_Palace_at_Beijing_21.jpg/500px-Summer_Palace_at_Beijing_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Summer_Palace_at_Beijing_21.jpg",
+    "title": "File:Summer Palace at Beijing 21.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Kallgan",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Stairs_lit_with_colorful_neon_lights_inside_a_corridor_of_the_Atomium_in_Brussels_Belgium.jpg/500px-Stairs_lit_with_colorful_neon_lights_inside_a_corridor_of_the_Atomium_in_Brussels_Belgium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Stairs_lit_with_colorful_neon_lights_inside_a_corridor_of_the_Atomium_in_Brussels_Belgium.jpg",
+    "title": "File:Stairs lit with colorful neon lights inside a corridor of the Atomium in Brussels Belgium.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Basile Morin",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_seven70_10": {
   "q": "courtyard brick building",
@@ -9317,7 +9617,32 @@
  },
  "fb_igros_6": {
   "q": "Hebrew books shelf",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Book_shelf_of_books_by_kehot.jpg/500px-Book_shelf_of_books_by_kehot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Book_shelf_of_books_by_kehot.jpg",
+    "title": "File:Book shelf of books by kehot.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "YisroelB501",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Books_from_Israel_on_the_shelf_04.jpg/500px-Books_from_Israel_on_the_shelf_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Books_from_Israel_on_the_shelf_04.jpg",
+    "title": "File:Books from Israel on the shelf 04.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Chenspec",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Books_from_Israel_on_the_shelf_02.jpg/500px-Books_from_Israel_on_the_shelf_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Books_from_Israel_on_the_shelf_02.jpg",
+    "title": "File:Books from Israel on the shelf 02.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Chenspec",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_igros_7": {
   "q": "mail sacks",
