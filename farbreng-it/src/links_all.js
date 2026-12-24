@@ -15,8 +15,8 @@ mivtzoim:[
   c("Mivtza Kashrus","🍽️","fb_mivtzoim_5","Donors paid half the cost of kashering kitchens, and the Rebbe asked others to set up funds too.",MIV),
   c("Mivtza Chinuch","🏫","fb_mivtzoim_6","10% of places in Jewish schools tuition-free; 5737 was Shnas HaChinuch.",MIV)]},
  {title:"The Rebbe and the tankistim",b:{T0:"Said for the New York Times",T1:"A father asked to keep his son home",M0:"In the summer of 5734",VL0:"The Rebbe explains what the tanks are for",VR0:"Honoring the tankistim",M1:"In 5735"},cards:[
-  c("'Tanks against assimilation'","📰","fb_mivtzoim_11","The trucks became 'Mitzvah Tanks' and the bochurim 'tankistim', names the Rebbe chose.",TANK),
-  c("'He is a tankist!'","🧒","fb_mivtzoim_10","On Shiva Asar B'Tammuz a father asked the Rebbe to keep his sick son off the tank; the Rebbe answered, 'He is a tankist!'",TANK),
+  c("'Tanks against assimilation'","📰","fb_rd_tanks_0","The trucks became 'Mitzvah Tanks' and the bochurim 'tankistim', names the Rebbe chose.",TANK),
+  c("'He is a tankist!'","🧒","fb_rd_tanks_1","On Shiva Asar B'Tammuz a father asked the Rebbe to keep his sick son off the tank; the Rebbe answered, 'He is a tankist!'",TANK),
   c("'I am going with every tankist'","🗣️","fb_mivtzoim_12","When someone called the tankistim a 'terror brigade', the Rebbe said on Yud Shevat 5735: 'I am going with every one of the tankistim!'",TANK),
   c("A hakafa for the tankistim","💃","fb_mivtzoim_13","On Simchas Torah 5735 the Rebbe dedicated a hakafa to the tankistim.",TANK)]},
  {title:"More of the ten",b:{T0:"One possuk and one saying of Chazal for soldiers",T1:"A kosher one on every door",M0:"Among the first five, 5734",VL0:"All about learning and seforim",VR0:"Written by a sofer on parchment",M1:"Children get something of their own",VL1:"Something every shul should have",VR1:"About uniting all Jews",B:"Announced on Chai Elul 5736"},cards:[
@@ -40,7 +40,7 @@ shluchim:[
   c("The afikoman of 5729","🫓","none","Before Pesach 5729 the Rebbe gave each shliach a full matzah and shared his afikoman, saying, 'They are the members of my family.'",AUS)]},
  {title:"Shluchim everywhere",b:{T0:"About 400 bochurim each summer",T1:"Began with about 65 shluchim",M0:"Happens every year",VL0:"Started by meeting Merkos bochurim",VR0:"Shluchim in America",M1:"A shliach to a U.S. state far from New York",VL1:"Sent on shlichus by the Rebbe",VR1:"Rabbi Cunin wanted him in California",B:"Led the first bochurim to Australia"},cards:[
   c("Merkos Shlichus today","🌎","fb_shluchim_12","About 400 bochurim go each summer, compared with ten in the early years.",MERK),
-  c("The Kinus HaShluchim","🤝","fb_shluchim_5","The first conference had about 65 shluchim from the US and Canada.","Chabad.org: History of the Kinus HaShluchim"),
+  c("The Kinus HaShluchim","🤝","fb_rd_kinus_4","The first conference had about 65 shluchim from the US and Canada.","Chabad.org: History of the Kinus HaShluchim"),
   c("Rabbi Moshe Feller","❄️","fb_shluchim_6","He met two Merkos bochurim as a teen and later became shliach to Minnesota.",MERK),
   c("Rabbi Shlomo Cunin","🌴","fb_shluchim_7","The Rebbe's shliach to California.","Derher, Menachem Av 5780"),
   c("Rabbi Leibel Kaplan","🕯️","none","He led the first Talmidim Hashluchim to Australia. When Rabbi Cunin asked for him, the Rebbe said, 'I am holding him for myself.'","Derher, Menachem Av 5780")]}],
@@ -65,29 +65,29 @@ tanya:[
   c("The former Soviet Union","🪆","fb_tanya_11","The 3,899th edition was printed there in 5752, and the Rebbe asked for about 100 more before Chanukah ended.",TAN)]}],
 farbrengens:[
  {title:"At the farbrengen",b:{T0:"A talk, often on the parsha or the day",T1:"Everyone stands",M0:"Said by the Rebbe at a farbrengen"},cards:[
-  c("A sicha","🗣️","fb_farbrengens_13","The first sichos usually spoke about the parsha, the day, the month or the Yom Tov.",FAR),
+  c("A sicha","🗣️","fb_rd_farb_iyar_2","The first sichos usually spoke about the parsha, the day, the month or the Yom Tov.",FAR),
   c("A maamar","📜","fb_farbrengens_3","A Chassidic discourse; everyone stood while the Rebbe said it.",FAR)]},
  {title:"Farbrengen halls",b:{T0:"Closest to 770",T1:"Farthest from 770",M0:"A hall used for farbrengens",VL0:"Hosted a Purim farbrengen",VR0:"Used for five farbrengens",B:"The last farbrengen held in a hall"},cards:[
   c("Gayheart Hall","🏢","fb_farbrengens_10","At Nostrand Avenue and Eastern Parkway; the most-used hall, with eight farbrengens.",HALL),
   c("Biltmore Hall","🚌","fb_farbrengens_2","On Church Avenue near Flatbush; five farbrengens.",HALL),
   c("Albany Manor","🎭","fb_farbrengens_4","Five farbrengens, the last one on Purim 5720.",HALL)]},
  {title:"Will there be a farbrengen?",b:{T0:"From 5725 to 5748",T1:"Encouraged during davening",M0:"A sign a farbrengen was coming",VL0:"On Shabbos",VR0:"In 770's shul",M1:"About the crowd"},cards:[
-  c("A Rashi announced","📖","fb_farbrengens_13","From 5725 to 5748 the Rebbe discussed a Rashi at Shabbos farbrengens, so announcing a Rashi meant a farbrengen.",FAR),
+  c("A Rashi announced","📖","fb_rd_farb_tishrei_14","From 5725 to 5748 the Rebbe discussed a Rashi at Shabbos farbrengens, so announcing a Rashi meant a farbrengen.",FAR),
   c("Singing at Ha'aderes","🎶","fb_farbrengens_12","Encouraging the singing of Ha'aderes V'haemuna signaled a farbrengen.",FAR),
   c("A surprise after musaf","⏰","fb_farbrengens_11","Some Shabbos farbrengens were announced only after musaf, and few people were there.",FAR),
   c("Coming at 5 a.m.","🌅","fb_farbrengens_1","In the early 5720s people came to 770 at 5 or 6 a.m. to get a spot.",FAR)]},
  {title:"Farbrengen dates",b:{T0:"The Alter Rebbe's release",T1:"The day the Rebbe accepted the nesius",M0:"A yearly major farbrengen",VL0:"Tied to a tzaddik's yahrzeit or release",VR0:"Tied to the Frierdiker Rebbe",M1:"In the summer",VL1:"Tied to the Rebbe's own family",VR1:"A Rebbe's birthday",B:"Held only from 5731 to 5745"},cards:[
-  c("Yud-Tes Kislev","🎉","fb_farbrengens_6","The Rosh Hashanah of Chassidus, the Alter Rebbe's release.",FAR),
-  c("Yud Shevat","👑","fb_farbrengens_1","The Frierdiker Rebbe's yahrtzeit, and the day the Rebbe accepted the nesius in 5711.",FAR),
+  c("Yud-Tes Kislev","🎉","fb_rd_yudtes_26","The Rosh Hashanah of Chassidus, the Alter Rebbe's release.",FAR),
+  c("Yud Shevat","👑","fb_rd_farb_elul_20","The Frierdiker Rebbe's yahrtzeit, and the day the Rebbe accepted the nesius in 5711.",FAR),
   c("Chof Av","🕯️","fb_farbrengens_8","The yahrtzeit of the Rebbe's father, Rabbi Levi Yitzchak.",FAR),
-  c("Yud-Beis Tammuz","🗝️","fb_farbrengens_9","The Frierdiker Rebbe's release from prison, and his birthday.",FAR),
+  c("Yud-Beis Tammuz","🗝️","fb_rd_yudbeis_0","The Frierdiker Rebbe's release from prison, and his birthday.",FAR),
   c("Yud-Aleph Nissan","🎂","fb_farbrengens_7","The Rebbe's birthday; yearly farbrengens were held on it from 5731 to 5745.",FAR)]}],
 seven70:[
  {title:"Rooms of 770",b:{T0:"The Rebbe worked there for 47 years",T1:"Where the Rebbe accepted the nesius",M0:"In the original 770 building"},cards:[
   c("The Rebbe's room","🚪","fb_seven70_9","The Rebbe's office and yechidus room for 47 years.",H1),
   c("The small zal","🪑","fb_seven70_3","The upstairs zal where the Rebbe accepted the nesius on Yud Shevat 5711.",H1)]},
  {title:"The Rebbe's daily path",b:{T0:"The hallway outside the Rebbe's room",T1:"Part of the routine after Shmini Atzeres 5738",M0:"Part of the Rebbe's daily path",VL0:"On the way to and from the Rebbe's room",VR0:"Changed for the Rebbe's needs",B:"Used from 25 Adar I 5746"},cards:[
-  c("Gan Eden HaTachton","🚶","fb_seven70_9","The corridor outside the Rebbe's room, where panim and lekach were given.",H1),
+  c("Gan Eden HaTachton","🚶","fb_rd_farb_tishrei_44","The corridor outside the Rebbe's room, where panim and lekach were given.",H1),
   c("The elevator","🛗","fb_seven70_8","After the heart attack of Shmini Atzeres 5738 it became part of the Rebbe's weekday routine.",H1),
   c("The side entrance","🚗","fb_seven70_10","From 25 Adar I 5746 the Rebbe used the side entrance, closer to his car.",H2)]},
  {title:"Around 770",b:{T0:"About fifty chuppahs, with the Rebbe as mesader kiddushin",T1:"The Rebbe stayed there on Shabbos from 5743",M0:"Next to the original building",VL0:"Added or changed in the 5720s",VR0:"Full of seforim",M1:"Something you pass in the hallway"},cards:[
