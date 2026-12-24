@@ -107,7 +107,8 @@ def sheets(meta):
 
 def stage_pick():
     meta = json.load(open(os.path.join(CAND, "meta.json"))); picks = json.load(open(os.path.join(os.path.dirname(__file__), "picks.json")))
-    out = os.path.join(ROOT, "img"); credits = {}
+    out = os.path.join(ROOT, "img"); cp = os.path.join(out, "credits.json")
+    credits = {k: v for k, v in (json.load(open(cp)) if os.path.exists(cp) else {}).items() if v.get("via") == "RebbeDrive"}
     for key, v in picks.items():
         if isinstance(v, str) and v.startswith("file:"):
             c = commons(f'"{v[5:]}"', 3)
