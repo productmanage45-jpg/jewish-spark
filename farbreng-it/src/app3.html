@@ -71,6 +71,7 @@ main{max-width:720px;margin:0 auto;padding:20px max(4vw,14px) 60px}
 .hero p{margin:0;color:var(--soft)}
 .orbit{position:relative;height:180px}
 .orbit .picw{position:absolute;box-shadow:0 5px 0 var(--line);border:2px solid #fff;animation:deal .5s ease both,bob 4s ease-in-out infinite}
+.wkh{grid-column:1/-1;margin:16px 0 -4px;font-size:19px}
 .days{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:14px}
 .day{position:relative;text-align:left;background:#fff;border:2px solid var(--line);border-radius:var(--r);box-shadow:0 6px 0 var(--k);padding:14px 14px 16px;display:flex;gap:12px;align-items:flex-start;transition:transform .12s,box-shadow .12s;animation:deal .45s ease both}
 .day:hover{transform:translateY(-3px);box-shadow:0 9px 0 var(--k)}
@@ -327,12 +328,12 @@ details.who:not([open]) summary small::after{content:" (show)"}
 /*PHOTOS*/
 </script>
 <script>
-const OPEN_DAYS=["mivtzoim","shluchim","tanya","farbrengens","seven70","igros","russia"];
+const OPEN_DAYS=EDITIONS.map(e=>e.id);
 const REPO_ISSUES="https://github.com/productmanage45-jpg/jewish-spark/issues/new";
 const OM="https://cdn.jsdelivr.net/npm/openmoji@17.0.0/color/svg/";
 const GAMES=[["This or That","Sort the picture cards into two piles","var(--c3)","⚖️"],["Links","Every card fits one row and one column","var(--c2)","🔗"],["Chrono","Put the events in order","var(--c6)","⏳"],["Knockout","Pick the winner of each matchup","var(--c4)","🥊"],["Where & When","Drop a pin, slide to the year","var(--c0)","🗺️"]];
-const DAYC=["var(--c1)","var(--c5)","var(--c0)","var(--c4)","var(--c3)","var(--c2)","var(--c6)"];
-const DAYP=["📦","🌍","📘","🥃","🏛️","✉️","🚂"];
+const DAYC=EDITIONS.map((e,i)=>["var(--c1)","var(--c5)","var(--c0)","var(--c4)","var(--c3)","var(--c2)","var(--c6)"][i%7]);
+const DAYP=EDITIONS.map(e=>e.icon);
 const PAL=["var(--c0)","var(--c1)","var(--c2)","var(--c3)","var(--c4)","var(--c5)","var(--c6)"];
 const $=s=>document.querySelector(s), app=$("#app");
 const store={get(k){try{return JSON.parse(localStorage.getItem("farbreng_"+k))}catch(e){return null}},set(k,v){try{localStorage.setItem("farbreng_"+k,JSON.stringify(v))}catch(e){}}};
@@ -389,8 +390,8 @@ window.home=function(){
   ST=null; scrollTo(0,0);
   const orb=[["📘","var(--c1)",8,10,44],["✉️","var(--c0)",44,0,36],["🥃","var(--c3)",70,38,40],["🏛️","var(--c2)",30,52,34],["🚂","var(--c4)",0,62,30]]
     .map((o,k)=>`<span class="picw" style="--k:${o[1]};--ps:${o[4]}px;left:${o[2]}%;top:${o[3]}%;animation-delay:${k*90}ms,${k*.6}s">${pic(o[0])}</span>`).join("");
-  app.innerHTML=`<section class="hero"><div><h1>Pull up a chair. <em>Let's farbreng.</em></h1><p>Seven days of Chabad trivia, five picture games a day: mivtzoim, shluchim, Tanya, farbrengens, 770, the Rebbe's letters and the underground behind the Iron Curtain. Every fact comes with its source in A Chassidisher Derher.</p></div><div class="orbit">${orb}</div></section>
-  <div class="days">${EDITIONS.map((e,i)=>{const r=store.get("res_"+e.id);const open=OPEN_DAYS.includes(e.id);return `<button class="day ${open?"":"locked"}" style="--k:${DAYC[i]};animation-delay:${i*50}ms" ${open?`onclick="openDay(${i})"`:"disabled"}>${picw(DAYP[i],DAYC[i],e.id+"_day_0")}<span class="tx"><small>${e.day}</small><h3>${e.title}</h3><span class="b">${esc(e.blurb)}</span>${(()=>{const g=store.get("g_"+e.id);return open&&g&&g.some(x=>x!=null)?`<span class="minimedals">${g.map(x=>x==null?`<i class="mm-empty"></i>`:medalArt(stepsOf(x),26)).join("")}</span>`:""})()}<span class="st">${!open?"🔒 Coming soon":r?`${medalOf(r.total)[0]} · ${r.total}%`:"Play ›"}</span></span></button>`}).join("")}</div>
+  app.innerHTML=`<section class="hero"><div><h1>Pull up a chair. <em>Let's farbreng.</em></h1><p>A month of Chabad trivia, five picture games a day: the Rebbeim, the mivtzoim, shluchim, farbrengens, 770 and the stories behind the big dates. Every fact comes with its source in A Chassidisher Derher.</p></div><div class="orbit">${orb}</div></section>
+  <div class="days">${EDITIONS.map((e,i)=>{const wk=i%7===0?`<h2 class="wkh">Week ${i/7+1}</h2>`:"";const r=store.get("res_"+e.id);const open=OPEN_DAYS.includes(e.id);return `<button class="day ${open?"":"locked"}" style="--k:${DAYC[i]};animation-delay:${(i%7)*50}ms" ${open?`onclick="openDay(${i})"`:"disabled"}>${picw(DAYP[i],DAYC[i],e.id+"_day_0")}<span class="tx"><small>${e.day}</small><h3>${e.title}</h3><span class="b">${esc(e.blurb)}</span>${(()=>{const g=store.get("g_"+e.id);return open&&g&&g.some(x=>x!=null)?`<span class="minimedals">${g.map(x=>x==null?`<i class="mm-empty"></i>`:medalArt(stepsOf(x),26)).join("")}</span>`:""})()}<span class="st">${!open?"🔒 Coming soon":r?`${medalOf(r.total)[0]} · ${r.total}%`:"Play ›"}</span></span></button>`.replace(/^/,wk)}).join("")}</div>
   
   <div class="card fb"><h3 style="margin:0 0 6px">Feedback on the whole app</h3>
    <textarea id="gfb" placeholder="What did you like? What was confusing? Any facts that looked wrong?"></textarea>
@@ -770,7 +771,7 @@ window.finish=()=>{
    <textarea id="fb" placeholder="Too easy or too hard? Which game was most and least fun? Did any fact look wrong?"></textarea>
    <div class="row" style="margin-top:10px"><button class="btn" onclick="dayFb()">Send feedback</button><button class="btn ghost" onclick="dayFb(1)">Copy feedback</button></div>
    <p class="small">"Send" opens a GitHub form, which needs a free GitHub account. No account? Tap "Copy" and paste it to whoever invited you.</p></section>
-  <div class="row" style="justify-content:space-between;margin-top:16px"><button class="btn ghost" onclick="ST.scores=[null,null,null,null,null];store.set('g_'+ST.e.id,ST.scores);openDay(${ST.i})">Play again</button>${ST.i<6&&OPEN_DAYS.includes(EDITIONS[ST.i+1].id)?`<button class="btn" onclick="ST=null;openDay(${ST.i+1})">Next: ${EDITIONS[ST.i+1].title} →</button>`:`<button class="btn" onclick="home()">All days</button>`}</div>`;
+  <div class="row" style="justify-content:space-between;margin-top:16px"><button class="btn ghost" onclick="ST.scores=[null,null,null,null,null];store.set('g_'+ST.e.id,ST.scores);openDay(${ST.i})">Play again</button>${ST.i<EDITIONS.length-1&&OPEN_DAYS.includes(EDITIONS[ST.i+1].id)?`<button class="btn" onclick="ST=null;openDay(${ST.i+1})">Next: ${EDITIONS[ST.i+1].title} →</button>`:`<button class="btn" onclick="home()">All days</button>`}</div>`;
   ST.rating=0; setTimeout(()=>document.querySelectorAll(".bar i").forEach(i=>i.style.width=i.dataset.w+"%"),80);
 };
 window.rate=k=>{ST.rating=k;$("#stars").innerHTML=[1,2,3,4,5].map(j=>`<span onclick="rate(${j})">${j<=k?"★":"☆"}</span>`).join("")};

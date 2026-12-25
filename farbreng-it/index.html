@@ -71,6 +71,7 @@ main{max-width:720px;margin:0 auto;padding:20px max(4vw,14px) 60px}
 .hero p{margin:0;color:var(--soft)}
 .orbit{position:relative;height:180px}
 .orbit .picw{position:absolute;box-shadow:0 5px 0 var(--line);border:2px solid #fff;animation:deal .5s ease both,bob 4s ease-in-out infinite}
+.wkh{grid-column:1/-1;margin:16px 0 -4px;font-size:19px}
 .days{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:14px}
 .day{position:relative;text-align:left;background:#fff;border:2px solid var(--line);border-radius:var(--r);box-shadow:0 6px 0 var(--k);padding:14px 14px 16px;display:flex;gap:12px;align-items:flex-start;transition:transform .12s,box-shadow .12s;animation:deal .45s ease both}
 .day:hover{transform:translateY(-3px);box-shadow:0 9px 0 var(--k)}
@@ -324,7 +325,7 @@ details.who:not([open]) summary small::after{content:" (show)"}
 const EDITIONS=[
  {
   "id": "mivtzoim",
-  "day": "Sunday",
+  "day": "Week 1 · Sunday",
   "title": "Mivtzoim",
   "icon": "📦",
   "blurb": "Tefillin before the Six-Day War, Mitzvah Tanks on Eastern Parkway, and the Rebbe's ten campaigns.",
@@ -542,7 +543,7 @@ const EDITIONS=[
  },
  {
   "id": "shluchim",
-  "day": "Monday",
+  "day": "Week 1 · Monday",
   "title": "Shluchim",
   "icon": "🌍",
   "blurb": "From the first Merkos bochurim to Melbourne, Barbados and the Kinus HaShluchim.",
@@ -760,7 +761,7 @@ const EDITIONS=[
  },
  {
   "id": "tanya",
-  "day": "Tuesday",
+  "day": "Week 1 · Tuesday",
   "title": "Tanya",
   "icon": "📘",
   "blurb": "Slavita, Tanya on the radio, and Tanyas printed from Beirut to Grenada.",
@@ -978,7 +979,7 @@ const EDITIONS=[
  },
  {
   "id": "farbrengens",
-  "day": "Wednesday",
+  "day": "Week 1 · Wednesday",
   "title": "Farbrengens",
   "icon": "🥃",
   "blurb": "From the Rebbe's first farbrengen in Riga to the halls of Crown Heights and live hookups.",
@@ -1196,7 +1197,7 @@ const EDITIONS=[
  },
  {
   "id": "seven70",
-  "day": "Thursday",
+  "day": "Week 1 · Thursday",
   "title": "770",
   "icon": "🏛️",
   "blurb": "A Brooklyn clinic that became Beis Rabbeinu Shebebavel: its rooms, shuls and expansions.",
@@ -1414,7 +1415,7 @@ const EDITIONS=[
  },
  {
   "id": "igros",
-  "day": "Friday",
+  "day": "Week 1 · Friday",
   "title": "The Rebbe's Letters",
   "icon": "✉️",
   "blurb": "How the Rebbe answered sacks of mail, and how Igros Kodesh came to be printed.",
@@ -1632,7 +1633,7 @@ const EDITIONS=[
  },
  {
   "id": "russia",
-  "day": "Shabbos",
+  "day": "Week 1 · Shabbos",
   "title": "Behind the Iron Curtain",
   "icon": "🚂",
   "blurb": "The Frierdiker Rebbe's arrest, the great escape, and the secret missions of Ezras Achim.",
@@ -1847,10 +1848,1754 @@ const EDITIONS=[
     "s": "Derher, Teves 5780: Ezras Achim"
    }
   ]
+ },
+ {
+  "id": "yudshvat",
+  "day": "Week 2 · Sunday",
+  "title": "Yud Shevat",
+  "icon": "👑",
+  "blurb": "The histalkus of the Frierdiker Rebbe, a year of waiting, and the first maamar, Basi Legani.",
+  "tot": {
+   "prompt": "Did it happen in 5710 or in 5711?",
+   "a": "5710",
+   "b": "5711",
+   "cards": [
+    {
+     "t": "The Frierdiker Rebbe's last farbrengen, on Yud-Tes Kislev",
+     "ans": "a",
+     "f": "Yud-Tes Kislev 5710, two months before the histalkus.",
+     "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+    },
+    {
+     "t": "Newspapers report that the Chassidim crowned a new Rebbe",
+     "ans": "b",
+     "f": "New York's Jewish papers wrote it on 26 Teves 5711.",
+     "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+    },
+    {
+     "t": "A minyan reads a pan at the Ohel asking the Rebbe to accept",
+     "ans": "a",
+     "f": "Beis Iyar 5710.",
+     "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+    },
+    {
+     "t": "The first maamar, at 10:40 at night",
+     "ans": "b",
+     "f": "Yud Shevat 5711.",
+     "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+    },
+    {
+     "t": "Reb Yossel Robinson pays off the mortgage on 770",
+     "ans": "a",
+     "f": "End of Iyar 5710.",
+     "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+    },
+    {
+     "t": "The Rebbe asks elder Chassidim to take their ksav hiskashrus and leave",
+     "ans": "b",
+     "f": "Chof-Daled Teves 5711.",
+     "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+    },
+    {
+     "t": "The Rebbe begins accepting panim to read at the Ohel",
+     "ans": "a",
+     "f": "He began on Lag B'omer 5710.",
+     "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+    },
+    {
+     "t": "The Frierdiker Rebbe's first yahrtzeit",
+     "ans": "b",
+     "f": "Yud Shevat 5711, the same day the Rebbe accepted the nesius.",
+     "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+    }
+   ]
+  },
+  "chrono": {
+   "prompt": "Put these in order, from Kislev 5710 to Shevat 5711.",
+   "anchorIndex": 1,
+   "anchor": {
+    "t": "The Frierdiker Rebbe is nistalek",
+    "y": "5710 (1950)",
+    "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'",
+    "n": "The histalkus"
+   },
+   "events": [
+    {
+     "t": "The Frierdiker Rebbe's last farbrengen",
+     "y": "5710 (1949)",
+     "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'",
+     "n": "The last farbrengen"
+    },
+    {
+     "t": "A minyan reads a pan at the Ohel for the Rebbe to accept",
+     "y": "5710 (1950)",
+     "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'",
+     "n": "The pan at the Ohel"
+    },
+    {
+     "t": "The 770 mortgage is paid off",
+     "y": "5710 (1950)",
+     "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'",
+     "n": "The 770 mortgage"
+    },
+    {
+     "t": "Elder Chassidim present a ksav hiskashrus",
+     "y": "5711 (1951)",
+     "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'",
+     "n": "The ksav hiskashrus"
+    },
+    {
+     "t": "The Rebbe says his first maamar, Basi Legani",
+     "y": "5711 (1951)",
+     "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'",
+     "n": "Basi Legani 5711"
+    }
+   ],
+   "fact": "Between the histalkus and the first maamar was exactly one year, to the day.",
+   "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+  },
+  "ko": [
+   {
+    "q": "Which came first?",
+    "a": "The last farbrengen",
+    "b": "The pan at the Ohel",
+    "ans": "a",
+    "v": "Kislev 5710 · Iyar 5710",
+    "f": "The last farbrengen was in Kislev; the pan at the Ohel was read five months later.",
+    "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+   },
+   {
+    "q": "Which was said at 10:40 PM?",
+    "a": "The ksav hiskashrus",
+    "b": "Basi Legani 5711",
+    "ans": "b",
+    "v": "Basi Legani, Yud Shevat 5711",
+    "f": "The Rebbe began the maamar at 10:40 PM on Motzei Yud Shevat.",
+    "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+   },
+   {
+    "q": "The Rebbe asked them to leave. Which?",
+    "a": "The ksav hiskashrus",
+    "b": "The pan at the Ohel",
+    "ans": "a",
+    "v": "The ksav hiskashrus",
+    "f": "The Rebbe said the ksav hiskashrus had nothing to do with him.",
+    "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+   },
+   {
+    "q": "Reb Yossel Robinson. Which?",
+    "a": "The levaya",
+    "b": "The 770 mortgage",
+    "ans": "b",
+    "v": "He paid off the 770 mortgage",
+    "f": "He paid the rest of the mortgage at the end of Iyar 5710.",
+    "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+   },
+   {
+    "q": "Released the night before the histalkus. Which?",
+    "a": "Basi Legani 5710",
+    "b": "Basi Legani 5711",
+    "ans": "a",
+    "v": "Basi Legani 5710",
+    "f": "It came out for Rebbetzin Rivkah's yahrtzeit, which is also 10 Shevat.",
+    "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+   }
+  ],
+  "where": {
+   "q": "Where did the Rebbe say his first maamar, Basi Legani?",
+   "lat": 40.669,
+   "lng": -73.9428,
+   "full": 3,
+   "zero": 1500,
+   "label": "770 Eastern Parkway, Brooklyn",
+   "f": "At the farbrengen in 770 for the Frierdiker Rebbe's first yahrtzeit.",
+   "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'",
+   "world": 1
+  },
+  "when": {
+   "q": "In what year did the Rebbe say his first maamar?",
+   "era": "am",
+   "ans": 5711,
+   "lo": 5711,
+   "hi": 5711,
+   "min": 5690,
+   "max": 5760,
+   "zero": 20,
+   "f": "Yud Shevat 5711, one year after the histalkus.",
+   "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+  },
+  "who": [
+   {
+    "n": "The histalkus",
+    "w": "The Frierdiker Rebbe was nistalek on Shabbos Parshas Bo, 10 Shevat 5710, at 7:45 in the morning.",
+    "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+   },
+   {
+    "n": "The last farbrengen",
+    "w": "The Frierdiker Rebbe's last farbrengen was on Yud-Tes Kislev 5710, Chag HaGeulah.",
+    "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+   },
+   {
+    "n": "Basi Legani 5710",
+    "w": "Released the evening before the histalkus, in honor of the yahrtzeit of Rebbetzin Rivkah on 10 Shevat.",
+    "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+   },
+   {
+    "n": "The levaya",
+    "w": "At 12:30 PM on 11 Shevat the aron was brought out of 770. The crowd was so large that it was moved into the hearse on Brooklyn Avenue.",
+    "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+   },
+   {
+    "n": "The pan at the Ohel",
+    "w": "On Beis Iyar 5710 a minyan of elder Chassidim and yungerleit read a pan at the Ohel, asking the Frierdiker Rebbe to inspire the Rebbe to accept the nesius.",
+    "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+   },
+   {
+    "n": "The 770 mortgage",
+    "w": "At the end of Iyar 5710 Reb Yossel Robinson paid off what was left of the mortgage on 770.",
+    "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+   },
+   {
+    "n": "The ksav hiskashrus",
+    "w": "On Chof-Daled Teves 5711 elder Chassidim brought the Rebbe a ksav hiskashrus. The Rebbe asked them to leave, saying it had nothing to do with him.",
+    "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+   },
+   {
+    "n": "Basi Legani 5711",
+    "w": "On Yud Shevat 5711, at 10:40 PM, the Rebbe said his first maamar, Basi Legani, and formally accepted the nesius.",
+    "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+   }
+  ]
+ },
+ {
+  "id": "rebbetzin",
+  "day": "Week 2 · Monday",
+  "title": "Rebbetzin Chaya Mushka",
+  "icon": "🌷",
+  "blurb": "From Babinovitch and Lubavitch to Warsaw, Berlin, Paris and President Street.",
+  "tot": {
+   "prompt": "Before or after the chasuna on Yud-Daled Kislev 5689?",
+   "a": "Before",
+   "b": "After",
+   "cards": [
+    {
+     "t": "The household moves to Rostov",
+     "ans": "a",
+     "f": "5676, during World War I.",
+     "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+    },
+    {
+     "t": "Moving to Berlin",
+     "ans": "b",
+     "f": "They left Riga for Berlin on Yud Shevat, two months after the chasuna.",
+     "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+    },
+    {
+     "t": "The Rebbe's first visit to the Frierdiker Rebbe",
+     "ans": "a",
+     "f": "5683, five years before the chasuna.",
+     "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+    },
+    {
+     "t": "Arriving in New York",
+     "ans": "b",
+     "f": "Chof-Ches Sivan 5701.",
+     "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+    },
+    {
+     "t": "A three-year power of attorney",
+     "ans": "a",
+     "f": "5685, when she was 23.",
+     "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+    },
+    {
+     "t": "An apartment on President Street, for about fifteen years",
+     "ans": "b",
+     "f": "They lived there soon after they came to America.",
+     "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+    },
+    {
+     "t": "Born on Shabbos, 25 Adar",
+     "ans": "a",
+     "f": "5661.",
+     "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+    },
+    {
+     "t": "A farbrengen for 25 years since the chasuna",
+     "ans": "b",
+     "f": "Yud-Daled Kislev 5714.",
+     "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+    }
+   ]
+  },
+  "chrono": {
+   "prompt": "Put these in order, from her birth to America.",
+   "anchorIndex": 0,
+   "anchor": {
+    "t": "Rebbetzin Chaya Mushka is born",
+    "y": "5661 (1901)",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'",
+    "n": "Babinovitch"
+   },
+   "events": [
+    {
+     "t": "The beis harav moves from Lubavitch to Rostov",
+     "y": "5676 (1916)",
+     "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'",
+     "n": "Rostov"
+    },
+    {
+     "t": "The Rebbe first visits the Frierdiker Rebbe; the shidduch begins",
+     "y": "5683 (1923)",
+     "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'",
+     "n": "The shidduch"
+    },
+    {
+     "t": "She is given power of attorney over her father's possessions",
+     "y": "5685 (1925)",
+     "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'",
+     "n": "Power of attorney"
+    },
+    {
+     "t": "The chasuna in Warsaw",
+     "y": "5689 (1928)",
+     "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'",
+     "n": "The wedding"
+    },
+    {
+     "t": "The Rebbe and Rebbetzin arrive in America",
+     "y": "5701 (1941)",
+     "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'",
+     "n": "Arrival in America"
+    }
+   ],
+   "fact": "From Babinovitch to New York is forty years.",
+   "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+  },
+  "ko": [
+   {
+    "q": "Which came first?",
+    "a": "Babinovitch",
+    "b": "The wedding",
+    "ans": "a",
+    "v": "5661 · 5689",
+    "f": "She was born 28 years before the chasuna.",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+   },
+   {
+    "q": "In Tomchei Temimim in Warsaw. Which?",
+    "a": "Berlin",
+    "b": "The wedding",
+    "ans": "b",
+    "v": "The chasuna",
+    "f": "Yud-Daled Kislev 5689.",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+   },
+   {
+    "q": "After eight weeks in Riga they moved here. Which?",
+    "a": "Berlin",
+    "b": "Rostov",
+    "ans": "a",
+    "v": "Berlin",
+    "f": "They lived in Berlin for close to three years.",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+   },
+   {
+    "q": "Suggested by the Rebbe Rashab in a telegram. Which?",
+    "a": "A name by telegram",
+    "b": "The shidduch",
+    "ans": "a",
+    "v": "Her name",
+    "f": "Chaya Mushka, after the Tzemach Tzedek's Rebbetzin.",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+   },
+   {
+    "q": "Chof-Ches Sivan 5701. Which?",
+    "a": "Berlin",
+    "b": "Arrival in America",
+    "ans": "b",
+    "v": "Arrival in America",
+    "f": "They came after fleeing France.",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+   }
+  ],
+  "where": {
+   "q": "Where was the chasuna of the Rebbe and Rebbetzin?",
+   "lat": 52.2297,
+   "lng": 21.0122,
+   "full": 5,
+   "zero": 1500,
+   "label": "Warsaw, Poland",
+   "f": "In the yeshiva Tomchei Temimim in Warsaw.",
+   "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'",
+   "world": 1
+  },
+  "when": {
+   "q": "In what year was the chasuna?",
+   "era": "am",
+   "ans": 5689,
+   "lo": 5689,
+   "hi": 5689,
+   "min": 5660,
+   "max": 5720,
+   "zero": 15,
+   "f": "Yud-Daled Kislev 5689.",
+   "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+  },
+  "who": [
+   {
+    "n": "Babinovitch",
+    "w": "The Rebbetzin was born in Babinovitch, near Lubavitch, on Shabbos 25 Adar 5661, while the Rebbe Rashab was in Germany.",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+   },
+   {
+    "n": "A name by telegram",
+    "w": "The Rebbe Rashab telegrammed a mazal tov and suggested the name Chaya Mushka, after the Rebbetzin of the Tzemach Tzedek.",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+   },
+   {
+    "n": "Rostov",
+    "w": "During World War I, in 5676, the Rebbe Rashab left Lubavitch for Rostov with the whole household.",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+   },
+   {
+    "n": "The shidduch",
+    "w": "The shidduch with the Rebbe began in 5683, when the Rebbe first came to visit the Frierdiker Rebbe.",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+   },
+   {
+    "n": "Power of attorney",
+    "w": "In 5685, at 23, she was given a three-year power of attorney over the Frierdiker Rebbe's money and possessions.",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+   },
+   {
+    "n": "The wedding",
+    "w": "The chasuna was on Yud-Daled Kislev 5689, in the yeshiva Tomchei Temimim in Warsaw.",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+   },
+   {
+    "n": "Berlin",
+    "w": "After eight weeks in Riga, the couple left on Yud Shevat for Berlin, where they lived for close to three years.",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+   },
+   {
+    "n": "Arrival in America",
+    "w": "After fleeing Paris for Vichy and Nice, the Rebbe and Rebbetzin reached the United States on Chof-Ches Sivan 5701.",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+   }
+  ]
+ },
+ {
+  "id": "levik",
+  "day": "Week 2 · Tuesday",
+  "title": "Harav Levi Yitzchok",
+  "icon": "🖋️",
+  "blurb": "The Rebbe's father: rav of Yekaterinoslav, prisoner of the NKVD, and a gaon who wrote Torah in exile.",
+  "tot": {
+   "prompt": "In Yekaterinoslav, or in Kazakhstan?",
+   "a": "Yekaterinoslav",
+   "b": "Kazakhstan",
+   "cards": [
+    {
+     "t": "He becomes the city's rav",
+     "ans": "a",
+     "f": "5668.",
+     "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+    },
+    {
+     "t": "He lives in one room of a village house",
+     "ans": "b",
+     "f": "In exile in Chi'ili.",
+     "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+    },
+    {
+     "t": "Arrested at 3 AM at home",
+     "ans": "a",
+     "f": "13 Barikadna Street, 9 Nissan 5699.",
+     "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+    },
+    {
+     "t": "Rebbetzin Chana arrives, a week after Purim 5700",
+     "ans": "b",
+     "f": "She came to join him in Chi'ili.",
+     "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+    },
+    {
+     "t": "A Purim farbrengen in his home, a month before the arrest",
+     "ans": "a",
+     "f": "Purim 5699.",
+     "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+    },
+    {
+     "t": "Rebbetzin Chana finds ink and paper in Kyzylorda",
+     "ans": "b",
+     "f": "A week before Pesach 5700, so he could write Torah.",
+     "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+    },
+    {
+     "t": "Held at NKVD headquarters",
+     "ans": "a",
+     "f": "First in Yekaterinoslav, then in a jail in Kiev.",
+     "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+    },
+    {
+     "t": "His histalkus on Chof Av",
+     "ans": "b",
+     "f": "In Alma-Ata.",
+     "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+    }
+   ]
+  },
+  "chrono": {
+   "prompt": "Put these in order, from Podrovnah to Alma-Ata.",
+   "anchorIndex": 0,
+   "anchor": {
+    "t": "Harav Levi Yitzchok is born",
+    "y": "5638 (1878)",
+    "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok",
+    "n": "Podrovnah"
+   },
+   "events": [
+    {
+     "t": "He marries Rebbetzin Chana",
+     "y": "5660 (1900)",
+     "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok",
+     "n": "The chasuna"
+    },
+    {
+     "t": "He becomes rav of Yekaterinoslav",
+     "y": "5668 (1908)",
+     "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok",
+     "n": "Rav of Yekaterinoslav"
+    },
+    {
+     "t": "He is arrested by the NKVD",
+     "y": "5699 (1939)",
+     "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok",
+     "n": "The arrest"
+    },
+    {
+     "t": "He arrives in exile in Chi'ili",
+     "y": "5700 (1940)",
+     "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok",
+     "n": "Chi'ili"
+    },
+    {
+     "t": "His histalkus in Alma-Ata",
+     "y": "5704 (1944)",
+     "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok",
+     "n": "Chof Av"
+    }
+   ],
+   "fact": "He was rav of Yekaterinoslav for over 30 years before his arrest.",
+   "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+  },
+  "ko": [
+   {
+    "q": "Which came first?",
+    "a": "The arrest",
+    "b": "Podrovnah",
+    "ans": "b",
+    "v": "5638 · 5699",
+    "f": "He was 61 when he was arrested.",
+    "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+   },
+   {
+    "q": "Ordered that matzah baking go on. Which?",
+    "a": "Kalinin",
+    "b": "Operation Matzah",
+    "ans": "a",
+    "v": "Kalinin, 5699",
+    "f": "Even under the Soviets, matzah needed his certification.",
+    "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+   },
+   {
+    "q": "At 3 AM on 9 Nissan. Which?",
+    "a": "The arrest",
+    "b": "Chi'ili",
+    "ans": "a",
+    "v": "The arrest",
+    "f": "At his home on Barikadna Street.",
+    "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+   },
+   {
+    "q": "19 Shevat 5700. Which?",
+    "a": "Chi'ili",
+    "b": "Chof Av",
+    "ans": "a",
+    "v": "Arriving in Chi'ili",
+    "f": "He began a five-year sentence there.",
+    "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+   },
+   {
+    "q": "Three of four rabbonim had died within five months. Which?",
+    "a": "The chasuna",
+    "b": "Rav of Yekaterinoslav",
+    "ans": "b",
+    "v": "Rav of Yekaterinoslav",
+    "f": "He was appointed in 5668.",
+    "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+   }
+  ],
+  "where": {
+   "q": "Where was Harav Levi Yitzchok sent into exile?",
+   "lat": 44.17,
+   "lng": 66.75,
+   "full": 150,
+   "zero": 2500,
+   "label": "Chi'ili, Kazakhstan",
+   "f": "A remote village in Kazakhstan, where he arrived on 19 Shevat 5700.",
+   "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok",
+   "world": 1
+  },
+  "when": {
+   "q": "In what year did he arrive in Chi'ili?",
+   "era": "am",
+   "ans": 5700,
+   "lo": 5700,
+   "hi": 5700,
+   "min": 5670,
+   "max": 5730,
+   "zero": 15,
+   "f": "19 Shevat 5700.",
+   "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+  },
+  "who": [
+   {
+    "n": "Podrovnah",
+    "w": "Harav Levi Yitzchok was born on Yud-Ches Nissan 5638 in Podrovnah, near Gomel, the oldest of four children.",
+    "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+   },
+   {
+    "n": "The chasuna",
+    "w": "On Yud-Gimmel Sivan 5660 he married Rebbetzin Chana, daughter of the rav of Nikolayev. The Rebbe Rashab suggested the shidduch.",
+    "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+   },
+   {
+    "n": "Operation Matzah",
+    "w": "During the Russo-Japanese War he took part in sending matzah to Jewish soldiers.",
+    "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+   },
+   {
+    "n": "Rav of Yekaterinoslav",
+    "w": "In 5668, after three of the city's four rabbonim died within five months, he became rav. The Rebbe Rashab told him to apply.",
+    "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+   },
+   {
+    "n": "Kalinin",
+    "w": "In 5699 he met the Soviet leader Mikhail Kalinin, who ordered that matzah baking go on.",
+    "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+   },
+   {
+    "n": "The arrest",
+    "w": "The NKVD arrested him at 3 AM on 9 Nissan 5699, at his home on Barikadna Street.",
+    "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+   },
+   {
+    "n": "Chi'ili",
+    "w": "Sentenced to five years of exile, he arrived in the village of Chi'ili, Kazakhstan, on 19 Shevat 5700.",
+    "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+   },
+   {
+    "n": "Chof Av",
+    "w": "He was nistalek on Chof Av, before sunset, and was buried in the Jewish cemetery of Alma-Ata.",
+    "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+   }
+  ]
+ },
+ {
+  "id": "berlin",
+  "day": "Week 2 · Wednesday",
+  "title": "The Rebbe in Berlin",
+  "icon": "🎓",
+  "blurb": "The university, the Rabbiner Seminar, a semicha learned overnight, and leaving Germany in 5693.",
+  "tot": {
+   "prompt": "Torah, or university?",
+   "a": "Torah",
+   "b": "University",
+   "cards": [
+    {
+     "t": "Shiurim at the Rabbiner Seminar",
+     "ans": "a",
+     "f": "The Rebbe often went there to learn and hear shiurim.",
+     "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+    },
+    {
+     "t": "Physics lectures by Professor Walther Nernst",
+     "ans": "b",
+     "f": "In his first two years.",
+     "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+    },
+    {
+     "t": "A Rambam shiur at Rabbi Wohlgemuth's home on Friday night",
+     "ans": "a",
+     "f": "The seminar's dean gave it.",
+     "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+    },
+    {
+     "t": "'A very good lecturer': Professor Schrödinger",
+     "ans": "b",
+     "f": "The Rebbe's comment about him.",
+     "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+    },
+    {
+     "t": "Learning 'Pinui Atzmos Meisim' by heart overnight",
+     "ans": "a",
+     "f": "For his semicha test with Rabbi Weinberg.",
+     "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+    },
+    {
+     "t": "Listed as a visiting student on 7 Iyar 5688",
+     "ans": "b",
+     "f": "At the Friedrich Wilhelm University.",
+     "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+    },
+    {
+     "t": "Letters with the Rogatchover Gaon",
+     "ans": "a",
+     "f": "The Rebbe wrote to him from Berlin.",
+     "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+    },
+    {
+     "t": "A certificate needed for the Government Library",
+     "ans": "b",
+     "f": "That is why the Rebbe asked for semicha.",
+     "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+    }
+   ]
+  },
+  "chrono": {
+   "prompt": "Put these in order, from arriving in Berlin to fleeing Paris.",
+   "anchorIndex": 0,
+   "anchor": {
+    "t": "The Rebbe arrives in Berlin",
+    "y": "5688 (1927)",
+    "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'",
+    "n": "Arriving in Berlin"
+   },
+   "events": [
+    {
+     "t": "The university lists the Rebbe as a visiting student",
+     "y": "5688 (1928)",
+     "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'",
+     "n": "A visiting student"
+    },
+    {
+     "t": "The chasuna in Warsaw",
+     "y": "5689 (1928)",
+     "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'",
+     "n": "The wedding"
+    },
+    {
+     "t": "The Frierdiker Rebbe stops in Berlin",
+     "y": "5689 (1929)",
+     "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'",
+     "n": "At the station"
+    },
+    {
+     "t": "Hitler becomes Chancellor",
+     "y": "5693 (1933)",
+     "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'",
+     "n": "Hitler"
+    },
+    {
+     "t": "They flee Paris",
+     "y": "5700 (1940)",
+     "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'",
+     "n": "Fleeing Paris"
+    }
+   ],
+   "fact": "The Rebbe lived in Berlin for about five years.",
+   "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+  },
+  "ko": [
+   {
+    "q": "Which came first?",
+    "a": "Hitler",
+    "b": "Arriving in Berlin",
+    "ans": "b",
+    "v": "5688 · 5693",
+    "f": "The Rebbe was in Berlin five years before Hitler took power.",
+    "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+   },
+   {
+    "q": "During the Agudas Yisroel conference. Which?",
+    "a": "Arriving in Berlin",
+    "b": "A visiting student",
+    "ans": "a",
+    "v": "Arriving in Berlin",
+    "f": "3 Teves 5688.",
+    "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+   },
+   {
+    "q": "23 Tammuz 5689. Which?",
+    "a": "At the station",
+    "b": "Daily visits",
+    "ans": "a",
+    "v": "Meeting at the station",
+    "f": "The Frierdiker Rebbe stopped in Berlin.",
+    "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+   },
+   {
+    "q": "3 Shevat 5693. Which?",
+    "a": "To France",
+    "b": "Hitler",
+    "ans": "b",
+    "v": "Hitler becomes Chancellor",
+    "f": "The Rebbe and Rebbetzin left that winter.",
+    "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+   },
+   {
+    "q": "The Rebbe came every day. Which?",
+    "a": "Daily visits",
+    "b": "The wedding",
+    "ans": "a",
+    "v": "The Frierdiker Rebbe's treatment",
+    "f": "Winter 5693.",
+    "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+   }
+  ],
+  "where": {
+   "q": "Where did the Rebbe and Rebbetzin move when they left Germany?",
+   "lat": 48.8566,
+   "lng": 2.3522,
+   "full": 5,
+   "zero": 1500,
+   "label": "Paris, France",
+   "f": "They left Germany for France in the winter of 5693.",
+   "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'",
+   "world": 1
+  },
+  "when": {
+   "q": "In what year did the Rebbe and Rebbetzin leave Germany?",
+   "era": "am",
+   "ans": 5693,
+   "lo": 5693,
+   "hi": 5693,
+   "min": 5680,
+   "max": 5710,
+   "zero": 8,
+   "f": "Winter 5693, soon after Hitler came to power.",
+   "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+  },
+  "who": [
+   {
+    "n": "Arriving in Berlin",
+    "w": "The Rebbe came to Berlin on 3 Teves 5688, during the Agudas Yisroel world conference, as the Frierdiker Rebbe's representative.",
+    "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+   },
+   {
+    "n": "A visiting student",
+    "w": "On 7 Iyar 5688 the Friedrich Wilhelm University listed the Rebbe as a visiting student.",
+    "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+   },
+   {
+    "n": "The wedding",
+    "w": "The chasuna was on Yud-Daled Kislev 5689 in Warsaw, and the Rebbe and Rebbetzin then came back to Berlin.",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+   },
+   {
+    "n": "At the station",
+    "w": "On 23 Tammuz 5689 the Frierdiker Rebbe stopped in Berlin, and the Rebbe and Rebbetzin met him at the station.",
+    "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+   },
+   {
+    "n": "Daily visits",
+    "w": "In the winter of 5693 the Frierdiker Rebbe came to Berlin for medical care, and the Rebbe visited him every day.",
+    "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+   },
+   {
+    "n": "Hitler",
+    "w": "On 3 Shevat 5693 Hitler became Chancellor of Germany, and anti-Semitism rose quickly.",
+    "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+   },
+   {
+    "n": "To France",
+    "w": "In the winter of 5693 the Rebbe and Rebbetzin left Germany for France.",
+    "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+   },
+   {
+    "n": "Fleeing Paris",
+    "w": "When the Nazis invaded France in Sivan 5700, the Rebbe and Rebbetzin fled Paris for Vichy.",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+   }
+  ]
+ },
+ {
+  "id": "america",
+  "day": "Week 2 · Thursday",
+  "title": "Chof-Ches Sivan",
+  "icon": "🚢",
+  "blurb": "From Paris to Vichy and Nice, a year waiting for visas, and the Serpa Pinto to New York.",
+  "tot": {
+   "prompt": "Did it happen in 5700 or in 5701?",
+   "a": "5700",
+   "b": "5701",
+   "cards": [
+    {
+     "t": "War breaks out while the Rebbe is in Paris",
+     "ans": "a",
+     "f": "Around Rosh Hashanah 5700.",
+     "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+    },
+    {
+     "t": "Sukkos in Nice, with an esrog from Italy",
+     "ans": "b",
+     "f": "Sukkos 5701.",
+     "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+    },
+    {
+     "t": "The Frierdiker Rebbe reaches New York",
+     "ans": "a",
+     "f": "9 Adar II 5700.",
+     "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+    },
+    {
+     "t": "The visas finally arrive",
+     "ans": "b",
+     "f": "20 Nissan 5701.",
+     "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+    },
+    {
+     "t": "Arriving in Vichy as Shavuos comes in",
+     "ans": "a",
+     "f": "Shavuos 5700.",
+     "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+    },
+    {
+     "t": "Boarding a ship in Lisbon",
+     "ans": "b",
+     "f": "17 Sivan 5701.",
+     "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+    },
+    {
+     "t": "The Nazis invade France",
+     "ans": "a",
+     "f": "Beginning of Sivan 5700.",
+     "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+    },
+    {
+     "t": "A farbrengen until 3 AM, days after arriving",
+     "ans": "b",
+     "f": "Sivan 5701.",
+     "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+    }
+   ]
+  },
+  "chrono": {
+   "prompt": "Put these in order, from the outbreak of war to New York.",
+   "anchorIndex": 0,
+   "anchor": {
+    "t": "World War II breaks out; the Rebbe is in Paris",
+    "y": "5700 (1939)",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'",
+    "n": "War breaks out"
+   },
+   "events": [
+    {
+     "t": "The Frierdiker Rebbe arrives in New York",
+     "y": "5700 (1940)",
+     "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'",
+     "n": "The Frierdiker Rebbe arrives"
+    },
+    {
+     "t": "The Rebbe and Rebbetzin flee Paris for Vichy",
+     "y": "5700 (1940)",
+     "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'",
+     "n": "Fleeing Paris"
+    },
+    {
+     "t": "The visas arrive",
+     "y": "5701 (1941)",
+     "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'",
+     "n": "The visas"
+    },
+    {
+     "t": "They board the Serpa Pinto in Lisbon",
+     "y": "5701 (1941)",
+     "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'",
+     "n": "The Serpa Pinto"
+    },
+    {
+     "t": "The Rebbe and Rebbetzin arrive in New York",
+     "y": "5701 (1941)",
+     "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'",
+     "n": "Chof-Ches Sivan"
+    }
+   ],
+   "fact": "Getting the visas took about a year from when they fled Paris.",
+   "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+  },
+  "ko": [
+   {
+    "q": "Which came first?",
+    "a": "The Serpa Pinto",
+    "b": "Fleeing Paris",
+    "ans": "b",
+    "v": "Sivan 5700 · Sivan 5701",
+    "f": "They fled Paris a year before they sailed.",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+   },
+   {
+    "q": "Reached as Shavuos came in. Which?",
+    "a": "Fleeing Paris",
+    "b": "An esrog from Italy",
+    "ans": "a",
+    "v": "Vichy",
+    "f": "They arrived in Vichy right at Shavuos 5700.",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+   },
+   {
+    "q": "20 Nissan 5701. Which?",
+    "a": "The visas",
+    "b": "Chof-Ches Sivan",
+    "ans": "a",
+    "v": "The visas",
+    "f": "A telegram on Purim had said they would come on 20 Nissan, and they did.",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+   },
+   {
+    "q": "Went on until about 3 AM. Which?",
+    "a": "Chof-Ches Sivan",
+    "b": "The first farbrengen",
+    "ans": "b",
+    "v": "The first farbrengen",
+    "f": "The Thursday night after the Rebbe arrived.",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+   },
+   {
+    "q": "In Lisbon. Which?",
+    "a": "The Serpa Pinto",
+    "b": "Fleeing Paris",
+    "ans": "a",
+    "v": "Boarding the Serpa Pinto",
+    "f": "17 Sivan 5701.",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+   }
+  ],
+  "where": {
+   "q": "Where did the Rebbe and Rebbetzin board the ship to America?",
+   "lat": 38.7223,
+   "lng": -9.1393,
+   "full": 5,
+   "zero": 1500,
+   "label": "Lisbon, Portugal",
+   "f": "They boarded the Serpa Pinto in Lisbon on 17 Sivan 5701.",
+   "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'",
+   "world": 1
+  },
+  "when": {
+   "q": "In what year did the Rebbe and Rebbetzin sail to America?",
+   "era": "am",
+   "ans": 5701,
+   "lo": 5701,
+   "hi": 5701,
+   "min": 5680,
+   "max": 5730,
+   "zero": 15,
+   "f": "5701. They docked on Chof-Ches Sivan.",
+   "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+  },
+  "who": [
+   {
+    "n": "War breaks out",
+    "w": "Germany invaded Poland around Rosh Hashanah 5700. The Rebbe and Rebbetzin were then living in Paris.",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+   },
+   {
+    "n": "The Frierdiker Rebbe arrives",
+    "w": "The Frierdiker Rebbe escaped through Riga and arrived in New York on 9 Adar II 5700.",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+   },
+   {
+    "n": "Fleeing Paris",
+    "w": "At the beginning of Sivan 5700 the Nazis invaded France. The Rebbe and Rebbetzin fled and reached Vichy as Shavuos came in.",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+   },
+   {
+    "n": "An esrog from Italy",
+    "w": "In Nice, for Sukkos 5701, the Rebbe got an esrog after a trip to Italy.",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+   },
+   {
+    "n": "The visas",
+    "w": "After months of telegrams and a State Department refusal, the visas finally arrived on 20 Nissan 5701.",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+   },
+   {
+    "n": "The Serpa Pinto",
+    "w": "On 17 Sivan 5701 the Rebbe and Rebbetzin boarded the Serpa Pinto in Lisbon, bound for New York.",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+   },
+   {
+    "n": "Chof-Ches Sivan",
+    "w": "The ship docked on Monday morning, Chof-Ches Sivan 5701. At 770 the Rebbe gave shalom aleichem to the bochurim.",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+   },
+   {
+    "n": "The first farbrengen",
+    "w": "On the Thursday night after he arrived, the Rebbe held his first farbrengen in America. It went on until about 3 AM.",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+   }
+  ]
+ },
+ {
+  "id": "yudtes",
+  "day": "Week 2 · Friday",
+  "title": "Yud-Tes Kislev",
+  "icon": "🗝️",
+  "blurb": "The Alter Rebbe's arrest, the Petropavlovsk fortress, and the Rosh Hashanah of Chassidus.",
+  "tot": {
+   "prompt": "In Liozna, or in S. Petersburg?",
+   "a": "Liozna",
+   "b": "S. Petersburg",
+   "cards": [
+    {
+     "t": "Three chadarim for the Chassidim",
+     "ans": "a",
+     "f": "The Alter Rebbe founded them in Liozna.",
+     "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+    },
+    {
+     "t": "Tallis and Rabbeinu Tam's tefillin in front of the officials",
+     "ans": "b",
+     "f": "In the Petropavlovsk fortress.",
+     "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+    },
+    {
+     "t": "The Alter Rebbe hides in the cemetery",
+     "ans": "a",
+     "f": "When the black carriage and soldiers arrived.",
+     "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+    },
+    {
+     "t": "Questioned in Russian, with a translator for Chassidus",
+     "ans": "b",
+     "f": "During the interrogations in prison.",
+     "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+    },
+    {
+     "t": "Rebbetzin Sterna is struck by a soldier",
+     "ans": "a",
+     "f": "When she said she didn't know where her husband was.",
+     "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+    },
+    {
+     "t": "Three hours in the home of Notkin",
+     "ans": "b",
+     "f": "On the afternoon of the release.",
+     "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+    },
+    {
+     "t": "The maamar 'L'shana acheres kva'um'",
+     "ans": "a",
+     "f": "Said the following year in Liozna.",
+     "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+    },
+    {
+     "t": "A maamar in a cold courtyard for two simple Jews",
+     "ans": "b",
+     "f": "Right after he was freed.",
+     "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+    }
+   ]
+  },
+  "chrono": {
+   "prompt": "Put these in order, from the Maggid to the Katonti letter.",
+   "anchorIndex": 0,
+   "anchor": {
+    "t": "The Maggid of Mezritch is nistalek",
+    "y": "5533 (1772)",
+    "s": "Anash.org: Yud Tes Kislev, the Rosh Hashanah of Chassidus",
+    "n": "The Maggid's yahrtzeit"
+   },
+   "events": [
+    {
+     "t": "The Tanya is printed",
+     "y": "5557 (1796)",
+     "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'",
+     "n": "Tanya is printed"
+    },
+    {
+     "t": "The Vilna Gaon passes away",
+     "y": "5558 (1797)",
+     "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'",
+     "n": "The Vilna Gaon"
+    },
+    {
+     "t": "The Alter Rebbe is taken from Liozna",
+     "y": "5559 (1798)",
+     "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'",
+     "n": "The black carriage"
+    },
+    {
+     "t": "The Alter Rebbe is freed on Yud-Tes Kislev",
+     "y": "5559 (1798)",
+     "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'",
+     "n": "The release"
+    },
+    {
+     "t": "The Alter Rebbe writes the Katonti letter",
+     "y": "5560 (1799)",
+     "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'",
+     "n": "The Katonti letter"
+    }
+   ],
+   "fact": "The Alter Rebbe was freed on the Maggid's yahrtzeit, 26 years later.",
+   "s": "Anash.org: Yud Tes Kislev, the Rosh Hashanah of Chassidus"
+  },
+  "ko": [
+   {
+    "q": "Which came first?",
+    "a": "The release",
+    "b": "Tanya is printed",
+    "ans": "b",
+    "v": "5557 · 5559",
+    "f": "The Tanya came out two years before the arrest.",
+    "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+   },
+   {
+    "q": "Tallis and Rabbeinu Tam's tefillin in front of the officials. Which?",
+    "a": "The black carriage",
+    "b": "Petropavlovsk",
+    "ans": "b",
+    "v": "In the fortress",
+    "f": "He did it as he entered the prison.",
+    "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+   },
+   {
+    "q": "Chol Hamoed Sukkos 5558. Which?",
+    "a": "The Vilna Gaon",
+    "b": "The Czar's order",
+    "ans": "a",
+    "v": "The Gaon's passing",
+    "f": "Misnagdim in Vilna then swore revenge.",
+    "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+   },
+   {
+    "q": "Ordered his release, under watch. Which?",
+    "a": "The Czar's order",
+    "b": "The release",
+    "ans": "b",
+    "v": "The ruling of 19 Kislev",
+    "f": "The Czar's ruling freed the Alter Rebbe under strict surveillance.",
+    "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+   },
+   {
+    "q": "Written to keep the celebrations humble. Which?",
+    "a": "The Katonti letter",
+    "b": "Tanya is printed",
+    "ans": "a",
+    "v": "The Katonti letter",
+    "f": "Written the year after the release.",
+    "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+   }
+  ],
+  "where": {
+   "q": "Where was the Alter Rebbe held until Yud-Tes Kislev?",
+   "lat": 59.95,
+   "lng": 30.3167,
+   "full": 5,
+   "zero": 1500,
+   "label": "The Petropavlovsk fortress, S. Petersburg",
+   "f": "A fortress on an island in S. Petersburg.",
+   "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'",
+   "world": 1
+  },
+  "when": {
+   "q": "In what year was the Alter Rebbe freed?",
+   "era": "am",
+   "ans": 5559,
+   "lo": 5559,
+   "hi": 5559,
+   "min": 5530,
+   "max": 5600,
+   "zero": 12,
+   "f": "Yud-Tes Kislev 5559.",
+   "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+  },
+  "who": [
+   {
+    "n": "The Maggid's yahrtzeit",
+    "w": "The Maggid of Mezritch was nistalek on Yud-Tes Kislev 5533 and told the Alter Rebbe, 'This day is our yom tov.'",
+    "s": "Anash.org: Yud Tes Kislev, the Rosh Hashanah of Chassidus"
+   },
+   {
+    "n": "Tanya is printed",
+    "w": "The Tanya was printed two years before the arrest.",
+    "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+   },
+   {
+    "n": "The Vilna Gaon",
+    "w": "The Gaon passed away on Chol Hamoed Sukkos 5558, and misnagdim in Vilna swore revenge against the Chassidim.",
+    "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+   },
+   {
+    "n": "The Czar's order",
+    "w": "In Elul 5558 Czar Paul I ordered the arrest of the Alter Rebbe and 30 Chassidim from Vilna, to be brought to S. Petersburg.",
+    "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+   },
+   {
+    "n": "The black carriage",
+    "w": "They left Liozna on Thursday night, Isru Chag Sukkos. On the way an axle broke and a horse died, and the Alter Rebbe kept Shabbos by the side of the road.",
+    "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+   },
+   {
+    "n": "Petropavlovsk",
+    "w": "In the fortress the Alter Rebbe put on his tallis and Rabbeinu Tam's tefillin in front of the officials.",
+    "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+   },
+   {
+    "n": "The release",
+    "w": "The Czar's ruling of 19 Kislev 5559 freed him. By mistake he was first taken to the home of a misnaged, Notkin, for nearly three hours.",
+    "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+   },
+   {
+    "n": "The Katonti letter",
+    "w": "The next year the Alter Rebbe wrote the Katonti letter, telling Chassidim to keep the celebrations humble.",
+    "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+   }
+  ]
+ },
+ {
+  "id": "lagbomer",
+  "day": "Week 2 · Shabbos",
+  "title": "Lag B'omer Parades",
+  "icon": "🎏",
+  "blurb": "From a handful of children in 5703 to tens of thousands on Eastern Parkway and parades around the world.",
+  "tot": {
+   "prompt": "Before or after 5730?",
+   "a": "Before 5730",
+   "b": "After 5730",
+   "cards": [
+    {
+     "t": "Eastern Parkway is closed for the first time",
+     "ans": "a",
+     "f": "5716.",
+     "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+    },
+    {
+     "t": "Over a million children say Shema together",
+     "ans": "b",
+     "f": "5740.",
+     "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+    },
+    {
+     "t": "The Rebbe's voice is heard on the radio",
+     "ans": "a",
+     "f": "5727, on WEVD.",
+     "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+    },
+    {
+     "t": "A plane writes in the sky",
+     "ans": "b",
+     "f": "5747.",
+     "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+    },
+    {
+     "t": "Over eighty buses bring public school children",
+     "ans": "a",
+     "f": "5717, when the parade was opened to all Jewish public school children.",
+     "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+    },
+    {
+     "t": "Coins minted in under a week",
+     "ans": "b",
+     "f": "5750.",
+     "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+    },
+    {
+     "t": "Marking 200 years since the Baal Shem Tov",
+     "ans": "a",
+     "f": "5720.",
+     "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+    },
+    {
+     "t": "The Rebbe stays at the parade for three full hours",
+     "ans": "b",
+     "f": "5743.",
+     "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+    }
+   ]
+  },
+  "chrono": {
+   "prompt": "Put these in order, from the first rally to the last parade.",
+   "anchorIndex": 0,
+   "anchor": {
+    "t": "The first Lag B'omer rally",
+    "y": "5703 (1943)",
+    "s": "Derher, Iyar 5774: Lag B'omer throughout the years",
+    "n": "The first rally"
+   },
+   "events": [
+    {
+     "t": "The Rebbe comes to a Lag B'omer rally for the first time",
+     "y": "5713 (1953)",
+     "s": "Derher, Iyar 5774: Lag B'omer throughout the years",
+     "n": "Ani Maamin"
+    },
+    {
+     "t": "The first real Lag B'omer parade; Eastern Parkway is closed",
+     "y": "5716 (1956)",
+     "s": "Derher, Iyar 5774: Lag B'omer throughout the years",
+     "n": "The first parade"
+    },
+    {
+     "t": "The Rebbe's sicha is broadcast on the radio for the first time",
+     "y": "5727 (1967)",
+     "s": "Derher, Iyar 5774: Lag B'omer throughout the years",
+     "n": "On the radio"
+    },
+    {
+     "t": "Hundreds of parades around the world",
+     "y": "5740 (1980)",
+     "s": "Derher, Iyar 5774: Lag B'omer throughout the years",
+     "n": "A million children"
+    },
+    {
+     "t": "The Rebbe gives out specially minted coins",
+     "y": "5750 (1990)",
+     "s": "Derher, Iyar 5774: Lag B'omer throughout the years",
+     "n": "The coins"
+    }
+   ],
+   "fact": "From the first rally to the coins of 5750 is 47 years.",
+   "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+  },
+  "ko": [
+   {
+    "q": "Which came first?",
+    "a": "The first parade",
+    "b": "The first rally",
+    "ans": "b",
+    "v": "5703 · 5716",
+    "f": "The first rally came 13 years before the first real parade.",
+    "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+   },
+   {
+    "q": "Broadcast on WEVD. Which?",
+    "a": "On the radio",
+    "b": "Skywriting",
+    "ans": "a",
+    "v": "5727",
+    "f": "The first time the Rebbe's voice was on the radio.",
+    "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+   },
+   {
+    "q": "Over a million children. Which?",
+    "a": "A million children",
+    "b": "Ani Maamin",
+    "ans": "a",
+    "v": "5740",
+    "f": "Hundreds of parades around the world said Shema together.",
+    "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+   },
+   {
+    "q": "Made in under a week. Which?",
+    "a": "Skywriting",
+    "b": "The coins",
+    "ans": "b",
+    "v": "The coins of 5750",
+    "f": "The Rebbe gave them out at the parade.",
+    "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+   },
+   {
+    "q": "The first time the Rebbe came out to a rally as Rebbe. Which?",
+    "a": "Ani Maamin",
+    "b": "The first parade",
+    "ans": "a",
+    "v": "5713",
+    "f": "'Ani Maamin' became a Lag B'omer tradition that year.",
+    "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+   }
+  ],
+  "where": {
+   "q": "Where was the first real Lag B'omer parade held?",
+   "lat": 40.669,
+   "lng": -73.9428,
+   "full": 3,
+   "zero": 1500,
+   "label": "Eastern Parkway, by 770",
+   "f": "Eastern Parkway was closed to traffic and the children were bused to 770.",
+   "s": "Derher, Iyar 5774: Lag B'omer throughout the years",
+   "world": 1
+  },
+  "when": {
+   "q": "In what year was the first real Lag B'omer parade?",
+   "era": "am",
+   "ans": 5716,
+   "lo": 5716,
+   "hi": 5716,
+   "min": 5700,
+   "max": 5760,
+   "zero": 15,
+   "f": "5716.",
+   "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+  },
+  "who": [
+   {
+    "n": "The first rally",
+    "w": "The first Lag B'omer rally was held in 5703, with only a handful of children.",
+    "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+   },
+   {
+    "n": "Ani Maamin",
+    "w": "In 5713 the Rebbe came out to a Lag B'omer rally for the first time in his nesius. Singing 'Ani Maamin' became a tradition.",
+    "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+   },
+   {
+    "n": "The first parade",
+    "w": "The first real parade was in 5716. Eastern Parkway was closed to traffic, and children came in groups of twenty, each with two madrichim.",
+    "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+   },
+   {
+    "n": "The Baal Shem Tov's 200th",
+    "w": "The parade of 5720 marked 200 years since the histalkus of the Baal Shem Tov.",
+    "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+   },
+   {
+    "n": "On the radio",
+    "w": "In 5727, before the Six-Day War, the Rebbe spoke about Eretz Yisrael and promised victory. It was broadcast on WEVD, the first time the Rebbe's voice was heard on the radio.",
+    "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+   },
+   {
+    "n": "A million children",
+    "w": "In 5740 hundreds of parades were held around the world and over a million children said Shema together. About 20,000 came to 770.",
+    "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+   },
+   {
+    "n": "Skywriting",
+    "w": "The parade of 5747 was carried live by satellite, and a plane wrote a salute to the Rebbe in the sky.",
+    "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+   },
+   {
+    "n": "The coins",
+    "w": "In 5750 the Rebbe gave out specially minted coins, made in under a week. The parade was broadcast live worldwide.",
+    "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+   }
+  ]
+ },
+ {
+  "id": "tzivos",
+  "day": "Week 3 · Sunday",
+  "title": "Tzivos Hashem",
+  "icon": "🎖️",
+  "blurb": "Twelve pesukim, rallies at the holy places, 'We Want Moshiach Now', and an army of Jewish children.",
+  "tot": {
+   "prompt": "Before or after the name 'Tzivos Hashem' was first used, on Chol Hamoed Sukkos 5741?",
+   "a": "Before",
+   "b": "After",
+   "cards": [
+    {
+     "t": "The Twelve Pesukim are chosen",
+     "ans": "a",
+     "f": "Iyar 5736.",
+     "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+    },
+    {
+     "t": "Chanting 'We Want Moshiach Now' until 3 AM",
+     "ans": "b",
+     "f": "Simchas Torah 5741, days after the rally.",
+     "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+    },
+    {
+     "t": "A matzah ball contest for 50,000 children",
+     "ans": "a",
+     "f": "Pesach 5740.",
+     "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+    },
+    {
+     "t": "ID cards and wallets in the mail",
+     "ans": "b",
+     "f": "Chanukah 5741.",
+     "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+    },
+    {
+     "t": "Rallies at Kever Rochel and Me'aras Hamachpela",
+     "ans": "a",
+     "f": "Asked for on Shabbos Ki Savo 5740.",
+     "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+    },
+    {
+     "t": "The Rebbe edits the system of ranks",
+     "ans": "b",
+     "f": "Chanukah 5741.",
+     "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+    },
+    {
+     "t": "'Veheishiv lev avos al banim' is announced",
+     "ans": "a",
+     "f": "Erev Rosh Chodesh Nissan 5740.",
+     "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+    },
+    {
+     "t": "Rabbi Yerachmiel Benjaminson becomes director",
+     "ans": "b",
+     "f": "Late 5741.",
+     "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+    }
+   ]
+  },
+  "chrono": {
+   "prompt": "Put these in order, from the Twelve Pesukim to the first mailing.",
+   "anchorIndex": 0,
+   "anchor": {
+    "t": "The Twelve Pesukim are chosen",
+    "y": "5736 (1976)",
+    "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'",
+    "n": "The Twelve Pesukim"
+   },
+   "events": [
+    {
+     "t": "The Rebbe announces 'Veheishiv lev avos al banim'",
+     "y": "5740 (1980)",
+     "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'",
+     "n": "Veheishiv lev avos"
+    },
+    {
+     "t": "The Rebbe asks for three children's rallies",
+     "y": "5740 (1980)",
+     "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'",
+     "n": "Three rallies"
+    },
+    {
+     "t": "The name 'Tzivos Hashem' is used for the first time",
+     "y": "5741 (1980)",
+     "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'",
+     "n": "'Tzivos Hashem'"
+    },
+    {
+     "t": "'We Want Moshiach Now' until 3 AM on Simchas Torah",
+     "y": "5741 (1980)",
+     "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'",
+     "n": "We Want Moshiach Now"
+    },
+    {
+     "t": "The first Tzivos Hashem mailing goes out",
+     "y": "5741 (1980)",
+     "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'",
+     "n": "The first mailing"
+    }
+   ],
+   "fact": "The name came only after almost five years of children's mivtzoim.",
+   "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+  },
+  "ko": [
+   {
+    "q": "Which came first?",
+    "a": "The first mailing",
+    "b": "The Twelve Pesukim",
+    "ans": "b",
+    "v": "5736 · 5741",
+    "f": "The Twelve Pesukim came almost five years before the first mailing.",
+    "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+   },
+   {
+    "q": "More than 50,000 children. Which?",
+    "a": "The matzah ball contest",
+    "b": "Three rallies",
+    "ans": "a",
+    "v": "The matzah ball contest",
+    "f": "Pesach 5740.",
+    "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+   },
+   {
+    "q": "At Kever Rochel and Me'aras Hamachpela. Which?",
+    "a": "The first mailing",
+    "b": "Three rallies",
+    "ans": "b",
+    "v": "The rallies",
+    "f": "The Rebbe asked for them at the end of 5740.",
+    "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+   },
+   {
+    "q": "Until about 3 AM. Which?",
+    "a": "We Want Moshiach Now",
+    "b": "'Tzivos Hashem'",
+    "ans": "a",
+    "v": "Simchas Torah 5741",
+    "f": "The crowd chanted 'We Want Moshiach Now'.",
+    "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+   },
+   {
+    "q": "Addressed by hand. Which?",
+    "a": "The first mailing",
+    "b": "The ranks",
+    "ans": "a",
+    "v": "The first mailing",
+    "f": "Chanukah 5741.",
+    "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+   }
+  ],
+  "where": {
+   "q": "Where was the rally at which the name 'Tzivos Hashem' was first used?",
+   "lat": 40.669,
+   "lng": -73.9428,
+   "full": 3,
+   "zero": 1500,
+   "label": "770 Eastern Parkway",
+   "f": "The last rally of the series, on Chol Hamoed Sukkos, was in 770, and the Rebbe came in person.",
+   "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'",
+   "world": 1
+  },
+  "when": {
+   "q": "In what year was the name 'Tzivos Hashem' first used?",
+   "era": "am",
+   "ans": 5741,
+   "lo": 5741,
+   "hi": 5741,
+   "min": 5720,
+   "max": 5760,
+   "zero": 10,
+   "f": "Chol Hamoed Sukkos 5741.",
+   "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+  },
+  "who": [
+   {
+    "n": "The Twelve Pesukim",
+    "w": "Chosen when the Rebbe launched Mivtza Chinuch on Shabbos Mevorchim Iyar 5736.",
+    "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+   },
+   {
+    "n": "Veheishiv lev avos",
+    "w": "At a surprise farbrengen on Erev Rosh Chodesh Nissan 5740 the Rebbe announced a new mivtza for children: 'Veheishiv lev avos al banim'.",
+    "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+   },
+   {
+    "n": "The matzah ball contest",
+    "w": "On Pesach 5740 a children's matzah ball contest reached more than fifty thousand children.",
+    "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+   },
+   {
+    "n": "Three rallies",
+    "w": "On Shabbos Ki Savo 5740 the Rebbe asked for children's rallies at the Kosel, Me'aras Hamachpela, Kever Rochel and 770.",
+    "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+   },
+   {
+    "n": "'Tzivos Hashem'",
+    "w": "At the rally in 770 on Chol Hamoed Sukkos 5741, the Rebbe's letter used the name 'Tzivos Hashem' for the first time. The Rebbe came in person.",
+    "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+   },
+   {
+    "n": "We Want Moshiach Now",
+    "w": "On Simchas Torah 5741, after a children's hakafa, the crowd sang until about 3 AM, chanting 'We Want Moshiach Now'.",
+    "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+   },
+   {
+    "n": "The first mailing",
+    "w": "On Chanukah 5741 the first mailing went out: ID cards, wallets, booklets and a letter, all addressed by hand.",
+    "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+   },
+   {
+    "n": "The ranks",
+    "w": "The Rebbe edited the staff's system of ranks before approving it, and blessed the children that every private should become an officer.",
+    "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+   }
+  ]
  }
 ];
 
-const PICS={"P":{"oil":{"tot":["🕯️","🔥","🕎","🪨","👑","🫗","🤲","🏺"],"links":["🫒","🖌️","🥞","🌳","📯","🫙","⚖️","👑","🤒"],"chrono":["🫗","🕊️","🪨","📯","🕎","📖"],"ko":["📐","🫗","🕎","🔥","🐑","🐂","🎋","🌿","🕎","🫓"]},"stones":{"tot":["🔟","💎","💠","🪣","🎯","😠","🪑","⛰️"],"links":["🤝","⛏️","🧱","🙏","🔄","🏔️","📢","🤍","🐛"],"chrono":["🔟","🪨","🌊","🎯","🧱","🏛️"],"ko":["🔥","🚪","🔤","💎","📏","🔟","🏰","🧍","🟩","🏞️"]},"dreams":{"tot":["🤴","🏃","🐪","👑","🐐","🌙","🧺","🌾"],"links":["🐄","⛓️","🍂","🗿","🙏","🏰","⛺","👂","⚔️"],"chrono":["🌾","🤴","🪜","🐄","👑","🗿"],"ko":["⏳","🐑","🔥","🎶","🔮","⚖️","🧒","📅","🐏","🌾"]},"coins":{"tot":["👶","⛰️","🌾","🕳️","🐂","🦹","🔪","👑"],"links":["🐑","🪙","⚖️","🏺","💰","📆","📖","🏛️","👫"],"chrono":["🪙","🕳️","🌾","🏺","💰","🛡️"],"ko":["👴","🧒","💰","⛺","✂️","🎁","🪙","🫘","👑","🐪"]},"names":{"tot":["😄","👂","📜","🧺","✋","🏛️","🔥","🙌"],"links":["⛵","🐑","💫","🙏","🌀","✨","🏨","🏙️","🛁"],"chrono":["🧭","⭐","🤼","🏺","🎺","🏛️"],"ko":["🧺","🏕️","🧔","⭐","🧭","⚔️","📗","📘","🪧","🏺"]},"bread":{"tot":["🍞","🥖","🫓","🥣","👼","🧺","🧈","🏜️"],"links":["🌾","🚢","🌳","🥣","🍞","🌱","🍯","☁️","😋"],"chrono":["🏜️","🍷","🫓","🧺","📖","🫓"],"ko":["🫓","🍞","🙏","🫓","🫓","🍞","🏠","👨‍🍳","🥚","🫒"]},"fire":{"tot":["⛺","🏛️","😤","🪨","🐏","🦊","🌾","🏚️"],"links":["🌫️","🌳","🌙","⛰️","👃","🕎","🌋","🧱","🕯️"],"chrono":["🌳","🪨","🐏","⚡","🧱","🕎"],"ko":["🗿","🌳","🦊","🌫️","🔥","⚡","🪵","🕎","🕯️","🍷"]},"mivtzoim":{"tot":["🙏","🪙","📜","📚","🕯️","🍽️","🏫","✍️"],"links":["🚚","🧱"],"chrono":["🙏","🪙","🕯️","🍽️","🏫","✍️"],"ko":["🙏","✍️","🙏","📜","🕯️","🍽️","🪙","📚","🏫","🪙"],"who":["🙏","🪙","📜","📚","🕯️","🍽️","🏫","✍️"]},"shluchim":{"tot":["🧳","🦘","✈️","🌳","🏝️","🤝","❄️","🌴"],"links":["🧳","✈️"],"chrono":["🧳","🦘","🌳","🏝️","🌴","✈️"],"ko":["🦘","✈️","🧳","🤝","✈️","🏝️","🌳","🌴","❄️","🌴"],"who":["🧳","🦘","✈️","🌳","🏝️","🤝","❄️","🌴"]},"tanya":{"tot":["📘","📻","📣","⏱️","🛡️","🎖️","💥","🔢"],"links":["📘","⚖️"],"chrono":["📘","📻","📣","⏱️","🛡️","🔢"],"ko":["📘","📻","📣","⏱️","🛡️","🔢","🎖️","🛡️","💥","🎖️"],"who":["📘","📻","📣","⏱️","🛡️","🎖️","💥","🔢"]},"farbrengens":{"tot":["🕰️","🇺🇸","🏢","🚪","🎭","☎️","🎧","📺"],"links":["🗣️","📜"],"chrono":["🕰️","🇺🇸","🏢","🎭","☎️","📺"],"ko":["🎭","🏢","☎️","📺","🇺🇸","🏢","🚪","🎭","🕰️","🎧"],"who":["🕰️","🇺🇸","🏢","🚪","🎭","☎️","🎧","📺"]},"seven70":{"tot":["🏥","🔑","🏠","⛺","📚","🏗️","🧱","📄"],"links":["🚪","🪑"],"chrono":["🏥","🔑","⛺","📚","🧱","📄"],"ko":["⛺","📚","🏠","🔑","🧱","📄","🏥","🔑","🏗️","🧱"],"who":["🏥","🔑","🏠","⛺","📚","🏗️","🧱","📄"]},"igros":{"tot":["🗂️","🇫🇷","📨","🎉","🖋️","🖨️","📗","📙"],"links":["✍️","⌨️"],"chrono":["🗂️","📨","🎉","🖋️","🖨️","📗"],"ko":["📨","🖋️","🖨️","📗","🇫🇷","📗","🗂️","🎉","🖋️","📨"],"who":["🗂️","🇫🇷","📨","🎉","🖋️","🖨️","📗","📙"]},"russia":{"tot":["⛓️","🚂","🥃","🕵️","📦","💧","✒️","🕍"],"links":["📦","🚂"],"chrono":["⛓️","🚂","🥃","🕵️","✒️","🕍"],"ko":["⛓️","🚂","🕵️","✒️","📦","💧","✒️","🕵️","🕍","✒️"],"who":["⛓️","🚂","🥃","🕵️","📦","💧","✒️","🕍"]}},"F":{"🕯️":"1F56F","🔥":"1F525","🕎":"1F54E","🪨":"1FAA8","👑":"1F451","🫗":"1FAD7","🤲":"1F932","🏺":"1F3FA","🫒":"1FAD2","🖌️":"1F58C","🥞":"1F95E","🌳":"1F333","📯":"1F4EF","🫙":"1FAD9","⚖️":"2696","🤒":"1F912","🔨":"1F528","🧺":"1F9FA","💧":"1F4A7","🪵":"1FAB5","⚙️":"2699","📐":"1F4D0","🐑":"1F411","🐂":"1F402","🎋":"1F38B","🌿":"1F33F","🫓":"1FAD3","🔟":"1F51F","💎":"1F48E","💠":"1F4A0","🪣":"1FAA3","🎯":"1F3AF","😠":"1F620","🪑":"1FA91","⛰️":"26F0","🤝":"1F91D","⛏️":"26CF","🧱":"1F9F1","🙏":"1F64F","🔄":"1F504","🏔️":"1F3D4","📢":"1F4E2","🤍":"1F90D","🐛":"1F41B","🌊":"1F30A","🏞️":"1F3DE","👣":"1F463","💦":"1F4A6","🚪":"1F6AA","🔤":"1F524","📏":"1F4CF","🏰":"1F3F0","🧍":"1F9CD","🟩":"1F7E9","🤴":"1F934","🏃":"1F3C3","🐪":"1F42A","🐐":"1F410","🌙":"1F319","🌾":"1F33E","🐄":"1F404","⛓️":"26D3","🍂":"1F342","🗿":"1F5FF","⛺":"26FA","👂":"1F442","⚔️":"2694","🍇":"1F347","🎁":"1F381","🪓":"1FA93","🐻":"1F43B","🐎":"1F40E","⏳":"23F3","🎶":"1F3B6","🔮":"1F52E","🧒":"1F9D2","📅":"1F4C5","🐏":"1F40F","👶":"1F476","🕳️":"1F573","🦹":"1F9B9","🔪":"1F52A","🪙":"1FA99","💰":"1F4B0","📆":"1F4C6","📖":"1F4D6","🏛️":"1F3DB","👫":"1F46B","🥉":"1F949","🛡️":"1F6E1","👴":"1F474","✂️":"2702","🫘":"1FAD8","😄":"1F604","📜":"1F4DC","✋":"270B","🙌":"1F64C","⛵":"26F5","💫":"1F4AB","🌀":"1F300","✨":"2728","🏨":"1F3E8","🏙️":"1F3D9","🛁":"1F6C1","⭐":"2B50","🤼":"1F93C","🧭":"1F9ED","🏕️":"1F3D5","🧔":"1F9D4","📗":"1F4D7","📘":"1F4D8","🪧":"1FAA7","🍞":"1F35E","🥖":"1F956","🥣":"1F963","👼":"1F47C","🧈":"1F9C8","🏜️":"1F3DC","🚢":"1F6A2","🌱":"1F331","🍯":"1F36F","☁️":"2601","😋":"1F60B","🏠":"1F3E0","👨‍🍳":"1F468-200D-1F373","🥚":"1F95A","😤":"1F624","🦊":"1F98A","🏚️":"1F3DA","🌫️":"1F32B","👃":"1F443","🌋":"1F30B","📣":"1F4E3","💃":"1F483","⚡":"26A1","🗣️":"1F5E3","🍷":"1F377","🍶":"1F376","✍️":"270D","🔗":"1F517","🥊":"1F94A","🗺️":"1F5FA","📍":"1F4CD","🏅":"1F3C5","❓":"2753","📨":"1F4E8","☎️":"260E","🔑":"1F511","📝":"1F4DD","❤️":"2764","⏰":"23F0","📺":"1F4FA","📦":"1F4E6","📻":"1F4FB","🖨️":"1F5A8","✈️":"2708","🏥":"1F3E5","🚫":"1F6AB","🖋️":"1F58B","🛗":"1F6D7","🎖️":"1F396","🕌":"1F54C","🇧🇷":"1F1E7-1F1F7","🌅":"1F305","🦘":"1F998","🏢":"1F3E2","🌴":"1F334","🏗️":"1F3D7","🕵️":"1F575","💡":"1F4A1","🇫🇷":"1F1EB-1F1F7","⏱️":"23F1","🏯":"1F3EF","🛬":"1F6EC","🔒":"1F512","🏝️":"1F3DD","🎊":"1F38A","🎭":"1F3AD","📄":"1F4C4","🪆":"1FA86","🚗":"1F697","🎉":"1F389","🕍":"1F54D","🇺🇸":"1F1FA-1F1F8","🏫":"1F3EB","🚚":"1F69A","🛩️":"1F6E9","👥":"1F465","🗑️":"1F5D1","🔢":"1F522","🧳":"1F9F3","🖤":"1F5A4","⌨️":"2328","🕰️":"1F570","🗂️":"1F5C2","🥃":"1F943","📚":"1F4DA","🎂":"1F382","🗝️":"1F5DD","🚶":"1F6B6","🔬":"1F52C","💥":"1F4A5","📙":"1F4D9","🍽️":"1F37D","📰":"1F4F0","🎧":"1F3A7","✒️":"2712","🚌":"1F68C","🪟":"1FA9F","❄️":"2744","🌎":"1F30E","🚂":"1F682","⛪":"26EA"}};
+const PICS={"P":{"oil":{"tot":["🕯️","🔥","🕎","🪨","👑","🫗","🤲","🏺"],"links":["🫒","🖌️","🥞","🌳","📯","🫙","⚖️","👑","🤒"],"chrono":["🫗","🕊️","🪨","📯","🕎","📖"],"ko":["📐","🫗","🕎","🔥","🐑","🐂","🎋","🌿","🕎","🫓"]},"stones":{"tot":["🔟","💎","💠","🪣","🎯","😠","🪑","⛰️"],"links":["🤝","⛏️","🧱","🙏","🔄","🏔️","📢","🤍","🐛"],"chrono":["🔟","🪨","🌊","🎯","🧱","🏛️"],"ko":["🔥","🚪","🔤","💎","📏","🔟","🏰","🧍","🟩","🏞️"]},"dreams":{"tot":["🤴","🏃","🐪","👑","🐐","🌙","🧺","🌾"],"links":["🐄","⛓️","🍂","🗿","🙏","🏰","⛺","👂","⚔️"],"chrono":["🌾","🤴","🪜","🐄","👑","🗿"],"ko":["⏳","🐑","🔥","🎶","🔮","⚖️","🧒","📅","🐏","🌾"]},"coins":{"tot":["👶","⛰️","🌾","🕳️","🐂","🦹","🔪","👑"],"links":["🐑","🪙","⚖️","🏺","💰","📆","📖","🏛️","👫"],"chrono":["🪙","🕳️","🌾","🏺","💰","🛡️"],"ko":["👴","🧒","💰","⛺","✂️","🎁","🪙","🫘","👑","🐪"]},"names":{"tot":["😄","👂","📜","🧺","✋","🏛️","🔥","🙌"],"links":["⛵","🐑","💫","🙏","🌀","✨","🏨","🏙️","🛁"],"chrono":["🧭","⭐","🤼","🏺","🎺","🏛️"],"ko":["🧺","🏕️","🧔","⭐","🧭","⚔️","📗","📘","🪧","🏺"]},"bread":{"tot":["🍞","🥖","🫓","🥣","👼","🧺","🧈","🏜️"],"links":["🌾","🚢","🌳","🥣","🍞","🌱","🍯","☁️","😋"],"chrono":["🏜️","🍷","🫓","🧺","📖","🫓"],"ko":["🫓","🍞","🙏","🫓","🫓","🍞","🏠","👨‍🍳","🥚","🫒"]},"fire":{"tot":["⛺","🏛️","😤","🪨","🐏","🦊","🌾","🏚️"],"links":["🌫️","🌳","🌙","⛰️","👃","🕎","🌋","🧱","🕯️"],"chrono":["🌳","🪨","🐏","⚡","🧱","🕎"],"ko":["🗿","🌳","🦊","🌫️","🔥","⚡","🪵","🕎","🕯️","🍷"]},"mivtzoim":{"tot":["🙏","🪙","📜","📚","🕯️","🍽️","🏫","✍️"],"links":["🚚","🧱"],"chrono":["🙏","🪙","🕯️","🍽️","🏫","✍️"],"ko":["🙏","✍️","🙏","📜","🕯️","🍽️","🪙","📚","🏫","🪙"],"who":["🙏","🪙","📜","📚","🕯️","🍽️","🏫","✍️"]},"shluchim":{"tot":["🧳","🦘","✈️","🌳","🏝️","🤝","❄️","🌴"],"links":["🧳","✈️"],"chrono":["🧳","🦘","🌳","🏝️","🌴","✈️"],"ko":["🦘","✈️","🧳","🤝","✈️","🏝️","🌳","🌴","❄️","🌴"],"who":["🧳","🦘","✈️","🌳","🏝️","🤝","❄️","🌴"]},"tanya":{"tot":["📘","📻","📣","⏱️","🛡️","🎖️","💥","🔢"],"links":["📘","⚖️"],"chrono":["📘","📻","📣","⏱️","🛡️","🔢"],"ko":["📘","📻","📣","⏱️","🛡️","🔢","🎖️","🛡️","💥","🎖️"],"who":["📘","📻","📣","⏱️","🛡️","🎖️","💥","🔢"]},"farbrengens":{"tot":["🕰️","🇺🇸","🏢","🚪","🎭","☎️","🎧","📺"],"links":["🗣️","📜"],"chrono":["🕰️","🇺🇸","🏢","🎭","☎️","📺"],"ko":["🎭","🏢","☎️","📺","🇺🇸","🏢","🚪","🎭","🕰️","🎧"],"who":["🕰️","🇺🇸","🏢","🚪","🎭","☎️","🎧","📺"]},"seven70":{"tot":["🏥","🔑","🏠","⛺","📚","🏗️","🧱","📄"],"links":["🚪","🪑"],"chrono":["🏥","🔑","⛺","📚","🧱","📄"],"ko":["⛺","📚","🏠","🔑","🧱","📄","🏥","🔑","🏗️","🧱"],"who":["🏥","🔑","🏠","⛺","📚","🏗️","🧱","📄"]},"igros":{"tot":["🗂️","🇫🇷","📨","🎉","🖋️","🖨️","📗","📙"],"links":["✍️","⌨️"],"chrono":["🗂️","📨","🎉","🖋️","🖨️","📗"],"ko":["📨","🖋️","🖨️","📗","🇫🇷","📗","🗂️","🎉","🖋️","📨"],"who":["🗂️","🇫🇷","📨","🎉","🖋️","🖨️","📗","📙"]},"russia":{"tot":["⛓️","🚂","🥃","🕵️","📦","💧","✒️","🕍"],"links":["📦","🚂"],"chrono":["⛓️","🚂","🥃","🕵️","✒️","🕍"],"ko":["⛓️","🚂","🕵️","✒️","📦","💧","✒️","🕵️","🕍","✒️"],"who":["⛓️","🚂","🥃","🕵️","📦","💧","✒️","🕍"]},"yudshvat":{"tot":["🥃","✍️","✉️","👑","🏛️","✍️","✉️","👑"],"links":["🩺","📖"],"chrono":["🕯️","🥃","✉️","🏛️","✍️","👑"],"ko":["🥃","✉️","✍️","👑","✍️","✉️","🚶","🏛️","📜","👑"],"who":["🕯️","🥃","📜","🚶","✉️","🏛️","✍️","👑"]},"rebbetzin":{"tot":["🚂","🏙️","🤝","🗽","🔑","🗽","👶","💍"],"links":["🏡","🌲"],"chrono":["👶","🚂","🤝","🔑","💍","🗽"],"ko":["👶","💍","🏙️","💍","🏙️","🚂","📨","🤝","🏙️","🗽"],"who":["👶","📨","🚂","🤝","🔑","💍","🏙️","🗽"]},"levik":{"tot":["🏙️","🏜️","🚔","🏜️","🏛️","🏜️","🚔","🕯️"],"links":["👩","🧔"],"chrono":["👶","💍","🏙️","🚔","🏜️","🕯️"],"ko":["🚔","👶","🏛️","🫓","🚔","🏜️","🏜️","🕯️","💍","🏙️"],"who":["👶","💍","🫓","🏙️","🏛️","🚔","🏜️","🕯️"]},"berlin":{"tot":["🎓","🎓","🎓","🎓","🎓","🎓","🚉","🎓"],"links":["🧔","🧔"],"chrono":["🚉","🎓","💍","🚂","⚠️","🚗"],"ko":["⚠️","🚉","🚉","🎓","🚂","🩺","🗼","⚠️","🩺","💍"],"who":["🚉","🎓","💍","🚂","🩺","⚠️","🗼","🚗"]},"america":{"tot":["⚔️","🍋","🗽","🛂","🚂","🚢","🚂","🥃"],"links":["🏨","🌊"],"chrono":["⚔️","🗽","🚂","🛂","🚢","⚓"],"ko":["🚢","🚂","🚂","🍋","🛂","⚓","⚓","🥃","🚢","🚂"],"who":["⚔️","🗽","🚂","🍋","🛂","🚢","⚓","🥃"]},"yudtes":{"tot":["🐴","🏰","🐴","🏰","🐴","🗝️","✉️","🗝️"],"links":["🧔","🧔"],"chrono":["🕯️","📘","⚖️","🐴","🗝️","✉️"],"ko":["🗝️","📘","🐴","🏰","⚖️","👑","👑","🗝️","✉️","📘"],"who":["🕯️","📘","⚖️","👑","🐴","🏰","🗝️","✉️"]},"lagbomer":{"tot":["🚌","🌍","📻","✈️","🚌","🪙","🕯️","🌍"],"links":["🍬","🧒"],"chrono":["🧒","🎶","🚌","📻","🌍","🪙"],"ko":["🚌","🧒","📻","✈️","🌍","🎶","✈️","🪙","🎶","🚌"],"who":["🧒","🎶","🚌","🕯️","📻","🌍","✈️","🪙"]},"tzivos":{"tot":["📜","🎉","🥣","📬","📣","⭐","👨‍👧","📬"],"links":["🧔","🧔"],"chrono":["📜","👨‍👧","📣","🎖️","🎉","📬"],"ko":["📬","📜","🥣","📣","📬","📣","🎉","🎖️","📬","⭐"],"who":["📜","👨‍👧","🥣","📣","🎖️","🎉","📬","⭐"]}},"F":{"🕯️":"1F56F","🔥":"1F525","🕎":"1F54E","🪨":"1FAA8","👑":"1F451","🫗":"1FAD7","🤲":"1F932","🏺":"1F3FA","🫒":"1FAD2","🖌️":"1F58C","🥞":"1F95E","🌳":"1F333","📯":"1F4EF","🫙":"1FAD9","⚖️":"2696","🤒":"1F912","🔨":"1F528","🧺":"1F9FA","💧":"1F4A7","🪵":"1FAB5","⚙️":"2699","📐":"1F4D0","🐑":"1F411","🐂":"1F402","🎋":"1F38B","🌿":"1F33F","🫓":"1FAD3","🔟":"1F51F","💎":"1F48E","💠":"1F4A0","🪣":"1FAA3","🎯":"1F3AF","😠":"1F620","🪑":"1FA91","⛰️":"26F0","🤝":"1F91D","⛏️":"26CF","🧱":"1F9F1","🙏":"1F64F","🔄":"1F504","🏔️":"1F3D4","📢":"1F4E2","🤍":"1F90D","🐛":"1F41B","🌊":"1F30A","🏞️":"1F3DE","👣":"1F463","💦":"1F4A6","🚪":"1F6AA","🔤":"1F524","📏":"1F4CF","🏰":"1F3F0","🧍":"1F9CD","🟩":"1F7E9","🤴":"1F934","🏃":"1F3C3","🐪":"1F42A","🐐":"1F410","🌙":"1F319","🌾":"1F33E","🐄":"1F404","⛓️":"26D3","🍂":"1F342","🗿":"1F5FF","⛺":"26FA","👂":"1F442","⚔️":"2694","🍇":"1F347","🎁":"1F381","🪓":"1FA93","🐻":"1F43B","🐎":"1F40E","⏳":"23F3","🎶":"1F3B6","🔮":"1F52E","🧒":"1F9D2","📅":"1F4C5","🐏":"1F40F","👶":"1F476","🕳️":"1F573","🦹":"1F9B9","🔪":"1F52A","🪙":"1FA99","💰":"1F4B0","📆":"1F4C6","📖":"1F4D6","🏛️":"1F3DB","👫":"1F46B","🥉":"1F949","🛡️":"1F6E1","👴":"1F474","✂️":"2702","🫘":"1FAD8","😄":"1F604","📜":"1F4DC","✋":"270B","🙌":"1F64C","⛵":"26F5","💫":"1F4AB","🌀":"1F300","✨":"2728","🏨":"1F3E8","🏙️":"1F3D9","🛁":"1F6C1","⭐":"2B50","🤼":"1F93C","🧭":"1F9ED","🏕️":"1F3D5","🧔":"1F9D4","📗":"1F4D7","📘":"1F4D8","🪧":"1FAA7","🍞":"1F35E","🥖":"1F956","🥣":"1F963","👼":"1F47C","🧈":"1F9C8","🏜️":"1F3DC","🚢":"1F6A2","🌱":"1F331","🍯":"1F36F","☁️":"2601","😋":"1F60B","🏠":"1F3E0","👨‍🍳":"1F468-200D-1F373","🥚":"1F95A","😤":"1F624","🦊":"1F98A","🏚️":"1F3DA","🌫️":"1F32B","👃":"1F443","🌋":"1F30B","📣":"1F4E3","💃":"1F483","⚡":"26A1","🗣️":"1F5E3","🍷":"1F377","🍶":"1F376","✍️":"270D","🔗":"1F517","🥊":"1F94A","🗺️":"1F5FA","📍":"1F4CD","🏅":"1F3C5","❓":"2753","🎭":"1F3AD","📙":"1F4D9","🖋️":"1F58B","🌲":"1F332","🚂":"1F682","📄":"1F4C4","🚔":"1F694","📨":"1F4E8","🪪":"1FAAA","🚶":"1F6B6","⛪":"26EA","✈️":"2708","🇧🇷":"1F1E7-1F1F7","🏯":"1F3EF","🕌":"1F54C","🗑️":"1F5D1","🚚":"1F69A","🎙️":"1F399","👨‍👧":"1F468-200D-1F467","📺":"1F4FA","🏢":"1F3E2","📰":"1F4F0","🍬":"1F36C","🏗️":"1F3D7","🗂️":"1F5C2","✉️":"2709","🏘️":"1F3D8","💵":"1F4B5","⏰":"23F0","👩":"1F469","🏫":"1F3EB","👥":"1F465","🕰️":"1F570","🪟":"1FA9F","🔍":"1F50D","📝":"1F4DD","⏱️":"23F1","🎊":"1F38A","⚛️":"269B","🖤":"1F5A4","👩‍🏫":"1F469-200D-1F3EB","🛂":"1F6C2","🏥":"1F3E5","🪆":"1FA86","🏝️":"1F3DD","🕍":"1F54D","🐴":"1F434","🎖️":"1F396","📬":"1F4EC","🗽":"1F5FD","💥":"1F4A5","🛰️":"1F6F0","⌨️":"2328","🎓":"1F393","☎️":"260E","🚍":"1F68D","💍":"1F48D","🖨️":"1F5A8","🎏":"1F38F","❄️":"2744","🛩️":"1F6E9","🔒":"1F512","🌍":"1F30D","🔬":"1F52C","🛗":"1F6D7","🦘":"1F998","🍽️":"1F37D","🚗":"1F697","❤️":"2764","🛬":"1F6EC","🇫🇷":"1F1EB-1F1F7","📦":"1F4E6","🥃":"1F943","⚠️":"26A0","🚉":"1F689","📚":"1F4DA","🎧":"1F3A7","🏡":"1F3E1","🌎":"1F30E","🕵️":"1F575","🚫":"1F6AB","📋":"1F4CB","🗼":"1F5FC","🚌":"1F68C","🌴":"1F334","🧳":"1F9F3","📻":"1F4FB","🇺🇸":"1F1FA-1F1F8","💡":"1F4A1","🔑":"1F511","🌅":"1F305","✒️":"2712","🔢":"1F522","🎂":"1F382","🍋":"1F34B","🗝️":"1F5DD","🩺":"1FA7A","🎉":"1F389","⚓":"2693"}};
 const LINKS2={
  "mivtzoim": {
   "title": "Tefillin everywhere",
@@ -2019,19 +3764,211 @@ const LINKS2={
     "s": "Derher, Adar 5781"
    }
   ]
+ },
+ "yudshvat": {
+  "title": "Shabbos morning, 10 Shevat",
+  "b": {
+   "T0": "Recognized a massive heart attack",
+   "T1": "Said all day by a minyan",
+   "M0": "Shabbos, 10 Shevat 5710"
+  },
+  "cards": [
+   {
+    "n": "Dr. Avrohom Seligson",
+    "p": "🩺",
+    "img": "fb_yudshvat_8",
+    "f": "He recognized that the Frierdiker Rebbe was having a massive heart attack.",
+    "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+   },
+   {
+    "n": "Tehillim in his room",
+    "p": "📖",
+    "img": "fb_yudshvat_9",
+    "f": "The Rebbe arranged a minyan to say Tehillim in the Frierdiker Rebbe's room all day.",
+    "s": "Derher, Shevat 5784: 'Yud Shevat 5710–5711'"
+   }
+  ]
+ },
+ "rebbetzin": {
+  "title": "Her early years",
+  "b": {
+   "T0": "Where she was born",
+   "T1": "Where she grew up until 14",
+   "M0": "Her childhood"
+  },
+  "cards": [
+   {
+    "n": "Babinovitch",
+    "p": "🏡",
+    "img": "fb_rebbetzin_0",
+    "f": "She was born there, near Lubavitch.",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+   },
+   {
+    "n": "Lubavitch",
+    "p": "🌲",
+    "img": "fb_rebbetzin_8",
+    "f": "She grew up there until 14, with the Frierdiker Rebbe overseeing her education.",
+    "s": "Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"
+   }
+  ]
+ },
+ "levik": {
+  "title": "From Nikolayev",
+  "b": {
+   "T0": "Daughter of the rav",
+   "T1": "The rav of the city",
+   "M0": "From Nikolayev"
+  },
+  "cards": [
+   {
+    "n": "Rebbetzin Chana",
+    "p": "👩",
+    "img": "fb_levik_8",
+    "f": "She married Harav Levi Yitzchok in 5660 and later followed him to exile.",
+    "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+   },
+   {
+    "n": "Reb Meir Shlomo Yanovski",
+    "p": "🧔",
+    "img": "fb_levik_9",
+    "f": "Rav of Nikolayev and father of Rebbetzin Chana.",
+    "s": "Derher, Menachem Av 5782: Harav Levi Yitzchok"
+   }
+  ]
+ },
+ "berlin": {
+  "title": "Teachers in Berlin",
+  "b": {
+   "T0": "Head of the Rabbiner Seminar",
+   "T1": "Gave a Rambam shiur on Friday nights",
+   "M0": "Rabbis of the Rabbiner Seminar"
+  },
+  "cards": [
+   {
+    "n": "Rabbi Yechiel Yaakov Weinberg",
+    "p": "🧔",
+    "img": "fb_berlin_8",
+    "f": "He tested the Rebbe for semicha on his own kuntres.",
+    "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+   },
+   {
+    "n": "Rabbi Dr. Yosef Wohlgemuth",
+    "p": "🧔",
+    "img": "fb_berlin_9",
+    "f": "The seminar's dean; the Rebbe came to his shiur at home.",
+    "s": "Derher, Shevat 5781: 'The Rebbe in Berlin'"
+   }
+  ]
+ },
+ "america": {
+  "title": "After Paris",
+  "b": {
+   "T0": "Reached as Shavuos came in",
+   "T1": "Where they spent Sukkos 5701",
+   "M0": "Where they stayed after fleeing Paris"
+  },
+  "cards": [
+   {
+    "n": "Vichy",
+    "p": "🏨",
+    "img": "fb_america_8",
+    "f": "They stayed there until the end of Tammuz 5700.",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+   },
+   {
+    "n": "Nice",
+    "p": "🌊",
+    "img": "fb_america_9",
+    "f": "There the Rebbe got an esrog from Italy for Sukkos 5701.",
+    "s": "Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"
+   }
+  ]
+ },
+ "yudtes": {
+  "title": "Chassidim who helped",
+  "b": {
+   "T0": "Told the Alter Rebbe to go with the soldiers",
+   "T1": "Brought a pidyon to Berdichev",
+   "M0": "Helped when the Alter Rebbe was taken"
+  },
+  "cards": [
+   {
+    "n": "Reb Shmuel Munkes",
+    "p": "🧔",
+    "img": "fb_yudtes_8",
+    "f": "He advised the Alter Rebbe to go with the soldiers rather than hide.",
+    "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+   },
+   {
+    "n": "Reb Yaakov Smilianer",
+    "p": "🧔",
+    "img": "fb_yudtes_9",
+    "f": "He brought a pidyon nefesh to Reb Levi Yitzchak of Berdichev, who said 'Yesh shever.'",
+    "s": "Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"
+   }
+  ]
+ },
+ "lagbomer": {
+  "title": "Before the parades",
+  "b": {
+   "T0": "Began on Chol Hamoed Pesach 5702",
+   "T1": "Began in 5703 with a handful of children",
+   "M0": "Gatherings for children"
+  },
+  "cards": [
+   {
+    "n": "Mesibos Shabbos",
+    "p": "🍬",
+    "img": "fb_lagbomer_8",
+    "f": "Shabbos gatherings for children that later reached over ten thousand.",
+    "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+   },
+   {
+    "n": "The Lag B'omer rally",
+    "p": "🧒",
+    "img": "fb_lagbomer_0",
+    "f": "The first one, in 5703, before there were parades.",
+    "s": "Derher, Iyar 5774: Lag B'omer throughout the years"
+   }
+  ]
+ },
+ "tzivos": {
+  "title": "The first officers",
+  "b": {
+   "T0": "Given mashke 'for Tzivos Hashem'",
+   "T1": "Appointed director",
+   "M0": "Led Tzivos Hashem at the start"
+  },
+  "cards": [
+   {
+    "n": "Rabbi Yaakov Yehuda Hecht",
+    "p": "🧔",
+    "img": "fb_tzivos_8",
+    "f": "On Simchas Torah 5741 the Rebbe gave him mashke and asked for a rally that Wednesday.",
+    "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+   },
+   {
+    "n": "Rabbi Yerachmiel Benjaminson",
+    "p": "🧔",
+    "img": "fb_tzivos_9",
+    "f": "Appointed director at a meeting of Lubavitch mosdos in 5741.",
+    "s": "Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"
+   }
+  ]
  }
 };
-const LINKSR={"mivtzoim":[{"title":"Tefillin everywhere","b":{"T0":"'Tanks against assimilation'","T1":"Began right after the Six-Day War","M0":"Helping Jews put on tefillin"},"cards":[{"n":"The Mitzvah Tanks","p":"🚚","img":"fb_mivtzoim_8","f":"The Rebbe told Rabbi Krinsky to tell the New York Times: 'These are the tanks against assimilation.'","s":"Derher, Kislev 5780: 'The Mitzvah Tanks'"},{"n":"The Kosel tefillin stand","p":"🧱","img":"fb_mivtzoim_9","f":"As soon as the Kosel was liberated, bochurim began putting tefillin on with Jews there.","s":"Derher, Iyar 5777: 'Reconnecting'"}]},{"title":"Added after the first five","b":{"T0":"Every girl, from when she can say the bracha","T1":"A fund paid half the cost","M0":"Added after the first five mivtzoim","VL0":"Starts with young children","VR0":"Money set aside to help families","B":"5737 was declared its year"},"cards":[{"n":"Neshek","p":"🕯️","img":"fb_mivtzoim_4","f":"Shabbos and Yom Tov candles for every woman and girl.","s":"Derher, Tammuz 5780: 'The Ten Mivtzoim'"},{"n":"Mivtza Kashrus","p":"🍽️","img":"fb_mivtzoim_5","f":"Donors paid half the cost of kashering kitchens, and the Rebbe asked others to set up funds too.","s":"Derher, Tammuz 5780: 'The Ten Mivtzoim'"},{"n":"Mivtza Chinuch","p":"🏫","img":"fb_mivtzoim_6","f":"10% of places in Jewish schools tuition-free; 5737 was Shnas HaChinuch.","s":"Derher, Tammuz 5780: 'The Ten Mivtzoim'"}]},{"title":"The Rebbe and the tankistim","b":{"T0":"Said for the New York Times","T1":"A father asked to keep his son home","M0":"In the summer of 5734","VL0":"The Rebbe explains what the tanks are for","VR0":"Honoring the tankistim","M1":"In 5735"},"cards":[{"n":"'Tanks against assimilation'","p":"📰","img":"fb_rd_tanks_0","f":"The trucks became 'Mitzvah Tanks' and the bochurim 'tankistim', names the Rebbe chose.","s":"Derher, Kislev 5780: 'The Mitzvah Tanks'"},{"n":"'He is a tankist!'","p":"🧒","img":"fb_rd_tanks_1","f":"On Shiva Asar B'Tammuz a father asked the Rebbe to keep his sick son off the tank; the Rebbe answered, 'He is a tankist!'","s":"Derher, Kislev 5780: 'The Mitzvah Tanks'"},{"n":"'I am going with every tankist'","p":"🗣️","img":"fb_mivtzoim_12","f":"When someone called the tankistim a 'terror brigade', the Rebbe said on Yud Shevat 5735: 'I am going with every one of the tankistim!'","s":"Derher, Kislev 5780: 'The Mitzvah Tanks'"},{"n":"A hakafa for the tankistim","p":"💃","img":"fb_mivtzoim_13","f":"On Simchas Torah 5735 the Rebbe dedicated a hakafa to the tankistim.","s":"Derher, Kislev 5780: 'The Mitzvah Tanks'"}]},{"title":"More of the ten","b":{"T0":"One possuk and one saying of Chazal for soldiers","T1":"A kosher one on every door","M0":"Among the first five, 5734","VL0":"All about learning and seforim","VR0":"Written by a sofer on parchment","M1":"Children get something of their own","VL1":"Something every shul should have","VR1":"About uniting all Jews","B":"Announced on Chai Elul 5736"},"cards":[{"n":"Mivtza Torah","p":"📖","img":"fb_mivtzoim_13","f":"Each person should set a time to learn Torah every day.","s":"Derher, Tammuz 5780: 'The Ten Mivtzoim'"},{"n":"Mivtza Mezuzah","p":"📜","img":"fb_mivtzoim_2","f":"A kosher mezuzah on every door, checked regularly.","s":"Derher, Tammuz 5780: 'The Ten Mivtzoim'"},{"n":"Bayis Malei Sefarim","p":"📚","img":"fb_mivtzoim_3","f":"Children should have seforim of their own, and every community building a Torah library.","s":"Derher, Tammuz 5780: 'The Ten Mivtzoim'"},{"n":"The children's Sefer Torah","p":"✍️","img":"fb_mivtzoim_7","f":"Every child buys a letter, so all Jewish children are joined in one Sefer Torah.","s":"Derher, Tammuz 5780: 'The Ten Mivtzoim'"},{"n":"Ahavas Yisroel","p":"❤️","img":"fb_mivtzoim_12","f":"Love every Jew like yourself; every shul and study group should have a free-loan fund.","s":"Derher, Tammuz 5780: 'The Ten Mivtzoim'"}]}],"shluchim":[{"title":"Bochurim on shlichus","b":{"T0":"For the summer","T1":"For two years, without leaving for a day","M0":"Bochurim sent by the Rebbe"},"cards":[{"n":"Merkos Shlichus","p":"🧳","img":"fb_shluchim_0","f":"Each summer bochurim travel to visit far-off Jewish communities.","s":"Derher, Menachem Av 5776: 'One Spark at a Time'"},{"n":"Talmidim Hashluchim","p":"✈️","img":"fb_shluchim_2","f":"Bochurim sent to strengthen a yeshiva far away for two years.","s":"Derher, Nissan 5782: 'Down Under'"}]},{"title":"Merkos Shlichus stories","b":{"T0":"A plane problem made the Rebbe's wish come true","T1":"A bris for eighteen people","M0":"On the Caribbean","VL0":"A question about flying","VR0":"The Rebbe answered or praised it","B":"Where it never gets dark in summer"},"cards":[{"n":"Maracaibo","p":"🛬","img":"fb_shluchim_8","f":"A mechanical problem forced the plane to stop in Maracaibo, so the bochurim visited a second city in Venezuela, as the Rebbe had asked.","s":"Derher, Menachem Av 5776: 'One Spark at a Time'"},{"n":"Barbados","p":"🏝️","img":"fb_shluchim_4","f":"The Rebbe called the bris 'super-natural success' and honored the children at hakafos.","s":"Derher, Menachem Av 5776: 'One Spark at a Time'"},{"n":"Alaska","p":"🛩️","img":"fb_shluchim_9","f":"Asked when to daven where it never gets dark, the Rebbe said to follow 770's times. He said no to flying a single-engine plane to the pipeline workers.","s":"Derher, Menachem Av 5776: 'One Spark at a Time'"}]},{"title":"Down Under","b":{"T0":"Opened a yeshiva first in Shepparton","T1":"Chosen on 7 Adar I 5727","M0":"Linked to the yeshiva in Melbourne","VL0":"Sent by the Frierdiker Rebbe","VR0":"Got matzah from the Rebbe before Pesach","M1":"Settled or served in Australia"},"cards":[{"n":"Rabbi Serebryanski","p":"🏫","img":"fb_shluchim_11","f":"He opened a small yeshiva in Shepparton, then in Melbourne.","s":"Derher, Nissan 5782: 'Down Under'"},{"n":"The six bochurim","p":"👥","img":"fb_shluchim_2","f":"Avrohom Altein, Leibel Kaplan, Hirshel Lipsker, Shlomo Majesky, Hirshel Marozov and Yosef Minkowitz.","s":"Derher, Nissan 5782: 'Down Under'"},{"n":"The nine families","p":"🦘","img":"fb_shluchim_1","f":"Refugee families the Frierdiker Rebbe sent to Australia in 5709.","s":"Derher, Nissan 5782: 'Down Under'"},{"n":"The afikoman of 5729","p":"🫓","img":"none","f":"Before Pesach 5729 the Rebbe gave each shliach a full matzah and shared his afikoman, saying, 'They are the members of my family.'","s":"Derher, Nissan 5782: 'Down Under'"}]},{"title":"Shluchim everywhere","b":{"T0":"About 400 bochurim each summer","T1":"Began with about 65 shluchim","M0":"Happens every year","VL0":"Started by meeting Merkos bochurim","VR0":"Shluchim in America","M1":"A shliach to a U.S. state far from New York","VL1":"Sent on shlichus by the Rebbe","VR1":"Rabbi Cunin wanted him in California","B":"Led the first bochurim to Australia"},"cards":[{"n":"Merkos Shlichus today","p":"🌎","img":"fb_shluchim_12","f":"About 400 bochurim go each summer, compared with ten in the early years.","s":"Derher, Menachem Av 5776: 'One Spark at a Time'"},{"n":"The Kinus HaShluchim","p":"🤝","img":"fb_rd_kinus_4","f":"The first conference had about 65 shluchim from the US and Canada.","s":"Chabad.org: History of the Kinus HaShluchim"},{"n":"Rabbi Moshe Feller","p":"❄️","img":"fb_shluchim_6","f":"He met two Merkos bochurim as a teen and later became shliach to Minnesota.","s":"Derher, Menachem Av 5776: 'One Spark at a Time'"},{"n":"Rabbi Shlomo Cunin","p":"🌴","img":"fb_shluchim_7","f":"The Rebbe's shliach to California.","s":"Derher, Menachem Av 5780"},{"n":"Rabbi Leibel Kaplan","p":"🕯️","img":"none","f":"He led the first Talmidim Hashluchim to Australia. When Rabbi Cunin asked for him, the Rebbe said, 'I am holding him for myself.'","s":"Derher, Menachem Av 5780"}]}],"tanya":[{"title":"Names of the Tanya","b":{"T0":"'Collected sayings'","T1":"A book for the in-between person","M0":"A name of the Tanya"},"cards":[{"n":"Likkutei Amarim","p":"📘","img":"fb_tanya_7","f":"The title on the Tanya's title page.","s":"Tanya, title page"},{"n":"Sefer shel Beinonim","p":"⚖️","img":"fb_tanya_2","f":"The Tanya is also called the book of the beinonim, those in between.","s":"Tanya, title page"}]},{"title":"Tanyas for soldiers","b":{"T0":"Held up by the Rebbe at a farbrengen","T1":"Camouflage covers","M0":"Printed for or near an army","VL0":"In the Middle East","VR0":"During fighting","B":"A shell destroyed the press"},"cards":[{"n":"Beirut","p":"🛡️","img":"fb_tanya_4","f":"The Rebbe held up a Beirut Tanya on Yud-Gimmel Tammuz 5742.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"Grenada","p":"🎖️","img":"fb_tanya_5","f":"Printed for the US Army with the Defense Department symbol.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"Iran","p":"💥","img":"fb_tanya_6","f":"After printing, a shell hit the press building.","s":"Derher, Adar II 5776: 'Tanya to the World'"}]},{"title":"Before Kol Nidrei","b":{"T0":"Two editions on the same day","T1":"Printed in a Christian school","M0":"Reached the Rebbe before Kol Nidrei","VL0":"Two editions","VR0":"A country with hardly any Jews","M1":"Took a long time to get permission"},"cards":[{"n":"Erev Yom Kippur 5739","p":"⏱️","img":"fb_tanya_3","f":"Two editions printed in one day, the first copy in the Rebbe's hands before Kol Nidrei.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"Lebanon, 5739","p":"🏔️","img":"fb_tanya_13","f":"Rabbi Yosef Gerlitzky of Tzfas printed in a Christian school in Lebanon and flew the copies to the Rebbe for Kol Nidrei.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"Egypt","p":"🐪","img":"fb_tanya_8","f":"Printing in Cairo and Alexandria took about two years of permits; two editions were printed.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"China","p":"🏯","img":"fb_tanya_9","f":"Censors had to review an English translation first, and then printing was approved.","s":"Derher, Adar II 5776: 'Tanya to the World'"}]},{"title":"Thousands of editions","b":{"T0":"Its number matches the year 5744","T1":"Seventeen new editions in one Shabbos","M0":"In 5744","VL0":"Asked for or praised by the Rebbe","VR0":"Lots of people took part","M1":"Involved giving dollars","VL1":"Far from 770","VR1":"Printed in a home of Chabad","B":"Edition 3,899, in 5752"},"cards":[{"n":"Edition 744","p":"🔢","img":"fb_tanya_7","f":"With the title pages of all earlier editions, for Yud-Aleph Nissan 5744.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"Parshas Bo 5744","p":"🎊","img":"none","f":"Seventeen new editions from Eretz Yisroel arrived in 770 that Shabbos, and the Rebbe held a special farbrengen.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"Brazil","p":"🇧🇷","img":"fb_tanya_10","f":"Rabbi Shabse Alpern brought 100 editions; the Rebbe gave each of them $50 for tzedakah.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"The Crown Heights Tanya","p":"🏙️","img":"fb_seven70_0","f":"Each resident gave a dollar to print a Tanya in the upper floors of 770.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"The former Soviet Union","p":"🪆","img":"fb_tanya_11","f":"The 3,899th edition was printed there in 5752, and the Rebbe asked for about 100 more before Chanukah ended.","s":"Derher, Adar II 5776: 'Tanya to the World'"}]}],"farbrengens":[{"title":"At the farbrengen","b":{"T0":"A talk, often on the parsha or the day","T1":"Everyone stands","M0":"Said by the Rebbe at a farbrengen"},"cards":[{"n":"A sicha","p":"🗣️","img":"fb_rd_farb_iyar_2","f":"The first sichos usually spoke about the parsha, the day, the month or the Yom Tov.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"},{"n":"A maamar","p":"📜","img":"fb_farbrengens_3","f":"A Chassidic discourse; everyone stood while the Rebbe said it.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"}]},{"title":"Farbrengen halls","b":{"T0":"Closest to 770","T1":"Farthest from 770","M0":"A hall used for farbrengens","VL0":"Hosted a Purim farbrengen","VR0":"Used for five farbrengens","B":"The last farbrengen held in a hall"},"cards":[{"n":"Gayheart Hall","p":"🏢","img":"fb_farbrengens_10","f":"At Nostrand Avenue and Eastern Parkway; the most-used hall, with eight farbrengens.","s":"Derher, Adar 5780: 'Farbrengen Venues'"},{"n":"Biltmore Hall","p":"🚌","img":"fb_farbrengens_2","f":"On Church Avenue near Flatbush; five farbrengens.","s":"Derher, Adar 5780: 'Farbrengen Venues'"},{"n":"Albany Manor","p":"🎭","img":"fb_farbrengens_4","f":"Five farbrengens, the last one on Purim 5720.","s":"Derher, Adar 5780: 'Farbrengen Venues'"}]},{"title":"Will there be a farbrengen?","b":{"T0":"From 5725 to 5748","T1":"Encouraged during davening","M0":"A sign a farbrengen was coming","VL0":"On Shabbos","VR0":"In 770's shul","M1":"About the crowd"},"cards":[{"n":"A Rashi announced","p":"📖","img":"fb_rd_farb_tishrei_14","f":"From 5725 to 5748 the Rebbe discussed a Rashi at Shabbos farbrengens, so announcing a Rashi meant a farbrengen.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"},{"n":"Singing at Ha'aderes","p":"🎶","img":"fb_farbrengens_12","f":"Encouraging the singing of Ha'aderes V'haemuna signaled a farbrengen.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"},{"n":"A surprise after musaf","p":"⏰","img":"fb_farbrengens_11","f":"Some Shabbos farbrengens were announced only after musaf, and few people were there.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"},{"n":"Coming at 5 a.m.","p":"🌅","img":"fb_farbrengens_1","f":"In the early 5720s people came to 770 at 5 or 6 a.m. to get a spot.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"}]},{"title":"Farbrengen dates","b":{"T0":"The Alter Rebbe's release","T1":"The day the Rebbe accepted the nesius","M0":"A yearly major farbrengen","VL0":"Tied to a tzaddik's yahrzeit or release","VR0":"Tied to the Frierdiker Rebbe","M1":"In the summer","VL1":"Tied to the Rebbe's own family","VR1":"A Rebbe's birthday","B":"Held only from 5731 to 5745"},"cards":[{"n":"Yud-Tes Kislev","p":"🎉","img":"fb_rd_yudtes_26","f":"The Rosh Hashanah of Chassidus, the Alter Rebbe's release.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"},{"n":"Yud Shevat","p":"👑","img":"fb_rd_farb_elul_20","f":"The Frierdiker Rebbe's yahrtzeit, and the day the Rebbe accepted the nesius in 5711.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"},{"n":"Chof Av","p":"🕯️","img":"fb_farbrengens_8","f":"The yahrtzeit of the Rebbe's father, Rabbi Levi Yitzchak.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"},{"n":"Yud-Beis Tammuz","p":"🗝️","img":"fb_rd_yudbeis_0","f":"The Frierdiker Rebbe's release from prison, and his birthday.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"},{"n":"Yud-Aleph Nissan","p":"🎂","img":"fb_farbrengens_7","f":"The Rebbe's birthday; yearly farbrengens were held on it from 5731 to 5745.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"}]}],"seven70":[{"title":"Rooms of 770","b":{"T0":"The Rebbe worked there for 47 years","T1":"Where the Rebbe accepted the nesius","M0":"In the original 770 building"},"cards":[{"n":"The Rebbe's room","p":"🚪","img":"fb_seven70_9","f":"The Rebbe's office and yechidus room for 47 years.","s":"Derher, Nissan 5775: 'The Heartbeat of Lubavitch'"},{"n":"The small zal","p":"🪑","img":"fb_seven70_3","f":"The upstairs zal where the Rebbe accepted the nesius on Yud Shevat 5711.","s":"Derher, Nissan 5775: 'The Heartbeat of Lubavitch'"}]},{"title":"The Rebbe's daily path","b":{"T0":"The hallway outside the Rebbe's room","T1":"Part of the routine after Shmini Atzeres 5738","M0":"Part of the Rebbe's daily path","VL0":"On the way to and from the Rebbe's room","VR0":"Changed for the Rebbe's needs","B":"Used from 25 Adar I 5746"},"cards":[{"n":"Gan Eden HaTachton","p":"🚶","img":"fb_rd_farb_tishrei_44","f":"The corridor outside the Rebbe's room, where panim and lekach were given.","s":"Derher, Nissan 5775: 'The Heartbeat of Lubavitch'"},{"n":"The elevator","p":"🛗","img":"fb_seven70_8","f":"After the heart attack of Shmini Atzeres 5738 it became part of the Rebbe's weekday routine.","s":"Derher, Nissan 5775: 'The Heartbeat of Lubavitch'"},{"n":"The side entrance","p":"🚗","img":"fb_seven70_10","f":"From 25 Adar I 5746 the Rebbe used the side entrance, closer to his car.","s":"Derher, Iyar 5775: 'Beis Chayeinu', part 2"}]},{"title":"Around 770","b":{"T0":"About fifty chuppahs, with the Rebbe as mesader kiddushin","T1":"The Rebbe stayed there on Shabbos from 5743","M0":"Next to the original building","VL0":"Added or changed in the 5720s","VR0":"Full of seforim","M1":"Something you pass in the hallway"},"cards":[{"n":"The shalash","p":"⛺","img":"fb_seven70_3","f":"About fifty chuppahs took place in the courtyard between 5714 and 5720.","s":"Derher, Iyar 5775: 'Beis Chayeinu', part 2"},{"n":"The library","p":"📚","img":"fb_seven70_4","f":"Bought in 5726; from 5743 the Rebbe and Rebbetzin stayed there on Shabbos and Yom Tov.","s":"Derher, Nissan 5775: 'The Heartbeat of Lubavitch'"},{"n":"The pushka","p":"🪙","img":"fb_seven70_11","f":"Installed in 5723 for Keren Schneur.","s":"Derher, Nissan 5775: 'The Heartbeat of Lubavitch'"},{"n":"The Kehos showcase","p":"🪟","img":"fb_seven70_13","f":"A display case of seforim, built in 5714.","s":"Derher, Nissan 5775: 'The Heartbeat of Lubavitch'"}]},{"title":"Growing 770","b":{"T0":"Bochurim knocked down the last wall on Hoshana Rabba","T1":"Finished on Erev Rosh Hashanah 5734","M0":"Finished just before a Yom Tov","VL0":"Grew the shul downstairs","VR0":"Built onto the neighbors' land","M1":"Started after a special Chabad date","VL1":"Making room for everyone who wants to come","VR1":"From 5751–5752","B":"Published on 20 Cheshvan 5752"},"cards":[{"n":"The second expansion","p":"🔨","img":"fb_seven70_5","f":"Bochurim tore down the last wall on Hoshana Rabba 5728, in time for Simchas Torah.","s":"Derher, Iyar 5775: 'Beis Chayeinu', part 2"},{"n":"The third expansion","p":"🏗️","img":"fb_seven70_5","f":"784 and 788 were joined; finished just before Erev Rosh Hashanah 5734.","s":"Derher, Iyar 5775: 'Beis Chayeinu', part 2"},{"n":"The first expansion","p":"🧱","img":"fb_seven70_6","f":"Decided after the Yud-Beis Tammuz 5720 farbrengen; the Rebbe wished 770 could hold 5,000, and later 10,000.","s":"Derher, Iyar 5775: 'Beis Chayeinu', part 2"},{"n":"The fourth expansion","p":"🏢","img":"fb_seven70_6","f":"Construction north of 770 began on 11 Nissan 5751.","s":"Derher, Iyar 5775: 'Beis Chayeinu', part 2"},{"n":"Kuntres Beis Rabbeinu Shebebavel","p":"📄","img":"fb_seven70_7","f":"770 is Beis Rabbeinu, and must be expanded to fit all who want to come.","s":"Derher, Iyar 5775: 'Beis Chayeinu', part 2"}]}],"igros":[{"title":"Answers from the Rebbe","b":{"T0":"In the Rebbe's own handwriting","T1":"Drafted by a secretary, edited by the Rebbe","M0":"An answer from the Rebbe"},"cards":[{"n":"A maaneh","p":"✍️","img":"fb_igros_10","f":"A short answer in the Rebbe's own hand, often written on the person's letter.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"A typed letter","p":"⌨️","img":"fb_igros_3","f":"Drafted in mazkirus, edited and usually signed by the Rebbe.","s":"Derher, Tammuz 5776: 'Guidance for Life'"}]},{"title":"In mazkirus","b":{"T0":"Drafted most Hebrew and Yiddish letters","T1":"Drafted English and Russian letters","M0":"Drafted letters after the nesius","VL0":"Worked on letters in Hebrew","VR0":"Worked with the Rebbe for decades","B":"Typed the standard simcha letters"},"cards":[{"n":"Rabbi Moshe Leib Rodstein","p":"🖋️","img":"fb_igros_4","f":"He drafted most of the Hebrew and Yiddish letters until 5728.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"Rabbi Nissan Mindel","p":"📝","img":"fb_igros_11","f":"He drafted the English and Russian letters for close to forty years.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"Rabbi Shalom Mendel Simpson","p":"🎉","img":"fb_igros_2","f":"From 5711 he typed the standard letters for simchos, which the Rebbe signed.","s":"Derher, Tammuz 5776: 'Guidance for Life'"}]},{"title":"How a letter was made","b":{"T0":"Carbon paper made three at once","T1":"The Rebbe refused this shortcut","M0":"How letters were copied or signed","VL0":"Part of the letter-writing work","VR0":"About the Rebbe's signature","M1":"The Rebbe's personal mail"},"cards":[{"n":"Three copies","p":"📄","img":"fb_igros_8","f":"Drafts were typed with carbon paper, making three copies; the Rebbe's edits were copied onto the archive copy.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"No rubber stamp","p":"🚫","img":"fb_igros_9","f":"The Rebbe rejected signing letters with a rubber stamp.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"Five or six hours a week","p":"⏳","img":"fb_igros_11","f":"Rabbi Mindel estimated the Rebbe spent five to six hours a week on personal mail.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"Signing personally","p":"✒️","img":"fb_igros_10","f":"The Rebbe signed letters about personal requests or special Torah content himself.","s":"Derher, Tammuz 5776: 'Guidance for Life'"}]},{"title":"Printing the letters","b":{"T0":"Published in 5747","T1":"650 copies sold at its launch","M0":"A volume of Igros Kodesh","VL0":"Printed by date, as the Rebbe ruled","VR0":"Linked to volume 10","M1":"The Rebbe's rule or question about the letters","VL1":"A rule for printing the letters","VR1":"Something the Rebbe said about the letters","B":"Some letters must never be printed"},"cards":[{"n":"Volume 1","p":"📗","img":"fb_igros_6","f":"The first volume of the Rebbe's own letters.","s":"Anash.org"},{"n":"Volume 10","p":"📙","img":"fb_igros_7","f":"650 copies sold on the spot at its launch.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"Printed by date","p":"📅","img":"fb_igros_5","f":"The Rebbe ruled that Igros be printed by date, not by topic.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"'Are people learning them?'","p":"❓","img":"fb_igros_13","f":"In 5749 the Rebbe asked whether anyone was learning the letters, since he had received no questions about them.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"Private letters","p":"🔒","img":"fb_igros_0","f":"The Rebbe insisted that private letters not be published.","s":"Derher, Tammuz 5776: 'Guidance for Life'"}]}],"russia":[{"title":"Helping Soviet Jews","b":{"T0":"Sent packages to Russian Jews","T1":"Left on trains with Polish papers","M0":"Helped Jews of the Soviet Union"},"cards":[{"n":"Ezras Achim","p":"📦","img":"fb_russia_3","f":"From 5724 until Communism fell it sent packages, shluchim and money.","s":"Derher, Teves 5780: Ezras Achim"},{"n":"The Eshalonen","p":"🚂","img":"fb_russia_1","f":"The great escape of Chassidim after the war.","s":"Derher, Adar 5781"}]},{"title":"Smuggling for a sofer","b":{"T0":"Hidden in a shoe-polish tin","T1":"Wrapped around glass jars","M0":"Smuggled into the Soviet Union","VL0":"Disguised by Rabbi Gutnick","VR0":"Brought for a sofer or shochet","B":"A shochet's knife called a cheese cutter"},"cards":[{"n":"Safrus ink","p":"🖤","img":"fb_russia_4","f":"Ink for a sofer, described at the airport as shoe polish.","s":"Derher, Teves 5780: Ezras Achim"},{"n":"Parchment","p":"📜","img":"fb_russia_10","f":"Wrapped around glass jars so it wouldn't be found.","s":"Derher, Teves 5780: Ezras Achim"},{"n":"A chalaf","p":"🔪","img":"none","f":"A shechita knife, passed off as a cheese cutter.","s":"Derher, Teves 5780: Ezras Achim"}]},{"title":"Binyomin Katz's trip","b":{"T0":"Greeted by an informer at the main shul","T1":"Jews blocked trucks from taking their shul","M0":"On Binyomin Katz's 5726 trip","VL0":"Linked to the Moscow Chassidim","VR0":"In the Caucasus or Central Asia","M1":"Not on his official tour"},"cards":[{"n":"Moscow","p":"🏛️","img":"fb_russia_2","f":"An informer greeted him at the main shul; he learned to avoid that man.","s":"Derher, Adar 5775: 'A Crack in the Iron Curtain'"},{"n":"Tbilisi","p":"⛪","img":"fb_russia_7","f":"Georgian Jews told him how they had blocked trucks from seizing their shul under Stalin.","s":"Derher, Adar 5775: 'A Crack in the Iron Curtain'"},{"n":"Rostov","p":"🕯️","img":"fb_russia_9","f":"He visited the Ohel of the Rebbe Rashab on behalf of the Moscow Chassidim.","s":"Derher, Adar 5775: 'A Crack in the Iron Curtain'"},{"n":"Tashkent","p":"🕌","img":"fb_russia_8","f":"An unofficial stop, where he gave the community his own copy of the Rebbe's maamarim.","s":"Derher, Adar 5775: 'A Crack in the Iron Curtain'"}]},{"title":"People of the underground","b":{"T0":"Got out in 5724 and urged sending packages","T1":"Ran a secret minyan in a fifth-floor apartment","M0":"Lived in the Soviet underground","VL0":"Crossed the Iron Curtain","VR0":"Became frum under the Soviets","M1":"Helped by Ezras Achim","VL1":"In Moscow","VR1":"Kept Yiddishkeit under the Communists","B":"Warned shluchim not to talk in shul"},"cards":[{"n":"Reb Mendel Futerfas","p":"🧔","img":"fb_russia_12","f":"He received an exit visa in 5724 and urged New York anash to send packages.","s":"Derher, Teves 5780: Ezras Achim"},{"n":"Reb Yitzchok Kogan","p":"🏢","img":"fb_russia_13","f":"He ran a secret Friday-night minyan in his fifth-floor apartment in Leningrad.","s":"Derher, Teves 5780: Ezras Achim"},{"n":"Rabbi Berel Lazar","p":"🕍","img":"fb_russia_6","f":"Among the first shluchim couples to move to Russia, sent with Ezras Achim's support.","s":"Derher, Teves 5780: Ezras Achim"},{"n":"Prof. Yirmiyahu Branover","p":"🔬","img":"none","f":"Ezras Achim paid the huge fee the Soviets charged him to emigrate.","s":"Derher, Teves 5780: Ezras Achim"},{"n":"Reb Mottel der Shochet","p":"🔪","img":"none","f":"A member of the Moscow underground who warned shluchim not to talk in shul.","s":"Derher, Teves 5780: Ezras Achim"}]}]};
+const LINKSR={"mivtzoim":[{"title":"Tefillin everywhere","b":{"T0":"'Tanks against assimilation'","T1":"Began right after the Six-Day War","M0":"Helping Jews put on tefillin"},"cards":[{"n":"The Mitzvah Tanks","p":"🚚","img":"fb_mivtzoim_8","f":"The Rebbe told Rabbi Krinsky to tell the New York Times: 'These are the tanks against assimilation.'","s":"Derher, Kislev 5780: 'The Mitzvah Tanks'"},{"n":"The Kosel tefillin stand","p":"🧱","img":"fb_mivtzoim_9","f":"As soon as the Kosel was liberated, bochurim began putting tefillin on with Jews there.","s":"Derher, Iyar 5777: 'Reconnecting'"}]},{"title":"Added after the first five","b":{"T0":"Every girl, from when she can say the bracha","T1":"A fund paid half the cost","M0":"Added after the first five mivtzoim","VL0":"Starts with young children","VR0":"Money set aside to help families","B":"5737 was declared its year"},"cards":[{"n":"Neshek","p":"🕯️","img":"fb_mivtzoim_4","f":"Shabbos and Yom Tov candles for every woman and girl.","s":"Derher, Tammuz 5780: 'The Ten Mivtzoim'"},{"n":"Mivtza Kashrus","p":"🍽️","img":"fb_mivtzoim_5","f":"Donors paid half the cost of kashering kitchens, and the Rebbe asked others to set up funds too.","s":"Derher, Tammuz 5780: 'The Ten Mivtzoim'"},{"n":"Mivtza Chinuch","p":"🏫","img":"fb_mivtzoim_6","f":"10% of places in Jewish schools tuition-free; 5737 was Shnas HaChinuch.","s":"Derher, Tammuz 5780: 'The Ten Mivtzoim'"}]},{"title":"The Rebbe and the tankistim","b":{"T0":"Said for the New York Times","T1":"A father asked to keep his son home","M0":"In the summer of 5734","VL0":"The Rebbe explains what the tanks are for","VR0":"Honoring the tankistim","M1":"In 5735"},"cards":[{"n":"'Tanks against assimilation'","p":"📰","img":"fb_rd_tanks_0","f":"The trucks became 'Mitzvah Tanks' and the bochurim 'tankistim', names the Rebbe chose.","s":"Derher, Kislev 5780: 'The Mitzvah Tanks'"},{"n":"'He is a tankist!'","p":"🧒","img":"fb_rd_tanks_1","f":"On Shiva Asar B'Tammuz a father asked the Rebbe to keep his sick son off the tank; the Rebbe answered, 'He is a tankist!'","s":"Derher, Kislev 5780: 'The Mitzvah Tanks'"},{"n":"'I am going with every tankist'","p":"🗣️","img":"fb_mivtzoim_12","f":"When someone called the tankistim a 'terror brigade', the Rebbe said on Yud Shevat 5735: 'I am going with every one of the tankistim!'","s":"Derher, Kislev 5780: 'The Mitzvah Tanks'"},{"n":"A hakafa for the tankistim","p":"💃","img":"fb_mivtzoim_13","f":"On Simchas Torah 5735 the Rebbe dedicated a hakafa to the tankistim.","s":"Derher, Kislev 5780: 'The Mitzvah Tanks'"}]},{"title":"More of the ten","b":{"T0":"One possuk and one saying of Chazal for soldiers","T1":"A kosher one on every door","M0":"Among the first five, 5734","VL0":"All about learning and seforim","VR0":"Written by a sofer on parchment","M1":"Children get something of their own","VL1":"Something every shul should have","VR1":"About uniting all Jews","B":"Announced on Chai Elul 5736"},"cards":[{"n":"Mivtza Torah","p":"📖","img":"fb_mivtzoim_13","f":"Each person should set a time to learn Torah every day.","s":"Derher, Tammuz 5780: 'The Ten Mivtzoim'"},{"n":"Mivtza Mezuzah","p":"📜","img":"fb_mivtzoim_2","f":"A kosher mezuzah on every door, checked regularly.","s":"Derher, Tammuz 5780: 'The Ten Mivtzoim'"},{"n":"Bayis Malei Sefarim","p":"📚","img":"fb_mivtzoim_3","f":"Children should have seforim of their own, and every community building a Torah library.","s":"Derher, Tammuz 5780: 'The Ten Mivtzoim'"},{"n":"The children's Sefer Torah","p":"✍️","img":"fb_mivtzoim_7","f":"Every child buys a letter, so all Jewish children are joined in one Sefer Torah.","s":"Derher, Tammuz 5780: 'The Ten Mivtzoim'"},{"n":"Ahavas Yisroel","p":"❤️","img":"fb_mivtzoim_12","f":"Love every Jew like yourself; every shul and study group should have a free-loan fund.","s":"Derher, Tammuz 5780: 'The Ten Mivtzoim'"}]}],"shluchim":[{"title":"Bochurim on shlichus","b":{"T0":"For the summer","T1":"For two years, without leaving for a day","M0":"Bochurim sent by the Rebbe"},"cards":[{"n":"Merkos Shlichus","p":"🧳","img":"fb_shluchim_0","f":"Each summer bochurim travel to visit far-off Jewish communities.","s":"Derher, Menachem Av 5776: 'One Spark at a Time'"},{"n":"Talmidim Hashluchim","p":"✈️","img":"fb_shluchim_2","f":"Bochurim sent to strengthen a yeshiva far away for two years.","s":"Derher, Nissan 5782: 'Down Under'"}]},{"title":"Merkos Shlichus stories","b":{"T0":"A plane problem made the Rebbe's wish come true","T1":"A bris for eighteen people","M0":"On the Caribbean","VL0":"A question about flying","VR0":"The Rebbe answered or praised it","B":"Where it never gets dark in summer"},"cards":[{"n":"Maracaibo","p":"🛬","img":"fb_shluchim_8","f":"A mechanical problem forced the plane to stop in Maracaibo, so the bochurim visited a second city in Venezuela, as the Rebbe had asked.","s":"Derher, Menachem Av 5776: 'One Spark at a Time'"},{"n":"Barbados","p":"🏝️","img":"fb_shluchim_4","f":"The Rebbe called the bris 'super-natural success' and honored the children at hakafos.","s":"Derher, Menachem Av 5776: 'One Spark at a Time'"},{"n":"Alaska","p":"🛩️","img":"fb_shluchim_9","f":"Asked when to daven where it never gets dark, the Rebbe said to follow 770's times. He said no to flying a single-engine plane to the pipeline workers.","s":"Derher, Menachem Av 5776: 'One Spark at a Time'"}]},{"title":"Down Under","b":{"T0":"Opened a yeshiva first in Shepparton","T1":"Chosen on 7 Adar I 5727","M0":"Linked to the yeshiva in Melbourne","VL0":"Sent by the Frierdiker Rebbe","VR0":"Got matzah from the Rebbe before Pesach","M1":"Settled or served in Australia"},"cards":[{"n":"Rabbi Serebryanski","p":"🏫","img":"fb_shluchim_11","f":"He opened a small yeshiva in Shepparton, then in Melbourne.","s":"Derher, Nissan 5782: 'Down Under'"},{"n":"The six bochurim","p":"👥","img":"fb_shluchim_2","f":"Avrohom Altein, Leibel Kaplan, Hirshel Lipsker, Shlomo Majesky, Hirshel Marozov and Yosef Minkowitz.","s":"Derher, Nissan 5782: 'Down Under'"},{"n":"The nine families","p":"🦘","img":"fb_shluchim_1","f":"Refugee families the Frierdiker Rebbe sent to Australia in 5709.","s":"Derher, Nissan 5782: 'Down Under'"},{"n":"The afikoman of 5729","p":"🫓","img":"none","f":"Before Pesach 5729 the Rebbe gave each shliach a full matzah and shared his afikoman, saying, 'They are the members of my family.'","s":"Derher, Nissan 5782: 'Down Under'"}]},{"title":"Shluchim everywhere","b":{"T0":"About 400 bochurim each summer","T1":"Began with about 65 shluchim","M0":"Happens every year","VL0":"Started by meeting Merkos bochurim","VR0":"Shluchim in America","M1":"A shliach to a U.S. state far from New York","VL1":"Sent on shlichus by the Rebbe","VR1":"Rabbi Cunin wanted him in California","B":"Led the first bochurim to Australia"},"cards":[{"n":"Merkos Shlichus today","p":"🌎","img":"fb_shluchim_12","f":"About 400 bochurim go each summer, compared with ten in the early years.","s":"Derher, Menachem Av 5776: 'One Spark at a Time'"},{"n":"The Kinus HaShluchim","p":"🤝","img":"fb_rd_kinus_4","f":"The first conference had about 65 shluchim from the US and Canada.","s":"Chabad.org: History of the Kinus HaShluchim"},{"n":"Rabbi Moshe Feller","p":"❄️","img":"fb_shluchim_6","f":"He met two Merkos bochurim as a teen and later became shliach to Minnesota.","s":"Derher, Menachem Av 5776: 'One Spark at a Time'"},{"n":"Rabbi Shlomo Cunin","p":"🌴","img":"fb_shluchim_7","f":"The Rebbe's shliach to California.","s":"Derher, Menachem Av 5780"},{"n":"Rabbi Leibel Kaplan","p":"🕯️","img":"none","f":"He led the first Talmidim Hashluchim to Australia. When Rabbi Cunin asked for him, the Rebbe said, 'I am holding him for myself.'","s":"Derher, Menachem Av 5780"}]}],"tanya":[{"title":"Names of the Tanya","b":{"T0":"'Collected sayings'","T1":"A book for the in-between person","M0":"A name of the Tanya"},"cards":[{"n":"Likkutei Amarim","p":"📘","img":"fb_tanya_7","f":"The title on the Tanya's title page.","s":"Tanya, title page"},{"n":"Sefer shel Beinonim","p":"⚖️","img":"fb_tanya_2","f":"The Tanya is also called the book of the beinonim, those in between.","s":"Tanya, title page"}]},{"title":"Tanyas for soldiers","b":{"T0":"Held up by the Rebbe at a farbrengen","T1":"Camouflage covers","M0":"Printed for or near an army","VL0":"In the Middle East","VR0":"During fighting","B":"A shell destroyed the press"},"cards":[{"n":"Beirut","p":"🛡️","img":"fb_tanya_4","f":"The Rebbe held up a Beirut Tanya on Yud-Gimmel Tammuz 5742.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"Grenada","p":"🎖️","img":"fb_tanya_5","f":"Printed for the US Army with the Defense Department symbol.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"Iran","p":"💥","img":"fb_tanya_6","f":"After printing, a shell hit the press building.","s":"Derher, Adar II 5776: 'Tanya to the World'"}]},{"title":"Before Kol Nidrei","b":{"T0":"Two editions on the same day","T1":"Printed in a Christian school","M0":"Reached the Rebbe before Kol Nidrei","VL0":"Two editions","VR0":"A country with hardly any Jews","M1":"Took a long time to get permission"},"cards":[{"n":"Erev Yom Kippur 5739","p":"⏱️","img":"fb_tanya_3","f":"Two editions printed in one day, the first copy in the Rebbe's hands before Kol Nidrei.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"Lebanon, 5739","p":"🏔️","img":"fb_tanya_13","f":"Rabbi Yosef Gerlitzky of Tzfas printed in a Christian school in Lebanon and flew the copies to the Rebbe for Kol Nidrei.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"Egypt","p":"🐪","img":"fb_tanya_8","f":"Printing in Cairo and Alexandria took about two years of permits; two editions were printed.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"China","p":"🏯","img":"fb_tanya_9","f":"Censors had to review an English translation first, and then printing was approved.","s":"Derher, Adar II 5776: 'Tanya to the World'"}]},{"title":"Thousands of editions","b":{"T0":"Its number matches the year 5744","T1":"Seventeen new editions in one Shabbos","M0":"In 5744","VL0":"Asked for or praised by the Rebbe","VR0":"Lots of people took part","M1":"Involved giving dollars","VL1":"Far from 770","VR1":"Printed in a home of Chabad","B":"Edition 3,899, in 5752"},"cards":[{"n":"Edition 744","p":"🔢","img":"fb_tanya_7","f":"With the title pages of all earlier editions, for Yud-Aleph Nissan 5744.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"Parshas Bo 5744","p":"🎊","img":"none","f":"Seventeen new editions from Eretz Yisroel arrived in 770 that Shabbos, and the Rebbe held a special farbrengen.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"Brazil","p":"🇧🇷","img":"fb_tanya_10","f":"Rabbi Shabse Alpern brought 100 editions; the Rebbe gave each of them $50 for tzedakah.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"The Crown Heights Tanya","p":"🏙️","img":"fb_seven70_0","f":"Each resident gave a dollar to print a Tanya in the upper floors of 770.","s":"Derher, Adar II 5776: 'Tanya to the World'"},{"n":"The former Soviet Union","p":"🪆","img":"fb_tanya_11","f":"The 3,899th edition was printed there in 5752, and the Rebbe asked for about 100 more before Chanukah ended.","s":"Derher, Adar II 5776: 'Tanya to the World'"}]}],"farbrengens":[{"title":"At the farbrengen","b":{"T0":"A talk, often on the parsha or the day","T1":"Everyone stands","M0":"Said by the Rebbe at a farbrengen"},"cards":[{"n":"A sicha","p":"🗣️","img":"fb_rd_farb_iyar_2","f":"The first sichos usually spoke about the parsha, the day, the month or the Yom Tov.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"},{"n":"A maamar","p":"📜","img":"fb_farbrengens_3","f":"A Chassidic discourse; everyone stood while the Rebbe said it.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"}]},{"title":"Farbrengen halls","b":{"T0":"Closest to 770","T1":"Farthest from 770","M0":"A hall used for farbrengens","VL0":"Hosted a Purim farbrengen","VR0":"Used for five farbrengens","B":"The last farbrengen held in a hall"},"cards":[{"n":"Gayheart Hall","p":"🏢","img":"fb_farbrengens_10","f":"At Nostrand Avenue and Eastern Parkway; the most-used hall, with eight farbrengens.","s":"Derher, Adar 5780: 'Farbrengen Venues'"},{"n":"Biltmore Hall","p":"🚌","img":"fb_farbrengens_2","f":"On Church Avenue near Flatbush; five farbrengens.","s":"Derher, Adar 5780: 'Farbrengen Venues'"},{"n":"Albany Manor","p":"🎭","img":"fb_farbrengens_4","f":"Five farbrengens, the last one on Purim 5720.","s":"Derher, Adar 5780: 'Farbrengen Venues'"}]},{"title":"Will there be a farbrengen?","b":{"T0":"From 5725 to 5748","T1":"Encouraged during davening","M0":"A sign a farbrengen was coming","VL0":"On Shabbos","VR0":"In 770's shul","M1":"About the crowd"},"cards":[{"n":"A Rashi announced","p":"📖","img":"fb_rd_farb_tishrei_14","f":"From 5725 to 5748 the Rebbe discussed a Rashi at Shabbos farbrengens, so announcing a Rashi meant a farbrengen.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"},{"n":"Singing at Ha'aderes","p":"🎶","img":"fb_farbrengens_12","f":"Encouraging the singing of Ha'aderes V'haemuna signaled a farbrengen.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"},{"n":"A surprise after musaf","p":"⏰","img":"fb_farbrengens_11","f":"Some Shabbos farbrengens were announced only after musaf, and few people were there.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"},{"n":"Coming at 5 a.m.","p":"🌅","img":"fb_farbrengens_1","f":"In the early 5720s people came to 770 at 5 or 6 a.m. to get a spot.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"}]},{"title":"Farbrengen dates","b":{"T0":"The Alter Rebbe's release","T1":"The day the Rebbe accepted the nesius","M0":"A yearly major farbrengen","VL0":"Tied to a tzaddik's yahrzeit or release","VR0":"Tied to the Frierdiker Rebbe","M1":"In the summer","VL1":"Tied to the Rebbe's own family","VR1":"A Rebbe's birthday","B":"Held only from 5731 to 5745"},"cards":[{"n":"Yud-Tes Kislev","p":"🎉","img":"fb_rd_yudtes_26","f":"The Rosh Hashanah of Chassidus, the Alter Rebbe's release.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"},{"n":"Yud Shevat","p":"👑","img":"fb_rd_farb_elul_20","f":"The Frierdiker Rebbe's yahrtzeit, and the day the Rebbe accepted the nesius in 5711.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"},{"n":"Chof Av","p":"🕯️","img":"fb_farbrengens_8","f":"The yahrtzeit of the Rebbe's father, Rabbi Levi Yitzchak.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"},{"n":"Yud-Beis Tammuz","p":"🗝️","img":"fb_rd_yudbeis_0","f":"The Frierdiker Rebbe's release from prison, and his birthday.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"},{"n":"Yud-Aleph Nissan","p":"🎂","img":"fb_farbrengens_7","f":"The Rebbe's birthday; yearly farbrengens were held on it from 5731 to 5745.","s":"Derher, Tammuz 5778: 'A Taste of Reality'"}]}],"seven70":[{"title":"Rooms of 770","b":{"T0":"The Rebbe worked there for 47 years","T1":"Where the Rebbe accepted the nesius","M0":"In the original 770 building"},"cards":[{"n":"The Rebbe's room","p":"🚪","img":"fb_seven70_9","f":"The Rebbe's office and yechidus room for 47 years.","s":"Derher, Nissan 5775: 'The Heartbeat of Lubavitch'"},{"n":"The small zal","p":"🪑","img":"fb_seven70_3","f":"The upstairs zal where the Rebbe accepted the nesius on Yud Shevat 5711.","s":"Derher, Nissan 5775: 'The Heartbeat of Lubavitch'"}]},{"title":"The Rebbe's daily path","b":{"T0":"The hallway outside the Rebbe's room","T1":"Part of the routine after Shmini Atzeres 5738","M0":"Part of the Rebbe's daily path","VL0":"On the way to and from the Rebbe's room","VR0":"Changed for the Rebbe's needs","B":"Used from 25 Adar I 5746"},"cards":[{"n":"Gan Eden HaTachton","p":"🚶","img":"fb_rd_farb_tishrei_44","f":"The corridor outside the Rebbe's room, where panim and lekach were given.","s":"Derher, Nissan 5775: 'The Heartbeat of Lubavitch'"},{"n":"The elevator","p":"🛗","img":"fb_seven70_8","f":"After the heart attack of Shmini Atzeres 5738 it became part of the Rebbe's weekday routine.","s":"Derher, Nissan 5775: 'The Heartbeat of Lubavitch'"},{"n":"The side entrance","p":"🚗","img":"fb_seven70_10","f":"From 25 Adar I 5746 the Rebbe used the side entrance, closer to his car.","s":"Derher, Iyar 5775: 'Beis Chayeinu', part 2"}]},{"title":"Around 770","b":{"T0":"About fifty chuppahs, with the Rebbe as mesader kiddushin","T1":"The Rebbe stayed there on Shabbos from 5743","M0":"Next to the original building","VL0":"Added or changed in the 5720s","VR0":"Full of seforim","M1":"Something you pass in the hallway"},"cards":[{"n":"The shalash","p":"⛺","img":"fb_seven70_3","f":"About fifty chuppahs took place in the courtyard between 5714 and 5720.","s":"Derher, Iyar 5775: 'Beis Chayeinu', part 2"},{"n":"The library","p":"📚","img":"fb_seven70_4","f":"Bought in 5726; from 5743 the Rebbe and Rebbetzin stayed there on Shabbos and Yom Tov.","s":"Derher, Nissan 5775: 'The Heartbeat of Lubavitch'"},{"n":"The pushka","p":"🪙","img":"fb_seven70_11","f":"Installed in 5723 for Keren Schneur.","s":"Derher, Nissan 5775: 'The Heartbeat of Lubavitch'"},{"n":"The Kehos showcase","p":"🪟","img":"fb_seven70_13","f":"A display case of seforim, built in 5714.","s":"Derher, Nissan 5775: 'The Heartbeat of Lubavitch'"}]},{"title":"Growing 770","b":{"T0":"Bochurim knocked down the last wall on Hoshana Rabba","T1":"Finished on Erev Rosh Hashanah 5734","M0":"Finished just before a Yom Tov","VL0":"Grew the shul downstairs","VR0":"Built onto the neighbors' land","M1":"Started after a special Chabad date","VL1":"Making room for everyone who wants to come","VR1":"From 5751–5752","B":"Published on 20 Cheshvan 5752"},"cards":[{"n":"The second expansion","p":"🔨","img":"fb_seven70_5","f":"Bochurim tore down the last wall on Hoshana Rabba 5728, in time for Simchas Torah.","s":"Derher, Iyar 5775: 'Beis Chayeinu', part 2"},{"n":"The third expansion","p":"🏗️","img":"fb_seven70_5","f":"784 and 788 were joined; finished just before Erev Rosh Hashanah 5734.","s":"Derher, Iyar 5775: 'Beis Chayeinu', part 2"},{"n":"The first expansion","p":"🧱","img":"fb_seven70_6","f":"Decided after the Yud-Beis Tammuz 5720 farbrengen; the Rebbe wished 770 could hold 5,000, and later 10,000.","s":"Derher, Iyar 5775: 'Beis Chayeinu', part 2"},{"n":"The fourth expansion","p":"🏢","img":"fb_seven70_6","f":"Construction north of 770 began on 11 Nissan 5751.","s":"Derher, Iyar 5775: 'Beis Chayeinu', part 2"},{"n":"Kuntres Beis Rabbeinu Shebebavel","p":"📄","img":"fb_seven70_7","f":"770 is Beis Rabbeinu, and must be expanded to fit all who want to come.","s":"Derher, Iyar 5775: 'Beis Chayeinu', part 2"}]}],"igros":[{"title":"Answers from the Rebbe","b":{"T0":"In the Rebbe's own handwriting","T1":"Drafted by a secretary, edited by the Rebbe","M0":"An answer from the Rebbe"},"cards":[{"n":"A maaneh","p":"✍️","img":"fb_igros_10","f":"A short answer in the Rebbe's own hand, often written on the person's letter.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"A typed letter","p":"⌨️","img":"fb_igros_3","f":"Drafted in mazkirus, edited and usually signed by the Rebbe.","s":"Derher, Tammuz 5776: 'Guidance for Life'"}]},{"title":"In mazkirus","b":{"T0":"Drafted most Hebrew and Yiddish letters","T1":"Drafted English and Russian letters","M0":"Drafted letters after the nesius","VL0":"Worked on letters in Hebrew","VR0":"Worked with the Rebbe for decades","B":"Typed the standard simcha letters"},"cards":[{"n":"Rabbi Moshe Leib Rodstein","p":"🖋️","img":"fb_igros_4","f":"He drafted most of the Hebrew and Yiddish letters until 5728.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"Rabbi Nissan Mindel","p":"📝","img":"fb_igros_11","f":"He drafted the English and Russian letters for close to forty years.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"Rabbi Shalom Mendel Simpson","p":"🎉","img":"fb_igros_2","f":"From 5711 he typed the standard letters for simchos, which the Rebbe signed.","s":"Derher, Tammuz 5776: 'Guidance for Life'"}]},{"title":"How a letter was made","b":{"T0":"Carbon paper made three at once","T1":"The Rebbe refused this shortcut","M0":"How letters were copied or signed","VL0":"Part of the letter-writing work","VR0":"About the Rebbe's signature","M1":"The Rebbe's personal mail"},"cards":[{"n":"Three copies","p":"📄","img":"fb_igros_8","f":"Drafts were typed with carbon paper, making three copies; the Rebbe's edits were copied onto the archive copy.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"No rubber stamp","p":"🚫","img":"fb_igros_9","f":"The Rebbe rejected signing letters with a rubber stamp.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"Five or six hours a week","p":"⏳","img":"fb_igros_11","f":"Rabbi Mindel estimated the Rebbe spent five to six hours a week on personal mail.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"Signing personally","p":"✒️","img":"fb_igros_10","f":"The Rebbe signed letters about personal requests or special Torah content himself.","s":"Derher, Tammuz 5776: 'Guidance for Life'"}]},{"title":"Printing the letters","b":{"T0":"Published in 5747","T1":"650 copies sold at its launch","M0":"A volume of Igros Kodesh","VL0":"Printed by date, as the Rebbe ruled","VR0":"Linked to volume 10","M1":"The Rebbe's rule or question about the letters","VL1":"A rule for printing the letters","VR1":"Something the Rebbe said about the letters","B":"Some letters must never be printed"},"cards":[{"n":"Volume 1","p":"📗","img":"fb_igros_6","f":"The first volume of the Rebbe's own letters.","s":"Anash.org"},{"n":"Volume 10","p":"📙","img":"fb_igros_7","f":"650 copies sold on the spot at its launch.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"Printed by date","p":"📅","img":"fb_igros_5","f":"The Rebbe ruled that Igros be printed by date, not by topic.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"'Are people learning them?'","p":"❓","img":"fb_igros_13","f":"In 5749 the Rebbe asked whether anyone was learning the letters, since he had received no questions about them.","s":"Derher, Tammuz 5776: 'Guidance for Life'"},{"n":"Private letters","p":"🔒","img":"fb_igros_0","f":"The Rebbe insisted that private letters not be published.","s":"Derher, Tammuz 5776: 'Guidance for Life'"}]}],"russia":[{"title":"Helping Soviet Jews","b":{"T0":"Sent packages to Russian Jews","T1":"Left on trains with Polish papers","M0":"Helped Jews of the Soviet Union"},"cards":[{"n":"Ezras Achim","p":"📦","img":"fb_russia_3","f":"From 5724 until Communism fell it sent packages, shluchim and money.","s":"Derher, Teves 5780: Ezras Achim"},{"n":"The Eshalonen","p":"🚂","img":"fb_russia_1","f":"The great escape of Chassidim after the war.","s":"Derher, Adar 5781"}]},{"title":"Smuggling for a sofer","b":{"T0":"Hidden in a shoe-polish tin","T1":"Wrapped around glass jars","M0":"Smuggled into the Soviet Union","VL0":"Disguised by Rabbi Gutnick","VR0":"Brought for a sofer or shochet","B":"A shochet's knife called a cheese cutter"},"cards":[{"n":"Safrus ink","p":"🖤","img":"fb_russia_4","f":"Ink for a sofer, described at the airport as shoe polish.","s":"Derher, Teves 5780: Ezras Achim"},{"n":"Parchment","p":"📜","img":"fb_russia_10","f":"Wrapped around glass jars so it wouldn't be found.","s":"Derher, Teves 5780: Ezras Achim"},{"n":"A chalaf","p":"🔪","img":"none","f":"A shechita knife, passed off as a cheese cutter.","s":"Derher, Teves 5780: Ezras Achim"}]},{"title":"Binyomin Katz's trip","b":{"T0":"Greeted by an informer at the main shul","T1":"Jews blocked trucks from taking their shul","M0":"On Binyomin Katz's 5726 trip","VL0":"Linked to the Moscow Chassidim","VR0":"In the Caucasus or Central Asia","M1":"Not on his official tour"},"cards":[{"n":"Moscow","p":"🏛️","img":"fb_russia_2","f":"An informer greeted him at the main shul; he learned to avoid that man.","s":"Derher, Adar 5775: 'A Crack in the Iron Curtain'"},{"n":"Tbilisi","p":"⛪","img":"fb_russia_7","f":"Georgian Jews told him how they had blocked trucks from seizing their shul under Stalin.","s":"Derher, Adar 5775: 'A Crack in the Iron Curtain'"},{"n":"Rostov","p":"🕯️","img":"fb_russia_9","f":"He visited the Ohel of the Rebbe Rashab on behalf of the Moscow Chassidim.","s":"Derher, Adar 5775: 'A Crack in the Iron Curtain'"},{"n":"Tashkent","p":"🕌","img":"fb_russia_8","f":"An unofficial stop, where he gave the community his own copy of the Rebbe's maamarim.","s":"Derher, Adar 5775: 'A Crack in the Iron Curtain'"}]},{"title":"People of the underground","b":{"T0":"Got out in 5724 and urged sending packages","T1":"Ran a secret minyan in a fifth-floor apartment","M0":"Lived in the Soviet underground","VL0":"Crossed the Iron Curtain","VR0":"Became frum under the Soviets","M1":"Helped by Ezras Achim","VL1":"In Moscow","VR1":"Kept Yiddishkeit under the Communists","B":"Warned shluchim not to talk in shul"},"cards":[{"n":"Reb Mendel Futerfas","p":"🧔","img":"fb_russia_12","f":"He received an exit visa in 5724 and urged New York anash to send packages.","s":"Derher, Teves 5780: Ezras Achim"},{"n":"Reb Yitzchok Kogan","p":"🏢","img":"fb_russia_13","f":"He ran a secret Friday-night minyan in his fifth-floor apartment in Leningrad.","s":"Derher, Teves 5780: Ezras Achim"},{"n":"Rabbi Berel Lazar","p":"🕍","img":"fb_russia_6","f":"Among the first shluchim couples to move to Russia, sent with Ezras Achim's support.","s":"Derher, Teves 5780: Ezras Achim"},{"n":"Prof. Yirmiyahu Branover","p":"🔬","img":"none","f":"Ezras Achim paid the huge fee the Soviets charged him to emigrate.","s":"Derher, Teves 5780: Ezras Achim"},{"n":"Reb Mottel der Shochet","p":"🔪","img":"none","f":"A member of the Moscow underground who warned shluchim not to talk in shul.","s":"Derher, Teves 5780: Ezras Achim"}]}],"yudshvat":[{"title":"Shabbos morning, 10 Shevat","b":{"T0":"Recognized a massive heart attack","T1":"Said all day by a minyan","M0":"Shabbos, 10 Shevat 5710"},"cards":[{"n":"Dr. Avrohom Seligson","p":"🩺","img":"fb_yudshvat_8","f":"He recognized that the Frierdiker Rebbe was having a massive heart attack.","s":"Derher, Shevat 5784: 'Yud Shevat 5710–5711'"},{"n":"Tehillim in his room","p":"📖","img":"fb_yudshvat_9","f":"The Rebbe arranged a minyan to say Tehillim in the Frierdiker Rebbe's room all day.","s":"Derher, Shevat 5784: 'Yud Shevat 5710–5711'"}]},{"title":"A year of waiting","b":{"T0":"Read on Beis Iyar","T1":"Began on Lag B'omer","M0":"At the Ohel","VL0":"In the spring of 5710","VR0":"Something the Rebbe agreed to","B":"The Rebbe let it be printed"},"cards":[{"n":"The pan at the Ohel","p":"✉️","img":"fb_yudshvat_4","f":"A minyan asked the Frierdiker Rebbe to inspire the Rebbe to accept the nesius.","s":"Derher, Shevat 5784: 'Yud Shevat 5710–5711'"},{"n":"Accepting panim","p":"📝","img":"fb_yudshvat_10","f":"From Lag B'omer 5710 the Rebbe accepted panim to read at the Ohel.","s":"Derher, Shevat 5784: 'Yud Shevat 5710–5711'"},{"n":"The Shabbos Mevorchim Sivan farbrengen","p":"🥃","img":"fb_yudshvat_11","f":"It was written up, and the Rebbe gave permission to print it.","s":"Derher, Shevat 5784: 'Yud Shevat 5710–5711'"}]},{"title":"The week of shiva","b":{"T0":"Many Chassidim turned to the Rebbe","T1":"Heard stories on the fourth day","M0":"During the shiva","VL0":"Right after the histalkus","VR0":"The Rebbe explained them","M1":"Teachings of the Frierdiker Rebbe"},"cards":[{"n":"Shiva","p":"🕯️","img":"fb_yudshvat_3","f":"During the shiva the question of who would lead came up, and many turned to the Rebbe.","s":"Derher, Shevat 5784: 'Yud Shevat 5710–5711'"},{"n":"Reb Yitzchok Dubov","p":"🧔","img":"fb_yudshvat_12","f":"On the fourth day of shiva the Rebbe told him stories and explained three hanhagos he asked about.","s":"Derher, Shevat 5784: 'Yud Shevat 5710–5711'"},{"n":"The Yud-Tes Kislev 5710 sichos","p":"📘","img":"fb_yudshvat_1","f":"At the end of shiva the Rebbe printed them, with a preface addressed to anash.","s":"Derher, Shevat 5784: 'Yud Shevat 5710–5711'"},{"n":"Three hanhagos","p":"🔍","img":"fb_yudshvat_13","f":"Reb Yitzchok Dubov asked about three of the Frierdiker Rebbe's hanhagos, and the Rebbe explained them.","s":"Derher, Shevat 5784: 'Yud Shevat 5710–5711'"}]},{"title":"From one Basi Legani to the next","b":{"T0":"Released the night before the histalkus","T1":"The Frierdiker Rebbe's last farbrengen","M0":"Before the histalkus","VL0":"A maamar named Basi Legani","VR0":"In the winter months","M1":"In 5711","VL1":"About the Rebbe becoming Rebbe","VR1":"About Chof-Daled Teves 5711","B":"Reported in New York's Jewish papers"},"cards":[{"n":"Basi Legani 5710","p":"📜","img":"fb_yudshvat_2","f":"Released for Rebbetzin Rivkah's yahrtzeit, 10 Shevat.","s":"Derher, Shevat 5784: 'Yud Shevat 5710–5711'"},{"n":"Yud-Tes Kislev 5710","p":"🥃","img":"fb_yudshvat_1","f":"The Frierdiker Rebbe's last farbrengen.","s":"Derher, Shevat 5784: 'Yud Shevat 5710–5711'"},{"n":"Basi Legani 5711","p":"👑","img":"fb_yudshvat_7","f":"The Rebbe's first maamar, said at 10:40 PM on Yud Shevat 5711.","s":"Derher, Shevat 5784: 'Yud Shevat 5710–5711'"},{"n":"The ksav hiskashrus","p":"✍️","img":"fb_yudshvat_6","f":"Elder Chassidim presented it on Chof-Daled Teves 5711; the Rebbe asked them to leave.","s":"Derher, Shevat 5784: 'Yud Shevat 5710–5711'"},{"n":"The newspapers","p":"📰","img":"fb_yudshvat_13","f":"On 26 Teves 5711 they reported that the Chassidim had crowned a new Rebbe on 24 Teves.","s":"Derher, Shevat 5784: 'Yud Shevat 5710–5711'"}]}],"rebbetzin":[{"title":"Her early years","b":{"T0":"Where she was born","T1":"Where she grew up until 14","M0":"Her childhood"},"cards":[{"n":"Babinovitch","p":"🏡","img":"fb_rebbetzin_0","f":"She was born there, near Lubavitch.","s":"Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"},{"n":"Lubavitch","p":"🌲","img":"fb_rebbetzin_8","f":"She grew up there until 14, with the Frierdiker Rebbe overseeing her education.","s":"Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"}]},{"title":"Out of Europe","b":{"T0":"Where they moved after the Nazis came to power","T1":"Reached by train, by way of Vichy","M0":"In France","VL0":"Where they lived for years","VR0":"Where they fled to","B":"Reached on Chof-Ches Sivan 5701"},"cards":[{"n":"Paris","p":"🗼","img":"fb_rebbetzin_9","f":"The Rebbetzin took great care to find kosher food there.","s":"Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"},{"n":"Nice","p":"🌊","img":"fb_rebbetzin_10","f":"When the Nazis neared Paris they fled south to Vichy and then Nice.","s":"Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"},{"n":"New York","p":"🗽","img":"fb_rebbetzin_7","f":"They arrived on Chof-Ches Sivan 5701.","s":"Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"}]},{"title":"Yud-Daled Kislev","b":{"T0":"In Warsaw, 5689","T1":"Marked at a farbrengen in 5714","M0":"Yud-Daled Kislev","VL0":"In 5689","VR0":"In Crown Heights","M1":"Where they lived"},"cards":[{"n":"The chasuna","p":"💍","img":"fb_rebbetzin_5","f":"In Tomchei Temimim in Warsaw; she wore colored gowns at the Frierdiker Rebbe's request.","s":"Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"},{"n":"25 years","p":"🥃","img":"fb_rebbetzin_11","f":"On Yud-Daled Kislev 5714 the Rebbe farbrenged for the 25th anniversary.","s":"Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"},{"n":"Riga","p":"🏘️","img":"fb_rebbetzin_12","f":"They stayed eight weeks after the chasuna before moving to Berlin.","s":"Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"},{"n":"President Street","p":"🏠","img":"fb_rebbetzin_13","f":"A small apartment at President Street and New York Avenue, for about fifteen years.","s":"Derher, Shevat 5778: 'Rebbetzin Chaya Mushka, A Biographical Sketch'"}]},{"title":"In her memory","b":{"T0":"Its name spells her initials","T1":"Sichos about the Jewish woman","M0":"Started by the Rebbe for her","VL0":"Chof-Beis Shevat 5748","VR0":"Made in her memory","M1":"In 5748","VL1":"Remembered around the world","VR1":"In her zechus","B":"Tens of schools and mosdos carry her name"},"cards":[{"n":"Keren Hachomesh","p":"💰","img":"fb_rebbetzin_13","f":"Set up on Chof-Beis Shevat after the levaya; the name spells 'Harabonis Chaya Mushka Schneerson'.","s":"Derher, Shevat 5777: Exploring Special Dates, 22 Shevat"},{"n":"Kovetz Chof-Beis Shevat","p":"📗","img":"fb_rebbetzin_8","f":"For the yahrtzeit in 5752 the Rebbe gave out a booklet of sichos about the Jewish woman.","s":"Derher, Shevat 5777: Exploring Special Dates, 22 Shevat"},{"n":"Chof-Beis Shevat","p":"🕯️","img":"fb_rebbetzin_11","f":"The Rebbetzin's yahrtzeit.","s":"Derher, Shevat 5777: Exploring Special Dates, 22 Shevat"},{"n":"Sifrei Torah","p":"✍️","img":"fb_rebbetzin_12","f":"Right after Chof-Beis Shevat 5748 several sifrei Torah were commissioned in her zechus.","s":"Derher, Shevat 5778: 'Horaos and Peulos of the Rebbe'"},{"n":"Mosdos named for her","p":"🏫","img":"fb_rebbetzin_9","f":"Tens of mosdos were set up and named in her memory.","s":"Derher, Shevat 5778: 'Horaos and Peulos of the Rebbe'"}]}],"levik":[{"title":"From Nikolayev","b":{"T0":"Daughter of the rav","T1":"The rav of the city","M0":"From Nikolayev"},"cards":[{"n":"Rebbetzin Chana","p":"👩","img":"fb_levik_8","f":"She married Harav Levi Yitzchok in 5660 and later followed him to exile.","s":"Derher, Menachem Av 5782: Harav Levi Yitzchok"},{"n":"Reb Meir Shlomo Yanovski","p":"🧔","img":"fb_levik_9","f":"Rav of Nikolayev and father of Rebbetzin Chana.","s":"Derher, Menachem Av 5782: Harav Levi Yitzchok"}]},{"title":"Torah in exile","b":{"T0":"Arrived about a week after Purim 5700","T1":"Found in Kyzylorda","M0":"So he could write Torah","VL0":"In Chi'ili","VR0":"Used for writing","B":"Written on the margins of his seforim"},"cards":[{"n":"Rebbetzin Chana","p":"👩","img":"fb_levik_8","f":"She came to Chi'ili to be with him.","s":"Derher, Menachem Av 5782: Harav Levi Yitzchok"},{"n":"Ink and paper","p":"🖋️","img":"fb_levik_10","f":"She got them in Kyzylorda a week before Pesach 5700.","s":"Derher, Menachem Av 5782: Harav Levi Yitzchok"},{"n":"His chiddushei Torah","p":"📜","img":"fb_levik_11","f":"Much of what he wrote in exile was on the margins of his Zohar and Tanya.","s":"Derher, Menachem Av 5777: 'Broad Perception & Meticulous Precision'"}]},{"title":"Where he lived","b":{"T0":"He became rav there in 5668","T1":"He arrived on 19 Shevat 5700","M0":"Where he lived","VL0":"In Ukraine","VR0":"In Kazakhstan","M1":"A place he lived"},"cards":[{"n":"Yekaterinoslav","p":"🏙️","img":"fb_levik_3","f":"He was the city's rav for over three decades.","s":"Derher, Menachem Av 5782: Harav Levi Yitzchok"},{"n":"Chi'ili","p":"🏜️","img":"fb_levik_6","f":"A remote village where he served his exile.","s":"Derher, Menachem Av 5782: Harav Levi Yitzchok"},{"n":"Barikadna Street","p":"🏠","img":"fb_levik_5","f":"His home in Yekaterinoslav, where the NKVD came at 3 AM.","s":"Derher, Menachem Av 5782: Harav Levi Yitzchok"},{"n":"Alma-Ata","p":"🏔️","img":"fb_levik_12","f":"He moved there after Pesach and was nistalek there.","s":"Derher, Menachem Av 5782: Harav Levi Yitzchok"}]},{"title":"Remembering him","b":{"T0":"Learning for older men","T1":"Learning for women","M0":"Begun in connection with Chof Av","VL0":"Carries his name","VR0":"Started by the Rebbe","M1":"His Torah, explained by the Rebbe","VL1":"Remembering Harav Levi Yitzchok","VR1":"Every year in Menachem Av","B":"His yahrtzeit"},"cards":[{"n":"Kollel Tiferes Zekeinim","p":"👴","img":"fb_levik_13","f":"The Rebbe said 'Levi Yitzchok' should be added to the name of these kollels.","s":"Derher, 'Our Days': Chof Av"},{"n":"Beis Chochmas Nashim","p":"👩‍🏫","img":"fb_levik_9","f":"Learning for women, begun by the Rebbe in connection with Chof Av.","s":"Derher, 'Our Days': Chof Av"},{"n":"Likkutei Levi Yitzchak","p":"📚","img":"fb_levik_11","f":"His seforim, printed from what he wrote, many of them notes in the margins.","s":"Derher, Menachem Av 5777: 'Broad Perception & Meticulous Precision'"},{"n":"Chof Av farbrengens","p":"🥃","img":"fb_levik_13","f":"At these farbrengens the Rebbe often explained his father's Torah.","s":"Derher, 'Our Days': Chof Av"},{"n":"20 Av","p":"🕯️","img":"fb_levik_7","f":"Chof Av, his yahrtzeit.","s":"Derher, Menachem Av 5782: Harav Levi Yitzchok"}]}],"berlin":[{"title":"Teachers in Berlin","b":{"T0":"Head of the Rabbiner Seminar","T1":"Gave a Rambam shiur on Friday nights","M0":"Rabbis of the Rabbiner Seminar"},"cards":[{"n":"Rabbi Yechiel Yaakov Weinberg","p":"🧔","img":"fb_berlin_8","f":"He tested the Rebbe for semicha on his own kuntres.","s":"Derher, Shevat 5781: 'The Rebbe in Berlin'"},{"n":"Rabbi Dr. Yosef Wohlgemuth","p":"🧔","img":"fb_berlin_9","f":"The seminar's dean; the Rebbe came to his shiur at home.","s":"Derher, Shevat 5781: 'The Rebbe in Berlin'"}]},{"title":"Professors","b":{"T0":"Introductory physics, the first two years","T1":"'A very good lecturer'","M0":"Professors in Berlin","VL0":"Physicists","VR0":"Mentioned by the Rebbe","B":"Where the Rebbe was a visiting student"},"cards":[{"n":"Walther Nernst","p":"🔬","img":"fb_berlin_10","f":"The Rebbe went to his introductory physics lectures.","s":"Derher, Shevat 5781: 'The Rebbe in Berlin'"},{"n":"Erwin Schrödinger","p":"⚛️","img":"fb_berlin_11","f":"The Rebbe called him a very good lecturer.","s":"Derher, Shevat 5781: 'The Rebbe in Berlin'"},{"n":"Friedrich Wilhelm University","p":"🎓","img":"fb_berlin_1","f":"It listed the Rebbe as a visiting student on 7 Iyar 5688.","s":"Derher, Shevat 5781: 'The Rebbe in Berlin'"}]},{"title":"Daily life","b":{"T0":"Nusach Ari, over an hour's walk","T1":"Never missed a day, said Rabbi Soloveitchik","M0":"Part of the Rebbe's day","VL0":"Where the Rebbe went to daven or learn","VR0":"Every day","M1":"Somewhere in Berlin"},"cards":[{"n":"The Dombrover shtiebel","p":"🕍","img":"fb_berlin_12","f":"Where the Rebbe mostly davened.","s":"Derher, Shevat 5781: 'The Rebbe in Berlin'"},{"n":"The mikveh","p":"💧","img":"fb_berlin_13","f":"Rabbi Yosef Ber Soloveitchik said the Rebbe went every day.","s":"Derher, Shevat 5781: 'The Rebbe in Berlin'"},{"n":"The Rabbiner Seminar","p":"🏛️","img":"fb_berlin_8","f":"The Rebbe often went there to learn and hear shiurim.","s":"Derher, Shevat 5781: 'The Rebbe in Berlin'"},{"n":"Visiting the Frierdiker Rebbe","p":"🩺","img":"fb_berlin_4","f":"In winter 5693 the Rebbe came to him every day.","s":"Derher, Shevat 5781: 'The Rebbe in Berlin'"}]},{"title":"5688","b":{"T0":"The Rebbe arrived","T1":"Listed as a visiting student","M0":"In 5688","VL0":"In Teves 5688","VR0":"In Iyar 5688","M1":"Sent or written from Berlin","VL1":"Torah written by the Rebbe","VR1":"Messages sent from Berlin","B":"The Rebbe wrote to him from Berlin"},"cards":[{"n":"3 Teves 5688","p":"🚉","img":"fb_berlin_0","f":"The Rebbe arrived during the Agudas Yisroel conference.","s":"Derher, Shevat 5781: 'The Rebbe in Berlin'"},{"n":"7 Iyar 5688","p":"🎓","img":"fb_berlin_1","f":"The university listed him as a visiting student.","s":"Derher, Shevat 5781: 'The Rebbe in Berlin'"},{"n":"The first Berlin reshima","p":"📝","img":"fb_berlin_12","f":"Dated 'Teves. 88. Berlin.'","s":"Derher, Shevat 5781: 'The Rebbe in Berlin'"},{"n":"The telegram for Rabbi Slonim","p":"📨","img":"fb_berlin_9","f":"In Iyar 5688 the Rebbe telegraphed for his Latvian entry invitation, and it came soon after.","s":"Derher, Shevat 5781: 'The Rebbe in Berlin'"},{"n":"The Rogatchover Gaon","p":"✉️","img":"fb_berlin_13","f":"The Rebbe corresponded with him while in Berlin.","s":"Derher, Shevat 5781: 'The Rebbe in Berlin'"}]}],"america":[{"title":"After Paris","b":{"T0":"Reached as Shavuos came in","T1":"Where they spent Sukkos 5701","M0":"Where they stayed after fleeing Paris"},"cards":[{"n":"Vichy","p":"🏨","img":"fb_america_8","f":"They stayed there until the end of Tammuz 5700.","s":"Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"},{"n":"Nice","p":"🌊","img":"fb_america_9","f":"There the Rebbe got an esrog from Italy for Sukkos 5701.","s":"Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"}]},{"title":"The visa case","b":{"T0":"Ruled the Rebbe ineligible for a non-quota visa","T1":"Took up the case and suggested Marseilles","M0":"Part of the visa case","VL0":"In 5701","VR0":"From Teves 5701 on","B":"The day the visas came"},"cards":[{"n":"The State Department","p":"🏛️","img":"fb_america_10","f":"It ruled against the Rebbe at the beginning of Cheshvan 5701.","s":"Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"},{"n":"HIAS","p":"🤝","img":"fb_america_11","f":"It took up the case in Teves 5701.","s":"Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"},{"n":"20 Nissan 5701","p":"🛂","img":"fb_america_4","f":"The visas arrived, as a Purim telegram had said they would.","s":"Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"}]},{"title":"The crossing","b":{"T0":"Where they boarded","T1":"Where they landed","M0":"Ports of the Serpa Pinto","VL0":"Leaving Europe","VR0":"Arriving in America","M1":"Dates in Sivan 5701"},"cards":[{"n":"Lisbon","p":"🚢","img":"fb_america_5","f":"The Rebbe wrote a reshima there, dated a day before they sailed.","s":"Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"},{"n":"New York","p":"🗽","img":"fb_america_6","f":"Family met them at the pier, and the bochurim at 770.","s":"Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"},{"n":"17 Sivan 5701","p":"📅","img":"fb_america_12","f":"They boarded the Serpa Pinto.","s":"Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"},{"n":"Chof-Ches Sivan 5701","p":"📅","img":"fb_america_6","f":"A Monday morning, when the ship docked.","s":"Derher, Sivan 5777: 'The Complete Story of Chof-Ches Sivan'"}]},{"title":"A new force","b":{"T0":"For Jewish education","T1":"Prints seforim","M0":"The Rebbe was put in charge","VL0":"One of three new mosdos","VR0":"Published by Kehos","M1":"From the early 5700s","VL1":"Founded by the Frierdiker Rebbe","VR1":"Carries the Frierdiker Rebbe's words","B":"Declared 'America is no different'"},"cards":[{"n":"Merkos L'Inyonei Chinuch","p":"🏫","img":"fb_america_13","f":"One of the three mosdos the Frierdiker Rebbe founded and gave the Rebbe to lead.","s":"Derher, Sivan 5778: 'The New World'"},{"n":"Kehos","p":"📚","img":"fb_america_12","f":"The publishing house, also put under the Rebbe.","s":"Derher, Sivan 5778: 'The New World'"},{"n":"Machne Israel","p":"⛺","img":"fb_america_13","f":"The third of the new mosdos.","s":"Derher, Sivan 5778: 'The New World'"},{"n":"Hayom Yom","p":"📅","img":"fb_america_10","f":"The Rebbe arranged it, with a saying of the Frierdiker Rebbe for each day, and Kehos printed it.","s":"Hayom Yom, Kehos 5703"},{"n":"The Frierdiker Rebbe","p":"👴","img":"fb_america_1","f":"He said 'America iz nisht andersh' and set out to make America a home for Torah.","s":"Derher, Sivan 5778: 'The New World'"}]}],"yudtes":[{"title":"Chassidim who helped","b":{"T0":"Told the Alter Rebbe to go with the soldiers","T1":"Brought a pidyon to Berdichev","M0":"Helped when the Alter Rebbe was taken"},"cards":[{"n":"Reb Shmuel Munkes","p":"🧔","img":"fb_yudtes_8","f":"He advised the Alter Rebbe to go with the soldiers rather than hide.","s":"Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"},{"n":"Reb Yaakov Smilianer","p":"🧔","img":"fb_yudtes_9","f":"He brought a pidyon nefesh to Reb Levi Yitzchak of Berdichev, who said 'Yesh shever.'","s":"Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"}]},{"title":"Who's who in Petersburg","b":{"T0":"Ordered the arrest","T1":"The chief prosecutor","M0":"Russian government","VL0":"In S. Petersburg","VR0":"Spoke against the Alter Rebbe","B":"A misnaged who berated him for three hours"},"cards":[{"n":"Czar Paul I","p":"👑","img":"fb_yudtes_3","f":"He ordered the arrest in Elul 5558 and the release on 19 Kislev.","s":"Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"},{"n":"Lupochin","p":"📋","img":"fb_yudtes_10","f":"His report to the Czar called for the movement to end, though he admitted the Alter Rebbe's honesty.","s":"Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"},{"n":"Notkin","p":"🏠","img":"fb_yudtes_6","f":"The Alter Rebbe was taken to his home by mistake after the release.","s":"Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"}]},{"title":"From Liozna to the fortress","b":{"T0":"Three chadarim were founded there","T1":"The Czar's capital","M0":"Cities of the story","VL0":"Isru Chag Sukkos 5559","VR0":"On the Neva River","M1":"Guarded by soldiers"},"cards":[{"n":"Liozna","p":"🏘️","img":"fb_yudtes_11","f":"The Alter Rebbe's town, where the soldiers came for him.","s":"Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"},{"n":"S. Petersburg","p":"🏙️","img":"fb_yudtes_12","f":"The journey there took several days.","s":"Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"},{"n":"The black carriage","p":"🐴","img":"fb_yudtes_4","f":"It left Liozna on Thursday night, Isru Chag Sukkos.","s":"Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"},{"n":"The fortress","p":"🏰","img":"fb_yudtes_5","f":"The Petropavlovsk fortress stands on an island in the Neva.","s":"Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"}]},{"title":"The heavenly side","b":{"T0":"Printed two years before the arrest","T1":"Nistalek on Yud-Tes Kislev 5533","M0":"Before the arrest","VL0":"Teaches Chassidus","VR0":"Visited the Alter Rebbe in prison","M1":"Began with the Baal Shem Tov","VL1":"About spreading Chassidus","VR1":"Told to him in the prison","B":"It was nullified, they said"},"cards":[{"n":"Tanya","p":"📘","img":"fb_yudtes_1","f":"Printed in 5557.","s":"Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"},{"n":"The Maggid","p":"👴","img":"fb_yudtes_0","f":"He and the Baal Shem Tov came to the Alter Rebbe in prison.","s":"Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"},{"n":"Chassidus","p":"🔥","img":"fb_yudtes_13","f":"After Yud-Tes Kislev the Alter Rebbe spread it even more.","s":"Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"},{"n":"The Baal Shem Tov","p":"✨","img":"fb_yudtes_13","f":"He and the Maggid visited the Alter Rebbe in prison.","s":"Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"},{"n":"The kitrug","p":"⚖️","img":"fb_yudtes_7","f":"They told him the kitrug against spreading Chassidus was nullified.","s":"Derher, Kislev 5780: 'The Complete Story of 19 Kislev'"}]}],"lagbomer":[{"title":"Before the parades","b":{"T0":"Began on Chol Hamoed Pesach 5702","T1":"Began in 5703 with a handful of children","M0":"Gatherings for children"},"cards":[{"n":"Mesibos Shabbos","p":"🍬","img":"fb_lagbomer_8","f":"Shabbos gatherings for children that later reached over ten thousand.","s":"Derher, Iyar 5774: Lag B'omer throughout the years"},{"n":"The Lag B'omer rally","p":"🧒","img":"fb_lagbomer_0","f":"The first one, in 5703, before there were parades.","s":"Derher, Iyar 5774: Lag B'omer throughout the years"}]},{"title":"The early parades","b":{"T0":"Eastern Parkway closed for the first time","T1":"Opened to all public school children","M0":"Real parades","VL0":"Children came by bus","VR0":"In the 5710s","B":"Marked 200 years since the Baal Shem Tov"},"cards":[{"n":"5716","p":"🚌","img":"fb_lagbomer_2","f":"Groups of twenty, each with two madrichim, were bused to 770.","s":"Derher, Iyar 5774: Lag B'omer throughout the years"},{"n":"5717","p":"🚍","img":"fb_lagbomer_9","f":"Over eighty buses came to Crown Heights.","s":"Derher, Iyar 5774: Lag B'omer throughout the years"},{"n":"5720","p":"🕯️","img":"fb_lagbomer_3","f":"The Baal Shem Tov's histalkus was in 5520.","s":"Derher, Iyar 5774: Lag B'omer throughout the years"}]},{"title":"The Rebbe speaks","b":{"T0":"Promised victory before the Six-Day War","T1":"The Rebbe stayed three full hours","M0":"The Rebbe spoke to the children","VL0":"On WEVD radio","VR0":"In the 5740s","M1":"Heard far beyond 770"},"cards":[{"n":"5727","p":"📻","img":"fb_lagbomer_4","f":"The Rebbe spoke about Eretz Yisrael weeks before the war.","s":"Derher, Iyar 5774: Lag B'omer throughout the years"},{"n":"5743","p":"⏱️","img":"fb_lagbomer_10","f":"The Rebbe was at the parade for a full three hours.","s":"Derher, Iyar 5774: Lag B'omer throughout the years"},{"n":"The first radio broadcast","p":"🎙️","img":"fb_lagbomer_11","f":"5727 was the first time the Rebbe's voice was heard on the radio.","s":"Derher, Iyar 5774: Lag B'omer throughout the years"},{"n":"5747","p":"🛰️","img":"fb_lagbomer_6","f":"Carried live by satellite, with a skywriting salute.","s":"Derher, Iyar 5774: Lag B'omer throughout the years"}]},{"title":"Lag B'omer 5740","b":{"T0":"Hundreds of parades worldwide","T1":"$120 for 120 parades","M0":"In 5740","VL0":"Over a million children","VR0":"Money from the Rebbe","M1":"At 770 too","VL1":"Said aloud at the parade","VR1":"In front of 770","B":"The last one was in Russian"},"cards":[{"n":"Parades worldwide","p":"🌍","img":"fb_lagbomer_5","f":"In 5740 hundreds of parades were held around the world.","s":"Derher, Iyar 5774: Lag B'omer throughout the years"},{"n":"The Rebbe's dollars","p":"💵","img":"fb_lagbomer_12","f":"$120 for 120 American parades, $30 for 30 in South America and $300 for New York.","s":"Derher, Iyar 5774: Lag B'omer throughout the years"},{"n":"Shema Yisrael","p":"🙌","img":"fb_lagbomer_13","f":"Over a million children said Shema together on Lag B'omer 5740.","s":"Derher, Iyar 5774: Lag B'omer throughout the years"},{"n":"The New York parade","p":"🎏","img":"fb_lagbomer_9","f":"About 20,000 came, the largest Lag B'omer crowd until then.","s":"Derher, Iyar 5774: Lag B'omer throughout the years"},{"n":"Four sichos","p":"🗣️","img":"fb_lagbomer_10","f":"The Rebbe spoke four sichos that day; the last was in Russian.","s":"Derher, Iyar 5774: Lag B'omer throughout the years"}]}],"tzivos":[{"title":"The first officers","b":{"T0":"Given mashke 'for Tzivos Hashem'","T1":"Appointed director","M0":"Led Tzivos Hashem at the start"},"cards":[{"n":"Rabbi Yaakov Yehuda Hecht","p":"🧔","img":"fb_tzivos_8","f":"On Simchas Torah 5741 the Rebbe gave him mashke and asked for a rally that Wednesday.","s":"Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"},{"n":"Rabbi Yerachmiel Benjaminson","p":"🧔","img":"fb_tzivos_9","f":"Appointed director at a meeting of Lubavitch mosdos in 5741.","s":"Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"}]},{"title":"Rally at the holy places","b":{"T0":"Near Beis Lechem","T1":"In Chevron","M0":"Kevarim of the Avos and Imahos","VL0":"Close to Yerushalayim","VR0":"Bought with money in Tanach","B":"In the Old City of Yerushalayim"},"cards":[{"n":"Kever Rochel","p":"🕍","img":"fb_tzivos_10","f":"One of the places the Rebbe asked for a children's rally.","s":"Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"},{"n":"Me'aras Hamachpela","p":"🪨","img":"fb_tzivos_11","f":"Avraham bought it for 400 shekel; a rally was held there too.","s":"Tanach: Bereishis 23; Shmuel II 24"},{"n":"The Kosel","p":"🧱","img":"fb_tzivos_12","f":"Dovid Hamelech bought the place of the Beis Hamikdash from Aravna.","s":"Tanach: Bereishis 23; Shmuel II 24"}]},{"title":"Sukkos 5741","b":{"T0":"On Shemini Atzeres","T1":"On Chol Hamoed","M0":"In Tishrei 5741","VL0":"At hakafos","VR0":"The Rebbe's letter, read aloud","M1":"Words that became Tzivos Hashem's"},"cards":[{"n":"The fifth hakafa","p":"💃","img":"fb_tzivos_5","f":"Children were honored with the fifth hakafa, and the Rebbe took a Sefer Torah.","s":"Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"},{"n":"The 770 rally","p":"📣","img":"fb_tzivos_4","f":"The last of the three rallies; the Rebbe came in person.","s":"Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"},{"n":"We Want Moshiach Now","p":"🎶","img":"fb_tzivos_13","f":"Chanted at the children's hakafa on Simchas Torah and later Tzivos Hashem's motto.","s":"Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"},{"n":"The name","p":"🎖️","img":"fb_tzivos_4","f":"'Tzivos Hashem' appeared first in the Rebbe's letter at the 770 rally.","s":"Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"}]},{"title":"Building the army","b":{"T0":"Came with wallets","T1":"The Rebbe edited it before approving","M0":"Chanukah 5741","VL0":"In the first mailing","VR0":"Every private should become an officer","M1":"Brought Torah to children","VL1":"Made by bochurim after Shabbos Toldos","VR1":"Part of the new army","B":"Designed under the Rebbe's eye"},"cards":[{"n":"ID cards","p":"🪪","img":"fb_tzivos_6","f":"Sent to every new soldier in the first mailing.","s":"Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"},{"n":"The ranks","p":"⭐","img":"fb_tzivos_7","f":"The Rebbe edited the staff's proposal before approving it.","s":"Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"},{"n":"The booklets","p":"📗","img":"fb_tzivos_0","f":"After the Rebbe asked why they were late, bochurim printed the Yud Beis Pesukim booklets.","s":"Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"},{"n":"The Chanukah rally","p":"🕎","img":"fb_tzivos_8","f":"The Rebbe blessed the children that every private should become an officer.","s":"Derher, Adar 5777: 'On the Front Lines: The Founding of Tzivos Hashem'"},{"n":"The emblem","p":"🛡️","img":"fb_tzivos_9","f":"Bochurim began work on it after Shabbos Toldos 5741.","s":"Tzivos Hashem: Our History"}]}]};
 
 const PHOTOS={"mivtzoim_lk_0_0": "fb_mivtzoim_8", "mivtzoim_lk_0_1": "fb_mivtzoim_9", "mivtzoim_lk_1_0": "fb_mivtzoim_4", "mivtzoim_lk_1_1": "fb_mivtzoim_5", "mivtzoim_lk_2_0": "fb_rd_tanks_0", "mivtzoim_lk_2_1": "fb_rd_tanks_1", "mivtzoim_lk_2_2": "fb_mivtzoim_12", "mivtzoim_lk_3_1": "fb_mivtzoim_2", "mivtzoim_lk_3_3": "fb_mivtzoim_7", "mivtzoim_lk_3_4": "fb_mivtzoim_12", "mivtzoim_tot_0": "fb_mivtzoim_0", "mivtzoim_tot_1": "fb_rd_dollars_3", "mivtzoim_tot_2": "fb_mivtzoim_2", "mivtzoim_tot_4": "fb_mivtzoim_4", "mivtzoim_tot_5": "fb_mivtzoim_5", "mivtzoim_tot_7": "fb_mivtzoim_7", "mivtzoim_who_0": "fb_mivtzoim_0", "mivtzoim_who_1": "fb_rd_dollars_3", "mivtzoim_who_2": "fb_mivtzoim_2", "mivtzoim_who_4": "fb_mivtzoim_4", "mivtzoim_who_5": "fb_mivtzoim_5", "mivtzoim_who_7": "fb_mivtzoim_7", "mivtzoim_ch_0": "fb_mivtzoim_0", "mivtzoim_ch_1": "fb_rd_dollars_3", "mivtzoim_ch_2": "fb_mivtzoim_4", "mivtzoim_ch_3": "fb_mivtzoim_5", "mivtzoim_ch_5": "fb_mivtzoim_7", "mivtzoim_ko_0": "fb_mivtzoim_0", "mivtzoim_ko_1": "fb_mivtzoim_7", "mivtzoim_ko_2": "fb_mivtzoim_0", "mivtzoim_ko_3": "fb_mivtzoim_2", "mivtzoim_ko_4": "fb_mivtzoim_4", "mivtzoim_ko_5": "fb_mivtzoim_5", "mivtzoim_ko_6": "fb_rd_dollars_3", "mivtzoim_ko_9": "fb_rd_dollars_3", "mivtzoim_day_0": "fb_mivtzoim_0", "mivtzoim_hs_0": "fb_mivtzoim_hs", "shluchim_lk_0_0": "fb_shluchim_0", "shluchim_lk_0_1": "fb_shluchim_2", "shluchim_lk_1_1": "fb_shluchim_4", "shluchim_lk_1_2": "fb_shluchim_9", "shluchim_lk_2_0": "fb_shluchim_11", "shluchim_lk_2_1": "fb_shluchim_2", "shluchim_lk_2_2": "fb_shluchim_1", "shluchim_lk_3_0": "fb_shluchim_12", "shluchim_lk_3_1": "fb_rd_kinus_4", "shluchim_lk_3_2": "fb_shluchim_6", "shluchim_tot_0": "fb_shluchim_0", "shluchim_tot_1": "fb_shluchim_1", "shluchim_tot_2": "fb_shluchim_2", "shluchim_tot_4": "fb_shluchim_4", "shluchim_tot_5": "fb_rd_kinus_0", "shluchim_tot_6": "fb_shluchim_6", "shluchim_who_0": "fb_shluchim_0", "shluchim_who_1": "fb_shluchim_1", "shluchim_who_2": "fb_shluchim_2", "shluchim_who_4": "fb_shluchim_4", "shluchim_who_5": "fb_rd_kinus_0", "shluchim_who_6": "fb_shluchim_6", "shluchim_ch_0": "fb_shluchim_0", "shluchim_ch_1": "fb_shluchim_1", "shluchim_ch_3": "fb_shluchim_4", "shluchim_ch_5": "fb_shluchim_2", "shluchim_ko_0": "fb_shluchim_1", "shluchim_ko_1": "fb_shluchim_2", "shluchim_ko_2": "fb_shluchim_0", "shluchim_ko_3": "fb_rd_kinus_0", "shluchim_ko_4": "fb_shluchim_2", "shluchim_ko_5": "fb_shluchim_4", "shluchim_ko_8": "fb_shluchim_6", "shluchim_day_0": "fb_shluchim_0", "shluchim_hs_0": "fb_shluchim_hs", "tanya_lk_0_0": "fb_tanya_7", "tanya_lk_1_0": "fb_tanya_4", "tanya_lk_1_1": "fb_tanya_5", "tanya_lk_2_3": "fb_tanya_9", "tanya_lk_3_0": "fb_tanya_7", "tanya_tot_1": "fb_tanya_1", "tanya_tot_2": "fb_rd_tanyadist_1", "tanya_tot_4": "fb_tanya_4", "tanya_tot_5": "fb_tanya_5", "tanya_tot_7": "fb_tanya_7", "tanya_who_1": "fb_tanya_1", "tanya_who_2": "fb_rd_tanyadist_1", "tanya_who_4": "fb_tanya_4", "tanya_who_5": "fb_tanya_5", "tanya_who_7": "fb_tanya_7", "tanya_ch_1": "fb_tanya_1", "tanya_ch_2": "fb_rd_tanyadist_1", "tanya_ch_4": "fb_tanya_4", "tanya_ch_5": "fb_tanya_7", "tanya_ko_1": "fb_tanya_1", "tanya_ko_2": "fb_rd_tanyadist_1", "tanya_ko_4": "fb_tanya_4", "tanya_ko_5": "fb_tanya_7", "tanya_ko_6": "fb_tanya_5", "tanya_ko_7": "fb_tanya_4", "tanya_ko_9": "fb_tanya_5", "tanya_hs_0": "fb_tanya_hs", "farbrengens_lk_0_0": "fb_rd_farb_iyar_2", "farbrengens_lk_0_1": "fb_farbrengens_3", "farbrengens_lk_1_0": "fb_farbrengens_10", "farbrengens_lk_1_1": "fb_farbrengens_2", "farbrengens_lk_1_2": "fb_farbrengens_4", "farbrengens_lk_2_0": "fb_rd_farb_tishrei_14", "farbrengens_lk_3_0": "fb_rd_yudtes_26", "farbrengens_lk_3_1": "fb_rd_farb_elul_20", "farbrengens_lk_3_2": "fb_farbrengens_8", "farbrengens_lk_3_3": "fb_rd_yudbeis_0", "farbrengens_lk_3_4": "fb_farbrengens_7", "farbrengens_tot_0": "fb_farbrengens_0", "farbrengens_tot_2": "fb_farbrengens_2", "farbrengens_tot_3": "fb_farbrengens_3", "farbrengens_tot_4": "fb_farbrengens_4", "farbrengens_tot_7": "fb_farbrengens_7", "farbrengens_who_0": "fb_farbrengens_0", "farbrengens_who_2": "fb_farbrengens_2", "farbrengens_who_3": "fb_farbrengens_3", "farbrengens_who_4": "fb_farbrengens_4", "farbrengens_who_7": "fb_farbrengens_7", "farbrengens_ch_0": "fb_farbrengens_0", "farbrengens_ch_2": "fb_farbrengens_2", "farbrengens_ch_3": "fb_farbrengens_4", "farbrengens_ch_5": "fb_farbrengens_7", "farbrengens_ko_0": "fb_farbrengens_4", "farbrengens_ko_1": "fb_farbrengens_2", "farbrengens_ko_3": "fb_farbrengens_7", "farbrengens_ko_5": "fb_farbrengens_2", "farbrengens_ko_6": "fb_farbrengens_3", "farbrengens_ko_7": "fb_farbrengens_4", "farbrengens_ko_8": "fb_farbrengens_0", "farbrengens_day_0": "fb_farbrengens_0", "farbrengens_hs_0": "fb_farbrengens_hs", "seven70_lk_1_0": "fb_rd_farb_tishrei_44", "seven70_tot_0": "fb_rd_fire770_0", "seven70_tot_2": "fb_seven70_2", "seven70_tot_6": "fb_rd_ground770_12", "seven70_who_0": "fb_rd_fire770_0", "seven70_who_2": "fb_seven70_2", "seven70_who_6": "fb_rd_ground770_12", "seven70_ch_0": "fb_rd_fire770_0", "seven70_ch_4": "fb_rd_ground770_12", "seven70_ko_2": "fb_seven70_2", "seven70_ko_4": "fb_rd_ground770_12", "seven70_ko_6": "fb_rd_fire770_0", "seven70_ko_9": "fb_rd_ground770_12", "seven70_hs_0": "fb_seven70_hs", "igros_lk_1_0": "fb_igros_4", "igros_lk_1_2": "fb_igros_2", "igros_lk_2_0": "fb_igros_8", "igros_lk_3_2": "fb_igros_5", "igros_lk_3_4": "fb_igros_0", "igros_tot_0": "fb_igros_0", "igros_tot_1": "fb_igros_1", "igros_tot_2": "fb_igros_2", "igros_tot_4": "fb_igros_4", "igros_tot_5": "fb_igros_5", "igros_who_0": "fb_igros_0", "igros_who_1": "fb_igros_1", "igros_who_2": "fb_igros_2", "igros_who_4": "fb_igros_4", "igros_who_5": "fb_igros_5", "igros_ch_0": "fb_igros_0", "igros_ch_1": "fb_igros_2", "igros_ch_3": "fb_igros_4", "igros_ch_4": "fb_igros_5", "igros_ko_0": "fb_igros_2", "igros_ko_1": "fb_igros_4", "igros_ko_2": "fb_igros_5", "igros_ko_4": "fb_igros_1", "igros_ko_6": "fb_igros_0", "igros_ko_8": "fb_igros_4", "igros_ko_9": "fb_igros_2", "igros_day_0": "fb_igros_0", "russia_lk_0_1": "fb_russia_1", "russia_lk_1_0": "fb_russia_4", "russia_lk_1_1": "fb_russia_10", "russia_lk_2_0": "fb_russia_2", "russia_lk_2_1": "fb_russia_7", "russia_lk_3_0": "fb_russia_12", "russia_tot_0": "fb_russia_0", "russia_tot_1": "fb_russia_1", "russia_tot_2": "fb_rd_farb_elul_6", "russia_tot_3": "fb_russia_2", "russia_tot_5": "fb_russia_4", "russia_tot_6": "fb_russia_5", "russia_who_0": "fb_russia_0", "russia_who_1": "fb_russia_1", "russia_who_2": "fb_rd_farb_elul_6", "russia_who_3": "fb_russia_2", "russia_who_5": "fb_russia_4", "russia_who_6": "fb_russia_5", "russia_ch_0": "fb_russia_0", "russia_ch_1": "fb_russia_1", "russia_ch_2": "fb_rd_farb_elul_6", "russia_ch_3": "fb_russia_2", "russia_ch_4": "fb_russia_5", "russia_ko_0": "fb_russia_0", "russia_ko_1": "fb_russia_1", "russia_ko_2": "fb_russia_2", "russia_ko_3": "fb_russia_5", "russia_ko_5": "fb_russia_4", "russia_ko_6": "fb_russia_5", "russia_ko_7": "fb_russia_2", "russia_ko_9": "fb_russia_5", "russia_day_0": "fb_russia_0", "russia_hs_0": "fb_russia_hs"};const CREDITS={"https://commons.wikimedia.org/wiki/File:Tefillin_worn_by_a_man_at_the_Western_Wall_in_Jerusalem.jpg": ["File:Tefillin worn by a man at the Western Wall in Jerusalem.jpg", "David Shankbone", "CC BY 3.0", "https://commons.wikimedia.org/wiki/File:Tefillin_worn_by_a_man_at_the_Western_Wall_in_Jerusalem.jpg"], "https://commons.wikimedia.org/wiki/File:The_doorpost_after_removing_the_mezuzah,_Krakow,_Mostowa_8.jpg": ["File:The doorpost after removing the mezuzah, Krakow, Mostowa 8.jpg", "Jacek555", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:The_doorpost_after_removing_the_mezuzah,_Krakow,_Mostowa_8.jpg"], "https://www.flickr.com/photos/14771153@N04/4712371537": ["Shabbat Candles", "slgckgc", "CC BY 2.0", "https://www.flickr.com/photos/14771153@N04/4712371537"], "https://www.flickr.com/photos/25897810@N00/8717895049": ["Kosher Kitchen - Warsaw, Poland - Warszawa, Polska", "David Berkowitz", "CC BY 2.0", "https://www.flickr.com/photos/25897810@N00/8717895049"], "https://commons.wikimedia.org/wiki/File:Torah_scroll_writing.jpg": ["File:Torah scroll writing.jpg", "Liran1977", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Torah_scroll_writing.jpg"], "https://www.flickr.com/photos/48600085265@N01/17286662": ["Mitzvah Tank", "brianteutsch", "CC BY 2.0", "https://www.flickr.com/photos/48600085265@N01/17286662"], "https://commons.wikimedia.org/wiki/File:Jerusalem_Western_Wall_BW_4.JPG": ["File:Jerusalem Western Wall BW 4.JPG", "Berthold Werner", "Public domain", "https://commons.wikimedia.org/wiki/File:Jerusalem_Western_Wall_BW_4.JPG"], "https://www.flickr.com/photos/7327243@N05/4331568042": ["Eastern Parkway - Brooklyn, New York", "Dougtone", "CC BY-SA 2.0", "https://www.flickr.com/photos/7327243@N05/4331568042"], "https://www.flickr.com/photos/59787340@N00/1291829327": ["Western Wall Plaza - Jerusalem Israel", "david55king", "CC BY 2.0", "https://www.flickr.com/photos/59787340@N00/1291829327"], "https://commons.wikimedia.org/wiki/File:Delaware_River_DWG_USA.jpg": ["File:Delaware River DWG USA.jpg", "User:Mwanner", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Delaware_River_DWG_USA.jpg"], "https://commons.wikimedia.org/wiki/File:Nidhe_Israel_Synagogue.JPG": ["File:Nidhe Israel Synagogue.JPG", "NYC2TLV", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Nidhe_Israel_Synagogue.JPG"], "https://commons.wikimedia.org/wiki/File:Boeing_707_Air_India_Basle_-_1976.jpg": ["File:Boeing 707 Air India Basle - 1976.jpg", "Eduard Marmet", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Boeing_707_Air_India_Basle_-_1976.jpg"], "https://commons.wikimedia.org/wiki/File:Melbourne_(AU),_Flinders_Street_Railway_Station_--_2019_--_202623.jpg": ["File:Melbourne (AU), Flinders Street Railway Station -- 2019 -- 202623.jpg", "Dietmar Rabich", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Melbourne_(AU),_Flinders_Street_Railway_Station_--_2019_--_202623.jpg"], "https://commons.wikimedia.org/wiki/File:Beirut_Corniche,_Beirut,_Lebanon.jpg": ["File:Beirut Corniche, Beirut, Lebanon.jpg", "Vyacheslav Argenberg", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Beirut_Corniche,_Beirut,_Lebanon.jpg"], "https://commons.wikimedia.org/wiki/File:Grenada_-_St._George.jpg": ["File:Grenada - St. George.jpg", "P. Hughes", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Grenada_-_St._George.jpg"], "https://commons.wikimedia.org/wiki/File:Title_of_book_Horev.jpg": ["File:Title of book Horev.jpg", "Samson Raphael Hirsch", "Public domain", "https://commons.wikimedia.org/wiki/File:Title_of_book_Horev.jpg"], "https://commons.wikimedia.org/wiki/File:20090529_Great_Wall_8185.jpg": ["File:20090529 Great Wall 8185.jpg", "Jakub Hałun", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:20090529_Great_Wall_8185.jpg"], "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg": ["File:Beirutcity.jpg", "Yoniw", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Beirutcity.jpg"], "https://commons.wikimedia.org/wiki/File:From_the_2_Train_td_(2019-05-24)_07_-_Franklin_Avenue.jpg": ["File:From the 2 Train td (2019-05-24) 07 - Franklin Avenue.jpg", "Tdorante10", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:From_the_2_Train_td_(2019-05-24)_07_-_Franklin_Avenue.jpg"], "https://commons.wikimedia.org/wiki/File:Wooden_Synagogue_in_Dobrzyn_Interior.jpg": ["File:Wooden Synagogue in Dobrzyn Interior.jpg", "Unknown authorUnknown author", "Public domain", "https://commons.wikimedia.org/wiki/File:Wooden_Synagogue_in_Dobrzyn_Interior.jpg"], "https://commons.wikimedia.org/wiki/File:Albany_Avenue_(Brooklyn),_street_sign.JPG": ["File:Albany Avenue (Brooklyn), street sign.JPG", "Андрей Романенко", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Albany_Avenue_(Brooklyn),_street_sign.JPG"], "https://commons.wikimedia.org/wiki/File:Silver_kiddush_cup_given_to_Hadassah_volunteer.jpg": ["File:Silver kiddush cup given to Hadassah volunteer.jpg", "Downtowngal", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Silver_kiddush_cup_given_to_Hadassah_volunteer.jpg"], "https://commons.wikimedia.org/wiki/File:Albany_Av,_Crown_Heights,_Brooklyn.jpg": ["File:Albany Av, Crown Heights, Brooklyn.jpg", "~ggvic~", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Albany_Av,_Crown_Heights,_Brooklyn.jpg"], "https://commons.wikimedia.org/wiki/File:Antoni_van_Leeuwenhoek_letters_to_the_Royal_Society_1.jpg": ["File:Antoni van Leeuwenhoek letters to the Royal Society 1.jpg", "Photographed at the Royal Society, London, with the kind permission of the Royal Society Library, as part of WikiProject", "Public domain", "https://commons.wikimedia.org/wiki/File:Antoni_van_Leeuwenhoek_letters_to_the_Royal_Society_1.jpg"], "https://commons.wikimedia.org/wiki/File:Postcard_Paris_1930s_AvenueFoch_B003a.jpg": ["File:Postcard Paris 1930s AvenueFoch B003a.jpg", "Editor \"Yvon\", Paris 15, Rue Martel", "Public domain", "https://commons.wikimedia.org/wiki/File:Postcard_Paris_1930s_AvenueFoch_B003a.jpg"], "https://commons.wikimedia.org/wiki/File:Silver_Pen_and_Envelopes_in_Office_by_Martin_Vorel.jpeg": ["File:Silver Pen and Envelopes in Office by Martin Vorel.jpeg", "Martin Vorel", "Public Domain", "https://commons.wikimedia.org/wiki/File:Silver_Pen_and_Envelopes_in_Office_by_Martin_Vorel.jpeg"], "https://commons.wikimedia.org/wiki/File:Lviv_Main_rail_terminal_2015_G2.jpg": ["File:Lviv Main rail terminal 2015 G2.jpg", "George Chernilevsky", "Public domain", "https://commons.wikimedia.org/wiki/File:Lviv_Main_rail_terminal_2015_G2.jpg"], "https://commons.wikimedia.org/wiki/File:Mikveh_carved_into_the_rock.jpg": ["File:Mikveh carved into the rock.jpg", "Davidbena", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Mikveh_carved_into_the_rock.jpg"], "https://commons.wikimedia.org/wiki/File:Reutter_Kavallo_Horse_Shoe_Polish_Tin_1930s_picture_1.JPG": ["File:Reutter Kavallo Horse Shoe Polish Tin 1930s picture 1.JPG", "Alf van Beem", "CC0", "https://commons.wikimedia.org/wiki/File:Reutter_Kavallo_Horse_Shoe_Polish_Tin_1930s_picture_1.JPG"], "https://commons.wikimedia.org/wiki/File:Great_Synagogue_(Tbilisi).jpg": ["File:Great Synagogue (Tbilisi).jpg", "Ավետիսյան91", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Great_Synagogue_(Tbilisi).jpg"], "https://commons.wikimedia.org/wiki/File:Border_Fence_Cizov_CzechRep.JPG": ["File:Border Fence Cizov CzechRep.JPG", "Cuchulainn (self-made photo / eigene Aufnahme)", "Public domain", "https://commons.wikimedia.org/wiki/File:Border_Fence_Cizov_CzechRep.JPG"], "https://commons.wikimedia.org/wiki/File:Vintage_television_(Unsplash).jpg": ["File:Vintage television (Unsplash).jpg", "Sven Scheuermeier sveninho", "CC0", "https://commons.wikimedia.org/wiki/File:Vintage_television_(Unsplash).jpg"], "https://commons.wikimedia.org/wiki/File:Riga_-_50308290462.jpg": ["File:Riga - 50308290462.jpg", "Jorge Franganillo", "CC BY 2.0", "https://commons.wikimedia.org/wiki/File:Riga_-_50308290462.jpg"], "https://commons.wikimedia.org/wiki/File:Vistas_desde_la_iglesia_de_San_Pedro,_Riga,_Letonia,_2012-08-07,_DD_12.JPG": ["File:Vistas desde la iglesia de San Pedro, Riga, Letonia, 2012-08-07, DD 12.JPG", "Diego Delso", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Vistas_desde_la_iglesia_de_San_Pedro,_Riga,_Letonia,_2012-08-07,_DD_12.JPG"], "https://commons.wikimedia.org/wiki/File:Fountain_pen_writing_(literacy).jpg": ["File:Fountain pen writing (literacy).jpg", "Petar Milošević", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Fountain_pen_writing_(literacy).jpg"], "https://commons.wikimedia.org/wiki/File:Old_book_bindings.jpg": ["File:Old book bindings.jpg", "Tom Murphy VII", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Old_book_bindings.jpg"], "https://commons.wikimedia.org/wiki/File:Kolok_CarbonPaper.jpg": ["File:Kolok CarbonPaper.jpg", "Motacilla", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Kolok_CarbonPaper.jpg"], "https://commons.wikimedia.org/wiki/File:Illuminated_wooden_shelf_with_many_glass_jars_containing_cookies_for_sale_in_Tokyo.jpg": ["File:Illuminated wooden shelf with many glass jars containing cookies for sale in Tokyo.jpg", "Basile Morin", "CC BY-SA 4.0", "https://commons.wikimedia.org/wiki/File:Illuminated_wooden_shelf_with_many_glass_jars_containing_cookies_for_sale_in_Tokyo.jpg"], "https://commons.wikimedia.org/wiki/File:Grand_Kremlin_Palace_in_summer_sunset_light_2025-8.jpg": ["File:Grand Kremlin Palace in summer sunset light 2025-8.jpg", "Юрий Д.К.", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Grand_Kremlin_Palace_in_summer_sunset_light_2025-8.jpg"], "https://commons.wikimedia.org/wiki/File:Panorama-view-Saint-Petersburg.jpg": ["File:Panorama-view-Saint-Petersburg.jpg", "acediscovery", "CC BY 4.0", "https://commons.wikimedia.org/wiki/File:Panorama-view-Saint-Petersburg.jpg"], "https://www.rebbedrive.com/photos": ["'Nobody is moved!'", "RebbeDrive", "RebbeDrive", "https://www.rebbedrive.com/photos"], "https://commons.wikimedia.org/wiki/File:Eastern_Pkwy_%26_Kingston_Ave_6.JPG": ["File:Eastern Pkwy & Kingston Ave 6.JPG", "Nutmegger at English Wikipedia", "Public domain", "https://commons.wikimedia.org/wiki/File:Eastern_Pkwy_%26_Kingston_Ave_6.JPG"], "https://www.flickr.com/photos/24236874@N00/16783500": ["Melbourne Skyline", "Craig Anderson", "CC BY-SA 2.0", "https://www.flickr.com/photos/24236874@N00/16783500"], "https://www.flickr.com/photos/82134796@N03/51994091461": ["Shepparton. The SPC cannery. The cooperative was formed in 1918. This Art Deco style factory and lettering would have been built around 1930. The largest cannery in Australia.", "denisbin", "CC BY-ND 2.0", "https://www.flickr.com/photos/82134796@N03/51994091461"], "https://commons.wikimedia.org/wiki/File:Minneapolis_skyline_51.JPG": ["File:Minneapolis skyline 51.JPG", "AlexiusHoratius", "CC BY-SA 3.0", "https://commons.wikimedia.org/wiki/File:Minneapolis_skyline_51.JPG"], "https://www.flickr.com/photos/91545449@N00/4208723645": ["Alaska pipeline", "toffehoff", "CC BY-SA 2.0", "https://www.flickr.com/photos/91545449@N00/4208723645"], "https://www.flickr.com/photos/15805954@N00/3588338987": ["Melbourne skyline over Yarra near dusk", "Wiki.will", "CC BY 2.0", "https://www.flickr.com/photos/15805954@N00/3588338987"], "https://www.flickr.com/photos/33143446@N03/3987389970": ["Vintage Radio", "Digital Glover", "CC BY 2.0", "https://www.flickr.com/photos/33143446@N03/3987389970"]};
 </script>
 <script>
-const OPEN_DAYS=["mivtzoim","shluchim","tanya","farbrengens","seven70","igros","russia"];
+const OPEN_DAYS=EDITIONS.map(e=>e.id);
 const REPO_ISSUES="https://github.com/productmanage45-jpg/jewish-spark/issues/new";
 const OM="https://cdn.jsdelivr.net/npm/openmoji@17.0.0/color/svg/";
 const GAMES=[["This or That","Sort the picture cards into two piles","var(--c3)","⚖️"],["Links","Every card fits one row and one column","var(--c2)","🔗"],["Chrono","Put the events in order","var(--c6)","⏳"],["Knockout","Pick the winner of each matchup","var(--c4)","🥊"],["Where & When","Drop a pin, slide to the year","var(--c0)","🗺️"]];
-const DAYC=["var(--c1)","var(--c5)","var(--c0)","var(--c4)","var(--c3)","var(--c2)","var(--c6)"];
-const DAYP=["📦","🌍","📘","🥃","🏛️","✉️","🚂"];
+const DAYC=EDITIONS.map((e,i)=>["var(--c1)","var(--c5)","var(--c0)","var(--c4)","var(--c3)","var(--c2)","var(--c6)"][i%7]);
+const DAYP=EDITIONS.map(e=>e.icon);
 const PAL=["var(--c0)","var(--c1)","var(--c2)","var(--c3)","var(--c4)","var(--c5)","var(--c6)"];
 const $=s=>document.querySelector(s), app=$("#app");
 const store={get(k){try{return JSON.parse(localStorage.getItem("farbreng_"+k))}catch(e){return null}},set(k,v){try{localStorage.setItem("farbreng_"+k,JSON.stringify(v))}catch(e){}}};
@@ -2039,7 +3976,7 @@ const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(M
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 /* picture: OpenMoji SVG, falls back to the system emoji if it can't load */
 const pic=e=>{const f=PICS.F[e];return f?`<img class="pic" src="${OM}${f}.svg" alt="" draggable="false" onerror="this.outerHTML='<span class=&quot;emo&quot;>${e}</span>'">`:`<span class="emo">${e}</span>`};
-const IMG="https://cdn.jsdelivr.net/gh/productmanage45-jpg/jewish-spark@59fa3c6ac9ec9af6ad212515a20e4f267eb5ce2d/img/";
+const IMG="https://cdn.jsdelivr.net/gh/productmanage45-jpg/jewish-spark@53de69a4309d89a0b112777cda6609c1cb62ed73/img/";
 const picw=(e,k,key)=>key&&PHOTOS[key]?`<span class="phw"${k?` style="--k:${k}"`:""}><span class="emo">${e}</span><img class="photo" src="${IMG}${PHOTOS[key]}.jpg" alt="" draggable="false" onerror="this.remove()"></span>`:`<span class="picw"${k?` style="--k:${k}"`:""}>${pic(e)}</span>`;
 const PP=()=>PICS.P[ST.e.id];
 const whoCards=list=>`<details class="who" open><summary>Who's who <small>tap to hide</small></summary><div class="facts">${list.map((c,i)=>factCard(esc(c.n),c.w,c.s,i*30,c.p,c.key)).join("")}</div></details>`;
@@ -2088,8 +4025,8 @@ window.home=function(){
   ST=null; scrollTo(0,0);
   const orb=[["📘","var(--c1)",8,10,44],["✉️","var(--c0)",44,0,36],["🥃","var(--c3)",70,38,40],["🏛️","var(--c2)",30,52,34],["🚂","var(--c4)",0,62,30]]
     .map((o,k)=>`<span class="picw" style="--k:${o[1]};--ps:${o[4]}px;left:${o[2]}%;top:${o[3]}%;animation-delay:${k*90}ms,${k*.6}s">${pic(o[0])}</span>`).join("");
-  app.innerHTML=`<section class="hero"><div><h1>Pull up a chair. <em>Let's farbreng.</em></h1><p>Seven days of Chabad trivia, five picture games a day: mivtzoim, shluchim, Tanya, farbrengens, 770, the Rebbe's letters and the underground behind the Iron Curtain. Every fact comes with its source in A Chassidisher Derher.</p></div><div class="orbit">${orb}</div></section>
-  <div class="days">${EDITIONS.map((e,i)=>{const r=store.get("res_"+e.id);const open=OPEN_DAYS.includes(e.id);return `<button class="day ${open?"":"locked"}" style="--k:${DAYC[i]};animation-delay:${i*50}ms" ${open?`onclick="openDay(${i})"`:"disabled"}>${picw(DAYP[i],DAYC[i],e.id+"_day_0")}<span class="tx"><small>${e.day}</small><h3>${e.title}</h3><span class="b">${esc(e.blurb)}</span>${(()=>{const g=store.get("g_"+e.id);return open&&g&&g.some(x=>x!=null)?`<span class="minimedals">${g.map(x=>x==null?`<i class="mm-empty"></i>`:medalArt(stepsOf(x),26)).join("")}</span>`:""})()}<span class="st">${!open?"🔒 Coming soon":r?`${medalOf(r.total)[0]} · ${r.total}%`:"Play ›"}</span></span></button>`}).join("")}</div>
+  app.innerHTML=`<section class="hero"><div><h1>Pull up a chair. <em>Let's farbreng.</em></h1><p>A month of Chabad trivia, five picture games a day: the Rebbeim, the mivtzoim, shluchim, farbrengens, 770 and the stories behind the big dates. Every fact comes with its source in A Chassidisher Derher.</p></div><div class="orbit">${orb}</div></section>
+  <div class="days">${EDITIONS.map((e,i)=>{const wk=i%7===0?`<h2 class="wkh">Week ${i/7+1}</h2>`:"";const r=store.get("res_"+e.id);const open=OPEN_DAYS.includes(e.id);return `<button class="day ${open?"":"locked"}" style="--k:${DAYC[i]};animation-delay:${(i%7)*50}ms" ${open?`onclick="openDay(${i})"`:"disabled"}>${picw(DAYP[i],DAYC[i],e.id+"_day_0")}<span class="tx"><small>${e.day}</small><h3>${e.title}</h3><span class="b">${esc(e.blurb)}</span>${(()=>{const g=store.get("g_"+e.id);return open&&g&&g.some(x=>x!=null)?`<span class="minimedals">${g.map(x=>x==null?`<i class="mm-empty"></i>`:medalArt(stepsOf(x),26)).join("")}</span>`:""})()}<span class="st">${!open?"🔒 Coming soon":r?`${medalOf(r.total)[0]} · ${r.total}%`:"Play ›"}</span></span></button>`.replace(/^/,wk)}).join("")}</div>
   
   <div class="card fb"><h3 style="margin:0 0 6px">Feedback on the whole app</h3>
    <textarea id="gfb" placeholder="What did you like? What was confusing? Any facts that looked wrong?"></textarea>
@@ -2469,7 +4406,7 @@ window.finish=()=>{
    <textarea id="fb" placeholder="Too easy or too hard? Which game was most and least fun? Did any fact look wrong?"></textarea>
    <div class="row" style="margin-top:10px"><button class="btn" onclick="dayFb()">Send feedback</button><button class="btn ghost" onclick="dayFb(1)">Copy feedback</button></div>
    <p class="small">"Send" opens a GitHub form, which needs a free GitHub account. No account? Tap "Copy" and paste it to whoever invited you.</p></section>
-  <div class="row" style="justify-content:space-between;margin-top:16px"><button class="btn ghost" onclick="ST.scores=[null,null,null,null,null];store.set('g_'+ST.e.id,ST.scores);openDay(${ST.i})">Play again</button>${ST.i<6&&OPEN_DAYS.includes(EDITIONS[ST.i+1].id)?`<button class="btn" onclick="ST=null;openDay(${ST.i+1})">Next: ${EDITIONS[ST.i+1].title} →</button>`:`<button class="btn" onclick="home()">All days</button>`}</div>`;
+  <div class="row" style="justify-content:space-between;margin-top:16px"><button class="btn ghost" onclick="ST.scores=[null,null,null,null,null];store.set('g_'+ST.e.id,ST.scores);openDay(${ST.i})">Play again</button>${ST.i<EDITIONS.length-1&&OPEN_DAYS.includes(EDITIONS[ST.i+1].id)?`<button class="btn" onclick="ST=null;openDay(${ST.i+1})">Next: ${EDITIONS[ST.i+1].title} →</button>`:`<button class="btn" onclick="home()">All days</button>`}</div>`;
   ST.rating=0; setTimeout(()=>document.querySelectorAll(".bar i").forEach(i=>i.style.width=i.dataset.w+"%"),80);
 };
 window.rate=k=>{ST.rating=k;$("#stars").innerHTML=[1,2,3,4,5].map(j=>`<span onclick="rate(${j})">${j<=k?"★":"☆"}</span>`).join("")};
