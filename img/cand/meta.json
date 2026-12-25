@@ -9237,7 +9237,32 @@
  },
  "fb_seven70_1": {
   "q": "Brooklyn 1940s street",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/2317_Newkirk_Avenue%2C_Brooklyn%2C_1940_NYC_Tax_Photograph.jpg/500px-2317_Newkirk_Avenue%2C_Brooklyn%2C_1940_NYC_Tax_Photograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:2317_Newkirk_Avenue,_Brooklyn,_1940_NYC_Tax_Photograph.jpg",
+    "title": "File:2317 Newkirk Avenue, Brooklyn, 1940 NYC Tax Photograph.jpg",
+    "license": "Public domain",
+    "author": "Works Progress Administration (WPA) for the NYC Department of Taxes",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Building_in_Floyd_Bennett_Field_%2840715h%29.jpg/500px-Building_in_Floyd_Bennett_Field_%2840715h%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Building_in_Floyd_Bennett_Field_(40715h).jpg",
+    "title": "File:Building in Floyd Bennett Field (40715h).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Rhododendrites",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/High_Style_The_Brooklyn_Museum_Costume_Collection_%2819352300245%29.jpg/500px-High_Style_The_Brooklyn_Museum_Costume_Collection_%2819352300245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:High_Style_The_Brooklyn_Museum_Costume_Collection_(19352300245).jpg",
+    "title": "File:High Style The Brooklyn Museum Costume Collection (19352300245).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Aka Hige from Blacksburg, VA, USA",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_seven70_2": {
   "q": "Eastern Parkway",
@@ -9299,11 +9324,61 @@
  },
  "fb_seven70_4": {
   "q": "library bookshelves old",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/b6f738d6-486a-465b-baf0-54b105101a6d/thumb/",
+    "page": "https://www.flickr.com/photos/47201412@N02/6025469004",
+    "title": "The Chained Library. Hereford Cathedral (undated)",
+    "license": "CC BY 2.0",
+    "author": "pellethepoet",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/10b4fb2c-9675-4f97-bb2d-12d466235653/thumb/",
+    "page": "https://www.flickr.com/photos/28752865@N08/7190264985",
+    "title": "The Making of Harry Potter 29-05-2012",
+    "license": "CC BY 2.0",
+    "author": "Karen Roe",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/a08ae1f2-cb90-4139-959b-56bd8f3b7973/thumb/",
+    "page": "https://www.flickr.com/photos/89056504@N00/4499656362",
+    "title": "Old bookshelves",
+    "license": "CC BY 2.0",
+    "author": "tristanf",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_seven70_5": {
   "q": "building construction site",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/aa441ad7-d716-4c7d-8f75-6e81d297d005/thumb/",
+    "page": "https://www.flickr.com/photos/37031529@N00/3238264011",
+    "title": "concrete pump on building construction site",
+    "license": "CC BY-SA 2.0",
+    "author": "fsse8info",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/0c69d17e-6595-4e5b-81d0-f7a0e2d9e0d4/thumb/",
+    "page": "https://www.flickr.com/photos/104736837@N03/27572224141",
+    "title": "2006.10 - 'Building construction site & many scaffold tubes' - Amsterdam photos and pictures, ath the construction site, at the Oosterdok / Docklands; Dutch city + geotag, Fons Heijnsbroek, The Netherlands",
+    "license": "CC CC0 1.0",
+    "author": "Amsterdam free photos & pictures of the Dutch city",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/8e02b786-7c7e-4d3f-bb7d-435b5d3b2824/thumb/",
+    "page": "https://www.flickr.com/photos/39415781@N06/4587378820",
+    "title": "Birmingham City Council - New office building construction site at Birmingham Science Park Aston",
+    "license": "CC BY 2.0",
+    "author": "ell brown",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_seven70_6": {
   "q": "cornerstone laying ceremony",
@@ -9336,11 +9411,61 @@
  },
  "fb_seven70_7": {
   "q": "Hebrew booklet",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hebrew_Jokes.jpg/500px-Hebrew_Jokes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Hebrew_Jokes.jpg",
+    "title": "File:Hebrew Jokes.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Oleg Yunakov",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Tikkun_megillat_hashoah_booklet_cover.JPG/500px-Tikkun_megillat_hashoah_booklet_cover.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Tikkun_megillat_hashoah_booklet_cover.JPG",
+    "title": "File:Tikkun megillat hashoah booklet cover.JPG",
+    "license": "CC BY-SA 3.0",
+    "author": "Scribalpractice",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/He-Haluts_ha-Tsa%CA%BBir%2C_%D7%94%D7%A1%D7%AA%D7%93%D7%A8%D7%95%D7%AA_%D7%94%D7%97%D7%9C%D7%95%D7%A5_%D7%91%D7%A4%D7%95%D7%9C%D7%99%D7%9F_-_%D7%A7%D7%91%D7%95%D7%A6%D7%99_%D7%94%D7%94%D7%9B%D7%A9%D7%A8%D7%94_05-booklet-7_%28FL33135525_2653855%29.jpg/500px-He-Haluts_ha-Tsa%CA%BBir%2C_%D7%94%D7%A1%D7%AA%D7%93%D7%A8%D7%95%D7%AA_%D7%94%D7%97%D7%9C%D7%95%D7%A5_%D7%91%D7%A4%D7%95%D7%9C%D7%99%D7%9F_-_%D7%A7%D7%91%D7%95%D7%A6%D7%99_%D7%94%D7%94%D7%9B%D7%A9%D7%A8%D7%94_05-booklet-7_%28FL33135525_2653855%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:He-Haluts_ha-Tsa%CA%BBir,_%D7%94%D7%A1%D7%AA%D7%93%D7%A8%D7%95%D7%AA_%D7%94%D7%97%D7%9C%D7%95%D7%A5_%D7%91%D7%A4%D7%95%D7%9C%D7%99%D7%9F_-_%D7%A7%D7%91%D7%95%D7%A6%D7%99_%D7%94%D7%94%D7%9B%D7%A9%D7%A8%D7%94_05-booklet-7_(FL33135525_2653855).jpg",
+    "title": "File:He-Haluts ha-Tsaʻir, הסתדרות החלוץ בפולין - קבוצי ההכשרה 05-booklet-7 (FL33135525 2653855).jpg",
+    "license": "Public domain",
+    "author": "he-Haluts ha-Tsaʻir",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_seven70_8": {
   "q": "old elevator door",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/695224cd-9792-4b58-8c3e-a93485420b6d/thumb/",
+    "page": "https://www.flickr.com/photos/45923298@N00/3325906536",
+    "title": "Governor's Island, NY Old Post Hospital Elevation 1871",
+    "license": "CC BY 2.0",
+    "author": "army.arch",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/bbcc55f9-2f06-4400-9f6c-2ca566bc7e23/thumb/",
+    "page": "https://www.flickr.com/photos/39415781@N06/3808302263",
+    "title": "Coton Manor - door",
+    "license": "CC BY 2.0",
+    "author": "ell brown",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/8baa7d4b-0620-4624-a92c-ffee4182141c/thumb/",
+    "page": "https://www.flickr.com/photos/39415781@N06/4435610913",
+    "title": "St John's Church, Henley-in-Arden - church porch and door",
+    "license": "CC BY 2.0",
+    "author": "ell brown",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_seven70_9": {
   "q": "long corridor",
@@ -9373,11 +9498,61 @@
  },
  "fb_seven70_10": {
   "q": "courtyard brick building",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/98c6d2b6-4da9-468f-a436-b9a8603113be/thumb/",
+    "page": "https://www.flickr.com/photos/94852245@N00/2980306178",
+    "title": "carlo scarpa, architect: biennale sculpture garden, giardino delle sculture, venice 1950-1952",
+    "license": "CC BY 2.0",
+    "author": "seier+seier",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/b23a0773-91ea-4b79-8b97-3749f40b51ac/thumb/",
+    "page": "https://www.flickr.com/photos/94852245@N00/2979469799",
+    "title": "carlo scarpa, architect: biennale sculpture garden, giardino delle sculture, venice 1950-1952",
+    "license": "CC BY 2.0",
+    "author": "seier+seier",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/f0db7baf-a97a-4ec0-a73e-8b50ef59f856/thumb/",
+    "page": "https://www.flickr.com/photos/39415781@N06/4011702143",
+    "title": "Digbeth Cold Storage - 123 - 135 Digbeth",
+    "license": "CC BY 2.0",
+    "author": "ell brown",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_seven70_11": {
   "q": "charity box",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/88f88252-838c-4429-aa04-3df0c6bdaab4/thumb/",
+    "page": "https://www.flickr.com/photos/53941041@N00/4408646376",
+    "title": "Oyster Charity Box",
+    "license": "CC BY-SA 2.0",
+    "author": "HowardLake",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/ea657dc4-a05a-48c6-8cdc-980116a522e8/thumb/",
+    "page": "https://www.flickr.com/photos/21977891@N00/12880528813",
+    "title": "While I was thinking about the product name 'Fruity Brown Sauce' I was reminded of something truly exotic that I saw in London when I first visited in 1974. There really were charity boxes in the shape of a little girl with a leg brace labeled proudly 'He",
+    "license": "CC BY 2.0",
+    "author": "chaircrusher",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/3bb25ff4-132d-433e-8468-191c1ab919e7/thumb/",
+    "page": "https://www.flickr.com/photos/94658060@N00/2421047462",
+    "title": "(Safety) Charity Box",
+    "license": "CC BY-ND 2.0",
+    "author": "Binder.donedat",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_seven70_12": {
   "q": "water well",
@@ -9555,7 +9730,32 @@
  },
  "fb_igros_3": {
   "q": "typewriter",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/34121ed5-03f8-466d-8b61-73f2145d7d6d/thumb/",
+    "page": "https://www.flickr.com/photos/14438191@N00/1390640732",
+    "title": "Royal typewriter",
+    "license": "CC BY-SA 2.0",
+    "author": "phooky",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/a1dc608f-0576-40b4-9fb9-11535622d144/thumb/",
+    "page": "https://www.flickr.com/photos/41894141496@N01/5146175827",
+    "title": "Typewriter",
+    "license": "CC BY-SA 2.0",
+    "author": "mikeymckay",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/ae7d3927-5b8d-4347-9073-e5910258a40e/thumb/",
+    "page": "https://www.flickr.com/photos/41894141496@N01/5146778302",
+    "title": "Typewriter",
+    "license": "CC BY-SA 2.0",
+    "author": "mikeymckay",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_igros_4": {
   "q": "fountain pen writing",
@@ -9646,7 +9846,32 @@
  },
  "fb_igros_7": {
   "q": "mail sacks",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/6fd90d68-d381-41b5-84e0-3b86182e9109/thumb/",
+    "page": "https://www.flickr.com/photos/8255231@N06/3268380380",
+    "title": "mail sack",
+    "license": "CC BY 2.0",
+    "author": "Sarah@Fabric Crush",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/2a9f922a-f576-464d-ad06-11dad83669f1/thumb/",
+    "page": "https://www.flickr.com/photos/8489585@N07/28351933272",
+    "title": "mail sack - anyone any experience sewing with that kind of plastic material?",
+    "license": "CC BY-SA 2.0",
+    "author": "strandkorbtraum",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/fe6c4101-4311-4f0b-a29d-925d610a59de/thumb/",
+    "page": "https://www.flickr.com/photos/80418568@N07/8593104716",
+    "title": "upcycled royal mail sack - knitting bag",
+    "license": "CC BY-ND 2.0",
+    "author": "The Amazings",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_igros_8": {
   "q": "carbon paper",
@@ -9737,7 +9962,32 @@
  },
  "fb_igros_11": {
   "q": "wall clock",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pendulum_clock_by_Jacob_Kock%2C_antique_furniture_photography%2C_IMG_0931_edit.jpg/500px-Pendulum_clock_by_Jacob_Kock%2C_antique_furniture_photography%2C_IMG_0931_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg",
+    "title": "File:Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit.jpg",
+    "license": "CC0",
+    "author": "Christoph Braun",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Wall_Clock_MET_80840.jpg/500px-Wall_Clock_MET_80840.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Wall_Clock_MET_80840.jpg",
+    "title": "File:Wall Clock MET 80840.jpg",
+    "license": "CC0",
+    "author": "Aaron Willard",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Clock%2C_Cremyll_Quay_Landing.jpg/500px-Clock%2C_Cremyll_Quay_Landing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Clock,_Cremyll_Quay_Landing.jpg",
+    "title": "File:Clock, Cremyll Quay Landing.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": ".mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progr",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_igros_12": {
   "q": "mailbox USA",
@@ -9828,7 +10078,32 @@
  },
  "fb_russia_0": {
   "q": "Shpalernaya Street",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Shpalernaya_Street_SPB_03.jpg/500px-Shpalernaya_Street_SPB_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Shpalernaya_Street_SPB_03.jpg",
+    "title": "File:Shpalernaya Street SPB 03.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Florstein (Telegram:WikiPhoto.Space)",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Shpalernaya_Street_SPB_02.jpg/500px-Shpalernaya_Street_SPB_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Shpalernaya_Street_SPB_02.jpg",
+    "title": "File:Shpalernaya Street SPB 02.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Florstein (Telegram:WikiPhoto.Space)",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_%D0%A8%D0%BF%D0%B0%D0%BB%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D1%83%D0%BB%D0%B8%D1%86%D0%B0_%D1%83_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B8.jpg/500px-%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_%D0%A8%D0%BF%D0%B0%D0%BB%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D1%83%D0%BB%D0%B8%D1%86%D0%B0_%D1%83_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3,_%D0%A8%D0%BF%D0%B0%D0%BB%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D1%83%D0%BB%D0%B8%D1%86%D0%B0_%D1%83_%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9_%D1%81%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D0%B8.jpg",
+    "title": "File:Санкт-Петербург, Шпалерная улица у водопроводной станции.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Nikolai Bulykin",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_russia_1": {
   "q": "Lviv railway station",
@@ -9861,11 +10136,61 @@
  },
  "fb_russia_2": {
   "q": "Moscow Choral Synagogue",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Moscow_Choral_Synagogue_%2831770900145%29.jpg/500px-Moscow_Choral_Synagogue_%2831770900145%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Moscow_Choral_Synagogue_(31770900145).jpg",
+    "title": "File:Moscow Choral Synagogue (31770900145).jpg",
+    "license": "CC BY 2.0",
+    "author": "Gennady Grachev from Moscow, Russia",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Moscow_Choral_Synagogue_02_by_shakko.jpg/500px-Moscow_Choral_Synagogue_02_by_shakko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Moscow_Choral_Synagogue_02_by_shakko.jpg",
+    "title": "File:Moscow Choral Synagogue 02 by shakko.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "user:shakko",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Moscow_Choral_Synagogue_01_by_shakko.jpg/500px-Moscow_Choral_Synagogue_01_by_shakko.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Moscow_Choral_Synagogue_01_by_shakko.jpg",
+    "title": "File:Moscow Choral Synagogue 01 by shakko.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "user:shakko",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_russia_3": {
   "q": "parcel post package",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/49efd1c6-de2b-482a-9dd3-0ab1b24682f2/thumb/",
+    "page": "https://www.flickr.com/photos/10409977@N06/5015895509",
+    "title": "It took so much time to read the Post Cards and now we must find out what is inside of all Parcel Post Packages in Derry, N.H.",
+    "license": "CC BY 2.0",
+    "author": "derrypubliclibrary",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/cea74fd6-0594-4d61-b25f-bd959c119a5d/thumb/",
+    "page": "https://www.flickr.com/photos/10409977@N06/5016502616",
+    "title": "It took so much time to read the Post Cards and now we must find out what is inside of all Parcel Post Packages in Derry, N.H.",
+    "license": "CC BY 2.0",
+    "author": "derrypubliclibrary",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/28cebc75-1a94-4bab-90cf-e64c4c18b8f4/thumb/",
+    "page": "https://www.flickr.com/photos/51526368@N03/5116363810",
+    "title": "New packaging display at the United States Postal Service",
+    "license": "CC BY 2.0",
+    "author": "Aranami",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_russia_4": {
   "q": "mikveh",
@@ -9960,11 +10285,61 @@
  },
  "fb_russia_8": {
   "q": "Tashkent",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/3061e86d-5613-45bd-85fa-51bcdad8a6ae/thumb/",
+    "page": "https://www.flickr.com/photos/67769030@N07/6241108689",
+    "title": "Tashkent, People's Friendship Palace",
+    "license": "CC BY 2.0",
+    "author": "Arian Zwegers",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/c5cd5419-0b29-4999-8416-938b5dc431f6/thumb/",
+    "page": "https://www.flickr.com/photos/67769030@N07/6226208607",
+    "title": "Tashkent, Chorsu Bazaar",
+    "license": "CC BY 2.0",
+    "author": "Arian Zwegers",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/e685d61a-2bec-43d1-ae2e-170758c43416/thumb/",
+    "page": "https://www.flickr.com/photos/84292292@N00/8618837472",
+    "title": "Tashkent",
+    "license": "CC BY-SA 2.0",
+    "author": "Aleksandr Zykov",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_russia_9": {
   "q": "Rostov-on-Don",
-  "c": []
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Rostov-on-Don%2C_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83_2%2C_Russia.jpg/500px-Rostov-on-Don%2C_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83_2%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rostov-on-Don,_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83_2,_Russia.jpg",
+    "title": "File:Rostov-on-Don, Ростов-на-Дону 2, Russia.jpg",
+    "license": "CC BY 4.0",
+    "author": "Vyacheslav Argenberg",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Iconic_view_of_Rostov-on-Don%2C_panorama_of_Rostov-on-Don_city_centre_as_seen_from_Gorky_Park%2C_Rostov-on-Don%2C_Russia.jpg/500px-Iconic_view_of_Rostov-on-Don%2C_panorama_of_Rostov-on-Don_city_centre_as_seen_from_Gorky_Park%2C_Rostov-on-Don%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Iconic_view_of_Rostov-on-Don,_panorama_of_Rostov-on-Don_city_centre_as_seen_from_Gorky_Park,_Rostov-on-Don,_Russia.jpg",
+    "title": "File:Iconic view of Rostov-on-Don, panorama of Rostov-on-Don city centre as seen from Gorky Park, Rostov-on-Don, Russia.jpg",
+    "license": "CC BY 4.0",
+    "author": "Vyacheslav Argenberg",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Rostov-on-Don%2C_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%2C_Russia.jpg/500px-Rostov-on-Don%2C_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rostov-on-Don,_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83,_Russia.jpg",
+    "title": "File:Rostov-on-Don, Ростов-на-Дону, Russia.jpg",
+    "license": "CC BY 4.0",
+    "author": "Vyacheslav Argenberg",
+    "via": "Wikimedia Commons"
+   }
+  ]
  },
  "fb_russia_10": {
   "q": "glass jars",
@@ -10055,7 +10430,32 @@
  },
  "fb_russia_13": {
   "q": "Saint Petersburg Neva",
-  "c": []
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/1944ad35-711f-407c-a246-f36fedf3647b/thumb/",
+    "page": "https://www.flickr.com/photos/25554263@N04/12437089064",
+    "title": "Saint-Petersburg. Neva River.",
+    "license": "CC BY-SA 2.0",
+    "author": "Peer.Gynt",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/35877b48-c13a-4f37-ae8a-41f2ad36a212/thumb/",
+    "page": "https://www.flickr.com/photos/156784619@N02/40743809811",
+    "title": "Saint Petersburg, Neva River",
+    "license": "CC BY 2.0",
+    "author": "Liendain",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/02dca118-cb2e-4c2f-a33e-d3286c94aa65/thumb/",
+    "page": "https://www.flickr.com/photos/156784619@N02/25873010787",
+    "title": "Saint Petersburg, Neva River",
+    "license": "CC BY 2.0",
+    "author": "Liendain",
+    "via": "Openverse"
+   }
+  ]
  },
  "fb_russia_hs": {
   "q": "Saint Petersburg panorama",
@@ -10085,5 +10485,1469 @@
     "via": "Wikimedia Commons"
    }
   ]
+ },
+ "fb_yudshvat_0": {
+  "q": "memorial candle",
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/b4f3a467-cf91-43a7-ab47-16c60042ed8c/thumb/",
+    "page": "https://www.flickr.com/photos/8721758@N06/8601886606",
+    "title": "'The Memory Candle' monument to the victims of Holodomor - “The Memorial in Commemoration of Famines’ Victims in Ukraine” museum",
+    "license": "CC BY 2.0",
+    "author": "Jorge Lascar",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/433fe982-0315-44e7-80e3-df3f22f505b0/thumb/",
+    "page": "https://www.flickr.com/photos/8721758@N06/8601805294",
+    "title": "'The Memory Candle' monument to the victims of Holodomor - “The Memorial in Commemoration of Famines’ Victims in Ukraine” museum",
+    "license": "CC BY 2.0",
+    "author": "Jorge Lascar",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/c3bd5c1b-565c-48b7-911a-28647db6391d/thumb/",
+    "page": "https://www.flickr.com/photos/77846644@N00/6621491859",
+    "title": "memorial candles at the Death Wall",
+    "license": "CC BY 2.0",
+    "author": "Anosmia",
+    "via": "Openverse"
+   }
+  ]
+ },
+ "fb_yudshvat_1": {
+  "q": "kiddush cup wine",
+  "c": []
+ },
+ "fb_yudshvat_2": {
+  "q": "Hebrew manuscript",
+  "c": []
+ },
+ "fb_yudshvat_3": {
+  "q": "Brooklyn Avenue",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Flatbush_Avenue%2C_Park_Slope%2C_Brooklyn%2C_NY.jpg/500px-Flatbush_Avenue%2C_Park_Slope%2C_Brooklyn%2C_NY.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Flatbush_Avenue,_Park_Slope,_Brooklyn,_NY.jpg",
+    "title": "File:Flatbush Avenue, Park Slope, Brooklyn, NY.jpg",
+    "license": "CC0",
+    "author": "CityLimitsJunction",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ocean_Avenue_in_Brooklyn%2CNew_York_1_24_23.jpg/500px-Ocean_Avenue_in_Brooklyn%2CNew_York_1_24_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Ocean_Avenue_in_Brooklyn,New_York_1_24_23.jpg",
+    "title": "File:Ocean Avenue in Brooklyn,New York 1 24 23.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "GK tramrunner RU",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/House_Coney_Island_Avenue_%26_Foster_Avenue%2C_Brooklyn%2C_New_York.jpg/500px-House_Coney_Island_Avenue_%26_Foster_Avenue%2C_Brooklyn%2C_New_York.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:House_Coney_Island_Avenue_%26_Foster_Avenue,_Brooklyn,_New_York.jpg",
+    "title": "File:House Coney Island Avenue & Foster Avenue, Brooklyn, New York.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "GK tramrunner RU",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_yudshvat_4": {
+  "q": "handwritten letter envelope",
+  "c": []
+ },
+ "fb_yudshvat_5": {
+  "q": "brick house Brooklyn",
+  "c": []
+ },
+ "fb_yudshvat_6": {
+  "q": "signed document quill",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Mike_Quill_Corner_Underneath_Number_1_Subway_in_Riverdale.jpg/500px-Mike_Quill_Corner_Underneath_Number_1_Subway_in_Riverdale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Mike_Quill_Corner_Underneath_Number_1_Subway_in_Riverdale.jpg",
+    "title": "File:Mike Quill Corner Underneath Number 1 Subway in Riverdale.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Anthony22",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/QuillLakes.JPG/500px-QuillLakes.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:QuillLakes.JPG",
+    "title": "File:QuillLakes.JPG",
+    "license": "CC BY-SA 3.0",
+    "author": "SriMesh",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/The_Soviet_Union_1988_CPA_6019_stamp_%2814th_standard_issue_of_Soviet_Union.1st_issue._Lyre%2C_art_tools%2C_quill_pen%2C_parchment_%28arts_and_literature%29%29_1200dpi.jpg/500px-The_Soviet_Union_1988_CPA_6019_stamp_%2814th_standard_issue_of_Soviet_Union.1st_issue._Lyre%2C_art_tools%2C_quill_pen%2C_parchment_%28arts_and_literature%29%29_1200dpi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1988_CPA_6019_stamp_(14th_standard_issue_of_Soviet_Union.1st_issue._Lyre,_art_tools,_quill_pen,_parchment_(arts_and_literature))_1200dpi.jpg",
+    "title": "File:The Soviet Union 1988 CPA 6019 stamp (14th standard issue of Soviet Union.1st issue. Lyre, art tools, quill pen, parchment (arts and literature)) 1200dpi.jpg",
+    "license": "Public domain",
+    "author": "USSR Post (рисунок В. Э. Коваля, гравюра на металле В. Казанцева).",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_yudshvat_7": {
+  "q": "crown",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Crown_of_the_Virgin_of_the_Immaculate_Conception%2C_known_as_the_Crown_of_the_Andes_MET_DP365520.jpg/500px-Crown_of_the_Virgin_of_the_Immaculate_Conception%2C_known_as_the_Crown_of_the_Andes_MET_DP365520.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Crown_of_the_Virgin_of_the_Immaculate_Conception,_known_as_the_Crown_of_the_Andes_MET_DP365520.jpg",
+    "title": "File:Crown of the Virgin of the Immaculate Conception, known as the Crown of the Andes MET DP365520.jpg",
+    "license": "CC0",
+    "author": "Unknown authorUnknown author",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Crown_Queens_Bavaria_Schatzkammer_Residenz_Munich.jpg/500px-Crown_Queens_Bavaria_Schatzkammer_Residenz_Munich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Crown_Queens_Bavaria_Schatzkammer_Residenz_Munich.jpg",
+    "title": "File:Crown Queens Bavaria Schatzkammer Residenz Munich.jpg",
+    "license": "CC0",
+    "author": "Jebulon",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Perth_%28AU%29%2C_Tree_with_Crown_Corks_--_2019_--_0289.jpg/500px-Perth_%28AU%29%2C_Tree_with_Crown_Corks_--_2019_--_0289.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Perth_(AU),_Tree_with_Crown_Corks_--_2019_--_0289.jpg",
+    "title": "File:Perth (AU), Tree with Crown Corks -- 2019 -- 0289.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Dietmar Rabich",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_yudshvat_8": {
+  "q": "stethoscope",
+  "c": []
+ },
+ "fb_yudshvat_9": {
+  "q": "Psalms book",
+  "c": []
+ },
+ "fb_yudshvat_10": {
+  "q": "notepad pen",
+  "c": []
+ },
+ "fb_yudshvat_11": {
+  "q": "long table white tablecloth",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/White_tablecloth_on_restaurant_table_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg/500px-White_tablecloth_on_restaurant_table_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:White_tablecloth_on_restaurant_table_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+    "title": "File:White tablecloth on restaurant table at Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Basile Morin",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Restaurant_table_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg/500px-Restaurant_table_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Restaurant_table_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+    "title": "File:Restaurant table at Amantaka luxury Resort & Hotel in Luang Prabang Laos.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Basile Morin",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Legant_table_setting_with_white_floral_centerpiece.jpg/500px-Legant_table_setting_with_white_floral_centerpiece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Legant_table_setting_with_white_floral_centerpiece.jpg",
+    "title": "File:Legant table setting with white floral centerpiece.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Bhullargraphic",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_yudshvat_12": {
+  "q": "old man beard portrait drawing",
+  "c": []
+ },
+ "fb_yudshvat_13": {
+  "q": "old newspaper",
+  "c": []
+ },
+ "fb_yudshvat_hs": {
+  "q": "Eastern Parkway Brooklyn",
+  "c": []
+ },
+ "fb_rebbetzin_0": {
+  "q": "Belarus village wooden houses",
+  "c": []
+ },
+ "fb_rebbetzin_1": {
+  "q": "telegram vintage",
+  "c": []
+ },
+ "fb_rebbetzin_2": {
+  "q": "Rostov-on-Don",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Rostov-on-Don%2C_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83_2%2C_Russia.jpg/500px-Rostov-on-Don%2C_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83_2%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rostov-on-Don,_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83_2,_Russia.jpg",
+    "title": "File:Rostov-on-Don, Ростов-на-Дону 2, Russia.jpg",
+    "license": "CC BY 4.0",
+    "author": "Vyacheslav Argenberg",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Iconic_view_of_Rostov-on-Don%2C_panorama_of_Rostov-on-Don_city_centre_as_seen_from_Gorky_Park%2C_Rostov-on-Don%2C_Russia.jpg/500px-Iconic_view_of_Rostov-on-Don%2C_panorama_of_Rostov-on-Don_city_centre_as_seen_from_Gorky_Park%2C_Rostov-on-Don%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Iconic_view_of_Rostov-on-Don,_panorama_of_Rostov-on-Don_city_centre_as_seen_from_Gorky_Park,_Rostov-on-Don,_Russia.jpg",
+    "title": "File:Iconic view of Rostov-on-Don, panorama of Rostov-on-Don city centre as seen from Gorky Park, Rostov-on-Don, Russia.jpg",
+    "license": "CC BY 4.0",
+    "author": "Vyacheslav Argenberg",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Rostov-on-Don%2C_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%2C_Russia.jpg/500px-Rostov-on-Don%2C_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rostov-on-Don,_%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83,_Russia.jpg",
+    "title": "File:Rostov-on-Don, Ростов-на-Дону, Russia.jpg",
+    "license": "CC BY 4.0",
+    "author": "Vyacheslav Argenberg",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_rebbetzin_3": {
+  "q": "Leningrad 1920s",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Fruit_and_vegetable_market_in_Leningrad%2C_1924.jpg/500px-Fruit_and_vegetable_market_in_Leningrad%2C_1924.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Fruit_and_vegetable_market_in_Leningrad,_1924.jpg",
+    "title": "File:Fruit and vegetable market in Leningrad, 1924.jpg",
+    "license": "Public domain",
+    "author": "Unknown authorUnknown author",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Graduation_Photo_Leningrad_Cavalry_School_1925.jpg/500px-Graduation_Photo_Leningrad_Cavalry_School_1925.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Graduation_Photo_Leningrad_Cavalry_School_1925.jpg",
+    "title": "File:Graduation Photo Leningrad Cavalry School 1925.jpg",
+    "license": "Public domain",
+    "author": "Unknown authorUnknown author",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Red_pilot_factory_in_Leningrad_OMOS_3.jpg/500px-Red_pilot_factory_in_Leningrad_OMOS_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Red_pilot_factory_in_Leningrad_OMOS_3.jpg",
+    "title": "File:Red pilot factory in Leningrad OMOS 3.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Viktor Körber",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_rebbetzin_4": {
+  "q": "antique key",
+  "c": []
+ },
+ "fb_rebbetzin_5": {
+  "q": "Warsaw old town",
+  "c": []
+ },
+ "fb_rebbetzin_6": {
+  "q": "Berlin Brandenburg Gate",
+  "c": []
+ },
+ "fb_rebbetzin_7": {
+  "q": "Statue of Liberty",
+  "c": []
+ },
+ "fb_rebbetzin_8": {
+  "q": "Lubyavichi",
+  "c": []
+ },
+ "fb_rebbetzin_9": {
+  "q": "Paris Seine",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Port_Debilly_in_Paris_001.JPG/500px-Port_Debilly_in_Paris_001.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Port_Debilly_in_Paris_001.JPG",
+    "title": "File:Port Debilly in Paris 001.JPG",
+    "license": "CC BY-SA 3.0",
+    "author": "Moonik",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Paris%2C_Seine_--_2014_--_1321.jpg/500px-Paris%2C_Seine_--_2014_--_1321.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris,_Seine_--_2014_--_1321.jpg",
+    "title": "File:Paris, Seine -- 2014 -- 1321.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Dietmar Rabich",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg/500px-Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Eiffel_Tower_and_Pont_Alexandre_III_at_night.jpg",
+    "title": "File:Eiffel Tower and Pont Alexandre III at night.jpg",
+    "license": "CC BY 2.0",
+    "author": "Getfunky Paris",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_rebbetzin_10": {
+  "q": "Nice France promenade",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Nice-night-view-with-blurred-cars_1200x900.jpg/500px-Nice-night-view-with-blurred-cars_1200x900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Nice-night-view-with-blurred-cars_1200x900.jpg",
+    "title": "File:Nice-night-view-with-blurred-cars 1200x900.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "W. M. Connolley",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Nice-Jet%C3%A9e_Promenade-Gilleta_15.jpg/500px-Nice-Jet%C3%A9e_Promenade-Gilleta_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Nice-Jet%C3%A9e_Promenade-Gilleta_15.jpg",
+    "title": "File:Nice-Jetée Promenade-Gilleta 15.jpg",
+    "license": "Public domain",
+    "author": "Unknown authorUnknown author",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Nice-Promenade_des_Anglais-Gilleta_177.jpg/500px-Nice-Promenade_des_Anglais-Gilleta_177.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Nice-Promenade_des_Anglais-Gilleta_177.jpg",
+    "title": "File:Nice-Promenade des Anglais-Gilleta 177.jpg",
+    "license": "Public domain",
+    "author": "Unknown authorUnknown author",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_rebbetzin_11": {
+  "q": "tulips",
+  "c": []
+ },
+ "fb_rebbetzin_12": {
+  "q": "Riga cathedral",
+  "c": []
+ },
+ "fb_rebbetzin_13": {
+  "q": "President Street Brooklyn",
+  "c": []
+ },
+ "fb_rebbetzin_hs": {
+  "q": "Warsaw panorama",
+  "c": []
+ },
+ "fb_levik_0": {
+  "q": "Gomel",
+  "c": []
+ },
+ "fb_levik_1": {
+  "q": "Mykolaiv",
+  "c": []
+ },
+ "fb_levik_2": {
+  "q": "matzah",
+  "c": []
+ },
+ "fb_levik_3": {
+  "q": "Dnipro city",
+  "c": []
+ },
+ "fb_levik_4": {
+  "q": "Kremlin Moscow",
+  "c": []
+ },
+ "fb_levik_5": {
+  "q": "old door night",
+  "c": []
+ },
+ "fb_levik_6": {
+  "q": "Kazakhstan steppe",
+  "c": []
+ },
+ "fb_levik_7": {
+  "q": "Almaty mountains",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Shymbulak%2C_Almaty_%28P1180203%29.jpg/500px-Shymbulak%2C_Almaty_%28P1180203%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Shymbulak,_Almaty_(P1180203).jpg",
+    "title": "File:Shymbulak, Almaty (P1180203).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Matti Blume",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Shymbulak%2C_Almaty_%28P1180179%29.jpg/500px-Shymbulak%2C_Almaty_%28P1180179%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Shymbulak,_Almaty_(P1180179).jpg",
+    "title": "File:Shymbulak, Almaty (P1180179).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Matti Blume",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Shymbulak%2C_Almaty_%28P1180182%29.jpg/500px-Shymbulak%2C_Almaty_%28P1180182%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Shymbulak,_Almaty_(P1180182).jpg",
+    "title": "File:Shymbulak, Almaty (P1180182).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Matti Blume",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_levik_8": {
+  "q": "ink bottle",
+  "c": []
+ },
+ "fb_levik_9": {
+  "q": "synagogue Mykolaiv",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Mykolaiv_Great_Synagogue.jpg/500px-Mykolaiv_Great_Synagogue.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Mykolaiv_Great_Synagogue.jpg",
+    "title": "File:Mykolaiv Great Synagogue.jpg",
+    "license": "Public domain",
+    "author": "Unknown authorUnknown author",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/13_Shneiersona_Street%2C_Mykolaiv_-_Synagogue_%2801%29.jpg/500px-13_Shneiersona_Street%2C_Mykolaiv_-_Synagogue_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:13_Shneiersona_Street,_Mykolaiv_-_Synagogue_(01).jpg",
+    "title": "File:13 Shneiersona Street, Mykolaiv - Synagogue (01).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Trip-Impressions,Ukraine",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/13_Shneiersona_Street%2C_Mykolaiv_-_Synagogue_%2802%29.jpg/500px-13_Shneiersona_Street%2C_Mykolaiv_-_Synagogue_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:13_Shneiersona_Street,_Mykolaiv_-_Synagogue_(02).jpg",
+    "title": "File:13 Shneiersona Street, Mykolaiv - Synagogue (02).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Trip-Impressions,Ukraine",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_levik_10": {
+  "q": "inkwell quill",
+  "c": []
+ },
+ "fb_levik_11": {
+  "q": "Zohar book",
+  "c": []
+ },
+ "fb_levik_12": {
+  "q": "Almaty",
+  "c": []
+ },
+ "fb_levik_13": {
+  "q": "Torah study books",
+  "c": []
+ },
+ "fb_levik_hs": {
+  "q": "Kazakhstan steppe village",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Khan_Ordasy_Mosque.jpg/500px-Khan_Ordasy_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Khan_Ordasy_Mosque.jpg",
+    "title": "File:Khan Ordasy Mosque.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "The original uploader was ArsenG at Russian Wikipedia.",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_Milky_Way_arch_in_the_steppes_of_Kazakhstan.jpg/500px-The_Milky_Way_arch_in_the_steppes_of_Kazakhstan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Milky_Way_arch_in_the_steppes_of_Kazakhstan.jpg",
+    "title": "File:The Milky Way arch in the steppes of Kazakhstan.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Astrobond",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Steppe_Eagle_2013_130815-Z-TA763-001.jpg/500px-Steppe_Eagle_2013_130815-Z-TA763-001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Steppe_Eagle_2013_130815-Z-TA763-001.jpg",
+    "title": "File:Steppe Eagle 2013 130815-Z-TA763-001.jpg",
+    "license": "Public domain",
+    "author": "Sgt. Lauren Twigg",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_berlin_0": {
+  "q": "Berlin 1920s",
+  "c": []
+ },
+ "fb_berlin_1": {
+  "q": "Humboldt University Berlin",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Humboldt_University_Berlin_main_building_detail_2011.jpg/500px-Humboldt_University_Berlin_main_building_detail_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Humboldt_University_Berlin_main_building_detail_2011.jpg",
+    "title": "File:Humboldt University Berlin main building detail 2011.jpg",
+    "license": "CC0",
+    "author": "Sanjpeach77",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Humboldt_University_kindergarten.jpg/500px-Humboldt_University_kindergarten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Humboldt_University_kindergarten.jpg",
+    "title": "File:Humboldt University kindergarten.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Elgaard",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Humboldt_University_of_Berlin_01.jpg/500px-Humboldt_University_of_Berlin_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Humboldt_University_of_Berlin_01.jpg",
+    "title": "File:Humboldt University of Berlin 01.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Indrajit Das",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_berlin_2": {
+  "q": "Warsaw old town",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Castle_Square_%2822346p%29.jpg/500px-Castle_Square_%2822346p%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Castle_Square_(22346p).jpg",
+    "title": "File:Castle Square (22346p).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Rhododendrites",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Old_Town_Market_Square.%2C_2026%2C_Warsaw%2C_Poland.jpg/500px-Old_Town_Market_Square.%2C_2026%2C_Warsaw%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Town_Market_Square.,_2026,_Warsaw,_Poland.jpg",
+    "title": "File:Old Town Market Square., 2026, Warsaw, Poland.jpg",
+    "license": "CC BY 4.0",
+    "author": "Igor123121",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Old_Town_Market_Square%2C_2026..%2C_Warsaw%2C_Poland.jpg/500px-Old_Town_Market_Square%2C_2026..%2C_Warsaw%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Town_Market_Square,_2026..,_Warsaw,_Poland.jpg",
+    "title": "File:Old Town Market Square, 2026.., Warsaw, Poland.jpg",
+    "license": "CC BY 4.0",
+    "author": "Igor123121",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_berlin_3": {
+  "q": "Berlin railway station old",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/NordbahnhofMauerpark.jpg/500px-NordbahnhofMauerpark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:NordbahnhofMauerpark.jpg",
+    "title": "File:NordbahnhofMauerpark.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Global Fish",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Old_station_rubble_and_new_station_construction_at_Berlin%2C_May_2017.JPG/500px-Old_station_rubble_and_new_station_construction_at_Berlin%2C_May_2017.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_station_rubble_and_new_station_construction_at_Berlin,_May_2017.JPG",
+    "title": "File:Old station rubble and new station construction at Berlin, May 2017.JPG",
+    "license": "CC BY-SA 3.0",
+    "author": "Pi.1415926535",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Berlin_Karow_station_lub_2021-12-10_img07_snow.jpg/500px-Berlin_Karow_station_lub_2021-12-10_img07_snow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Berlin_Karow_station_lub_2021-12-10_img07_snow.jpg",
+    "title": "File:Berlin Karow station lub 2021-12-10 img07 snow.jpg",
+    "license": "CC BY 4.0",
+    "author": "Lukas Beck",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_berlin_4": {
+  "q": "doctor bag vintage",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Belber_Doctor_Bag.jpg/500px-Belber_Doctor_Bag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Belber_Doctor_Bag.jpg",
+    "title": "File:Belber Doctor Bag.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Sandrine Z",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Replika_dan_peninggalan_dari_ruang_kerja_dr._Soetomo_%286%29.jpg/500px-Replika_dan_peninggalan_dari_ruang_kerja_dr._Soetomo_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Replika_dan_peninggalan_dari_ruang_kerja_dr._Soetomo_(6).jpg",
+    "title": "File:Replika dan peninggalan dari ruang kerja dr. Soetomo (6).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Ulumarifah",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/J.D._Rockefeller_and_wife_LOC_2163498218.jpg/500px-J.D._Rockefeller_and_wife_LOC_2163498218.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:J.D._Rockefeller_and_wife_LOC_2163498218.jpg",
+    "title": "File:J.D. Rockefeller and wife LOC 2163498218.jpg",
+    "license": "No restrictions",
+    "author": "The Library of Congress",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_berlin_5": {
+  "q": "Reichstag building",
+  "c": []
+ },
+ "fb_berlin_6": {
+  "q": "Eiffel Tower",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg/500px-Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg",
+    "title": "File:Paris - The Eiffel Tower in spring - 2307.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Jorge Royan",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg/500px-Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Lightning_striking_the_Eiffel_Tower_-_NOAA.jpg",
+    "title": "File:Lightning striking the Eiffel Tower - NOAA.jpg",
+    "license": "Public domain",
+    "author": "Gabriel Loppé",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg/500px-Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Louis-Emile_Durandelle,_The_Eiffel_Tower_-_State_of_the_Construction,_1888.jpg",
+    "title": "File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg",
+    "license": "Public domain",
+    "author": "Louis-Emile Durandelle",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_berlin_7": {
+  "q": "Vichy France",
+  "c": []
+ },
+ "fb_berlin_8": {
+  "q": "old seminary building Berlin",
+  "c": []
+ },
+ "fb_berlin_9": {
+  "q": "old library reading room",
+  "c": []
+ },
+ "fb_berlin_10": {
+  "q": "physics laboratory vintage",
+  "c": []
+ },
+ "fb_berlin_11": {
+  "q": "Schrodinger equation",
+  "c": []
+ },
+ "fb_berlin_12": {
+  "q": "telegram",
+  "c": []
+ },
+ "fb_berlin_13": {
+  "q": "letter writing desk",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Thomas_Patch_-_A_Young_Man_Seated_at_a_Desk_Writing_a_Letter_-_B1977.14.309%286%29_-_Yale_Center_for_British_Art.jpg/500px-Thomas_Patch_-_A_Young_Man_Seated_at_a_Desk_Writing_a_Letter_-_B1977.14.309%286%29_-_Yale_Center_for_British_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Thomas_Patch_-_A_Young_Man_Seated_at_a_Desk_Writing_a_Letter_-_B1977.14.309(6)_-_Yale_Center_for_British_Art.jpg",
+    "title": "File:Thomas Patch - A Young Man Seated at a Desk Writing a Letter - B1977.14.309(6) - Yale Center for British Art.jpg",
+    "license": "CC0",
+    "author": "Thomas Patch",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Gerard_ter_Borch_-_A_Young_Lady_Writing_at_her_Desk_L09631-157-lr-1.jpg/500px-Gerard_ter_Borch_-_A_Young_Lady_Writing_at_her_Desk_L09631-157-lr-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Gerard_ter_Borch_-_A_Young_Lady_Writing_at_her_Desk_L09631-157-lr-1.jpg",
+    "title": "File:Gerard ter Borch - A Young Lady Writing at her Desk L09631-157-lr-1.jpg",
+    "license": "Public domain",
+    "author": "Circle of Gerard ter Borch",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Writing_a_Letter_of_Resignation.jpg/500px-Writing_a_Letter_of_Resignation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Writing_a_Letter_of_Resignation.jpg",
+    "title": "File:Writing a Letter of Resignation.jpg",
+    "license": "CC BY 2.0",
+    "author": "CIPHR Connect",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_berlin_hs": {
+  "q": "Paris rooftops",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Paris_-_Rooftops_in_Paris_-_3052.jpg/500px-Paris_-_Rooftops_in_Paris_-_3052.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Rooftops_in_Paris_-_3052.jpg",
+    "title": "File:Paris - Rooftops in Paris - 3052.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Jorge Royan",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/H._Lyman_Sa%C3%BFen_-_Rooftops%2C_Paris_-_1967.6.15_-_Smithsonian_American_Art_Museum.jpg/500px-H._Lyman_Sa%C3%BFen_-_Rooftops%2C_Paris_-_1967.6.15_-_Smithsonian_American_Art_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:H._Lyman_Sa%C3%BFen_-_Rooftops,_Paris_-_1967.6.15_-_Smithsonian_American_Art_Museum.jpg",
+    "title": "File:H. Lyman Saÿen - Rooftops, Paris - 1967.6.15 - Smithsonian American Art Museum.jpg",
+    "license": "Public domain",
+    "author": "Henry Lyman Saÿen",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/View_of_rooftops_in_Paris_with_brown_chimneys_%28Unsplash%29.jpg/500px-View_of_rooftops_in_Paris_with_brown_chimneys_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:View_of_rooftops_in_Paris_with_brown_chimneys_(Unsplash).jpg",
+    "title": "File:View of rooftops in Paris with brown chimneys (Unsplash).jpg",
+    "license": "CC0",
+    "author": "Philippe Dehaye dehaye",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_america_0": {
+  "q": "1939 map Europe",
+  "c": []
+ },
+ "fb_america_1": {
+  "q": "New York harbor",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Loading_of_a_cargo_ship_at_the_port_of_New_York%2C_Brooklyn_-_1959.png/500px-Loading_of_a_cargo_ship_at_the_port_of_New_York%2C_Brooklyn_-_1959.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Loading_of_a_cargo_ship_at_the_port_of_New_York,_Brooklyn_-_1959.png",
+    "title": "File:Loading of a cargo ship at the port of New York, Brooklyn - 1959.png",
+    "license": "CC BY-SA 3.0",
+    "author": "Buonasera",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/New_York_Harbor_docks_in_1978_a.jpg/500px-New_York_Harbor_docks_in_1978_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:New_York_Harbor_docks_in_1978_a.jpg",
+    "title": "File:New York Harbor docks in 1978 a.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Acabashi",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/New_York_Harbor_docks_in_1978_b.jpg/500px-New_York_Harbor_docks_in_1978_b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:New_York_Harbor_docks_in_1978_b.jpg",
+    "title": "File:New York Harbor docks in 1978 b.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Acabashi",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_america_2": {
+  "q": "steam train France",
+  "c": []
+ },
+ "fb_america_3": {
+  "q": "etrog citron",
+  "c": []
+ },
+ "fb_america_4": {
+  "q": "passport visa stamp",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Vietnam_E_Visa_Stamp_on_Indian_Passport.jpg/500px-Vietnam_E_Visa_Stamp_on_Indian_Passport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Vietnam_E_Visa_Stamp_on_Indian_Passport.jpg",
+    "title": "File:Vietnam E Visa Stamp on Indian Passport.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Rajadas330",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Myanmar_passport_stamp_Tachileik_e-visa_in_1.jpg/500px-Myanmar_passport_stamp_Tachileik_e-visa_in_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Myanmar_passport_stamp_Tachileik_e-visa_in_1.jpg",
+    "title": "File:Myanmar passport stamp Tachileik e-visa in 1.jpg",
+    "license": "CC0",
+    "author": "Slleong",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/DR_Congo_Visa_on_PRC_passport_%282019%29.jpg/500px-DR_Congo_Visa_on_PRC_passport_%282019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:DR_Congo_Visa_on_PRC_passport_(2019).jpg",
+    "title": "File:DR Congo Visa on PRC passport (2019).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Mr. TTG",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_america_5": {
+  "q": "Lisbon harbor",
+  "c": []
+ },
+ "fb_america_6": {
+  "q": "Staten Island pier",
+  "c": []
+ },
+ "fb_america_7": {
+  "q": "shot glass",
+  "c": []
+ },
+ "fb_america_8": {
+  "q": "Vichy France park",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_park%2C_Vichy%2C_France-LCCN2001699253.jpg/500px-The_park%2C_Vichy%2C_France-LCCN2001699253.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:The_park,_Vichy,_France-LCCN2001699253.jpg",
+    "title": "File:The park, Vichy, France-LCCN2001699253.jpg",
+    "license": "Public domain",
+    "author": "Photochrom Print Collection",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/All%C3%A9e_centrale_du_parc_des_Sources_r%C3%A9nov%C3%A9_%28Vichy%29_2024-06-23.JPG/500px-All%C3%A9e_centrale_du_parc_des_Sources_r%C3%A9nov%C3%A9_%28Vichy%29_2024-06-23.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:All%C3%A9e_centrale_du_parc_des_Sources_r%C3%A9nov%C3%A9_(Vichy)_2024-06-23.JPG",
+    "title": "File:Allée centrale du parc des Sources rénové (Vichy) 2024-06-23.JPG",
+    "license": "CC BY-SA 4.0",
+    "author": "Tabl-trai",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Thermal%2C_03200_Vichy%2C_France_-_panoramio_-_Charlycoste.jpg/500px-Thermal%2C_03200_Vichy%2C_France_-_panoramio_-_Charlycoste.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Thermal,_03200_Vichy,_France_-_panoramio_-_Charlycoste.jpg",
+    "title": "File:Thermal, 03200 Vichy, France - panoramio - Charlycoste.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Charlycoste",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_america_9": {
+  "q": "Nice France",
+  "c": []
+ },
+ "fb_america_10": {
+  "q": "State Department building",
+  "c": []
+ },
+ "fb_america_11": {
+  "q": "typewriter office",
+  "c": []
+ },
+ "fb_america_12": {
+  "q": "ocean liner",
+  "c": []
+ },
+ "fb_america_13": {
+  "q": "Jewish school",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Tallinna_Juudi_Kool.JPG/500px-Tallinna_Juudi_Kool.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Tallinna_Juudi_Kool.JPG",
+    "title": "File:Tallinna Juudi Kool.JPG",
+    "license": "CC BY-SA 3.0",
+    "author": "Alma Pater",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Jewish_school_in_Mumbai.jpg/500px-Jewish_school_in_Mumbai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Jewish_school_in_Mumbai.jpg",
+    "title": "File:Jewish school in Mumbai.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Yosef Ben Melamed",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Graduation-Badge-Tallinn-Jewish-Grammar-School-Roman-Tavast-126.jpg/500px-Graduation-Badge-Tallinn-Jewish-Grammar-School-Roman-Tavast-126.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Graduation-Badge-Tallinn-Jewish-Grammar-School-Roman-Tavast-126.jpg",
+    "title": "File:Graduation-Badge-Tallinn-Jewish-Grammar-School-Roman-Tavast-126.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Roman Tavast (†1942)",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_america_hs": {
+  "q": "Lisbon Tagus",
+  "c": []
+ },
+ "fb_yudtes_0": {
+  "q": "Mezhyrich",
+  "c": []
+ },
+ "fb_yudtes_1": {
+  "q": "Tanya book",
+  "c": [
+   {
+    "src": "https://api.openverse.org/v1/images/5fb4e665-4b2b-4e6e-8f25-7ede6128e0be/thumb/",
+    "page": "https://www.flickr.com/photos/31687107@N07/8572463093",
+    "title": "Library - U.S. Army Garrison Humphreys, South Korea - 28 February 2013",
+    "license": "CC BY 2.0",
+    "author": "USAG-Humphreys",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/040330ff-7a84-45a7-81ac-532e14f6dbf0/thumb/",
+    "page": "https://www.flickr.com/photos/18589149@N06/4614988995",
+    "title": "hw to b alne",
+    "license": "CC BY 2.0",
+    "author": "diloz",
+    "via": "Openverse"
+   },
+   {
+    "src": "https://api.openverse.org/v1/images/85f5b9cf-4670-44ef-a797-d9ac3104b24c/thumb/",
+    "page": "https://www.flickr.com/photos/115665376@N07/12640789425",
+    "title": "Camellia Variation",
+    "license": "CC BY-SA 2.0",
+    "author": "modular.dodecahedron",
+    "via": "Openverse"
+   }
+  ]
+ },
+ "fb_yudtes_2": {
+  "q": "Vilnius old town",
+  "c": []
+ },
+ "fb_yudtes_3": {
+  "q": "Paul I of Russia coin",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/RUSSIA%2C_PAUL_%28PAVEL%29_I_1801_-2_KOPECKS_a_-_Flickr_-_woody1778a.jpg/500px-RUSSIA%2C_PAUL_%28PAVEL%29_I_1801_-2_KOPECKS_a_-_Flickr_-_woody1778a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:RUSSIA,_PAUL_(PAVEL)_I_1801_-2_KOPECKS_a_-_Flickr_-_woody1778a.jpg",
+    "title": "File:RUSSIA, PAUL (PAVEL) I 1801 -2 KOPECKS a - Flickr - woody1778a.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Jerry \"Woody\" from Edmonton, Canada",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/RUSSIA%2C_PAUL_%28PAVEL%29_I_1801_-2_KOPEKS_b_-_Flickr_-_woody1778a.jpg/500px-RUSSIA%2C_PAUL_%28PAVEL%29_I_1801_-2_KOPEKS_b_-_Flickr_-_woody1778a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:RUSSIA,_PAUL_(PAVEL)_I_1801_-2_KOPEKS_b_-_Flickr_-_woody1778a.jpg",
+    "title": "File:RUSSIA, PAUL (PAVEL) I 1801 -2 KOPEKS b - Flickr - woody1778a.jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Jerry \"Woody\" from Edmonton, Canada",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Russia_1995_No_195_stamp_%281st_standard_issue_of_Russia._31st_issue._Peter_and_Paul_Fortress_%28founded_by_Peter_the_Great_in_1703%29%2C_Saint_Petersburg%29_small_resolution.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Russia_1995_No_195_stamp_(1st_standard_issue_of_Russia._31st_issue._Peter_and_Paul_Fortress_(founded_by_Peter_the_Great_in_1703),_Saint_Petersburg)_small_resolution.jpg",
+    "title": "File:Russia 1995 No 195 stamp (1st standard issue of Russia. 31st issue. Peter and Paul Fortress (founded by Peter the Great in 1703), Saint Petersburg) small resolution.jpg",
+    "license": "Public domain",
+    "author": "Russian Post (рисунок А. М. Московца).",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_yudtes_4": {
+  "q": "horse carriage black",
+  "c": []
+ },
+ "fb_yudtes_5": {
+  "q": "Peter and Paul Fortress",
+  "c": []
+ },
+ "fb_yudtes_6": {
+  "q": "old wooden house St Petersburg",
+  "c": []
+ },
+ "fb_yudtes_7": {
+  "q": "old letter Hebrew",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Orenstein_letter_german_Hebrew_characters.JPG/500px-Orenstein_letter_german_Hebrew_characters.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Orenstein_letter_german_Hebrew_characters.JPG",
+    "title": "File:Orenstein letter german Hebrew characters.JPG",
+    "license": "Public domain",
+    "author": "צבי הירש אורנשטיין (1816-1888)",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_yudtes_8": {
+  "q": "old man beard drawing",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Old_Man_With_a_Long_Beard_MET_DP830218.jpg/500px-Old_Man_With_a_Long_Beard_MET_DP830218.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Man_With_a_Long_Beard_MET_DP830218.jpg",
+    "title": "File:Old Man With a Long Beard MET DP830218.jpg",
+    "license": "CC0",
+    "author": "Rembrandt / William Baillie",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Old_Man_with_a_Long_Beard_MET_DP818334.jpg/500px-Old_Man_with_a_Long_Beard_MET_DP818334.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Man_with_a_Long_Beard_MET_DP818334.jpg",
+    "title": "File:Old Man with a Long Beard MET DP818334.jpg",
+    "license": "CC0",
+    "author": "William Baillie / Rembrandt",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Old_Man_with_a_Long_Beard_MET_DP818333.jpg/500px-Old_Man_with_a_Long_Beard_MET_DP818333.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Old_Man_with_a_Long_Beard_MET_DP818333.jpg",
+    "title": "File:Old Man with a Long Beard MET DP818333.jpg",
+    "license": "CC0",
+    "author": "William Baillie / Rembrandt",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_yudtes_9": {
+  "q": "Berdychiv",
+  "c": []
+ },
+ "fb_yudtes_10": {
+  "q": "quill parchment",
+  "c": []
+ },
+ "fb_yudtes_11": {
+  "q": "Liozna",
+  "c": []
+ },
+ "fb_yudtes_12": {
+  "q": "Saint Petersburg Neva",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Saint-Petersburg_Blagodat_%28ship%29_on_Neva_rivi%C3%A8re.jpg/500px-Saint-Petersburg_Blagodat_%28ship%29_on_Neva_rivi%C3%A8re.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint-Petersburg_Blagodat_(ship)_on_Neva_rivi%C3%A8re.jpg",
+    "title": "File:Saint-Petersburg Blagodat (ship) on Neva rivière.jpg",
+    "license": "CC BY 4.0",
+    "author": "Pierre André Leclercq",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Saint-Petersburg._Bolsheokhtinsky_Bridge_%28Peter_the_Great_Bridge%29._Rivets_on_the_bridge_support.jpg/500px-Saint-Petersburg._Bolsheokhtinsky_Bridge_%28Peter_the_Great_Bridge%29._Rivets_on_the_bridge_support.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint-Petersburg._Bolsheokhtinsky_Bridge_(Peter_the_Great_Bridge)._Rivets_on_the_bridge_support.jpg",
+    "title": "File:Saint-Petersburg. Bolsheokhtinsky Bridge (Peter the Great Bridge). Rivets on the bridge support.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Александр Байдуков",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Saint_Petersburg._Neva_River_DSC01937_2200.jpg/500px-Saint_Petersburg._Neva_River_DSC01937_2200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Saint_Petersburg._Neva_River_DSC01937_2200.jpg",
+    "title": "File:Saint Petersburg. Neva River DSC01937 2200.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Alexxx1979",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_yudtes_13": {
+  "q": "candle flame",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Candle_light_projected_through_a_glass_orb.jpg/500px-Candle_light_projected_through_a_glass_orb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Candle_light_projected_through_a_glass_orb.jpg",
+    "title": "File:Candle light projected through a glass orb.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "W.carter",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Candle_Flame_%2821733%29.jpg/500px-Candle_Flame_%2821733%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Candle_Flame_(21733).jpg",
+    "title": "File:Candle Flame (21733).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "SarKaLay စာကလေး",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Candle_flame_closeup.jpg/500px-Candle_flame_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Candle_flame_closeup.jpg",
+    "title": "File:Candle flame closeup.jpg",
+    "license": "CC BY 4.0",
+    "author": "domdomegg",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_yudtes_hs": {
+  "q": "Peter and Paul Fortress aerial",
+  "c": []
+ },
+ "fb_lagbomer_0": {
+  "q": "children rally",
+  "c": []
+ },
+ "fb_lagbomer_1": {
+  "q": "singing children",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Children_playing_ball_-_%22Singing_As_We_Go%22_%281925%29_-_Mabel_Betsy_Hill.jpg/500px-Children_playing_ball_-_%22Singing_As_We_Go%22_%281925%29_-_Mabel_Betsy_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Children_playing_ball_-_%22Singing_As_We_Go%22_(1925)_-_Mabel_Betsy_Hill.jpg",
+    "title": "File:Children playing ball - \"Singing As We Go\" (1925) - Mabel Betsy Hill.jpg",
+    "license": "Public domain",
+    "author": "Mabel Betsy Hill",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/A_group_of_children_holding_song_books_and_singing._Process_Wellcome_V0039283.jpg/500px-A_group_of_children_holding_song_books_and_singing._Process_Wellcome_V0039283.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:A_group_of_children_holding_song_books_and_singing._Process_Wellcome_V0039283.jpg",
+    "title": "File:A group of children holding song books and singing. Process Wellcome V0039283.jpg",
+    "license": "CC BY 4.0",
+    "author": "",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Children_singing_at_SPb_concert_10_December_2010.jpeg/500px-Children_singing_at_SPb_concert_10_December_2010.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Children_singing_at_SPb_concert_10_December_2010.jpeg",
+    "title": "File:Children singing at SPb concert 10 December 2010.jpeg",
+    "license": "CC BY 4.0",
+    "author": "Premier.gov.ru",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_lagbomer_2": {
+  "q": "school bus vintage",
+  "c": []
+ },
+ "fb_lagbomer_3": {
+  "q": "Medzhybizh",
+  "c": []
+ },
+ "fb_lagbomer_4": {
+  "q": "vintage radio microphone",
+  "c": []
+ },
+ "fb_lagbomer_5": {
+  "q": "parade floats",
+  "c": []
+ },
+ "fb_lagbomer_6": {
+  "q": "skywriting plane",
+  "c": []
+ },
+ "fb_lagbomer_7": {
+  "q": "commemorative coin",
+  "c": []
+ },
+ "fb_lagbomer_8": {
+  "q": "candy",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Candy_6577.jpg/500px-Candy_6577.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Candy_6577.jpg",
+    "title": "File:Candy 6577.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "PereslavlFoto",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Sour_rainbow_belts.jpg/500px-Sour_rainbow_belts.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Sour_rainbow_belts.jpg",
+    "title": "File:Sour rainbow belts.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Petar Milošević",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Candy_in_Damascus.jpg/500px-Candy_in_Damascus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Candy_in_Damascus.jpg",
+    "title": "File:Candy in Damascus.jpg",
+    "license": "CC BY 2.0",
+    "author": "Elisa  Azzali",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_lagbomer_9": {
+  "q": "parade marching band",
+  "c": []
+ },
+ "fb_lagbomer_10": {
+  "q": "stopwatch",
+  "c": []
+ },
+ "fb_lagbomer_11": {
+  "q": "radio studio microphone",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Radio_WWOZ_New_Orleans_studio_October_2009_11.jpg/500px-Radio_WWOZ_New_Orleans_studio_October_2009_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Radio_WWOZ_New_Orleans_studio_October_2009_11.jpg",
+    "title": "File:Radio WWOZ New Orleans studio October 2009 11.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Infrogmation of New Orleans",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Radio_WWOZ_New_Orleans_studio_October_2009_26.jpg/500px-Radio_WWOZ_New_Orleans_studio_October_2009_26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Radio_WWOZ_New_Orleans_studio_October_2009_26.jpg",
+    "title": "File:Radio WWOZ New Orleans studio October 2009 26.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Infrogmation of New Orleans",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Radio_WWOZ_New_Orleans_studio_October_2009_10.jpg/500px-Radio_WWOZ_New_Orleans_studio_October_2009_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Radio_WWOZ_New_Orleans_studio_October_2009_10.jpg",
+    "title": "File:Radio WWOZ New Orleans studio October 2009 10.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Infrogmation of New Orleans",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_lagbomer_12": {
+  "q": "dollar bills",
+  "c": []
+ },
+ "fb_lagbomer_13": {
+  "q": "bow and arrow",
+  "c": []
+ },
+ "fb_lagbomer_hs": {
+  "q": "Eastern Parkway Brooklyn",
+  "c": []
+ },
+ "fb_tzivos_0": {
+  "q": "Torah scroll",
+  "c": []
+ },
+ "fb_tzivos_1": {
+  "q": "father and child",
+  "c": []
+ },
+ "fb_tzivos_2": {
+  "q": "matzah ball soup",
+  "c": []
+ },
+ "fb_tzivos_3": {
+  "q": "megaphone",
+  "c": []
+ },
+ "fb_tzivos_4": {
+  "q": "medal ribbon",
+  "c": []
+ },
+ "fb_tzivos_5": {
+  "q": "Simchat Torah dancing",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Simchat_Torah_Rabin_square_2016_on_road_dancing.jpg/500px-Simchat_Torah_Rabin_square_2016_on_road_dancing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Simchat_Torah_Rabin_square_2016_on_road_dancing.jpg",
+    "title": "File:Simchat Torah Rabin square 2016 on road dancing.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "טבעת-זרם",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/139119_hostages_square_-_simchat_torah_holiday_PikiWiki_Israel.jpg/500px-139119_hostages_square_-_simchat_torah_holiday_PikiWiki_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:139119_hostages_square_-_simchat_torah_holiday_PikiWiki_Israel.jpg",
+    "title": "File:139119 hostages square - simchat torah holiday PikiWiki Israel.jpg",
+    "license": "CC BY 2.5",
+    "author": "ליזי שאנן",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/139120_hostages_square_-_simchat_torah_holiday_PikiWiki_Israel.jpg/500px-139120_hostages_square_-_simchat_torah_holiday_PikiWiki_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:139120_hostages_square_-_simchat_torah_holiday_PikiWiki_Israel.jpg",
+    "title": "File:139120 hostages square - simchat torah holiday PikiWiki Israel.jpg",
+    "license": "CC BY 2.5",
+    "author": "ליזי שאנן",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_tzivos_6": {
+  "q": "mailbox letters",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Letters_%282568688831%29.jpg/500px-Letters_%282568688831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Letters_(2568688831).jpg",
+    "title": "File:Letters (2568688831).jpg",
+    "license": "CC BY 2.0",
+    "author": "Andreas Duess",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/From_letters_to_Santa_to_sustaining_warfighters_in_Japan_%2810136349%29.jpg/500px-From_letters_to_Santa_to_sustaining_warfighters_in_Japan_%2810136349%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:From_letters_to_Santa_to_sustaining_warfighters_in_Japan_(10136349).jpg",
+    "title": "File:From letters to Santa to sustaining warfighters in Japan (10136349).jpg",
+    "license": "Public domain",
+    "author": "U.S. Navy photo by Alexzander Johnson",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Smith_Tower_mailbox_01A.jpg/500px-Smith_Tower_mailbox_01A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Smith_Tower_mailbox_01A.jpg",
+    "title": "File:Smith Tower mailbox 01A.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Joe Mabel",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_tzivos_7": {
+  "q": "military rank insignia",
+  "c": []
+ },
+ "fb_tzivos_8": {
+  "q": "Hanukkah menorah",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Rostov-on-Don%2C_Hanukkah_menorah%2C_Chabad-Lubavitch_in_Russia.jpg/500px-Rostov-on-Don%2C_Hanukkah_menorah%2C_Chabad-Lubavitch_in_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rostov-on-Don,_Hanukkah_menorah,_Chabad-Lubavitch_in_Russia.jpg",
+    "title": "File:Rostov-on-Don, Hanukkah menorah, Chabad-Lubavitch in Russia.jpg",
+    "license": "CC BY 4.0",
+    "author": "Vyacheslav Argenberg",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Rostov-on-Don%2C_Hanukkah_celebration%2C_Hanukkah_menorah%2C_Judaism_in_Russia.jpg/500px-Rostov-on-Don%2C_Hanukkah_celebration%2C_Hanukkah_menorah%2C_Judaism_in_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rostov-on-Don,_Hanukkah_celebration,_Hanukkah_menorah,_Judaism_in_Russia.jpg",
+    "title": "File:Rostov-on-Don, Hanukkah celebration, Hanukkah menorah, Judaism in Russia.jpg",
+    "license": "CC BY 4.0",
+    "author": "Vyacheslav Argenberg",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Rostov-on-Don%2C_Hanukkah_celebration%2C_Hanukkah_menorah%2C_Chabad_in_Russia.jpg/500px-Rostov-on-Don%2C_Hanukkah_celebration%2C_Hanukkah_menorah%2C_Chabad_in_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rostov-on-Don,_Hanukkah_celebration,_Hanukkah_menorah,_Chabad_in_Russia.jpg",
+    "title": "File:Rostov-on-Don, Hanukkah celebration, Hanukkah menorah, Chabad in Russia.jpg",
+    "license": "CC BY 4.0",
+    "author": "Vyacheslav Argenberg",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_tzivos_9": {
+  "q": "shield emblem",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Super_Garuda_Shield_-_Emblem_%28White_BG%29.jpg/500px-Super_Garuda_Shield_-_Emblem_%28White_BG%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Super_Garuda_Shield_-_Emblem_(White_BG).jpg",
+    "title": "File:Super Garuda Shield - Emblem (White BG).jpg",
+    "license": "Public domain",
+    "author": "25th Infantry Division PAO/US Army",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Coat_of_arms_%28seal%2C_emblem%2C_shield%29_of_Harvard_Law_School.png/500px-Coat_of_arms_%28seal%2C_emblem%2C_shield%29_of_Harvard_Law_School.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_(seal,_emblem,_shield)_of_Harvard_Law_School.png",
+    "title": "File:Coat of arms (seal, emblem, shield) of Harvard Law School.png",
+    "license": "CC BY-SA 4.0",
+    "author": "Rs-nourse",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/USAF_Chaplain_Service_Emblem_%28shield%29.jpg/500px-USAF_Chaplain_Service_Emblem_%28shield%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:USAF_Chaplain_Service_Emblem_(shield).jpg",
+    "title": "File:USAF Chaplain Service Emblem (shield).jpg",
+    "license": "Public domain",
+    "author": "U.S. Air Force",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_tzivos_10": {
+  "q": "Rachel tomb",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Bethlehem_rachel_tomb_1880.jpg/500px-Bethlehem_rachel_tomb_1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Bethlehem_rachel_tomb_1880.jpg",
+    "title": "File:Bethlehem rachel tomb 1880.jpg",
+    "license": "Public domain",
+    "author": "Lane-Poole, Stanley",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/The-entrance-to-rachel-tomb.jpg/500px-The-entrance-to-rachel-tomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:The-entrance-to-rachel-tomb.jpg",
+    "title": "File:The-entrance-to-rachel-tomb.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Daniel Ventura",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Rachel%27s_Tomb_1.jpg/500px-Rachel%27s_Tomb_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Rachel%27s_Tomb_1.jpg",
+    "title": "File:Rachel's Tomb 1.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "יאיר ליברמן (Transfered by \n\nMatanya/Original uploaded by יאיר ליברמן)",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_tzivos_11": {
+  "q": "Cave of the Patriarchs",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Hebron_Cave_of_the_Patriarchs.jpg/500px-Hebron_Cave_of_the_Patriarchs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg",
+    "title": "File:Hebron Cave of the Patriarchs.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Utilisateur:Djampa - User:Djampa",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Cave_of_the_Patriarchs%2C_Hebron_2007.jpg/500px-Cave_of_the_Patriarchs%2C_Hebron_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Cave_of_the_Patriarchs,_Hebron_2007.jpg",
+    "title": "File:Cave of the Patriarchs, Hebron 2007.jpg",
+    "license": "Public domain",
+    "author": "eman",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Cavern_of_the_Patriarchs%2C_2024.jpg/500px-Cavern_of_the_Patriarchs%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Cavern_of_the_Patriarchs,_2024.jpg",
+    "title": "File:Cavern of the Patriarchs, 2024.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "DGtal",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_tzivos_12": {
+  "q": "Western Wall",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/PikiWiki_Israel_47231_Revealing_of_the_Western_Wall_.jpg/500px-PikiWiki_Israel_47231_Revealing_of_the_Western_Wall_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_47231_Revealing_of_the_Western_Wall_.jpg",
+    "title": "File:PikiWiki Israel 47231 Revealing of the Western Wall .jpg",
+    "license": "CC BY 2.5",
+    "author": "יהודה גרינברג",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Western_wall_and_its_square%2C_jerusalem.jpg/500px-Western_wall_and_its_square%2C_jerusalem.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Western_wall_and_its_square,_jerusalem.jpg",
+    "title": "File:Western wall and its square, jerusalem.jpg",
+    "license": "CC BY-SA 3.0",
+    "author": "Someone35",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Western_Wall_at_night_%2820063%29.jpg/500px-Western_Wall_at_night_%2820063%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Western_Wall_at_night_(20063).jpg",
+    "title": "File:Western Wall at night (20063).jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Rhododendrites",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_tzivos_13": {
+  "q": "children singing",
+  "c": [
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Syngende_b%C3%B8rn_%28Michael_Ancher%29.jpg/500px-Syngende_b%C3%B8rn_%28Michael_Ancher%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Syngende_b%C3%B8rn_(Michael_Ancher).jpg",
+    "title": "File:Syngende børn (Michael Ancher).jpg",
+    "license": "Public domain",
+    "author": "Michael Ancher",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Children_playing_ball_-_%22Singing_As_We_Go%22_%281925%29_-_Mabel_Betsy_Hill.jpg/500px-Children_playing_ball_-_%22Singing_As_We_Go%22_%281925%29_-_Mabel_Betsy_Hill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:Children_playing_ball_-_%22Singing_As_We_Go%22_(1925)_-_Mabel_Betsy_Hill.jpg",
+    "title": "File:Children playing ball - \"Singing As We Go\" (1925) - Mabel Betsy Hill.jpg",
+    "license": "Public domain",
+    "author": "Mabel Betsy Hill",
+    "via": "Wikimedia Commons"
+   },
+   {
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/A_group_of_children_holding_song_books_and_singing._Process_Wellcome_V0039283.jpg/500px-A_group_of_children_holding_song_books_and_singing._Process_Wellcome_V0039283.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "page": "https://commons.wikimedia.org/wiki/File:A_group_of_children_holding_song_books_and_singing._Process_Wellcome_V0039283.jpg",
+    "title": "File:A group of children holding song books and singing. Process Wellcome V0039283.jpg",
+    "license": "CC BY 4.0",
+    "author": "",
+    "via": "Wikimedia Commons"
+   }
+  ]
+ },
+ "fb_tzivos_hs": {
+  "q": "Eastern Parkway Brooklyn",
+  "c": []
  }
 }
